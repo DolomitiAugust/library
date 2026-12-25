@@ -8,3 +8,12 @@
 
 - [第一章《太空卫士》七幅连续分镜](rama/01-rendezvous-with-rama/first-batch.md)
 - [全书分镜与制作进度](rama/01-rendezvous-with-rama/storyboard.md)（含后续情节）
+
+## 沙丘系列
+
+**第一部　[沙丘](dune/01-dune/README.md)**　弗兰克·赫伯特　·　潘振华 译
+
+沿小说三卷编排的水彩绘本。计划 320 幅正文插画和 16 幅扉页、卷首及图鉴，当前为文字分镜。
+
+- [开篇《夜访与盒子》十二幅连续分镜](dune/01-dune/first-batch.md)
+- [三卷分镜与 65 批制作索引](dune/01-dune/storyboard.md) · [人物、道具与跨卷呼应](dune/01-dune/continuity.md)（含后续情节）

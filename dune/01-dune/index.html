@@ -1,0 +1,4207 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>沙丘　·　第一部绘本分镜手册</title>
+<style>
+*{box-sizing:border-box}html{scroll-padding-top:1rem}body{margin:0;background:#f6f2e8;color:#233e3b;font:16px/1.8 system-ui,"Microsoft YaHei",sans-serif;--rust:#9b4525;--line:#cfc9b6;--d:#203f3d;--ser:"Songti SC","STSong","SimSun",serif;--mono:ui-monospace,Consolas,monospace}h1,h2,h3,p{margin:0}a{color:inherit;text-decoration:none}a:hover{text-decoration:underline}h1,h2,h3{font-family:var(--ser);line-height:1.35}button,select,input{font:inherit;color:inherit;background:#fffdf7;border:1px solid #b7b5a1;border-radius:4px;padding:.42em .8em;min-width:0}button,select,summary{cursor:pointer}button:hover,button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid #ae572f;outline-offset:2px}.solid{background:var(--d);border-color:var(--d);color:white}.wrap{max-width:1160px;margin:auto;width:90%}header,nav,.band,.row,.tags,summary,.bar{display:flex;align-items:center;gap:1em;flex-wrap:wrap}header,.band,summary,.bar{justify-content:space-between}header{font-size:14px;letter-spacing:.04em;min-height:76px;border-bottom:1px solid var(--d);padding:13px 0}nav{gap:1.6em}.code,small,.file,.eyebrow{font:13px/1.5 var(--mono);letter-spacing:.05em}.eyebrow{color:var(--rust);letter-spacing:.13em}.hero{display:grid;grid-template-columns:1fr .83fr;gap:5%;align-items:center;padding:48px 0 42px}h1{font-size:clamp(64px,7vw,102px);letter-spacing:.2em;margin-top:12px}h1 span{display:block;font-size:clamp(18px,1.8vw,24px);letter-spacing:.2em;font-weight:500;margin-bottom:22px}.hero p{max-width:32em;font-family:var(--ser);line-height:1.85;font-size:18px}.hero svg{width:100%;display:block}.band{border-block:1px solid var(--d);padding:14px 0;font-size:14px}.band b{font:32px Georgia,serif;margin-right:7px}.band span{white-space:nowrap}.band em{font-style:normal;color:var(--rust);font-size:14px}section{margin-top:50px}h2{font-size:30px;margin:7px 0 14px}h3{font-size:22px}.muted,.file{color:#536762}.lead{font-size:15px;max-width:56em;margin-bottom:20px}.paper{padding:22px 26px;border:1px solid var(--line);background:#fbf9f3}.subhead{margin:26px 0 8px}.frames{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}.frame{border-top:3px solid #456861;display:flex;flex-direction:column;gap:12px}.frame:nth-child(even){border-top-color:#b86e43}.frame h3{margin-top:6px}.frame p{font-family:var(--ser);font-size:17px;line-height:1.85}.cue{font-size:14px;color:#805034;background:#f3ecdf;padding:10px 14px;margin-top:auto}.file{overflow-wrap:anywhere;font-size:12px}.openhead{display:flex;justify-content:space-between;align-items:center;gap:12px}.bars{background:#e9e6d9;border-top:1px solid var(--line);padding:16px;margin:20px 0}.bars .row{gap:8px}.bars select,.bars input,.bars button,.bar button,.openhead button{font-size:14px}.bars input{flex:1 1 220px}.bar{font-size:14px;margin:15px 0 10px}details{border-top:1px solid var(--line)}details:last-child{border-bottom:1px solid var(--line)}summary{list-style:none;padding:16px 0;flex-wrap:nowrap;line-height:1.55}summary::-webkit-details-marker{display:none}summary:after{content:"＋";font-size:20px;color:var(--rust)}details[open]>summary:after{content:"−"}summary b{flex:1;font-family:var(--ser);font-size:20px}summary:hover{color:var(--rust)}summary small{color:#546762}details[open]{padding-bottom:18px}.shot{display:grid;grid-template-columns:123px 1fr 185px;align-items:baseline;gap:18px;padding:13px 0;border-top:1px dotted var(--line)}.shot span:first-child{color:var(--rust);font:14px var(--mono)}.shot .file{text-align:right}.intro{padding-bottom:14px;color:#5b645a;font-family:var(--ser);font-size:17px}.volhead{padding:11px 16px;margin:26px 0 0;background:var(--d);color:#fffaf0;font:17px var(--ser);letter-spacing:.07em}.tag{display:inline-block;margin-right:8px;color:#824929;background:#f3e6d6;font:12px/1.6 system-ui;padding:1px 6px;border-radius:3px}.notes{display:grid;grid-template-columns:repeat(2,1fr);gap:20px 34px}.notes article{border-top:1px solid var(--line);padding:17px 0}.notes h3{margin-bottom:8px}.swatch{display:flex;margin:22px 0 4px;height:15px}.swatch i{flex:1}.off{display:none!important}footer{border-top:1px solid var(--d);margin-top:56px;padding:25px 0 48px;font-size:14px}.tiny{font-size:14px}.noprint[hidden]{display:none}.anchor{font-weight:bold}.anchor span{color:var(--rust)}#count{color:var(--rust)}button[aria-pressed=true]{border:1px solid var(--d);color:white;background:var(--d)}.ico{display:inline-block;background:#b85e3b;width:11px;height:11px;border-radius:50%;margin-right:10px}
+@media(max-width:770px){.hero{grid-template-columns:1fr;padding-top:27px;gap:20px;padding-bottom:20px}.hero svg{height:145px;object-fit:cover}.hero p{font-size:16px}.band{display:grid;grid-template-columns:1fr 1fr;gap:6px}.band em{grid-column:1/-1}.band b{font-size:25px}nav{gap:18px}header{gap:7px;font-size:13px}.frames,.notes{grid-template-columns:1fr}.paper{padding:16px}.shot{grid-template-columns:1fr;gap:5px}.shot .file{text-align:left}.bar{gap:8px}.file{font-size:11px}section{margin-top:34px}h2{font-size:26px}.openhead{align-items:flex-start;flex-wrap:wrap}.openhead button{margin-bottom:8px}.bars select{max-width:100%;flex:auto}.bars{padding:12px}.bars input{flex-basis:100%}summary{gap:9px}summary small{font-size:11px}summary b{font-size:17px}.lead{margin-bottom:13px}.notes{gap:4px}}
+@media print{body{background:white;font-size:11pt}.noprint,nav,button,.bars,summary:after,.hero svg{display:none!important}.wrap{width:100%}.hero{display:block;padding:12px 0}.hero h1{font-size:36pt}h2,h3,summary,.intro,.volhead{break-after:avoid}.frame,.shot,.cue,.notes article{break-inside:avoid}.frames,.notes{display:block}.volhead{color:black;border:1px solid}.frame{margin:12px 0}.shot{grid-template-columns:110px 1fr 160px;gap:6px}.shot .file{font-size:10px}.bar{margin:4px 0}section{margin-top:24px}.file{font-size:10px}details{break-inside:auto}.openhead{display:block}}
+</style>
+<main class="wrap" id="top">
+<header><a class="anchor" href="#top"><i class="ico"></i>小说插画书架　<span>/</span>　DUNE　01</a><nav><a href="#opening">开篇</a><a href="#shots">逐幅分镜</a><a href="#art">画法</a><a href="#continuity">前后呼应</a><a href="#extra">图鉴</a></nav></header>
+<div class="hero"><div><div class="eyebrow">FRANK HERBERT　/　BOOK I</div><h1>沙丘<span>第一部 · 绘本分镜手册</span></h1><p>夜里，保罗把眼睛睁开一条缝。早晨，母亲拉开整扇窗帘。等到圣母把小盒子转向他，里面的黑暗连光也进不去。</p></div>
+<svg viewBox="0 0 480 310" aria-hidden="true"><defs><clipPath id="cut"><path d="M0 310V145a145 145 0 01290 0v165Z" transform="translate(86 0)"/></clipPath></defs>
+<g clip-path="url(#cut)"><rect x="0" y="0" width="480" height="310" fill="#eae2cd"/><circle cx="259" cy="115" r="69" fill="#c66a40"/><circle cx="161" cy="82" r="14" fill="#bf9858"/><path d="M40 188Q160 93 302 168T498 109V310H40" fill="#daa95f"/><path d="M0 220Q130 264 222 193T480 160V310H0" fill="#a65635"/><path d="M0 172Q96 144 229 233T480 189V310H0" fill="#254c49"/><path d="M0 236Q159 332 286 237T480 223V310H0" fill="#122f32"/><path d="M0 170Q103 156 213 223T480 177" fill="none" stroke="#ebd6ac" opacity=".58" stroke-width=".7"/><path d="M0 176Q103 162 213 229T480 183" fill="none" stroke="#ebd6ac" opacity=".58" stroke-width=".7"/><path d="M0 182Q103 168 213 235T480 189" fill="none" stroke="#ebd6ac" opacity=".58" stroke-width=".7"/><path d="M0 188Q103 174 213 241T480 195" fill="none" stroke="#ebd6ac" opacity=".58" stroke-width=".7"/><path d="M0 194Q103 180 213 247T480 201" fill="none" stroke="#ebd6ac" opacity=".58" stroke-width=".7"/><path d="M0 200Q103 186 213 253T480 207" fill="none" stroke="#ebd6ac" opacity=".58" stroke-width=".7"/><path d="M0 206Q103 192 213 259T480 213" fill="none" stroke="#ebd6ac" opacity=".58" stroke-width=".7"/><path d="M0 212Q103 198 213 265T480 219" fill="none" stroke="#ebd6ac" opacity=".58" stroke-width=".7"/><path d="M0 218Q103 204 213 271T480 225" fill="none" stroke="#ebd6ac" opacity=".58" stroke-width=".7"/></g>
+<path d="M50 309H412M231 0V310" stroke="#253f3e" stroke-width=".7" opacity=".4"/><path d="M36 228h61M373 71h65M51 220v16m373-173v16" fill="none" stroke="#9d603f"/><circle cx="51" cy="228" r="2" fill="#9d603f"/><circle cx="424" cy="71" r="2" fill="#9d603f"/></svg></div>
+<div class="band"><span><b>3</b>卷</span><span><b>48</b>节</span><span><b>320</b>幅正文分镜</span><span><b>16</b>幅扉页、卷首及图鉴</span><em>共 336 幅计划 · 尚未出图</em></div>
+<section id="opening"><div class="eyebrow">01　/　CALADAN</div><div class="openhead"><h2>开篇十二幅</h2><button id="allopen" class="noprint">展开开篇全部 12 幅</button></div><p class="lead">让读者先躺在保罗的枕头上。等他站到盒子前，读者已经知道这个孩子多会观察别人，也就能明白他为什么会害怕母亲那一下短暂的握紧。</p><div id="op"></div></section>
+<section id="shots"><div class="eyebrow">02　/　STORYBOARD</div><h2>逐幅分镜</h2><p class="lead">按潘振华译《沙丘》三卷的题记分成 48 节。小标题为分镜所拟。下方先显示开篇，展开全书后可查找人物、物件或编号，也能只看某一批次。</p>
+<div class="bars noprint"><div class="row"><button class="solid" id="unlock">查看全书 · 含剧透</button><button id="csv">导出全书 CSV</button><button id="print">打印当前选集</button></div>
+<div id="filters" class="row off" style="margin-top:12px"><input id="search" placeholder="输入保罗、计水环、D003…" aria-label="搜索正文分镜"><select id="vol" aria-label="卷"><option value="">全三卷</option></select><select id="batch" aria-label="绘制批次"><option value="">全部 65 批</option></select><select id="kind" aria-label="类型"><option value="">全部画幅</option></select><button id="clear">清除筛选</button></div></div>
+<div class="bar"><span id="count" aria-live="polite"></span><div><button id="expand">展开分镜</button> <button id="fold">收起</button></div></div>
+<div id="scenes"></div>
+<p class="muted tiny" style="margin-top:15px">¶ 表示建议插在该文件第几个 p 元素之后，从 1 开始，计入空段。对应本版电子书的 text 目录。按阅读顺序编号，四处跨文件的情节已接续。相邻几段共同构成画面依据。</p></section>
+<section id="art"><div class="eyebrow">03　/　PAPER &amp; PIGMENT</div><h2>纸上的光</h2><div class="swatch"><i style="background:#264449"></i><i style="background:#487472"></i><i style="background:#95b4a1"></i><i style="background:#ddd0ac"></i><i style="background:#dfa852"></i><i style="background:#b75b35"></i><i style="background:#643f38"></i><i style="background:#32385b"></i></div><div class="bar muted"><span>卡拉丹 · 湿润的青绿</span><span>厄拉科斯 · 赭与靛蓝</span></div><div class="notes" id="artbody"></div></section>
+<section id="continuity"><div class="eyebrow">04　/　CONTINUITY</div><h2>隔了几页，还能认出来</h2><details id="links"><summary><b>十二组人物与物件的呼应</b><small>含结局</small></summary><div class="notes" id="rules"></div></details><details><summary><b>画完一批再接下一批</b><small>制作检查</small></summary><div class="notes" id="tech"></div></details></section>
+<section id="extra"><div class="eyebrow">05　/　ENDPAPERS</div><h2>十六幅书页与图鉴</h2><details><summary><b>本册扉页、三卷卷首与十二幅图鉴</b><small>含剧透</small></summary><div id="supp"></div></details></section>
+<footer class="bar"><span>弗兰克·赫伯特 著　·　潘振华 译　/　《沙丘六部曲》第一本　/　插画筹备稿</span><a class="noprint" href="#top">返回页首 ↑</a></footer>
+</main>
+<script type="application/json" id="data">{
+ "ch": [
+  {
+   "i": 1,
+   "title": "夜访与盒子",
+   "note": "让读者先和保罗一起装睡。低处的光一路从门缝走到手心。",
+   "vol": 1,
+   "list": [
+    {
+     "id": "D001",
+     "p": 10,
+     "file": "text/part0005_split_000.html",
+     "kind": "全",
+     "desc": "卡拉丹的暖夜，凉汽从城堡的石墙上缓缓升起",
+     "b": "01",
+     "mode": "现场",
+     "brief": [
+      "暖夜，先听见潮气",
+      "从石堡外面起笔。石块画得比窗大得多，薄薄的青灰水汽贴着墙根。只留一扇有微光的小窗，其他地方让纸色透出来。",
+      "把右下角小窗的亮度留给下一幅的浮空灯。先不出现星球、飞船和沙虫。"
+     ]
+    },
+    {
+     "id": "D002",
+     "p": 12,
+     "file": "text/part0005_split_000.html",
+     "kind": "叙",
+     "desc": "贴地的浮空灯把两位来客的影子推到床边",
+     "b": "01",
+     "mode": "现场",
+     "brief": [
+      "比母亲多走一步",
+      "从枕头的高度望过去。床沿压在画面下方，门在左后。贴着地板的浮空灯把影子拉得很高。圣母站在前面，杰西卡落后一步。",
+      "兜帽下是圆脸和蛛网般的乱发。夸张的是孩子看到的影子，下一幅保留同一个门框。"
+     ]
+    },
+    {
+     "id": "D003",
+     "p": 18,
+     "file": "text/part0005_split_000.html",
+     "kind": "小",
+     "desc": "保罗只睁开一线眼，兜帽下两点亮光正望着他",
+     "b": "01",
+     "mode": "现场",
+     "brief": [
+      "他知道我醒着",
+      "只画被沿和保罗露出的一只眼睛，眼缝窄到几乎只剩一点绿。画面另一端是兜帽深处的两点反光。",
+      "两人的目光已经碰上，保罗依旧躺着。让眼睛里的一点亮光变成洞里的球灯。"
+     ]
+    },
+    {
+     "id": "D004",
+     "p": 31,
+     "file": "text/part0005_split_000.html",
+     "kind": "梦",
+     "desc": "岩洞里的人群在暗淡的球灯下走动，一滴水悬在半空",
+     "b": "01",
+     "mode": "梦境",
+     "brief": [
+      "梦里有一滴水",
+      "卧室的方形边缘慢慢洇开。岩壁向高处合拢，暗金球灯下面是沉默走动的人。水滴悬在一片空白里，让人仿佛听得见。",
+      "这里不辨认女孩的脸。全蓝的眼睛留到 D019，等保罗亲口讲起她。水滴的位置接下一幅的鹰饰。保留拱顶的弧线，等 D212 认出这座洞厅。"
+     ]
+    },
+    {
+     "id": "D005",
+     "p": 41,
+     "file": "text/part0005_split_000.html",
+     "kind": "小",
+     "desc": "天亮了，杰西卡拎着胸袋上方印有红鹰的外套，肩头轻轻一紧",
+     "b": "02",
+     "mode": "现场",
+     "brief": [
+      "红鹰还没穿上身",
+      "同一间卧室，晨光由灰青转为淡黄。杰西卡从衣橱取出半正式外套，胸袋上方一点红。脸很平静，拎衣服时肩部却绷紧了。",
+      "头发深如青铜，发顶扎黑丝带。保罗看见的是母亲微小的动作，衣服这时还在她手里。"
+     ]
+    },
+    {
+     "id": "D006",
+     "p": 49,
+     "file": "text/part0005_split_000.html",
+     "kind": "全",
+     "desc": "窗帘甩开，河湾、果园和首尾山一层层退远",
+     "b": "02",
+     "mode": "现场",
+     "brief": [
+      "窗外是他要离开的地方",
+      "从床边向窗外看，保罗还坐在床上。杰西卡背过身拉开帘子，一条弯河把果园和远处的首尾山隔开。第一次让暖光铺满整幅。",
+      "让读者多看一眼水。接下来换到晨起室，用窗外同一段景色交代两个房间在同一座城堡里。"
+     ]
+    },
+    {
+     "id": "D007",
+     "p": 57,
+     "file": "text/part0005_split_000.html",
+     "kind": "叙",
+     "desc": "晨起室里，母亲攥紧少年的肩，圣母坐在缀锦椅上",
+     "b": "02",
+     "mode": "现场",
+     "brief": [
+      "一次心跳",
+      "晨起室。保罗和母亲在画面左侧，圣母在右侧缀锦椅里，两边有窗。把视线落在杰西卡攥住他肩膀的指节上。",
+      "保罗身上的红鹰接上上一场的外套。留出母亲离开的方向，下一幅不再有她的身影。"
+     ]
+    },
+    {
+     "id": "D008",
+     "p": 73,
+     "file": "text/part0005_split_000.html",
+     "kind": "小",
+     "desc": "母亲已离开，圣母拧开绿色金属方盒的一面，里面一片漆黑",
+     "b": "02",
+     "mode": "现场",
+     "brief": [
+      "光进不去的地方",
+      "圣母从袍褶取出的绿色金属方盒约十五厘米见方。她旋开一面，开口朝保罗。四周都有晨光，只有洞口不反光。",
+      "把缀锦椅边缘留在右侧，确定盒子高度。此时保罗还没有把手放进去，针也没有靠近他的脖子。"
+     ]
+    },
+    {
+     "id": "D009",
+     "p": 81,
+     "file": "text/part0005_split_000.html",
+     "kind": "叙",
+     "desc": "保罗右手没入盒中，一点针光靠近脖颈",
+     "b": "03",
+     "mode": "现场",
+     "brief": [
+      "右手在盒里",
+      "保罗站在圣母身旁，右手没入黑色开口，手腕还看得见。圣母抬起自己的右手，让针尖的一小滴液体停在他颈边。",
+      "先摆好两人的手和盒口再画脸。针与皮肤之间留一条亮缝。母亲在门外，画面中只有两人。"
+     ]
+    },
+    {
+     "id": "D010",
+     "p": 104,
+     "file": "text/part0005_split_000.html",
+     "kind": "梦",
+     "desc": "保罗左手攥紧，额上有汗，一圈圈橙线在画边收紧",
+     "b": "03",
+     "mode": "痛觉",
+     "brief": [
+      "左手慢慢握紧",
+      "位置不变，视野缩到少年的额角、眼神和左拳。橙色铅笔线沿着纸边越绕越紧，只有读者看得见。右臂仍朝盒子伸着。",
+      "盒内始终漆黑。没有明火或烧伤。把橙线收在画外，余下的留白让读者猜他的手到底怎么样了。"
+     ]
+    },
+    {
+     "id": "D011",
+     "p": 116,
+     "file": "text/part0005_split_000.html",
+     "kind": "小",
+     "desc": "针已撤走，保罗抽出完好的右手，转动手腕，弯了弯手指",
+     "b": "03",
+     "mode": "现场",
+     "brief": [
+      "手指还会动",
+      "针已经撤走。保罗将右手从盒子里抽出来，抬高、转腕、弯动手指。让晨光从指缝漏下，皮肤没有任何伤痕。",
+      "左掌的四道指甲印稍后才被发现。这一幅只画右手。右手上方留出的空白，下一幅由门板填满。"
+     ]
+    },
+    {
+     "id": "D012",
+     "p": 139,
+     "file": "text/part0005_split_000.html",
+     "kind": "叙",
+     "desc": "杰西卡回屋关门，背贴门板，保罗站在那儿看着她",
+     "b": "03",
+     "mode": "现场",
+     "brief": [
+      "母亲靠着门",
+      "把视线还给杰西卡。她回到晨起室，关上门，背贴门板。保罗站着望她。画面中间留出两三步的距离，让屋里安静下来。",
+      "画回门框，呼应 D002。没有拥抱。翻页后切到没有窗的房间，那里也有一只手，却能让一颗星球停下来。"
+     ]
+    }
+   ],
+   "bridge": "手从盒中抽出 → 换到无窗的密室，另一只手按住一颗星球。"
+  },
+  {
+   "i": 2,
+   "title": "桌上的星球",
+   "note": "把一颗星球画得能被一只手罩住。桌旁的三个人各看向不同方向。",
+   "vol": 1,
+   "list": [
+    {
+     "id": "D013",
+     "p": 190,
+     "file": "text/part0005_split_000.html",
+     "kind": "全",
+     "desc": "粉绿石化木桌旁围着浮空椅，多边形底座上的星球仪靠墙而立",
+     "b": "04",
+     "mode": "现场"
+    },
+    {
+     "id": "D014",
+     "p": 195,
+     "file": "text/part0005_split_000.html",
+     "kind": "小",
+     "desc": "戴戒指的手截停自转，指腹抹过沙漠",
+     "b": "04",
+     "mode": "现场"
+    },
+    {
+     "id": "D015",
+     "p": 198,
+     "file": "text/part0005_split_000.html",
+     "kind": "叙",
+     "desc": "菲德低头抚平黑色连衣裤上的一道褶",
+     "b": "04",
+     "mode": "现场"
+    },
+    {
+     "id": "D016",
+     "p": 280,
+     "file": "text/part0005_split_000.html",
+     "kind": "梦",
+     "desc": "彼得讲解计划，桌面经纬线逐渐收成套索",
+     "b": "04",
+     "mode": "图解"
+    },
+    {
+     "id": "D017",
+     "p": 307,
+     "file": "text/part0005_split_000.html",
+     "kind": "叙",
+     "desc": "男爵从影里移出，黑袍下便携式浮空器露出轮廓",
+     "b": "04",
+     "mode": "现场"
+    }
+   ],
+   "bridge": "星球仪陷入阴影 → 回到晨起室，杰西卡闭上眼。标明换地点，避免读成同一间屋子。"
+  },
+  {
+   "i": 3,
+   "title": "老师也会流泪",
+   "note": "让眼睛的方向领着人翻页。先是杰西卡闭眼，最后是她看见老师的眼泪。",
+   "vol": 1,
+   "list": [
+    {
+     "id": "D018",
+     "p": 352,
+     "file": "text/part0005_split_000.html",
+     "kind": "叙",
+     "desc": "杰西卡阖眼调息，屋内的光带静下来",
+     "b": "05",
+     "mode": "现场"
+    },
+    {
+     "id": "D019",
+     "p": 383,
+     "file": "text/part0005_split_000.html",
+     "kind": "梦",
+     "desc": "蓝眼女孩倚着狭窄洞壁，水光照出半边脸",
+     "b": "05",
+     "mode": "梦的转述"
+    },
+    {
+     "id": "D020",
+     "p": 397,
+     "file": "text/part0005_split_000.html",
+     "kind": "梦",
+     "desc": "诗里的海滩、篝火和松影在纸边相连",
+     "b": "05",
+     "mode": "诗中景"
+    },
+    {
+     "id": "D021",
+     "p": 428,
+     "file": "text/part0005_split_000.html",
+     "kind": "小",
+     "desc": "圣母转身时，兜帽边缘掠过一线泪光",
+     "b": "05",
+     "mode": "现场"
+    }
+   ],
+   "bridge": "圣母留下一滴泪 → 训练室里换一双年老的眼睛。先从哈瓦特的视线找保罗。"
+  },
+  {
+   "i": 4,
+   "title": "训练室里的乐声",
+   "note": "让早晨绷紧的气氛松一下。兵器、琴弦和鱼网都用同一种细线画。",
+   "vol": 1,
+   "list": [
+    {
+     "id": "D022",
+     "p": 445,
+     "file": "text/part0005_split_000.html",
+     "kind": "全",
+     "desc": "从哈瓦特身后望向训练室，保罗背对房门，没转身就先开口了",
+     "b": "06",
+     "mode": "现场"
+    },
+    {
+     "id": "D023",
+     "p": 452,
+     "file": "text/part0005_split_000.html",
+     "kind": "小",
+     "desc": "老人把椅子转向门口，视线能越过保罗肩头",
+     "b": "06",
+     "mode": "现场"
+    },
+    {
+     "id": "D024",
+     "p": 515,
+     "file": "text/part0005_split_000.html",
+     "kind": "叙",
+     "desc": "哥尼抱着一大堆兵器进门，巴厘琴斜挂在背上",
+     "b": "06",
+     "mode": "现场"
+    },
+    {
+     "id": "D025",
+     "p": 536,
+     "file": "text/part0005_split_000.html",
+     "kind": "小",
+     "desc": "哥尼拉拉自己的左耳，接过保罗的玩笑",
+     "b": "06",
+     "mode": "现场"
+    },
+    {
+     "id": "D026",
+     "p": 560,
+     "file": "text/part0005_split_000.html",
+     "kind": "叙",
+     "desc": "俯视两人同时停手，双刃刀在屏蔽场下显形",
+     "b": "06",
+     "mode": "现场"
+    },
+    {
+     "id": "D027",
+     "p": 575,
+     "file": "text/part0005_split_000.html",
+     "kind": "叙",
+     "desc": "训练假人横扑而来，少年的衣摆朝反方向飞起",
+     "b": "06",
+     "mode": "现场"
+    },
+    {
+     "id": "D028",
+     "p": 584,
+     "file": "text/part0005_split_000.html",
+     "kind": "梦",
+     "desc": "细线结成一张网，小鱼从网眼里游出画框",
+     "b": "06",
+     "mode": "比喻"
+    }
+   ],
+   "bridge": "训练器械归位 → 同一间屋子换了老师。墙边器械的摆放保持不动。"
+  },
+  {
+   "i": 5,
+   "title": "掌心里的书",
+   "note": "在同一张桌上，让读者同时看见一颗行星和一本小得不能再小的书。",
+   "vol": 1,
+   "list": [
+    {
+     "id": "D029",
+     "p": 598,
+     "file": "text/part0005_split_000.html",
+     "kind": "叙",
+     "desc": "几步之外，岳医生穿着起皱的黑衣，额上有菱形刺青",
+     "b": "07",
+     "mode": "现场"
+    },
+    {
+     "id": "D030",
+     "p": 623,
+     "file": "text/part0005_split_000.html",
+     "kind": "全",
+     "desc": "俯看北半球投影图，两人的手落在大片空白处",
+     "b": "07",
+     "mode": "现场"
+    },
+    {
+     "id": "D031",
+     "p": 630,
+     "file": "text/part0005_split_000.html",
+     "kind": "小",
+     "desc": "岳合上袖珍《奥兰治天主圣经》，将它递给保罗",
+     "b": "07",
+     "mode": "现场"
+    },
+    {
+     "id": "D032",
+     "p": 637,
+     "file": "text/part0005_split_000.html",
+     "kind": "小",
+     "desc": "指尖压下浅槽，放大器滑到字行上",
+     "b": "07",
+     "mode": "现场"
+    },
+    {
+     "id": "D033",
+     "p": 653,
+     "file": "text/part0005_split_000.html",
+     "kind": "叙",
+     "desc": "保罗把书收好，岳医生的手悬在空出来的桌边",
+     "b": "07",
+     "mode": "现场"
+    }
+   ],
+   "bridge": "岳医生送的书收进上衣 → 父亲进来。书不再摊在桌上。"
+  },
+  {
+   "i": 6,
+   "title": "父亲的雨天",
+   "note": "一场雨给卡拉丹收尾，下一节的地面不再有倒影。",
+   "vol": 1,
+   "list": [
+    {
+     "id": "D034",
+     "p": 668,
+     "file": "text/part0005_split_000.html",
+     "kind": "叙",
+     "desc": "卫兵退到门旁，雷托绕到 L 形长桌前",
+     "b": "08",
+     "mode": "现场"
+    },
+    {
+     "id": "D035",
+     "p": 733,
+     "file": "text/part0005_split_000.html",
+     "kind": "全",
+     "desc": "父子一起抬头，雨线在天窗外斜斜铺开",
+     "b": "08",
+     "mode": "现场"
+    },
+    {
+     "id": "D036",
+     "p": 734,
+     "file": "text/part0005_split_000.html",
+     "kind": "梦",
+     "desc": "保罗想象远航机巨大的腹舱，护航舰小得像种子",
+     "b": "08",
+     "mode": "想象"
+    },
+    {
+     "id": "D037",
+     "p": 750,
+     "file": "text/part0005_split_000.html",
+     "kind": "小",
+     "desc": "雷托听见儿子的回答，严肃的嘴角微微抬起",
+     "b": "08",
+     "mode": "现场"
+    }
+   ],
+   "bridge": "让雨把这一页下完。下一幅已经抵达厄拉奇恩，中间不补小说略过的星际旅行。"
+  },
+  {
+   "i": 7,
+   "title": "拆箱的第一天",
+   "note": "在陌生的房间，让搬家绳子把家族旧物和当地新规矩连起来。",
+   "vol": 1,
+   "list": [
+    {
+     "id": "D038",
+     "p": 764,
+     "file": "text/part0005_split_000.html",
+     "kind": "全",
+     "desc": "厄拉奇恩大堂的箱笼高低错落，行李间留出窄路",
+     "b": "09",
+     "mode": "现场"
+    },
+    {
+     "id": "D039",
+     "p": 772,
+     "file": "text/part0005_split_000.html",
+     "kind": "小",
+     "desc": "绳子绕过祖父的画像，牛角从旁探出来",
+     "b": "09",
+     "mode": "现场"
+    },
+    {
+     "id": "D040",
+     "p": 796,
+     "file": "text/part0005_split_000.html",
+     "kind": "叙",
+     "desc": "雷托望着父亲的画像，坚持要把它和牛头挂进餐厅",
+     "b": "09",
+     "mode": "现场"
+    },
+    {
+     "id": "D041",
+     "p": 17,
+     "file": "text/part0005_split_001.html",
+     "kind": "叙",
+     "desc": "梅帕丝立在门边，街上卖水的声音传进来",
+     "b": "09",
+     "mode": "现场"
+    },
+    {
+     "id": "D042",
+     "p": 39,
+     "file": "text/part0005_split_001.html",
+     "kind": "小",
+     "desc": "乳白晶牙匕映出两双眼，黑柄上有深指槽",
+     "b": "09",
+     "mode": "现场"
+    },
+    {
+     "id": "D043",
+     "p": 54,
+     "file": "text/part0005_split_001.html",
+     "kind": "叙",
+     "desc": "梅帕丝把收进鞘的晶牙匕交到杰西卡摊开的右手上",
+     "b": "09",
+     "mode": "现场"
+    },
+    {
+     "id": "D044",
+     "p": 89,
+     "file": "text/part0005_split_001.html",
+     "kind": "小",
+     "desc": "梅帕丝低头解绳，线头从牛角一圈圈落下",
+     "b": "09",
+     "mode": "现场"
+    }
+   ],
+   "bridge": "解开牛头上的绳子 → 转入临时卧室，再从窗户认识这座新城。"
+  },
+  {
+   "i": 8,
+   "title": "二十棵枣椰树",
+   "note": "画窗外的人抬头看树的样子。让水的代价先落在目光里。",
+   "vol": 1,
+   "list": [
+    {
+     "id": "D045",
+     "p": 103,
+     "file": "text/part0005_split_001.html",
+     "kind": "叙",
+     "desc": "黄墙、空书架，岳医生一截黑袖上蹭了白灰",
+     "b": "10",
+     "mode": "现场"
+    },
+    {
+     "id": "D046",
+     "p": 118,
+     "file": "text/part0005_split_001.html",
+     "kind": "全",
+     "desc": "窗外二十棵枣椰树排开，行人经过时纷纷仰头",
+     "b": "10",
+     "mode": "现场"
+    },
+    {
+     "id": "D047",
+     "p": 123,
+     "file": "text/part0005_split_001.html",
+     "kind": "梦",
+     "desc": "一棵树的影子在地上分成五个人的饮水份额",
+     "b": "10",
+     "mode": "用水图解"
+    },
+    {
+     "id": "D048",
+     "p": 137,
+     "file": "text/part0005_split_001.html",
+     "kind": "叙",
+     "desc": "窄帆布床上，保罗一手枕在脑后，另一手藏在床单下",
+     "b": "10",
+     "mode": "现场"
+    },
+    {
+     "id": "D049",
+     "p": 212,
+     "file": "text/part0005_split_001.html",
+     "kind": "小",
+     "desc": "谈话停住，只有百叶窗被通风机的微风轻轻拨动",
+     "b": "10",
+     "mode": "现场"
+    }
+   ],
+   "bridge": "保罗躺在百叶窗投下的条纹里 → 同一张床、同一道光，下一节才让读者知道他在装睡。"
+  },
+  {
+   "i": 9,
+   "title": "不能动的房间",
+   "note": "同一方向的窗光连续出现三次，读者可以自己找出那枚小镖。",
+   "vol": 1,
+   "list": [
+    {
+     "id": "D050",
+     "p": 226,
+     "file": "text/part0005_split_001.html",
+     "kind": "小",
+     "desc": "男孩假寐，一只手里藏着没吃下的药",
+     "b": "11",
+     "mode": "现场"
+    },
+    {
+     "id": "D051",
+     "p": 239,
+     "file": "text/part0005_split_001.html",
+     "kind": "叙",
+     "desc": "保罗蹑足靠近书架，背后的雕花板突然翻开",
+     "b": "11",
+     "mode": "现场"
+    },
+    {
+     "id": "D052",
+     "p": 244,
+     "file": "text/part0005_split_001.html",
+     "kind": "全",
+     "desc": "条纹光束间悬着一枚不足五厘米的猎杀镖",
+     "b": "11",
+     "mode": "现场"
+    },
+    {
+     "id": "D053",
+     "p": 249,
+     "file": "text/part0005_split_001.html",
+     "kind": "叙",
+     "desc": "厅门开出亮缝，小镖掉头飞向梅帕丝",
+     "b": "11",
+     "mode": "现场"
+    },
+    {
+     "id": "D054",
+     "p": 251,
+     "file": "text/part0005_split_001.html",
+     "kind": "小",
+     "desc": "保罗右手截住银镖，猛地按向金属门牌",
+     "b": "11",
+     "mode": "现场"
+    }
+   ],
+   "bridge": "让猎杀镖先失去动静。下一节换到母亲的视角，镖随保罗再出现。"
+  },
+  {
+   "i": 10,
+   "title": "不该存在的花园",
+   "note": "头两幅把空间越收越窄，开门处突然给出全书最饱满的绿色。",
+   "vol": 1,
+   "list": [
+    {
+     "id": "D055",
+     "p": 285,
+     "file": "text/part0005_split_001.html",
+     "kind": "叙",
+     "desc": "金属螺梯向上绕到第一道椭圆门",
+     "b": "12",
+     "mode": "现场"
+    },
+    {
+     "id": "D056",
+     "p": 298,
+     "file": "text/part0005_split_001.html",
+     "kind": "小",
+     "desc": "第一扇门开了，狭小气闸后面还有一道门",
+     "b": "12",
+     "mode": "现场"
+    },
+    {
+     "id": "D057",
+     "p": 316,
+     "file": "text/part0005_split_001.html",
+     "kind": "全",
+     "desc": "玫瑰、湿润的叶尖和喷泉从金色天光里涌来",
+     "b": "12",
+     "mode": "现场"
+    },
+    {
+     "id": "D058",
+     "p": 330,
+     "file": "text/part0005_split_001.html",
+     "kind": "小",
+     "desc": "一页白色留言躲在叶间，杰西卡用指腹摸过背面",
+     "b": "12",
+     "mode": "现场"
+    },
+    {
+     "id": "D059",
+     "p": 341,
+     "file": "text/part0005_split_001.html",
+     "kind": "叙",
+     "desc": "保罗甩去手上的水，母亲以树枝试探沉底的镖",
+     "b": "12",
+     "mode": "现场"
+    },
+    {
+     "id": "D060",
+     "p": 408,
+     "file": "text/part0005_split_001.html",
+     "kind": "全",
+     "desc": "隔着温室望山崖，地平线两端的假星星轮流亮起",
+     "b": "12",
+     "mode": "现场"
+    }
+   ],
+   "bridge": "玻璃外的假星星 → 机场的点点灯光。距离变了，读者晚一点才知道危险来自何处。"
+  },
+  {
+   "i": 11,
+   "title": "控制塔下",
+   "note": "把公爵在人前和独处时的姿势画在相似的门框里。",
+   "vol": 1,
+   "list": [
+    {
+     "id": "D061",
+     "p": 424,
+     "file": "text/part0005_split_001.html",
+     "kind": "全",
+     "desc": "面对南方银币般的月亮，公爵倚在着陆控制塔的护栏旁",
+     "b": "13",
+     "mode": "现场"
+    },
+    {
+     "id": "D062",
+     "p": 454,
+     "file": "text/part0005_split_001.html",
+     "kind": "叙",
+     "desc": "雷托一进来，人群安静下来，哥尼肩扛背包，手里还夹着琴",
+     "b": "13",
+     "mode": "现场"
+    },
+    {
+     "id": "D063",
+     "p": 483,
+     "file": "text/part0005_split_001.html",
+     "kind": "叙",
+     "desc": "哥尼转身将走，瞧见雷托的眼神，又停了下来",
+     "b": "13",
+     "mode": "现场"
+    },
+    {
+     "id": "D064",
+     "p": 492,
+     "file": "text/part0005_split_001.html",
+     "kind": "小",
+     "desc": "电梯门合上，雷托才长长吐出一口气",
+     "b": "13",
+     "mode": "现场"
+    }
+   ],
+   "bridge": "雷托在电梯里独自喘气 → 会议室里众人看见的又是那位公爵。"
+  },
+  {
+   "i": 12,
+   "title": "长桌上的沙漠",
+   "note": "从桌面的小模型过渡到真人的礼节，读者和保罗一起学会看比例。",
+   "vol": 1,
+   "list": [
+    {
+     "id": "D065",
+     "p": 517,
+     "file": "text/part0005_split_001.html",
+     "kind": "全",
+     "desc": "机场会议室里，雷托沿长桌走，保罗抬头看地图",
+     "b": "14",
+     "mode": "现场"
+    },
+    {
+     "id": "D066",
+     "p": 530,
+     "file": "text/part0005_split_001.html",
+     "kind": "小",
+     "desc": "一排咖啡杯停在各人面前",
+     "b": "14",
+     "mode": "现场"
+    },
+    {
+     "id": "D067",
+     "p": 573,
+     "file": "text/part0005_split_001.html",
+     "kind": "叙",
+     "desc": "采收工厂的立体影像亮起，人影小得如同针脚",
+     "b": "14",
+     "mode": "现场"
+    },
+    {
+     "id": "D068",
+     "p": 596,
+     "file": "text/part0005_split_001.html",
+     "kind": "小",
+     "desc": "同一块桌面先后托起运载器与扑翼飞机",
+     "b": "14",
+     "mode": "现场"
+    },
+    {
+     "id": "D069",
+     "p": 635,
+     "file": "text/part0005_split_001.html",
+     "kind": "叙",
+     "desc": "两柄剑交叉挡住门口，浅棕袍下只露出一双全蓝的眼睛",
+     "b": "14",
+     "mode": "现场"
+    },
+    {
+     "id": "D070",
+     "p": 652,
+     "file": "text/part0005_split_001.html",
+     "kind": "叙",
+     "desc": "斯第尔格向桌面啐了一口，众人惊动时，艾达荷照样回礼",
+     "b": "14",
+     "mode": "现场"
+    },
+    {
+     "id": "D071",
+     "p": 721,
+     "file": "text/part0005_split_001.html",
+     "kind": "小",
+     "desc": "保罗从众人的脸转看父亲，笑意退去",
+     "b": "14",
+     "mode": "现场"
+    }
+   ],
+   "bridge": "众人坐过的会议桌 → 保留它的长度，等父亲回来看睡着的保罗。"
+  },
+  {
+   "i": 13,
+   "title": "清晨的收露人",
+   "note": "前半节留在守夜人的暗室，后半节把一夜的事交给露珠。",
+   "vol": 1,
+   "list": [
+    {
+     "id": "D072",
+     "p": 749,
+     "file": "text/part0005_split_001.html",
+     "kind": "叙",
+     "desc": "忙碌的通信室隔壁，哈瓦特一个人坐在角房",
+     "b": "15",
+     "mode": "现场"
+    },
+    {
+     "id": "D073",
+     "p": 767,
+     "file": "text/part0005_split_001.html",
+     "kind": "小",
+     "desc": "只剩一部分可读的密信，腐蚀边缘像一弯海岸",
+     "b": "15",
+     "mode": "现场"
+    },
+    {
+     "id": "D074",
+     "p": 812,
+     "file": "text/part0005_split_001.html",
+     "kind": "叙",
+     "desc": "父亲放轻脚步经过会议桌，熟睡的孩子盖着卫兵外套",
+     "b": "15",
+     "mode": "现场"
+    },
+    {
+     "id": "D075",
+     "p": 825,
+     "file": "text/part0005_split_001.html",
+     "kind": "全",
+     "desc": "清早的花田泛着红紫，镰形收露器扫过花梢",
+     "b": "15",
+     "mode": "现场"
+    }
+   ],
+   "bridge": "花田的露水 → 早餐桌的仪器。同是清晨，视点由窗外收回桌内。"
+  },
+  {
+   "i": 14,
+   "title": "早餐前的秘密",
+   "note": "从儿子的高度看父亲。小机器、窗外的呼声和一颗药片衬出疲惫。",
+   "vol": 1,
+   "list": [
+    {
+     "id": "D076",
+     "p": 7,
+     "file": "text/part0006_split_000.html",
+     "kind": "小",
+     "desc": "餐桌上方的探测臂垂下来，像一只倒挂的小虫",
+     "b": "16",
+     "mode": "现场"
+    },
+    {
+     "id": "D077",
+     "p": 17,
+     "file": "text/part0006_split_000.html",
+     "kind": "全",
+     "desc": "窗外机场人影聚拢，风把呼声带上楼来",
+     "b": "16",
+     "mode": "现场"
+    },
+    {
+     "id": "D078",
+     "p": 27,
+     "file": "text/part0006_split_000.html",
+     "kind": "叙",
+     "desc": "雷托背向儿子站在窗边，身形挡住太阳",
+     "b": "16",
+     "mode": "现场"
+    },
+    {
+     "id": "D079",
+     "p": 49,
+     "file": "text/part0006_split_000.html",
+     "kind": "叙",
+     "desc": "保罗目送父亲咽下药片，一寸寸挺直肩膀",
+     "b": "16",
+     "mode": "现场"
+    }
+   ],
+   "bridge": "雷托挺直肩背走出去 → 下一幅从凯恩斯一侧看这位公爵走来。"
+  },
+  {
+   "i": 15,
+   "title": "第一次看见沙虫",
+   "note": "用十一幅图慢慢拉开距离，从一根脚踝带画到几乎看不见的两个人。",
+   "vol": 1,
+   "list": [
+    {
+     "id": "D080",
+     "p": 76,
+     "file": "text/part0006_split_000.html",
+     "kind": "叙",
+     "desc": "凯恩斯在门口等候，一双双沙地靴踏过薄沙",
+     "b": "17",
+     "mode": "现场"
+    },
+    {
+     "id": "D081",
+     "p": 127,
+     "file": "text/part0006_split_000.html",
+     "kind": "小",
+     "desc": "他低头细看保罗自己系对的靴踝带",
+     "b": "17",
+     "mode": "现场"
+    },
+    {
+     "id": "D082",
+     "p": 146,
+     "file": "text/part0006_split_000.html",
+     "kind": "全",
+     "desc": "从扑翼飞机腹下俯看，灰沙盆地像个缺口朝南的碗",
+     "b": "17",
+     "mode": "现场"
+    },
+    {
+     "id": "D083",
+     "p": 220,
+     "file": "text/part0006_split_000.html",
+     "kind": "小",
+     "desc": "视窗之外，一只鹰沿热气盘旋",
+     "b": "17",
+     "mode": "现场"
+    },
+    {
+     "id": "D084",
+     "p": 289,
+     "file": "text/part0006_split_000.html",
+     "kind": "全",
+     "desc": "一条长长的沙波穿过月牙形沙丘，正在向矿机靠近",
+     "b": "18",
+     "mode": "现场"
+    },
+    {
+     "id": "D085",
+     "p": 327,
+     "file": "text/part0006_split_000.html",
+     "kind": "叙",
+     "desc": "通信器亮着，所有人找遍蓝天，运载器没有出现",
+     "b": "18",
+     "mode": "现场"
+    },
+    {
+     "id": "D086",
+     "p": 356,
+     "file": "text/part0006_split_000.html",
+     "kind": "叙",
+     "desc": "雷托操纵机翼，命令哥尼和保罗扔掉后排座椅",
+     "b": "18",
+     "mode": "现场"
+    },
+    {
+     "id": "D087",
+     "p": 369,
+     "file": "text/part0006_split_000.html",
+     "kind": "小",
+     "desc": "两只手从舱口伸下，一双沾满香料粉的手向上够",
+     "b": "19",
+     "mode": "现场"
+    },
+    {
+     "id": "D088",
+     "p": 380,
+     "file": "text/part0006_split_000.html",
+     "kind": "全",
+     "desc": "扑翼飞机吃力爬升，在矿机上方拖出长弧",
+     "b": "19",
+     "mode": "现场"
+    },
+    {
+     "id": "D089",
+     "p": 385,
+     "file": "text/part0006_split_000.html",
+     "kind": "全",
+     "desc": "巨洞边缘白光闪烁，履带一端先滑进沙瀑",
+     "b": "19",
+     "mode": "现场"
+    },
+    {
+     "id": "D090",
+     "p": 400,
+     "file": "text/part0006_split_000.html",
+     "kind": "小",
+     "desc": "沙地重新安静，两个人影朝北方缓缓移动",
+     "b": "19",
+     "mode": "现场"
+    }
+   ],
+   "bridge": "沙上有两人向北走 → 用晚宴上两个相距很远的座位换景。先让沙漠安静下来。"
+  },
+  {
+   "i": 16,
+   "title": "一杯水的晚宴",
+   "note": "杯里水的多少、空椅子的位置和人物的眼神，就是这场戏的三个刻度。",
+   "vol": 1,
+   "list": [
+    {
+     "id": "D091",
+     "p": 446,
+     "file": "text/part0006_split_000.html",
+     "kind": "全",
+     "desc": "祖父画像和牛头在黄光里重现，长桌上方的枝形大灯还没亮",
+     "b": "20",
+     "mode": "现场"
+    },
+    {
+     "id": "D092",
+     "p": 450,
+     "file": "text/part0006_split_000.html",
+     "kind": "小",
+     "desc": "每个盘子旁各有一壶水，折光沿白桌布排开",
+     "b": "20",
+     "mode": "现场"
+    },
+    {
+     "id": "D093",
+     "p": 458,
+     "file": "text/part0006_split_000.html",
+     "kind": "叙",
+     "desc": "雷托指向大门，仆人捧着水盆转身",
+     "b": "20",
+     "mode": "现场"
+    },
+    {
+     "id": "D094",
+     "p": 471,
+     "file": "text/part0006_split_000.html",
+     "kind": "叙",
+     "desc": "保罗被客人围在角落，目光越过一排肩头",
+     "b": "20",
+     "mode": "现场"
+    },
+    {
+     "id": "D095",
+     "p": 535,
+     "file": "text/part0006_split_000.html",
+     "kind": "全",
+     "desc": "所有人把水杯举到同一高度，等主人示意",
+     "b": "20",
+     "mode": "现场"
+    },
+    {
+     "id": "D096",
+     "p": 543,
+     "file": "text/part0006_split_000.html",
+     "kind": "小",
+     "desc": "巴厘琴声里，美琅脂咖啡的热气绕过杯沿",
+     "b": "21",
+     "mode": "现场"
+    },
+    {
+     "id": "D097",
+     "p": 551,
+     "file": "text/part0006_split_000.html",
+     "kind": "小",
+     "desc": "半杯清水泼向地面，有人盯着水，有人盯着公爵",
+     "b": "21",
+     "mode": "现场"
+    },
+    {
+     "id": "D098",
+     "p": 645,
+     "file": "text/part0006_split_000.html",
+     "kind": "叙",
+     "desc": "士兵俯近雷托耳边，邻座的交谈忽然停下",
+     "b": "21",
+     "mode": "现场"
+    },
+    {
+     "id": "D099",
+     "p": 658,
+     "file": "text/part0006_split_000.html",
+     "kind": "叙",
+     "desc": "父亲离席，保罗请大家继续用餐，母亲在一旁看着他",
+     "b": "21",
+     "mode": "现场"
+    },
+    {
+     "id": "D100",
+     "p": 681,
+     "file": "text/part0006_split_000.html",
+     "kind": "叙",
+     "desc": "走私徒晃晃悠悠地向保罗举杯，画面落在两人的视线上",
+     "b": "21",
+     "mode": "现场"
+    }
+   ],
+   "bridge": "客人们离开 → 剪去喧闹，只剩床边一只走得太快的钟。"
+  },
+  {
+   "i": 17,
+   "title": "一把有椅套的椅子",
+   "note": "把两把椅子的高低、灯的亮度和一次猝不及防的坐下画清楚。",
+   "vol": 1,
+   "list": [
+    {
+     "id": "D101",
+     "p": 738,
+     "file": "text/part0006_split_000.html",
+     "kind": "小",
+     "desc": "杰西卡在床边看钟，指针比当地时间快了二十一分钟",
+     "b": "22",
+     "mode": "现场"
+    },
+    {
+     "id": "D102",
+     "p": 753,
+     "file": "text/part0006_split_000.html",
+     "kind": "叙",
+     "desc": "卷发沾泥的艾达荷立在布帘下，外衣裂开",
+     "b": "22",
+     "mode": "现场"
+    },
+    {
+     "id": "D103",
+     "p": 798,
+     "file": "text/part0006_split_000.html",
+     "kind": "小",
+     "desc": "咖啡从杯口飞起，凝成一道弯月",
+     "b": "22",
+     "mode": "现场"
+    },
+    {
+     "id": "D104",
+     "p": 817,
+     "file": "text/part0006_split_000.html",
+     "kind": "叙",
+     "desc": "杰西卡调暗粉色浮空灯，抚平自己椅子上的座套",
+     "b": "22",
+     "mode": "现场"
+    },
+    {
+     "id": "D105",
+     "p": 57,
+     "file": "text/part0006_split_001.html",
+     "kind": "小",
+     "desc": "哈瓦特的手悄悄滑进外衣下，杰西卡看见了",
+     "b": "22",
+     "mode": "现场"
+    },
+    {
+     "id": "D106",
+     "p": 71,
+     "file": "text/part0006_split_001.html",
+     "kind": "叙",
+     "desc": "音言落下，直背椅猛地接住老人",
+     "b": "22",
+     "mode": "现场"
+    },
+    {
+     "id": "D107",
+     "p": 101,
+     "file": "text/part0006_split_001.html",
+     "kind": "全",
+     "desc": "玻璃里余下一个倒影，身后的门紧闭",
+     "b": "22",
+     "mode": "现场"
+    }
+   ],
+   "bridge": "杰西卡留在倒影里 → 切到雷托在另一处灯下读纸条，保持同一夜的低光。"
+  },
+  {
+   "i": 18,
+   "title": "夜班结束以前",
+   "note": "让灯光逐步缩小，伤害发生在画框以外。",
+   "vol": 1,
+   "list": [
+    {
+     "id": "D108",
+     "p": 121,
+     "file": "text/part0006_split_001.html",
+     "kind": "小",
+     "desc": "雷托借一盏浮空灯低头读无署名的纸条",
+     "b": "23",
+     "mode": "现场"
+    },
+    {
+     "id": "D109",
+     "p": 140,
+     "file": "text/part0006_split_001.html",
+     "kind": "叙",
+     "desc": "循着啜泣声，公爵俯身认出梅帕丝",
+     "b": "23",
+     "mode": "现场"
+    },
+    {
+     "id": "D110",
+     "p": 143,
+     "file": "text/part0006_split_001.html",
+     "kind": "小",
+     "desc": "公爵伸向开关的手停住了，衣袖上刺着一支细镖",
+     "b": "23",
+     "mode": "现场"
+    },
+    {
+     "id": "D111",
+     "p": 146,
+     "file": "text/part0006_split_001.html",
+     "kind": "叙",
+     "desc": "门灯照亮岳医生额头上的菱形标记",
+     "b": "23",
+     "mode": "现场"
+    },
+    {
+     "id": "D112",
+     "p": 170,
+     "file": "text/part0006_split_001.html",
+     "kind": "小",
+     "desc": "岳的手接近公爵的印章戒指，光圈只剩戒面那么大",
+     "b": "23",
+     "mode": "现场"
+    }
+   ],
+   "bridge": "戒指从雷托手上消失 → 跟着失去自由的母子，暂时不交代戒指去了哪里。"
+  },
+  {
+   "i": 19,
+   "title": "被带往夜色深处",
+   "note": "前半节始终从担架高度看，直到保罗和母亲能自己站起来。",
+   "vol": 1,
+   "list": [
+    {
+     "id": "D113",
+     "p": 190,
+     "file": "text/part0006_split_001.html",
+     "kind": "叙",
+     "desc": "杰西卡侧躺着，背在身后的双手试探腕上的绑绳",
+     "b": "24",
+     "mode": "现场"
+    },
+    {
+     "id": "D114",
+     "p": 272,
+     "file": "text/part0006_split_001.html",
+     "kind": "叙",
+     "desc": "担架在门框上略略一斜，星空从边上露出来",
+     "b": "24",
+     "mode": "现场"
+    },
+    {
+     "id": "D115",
+     "p": 301,
+     "file": "text/part0006_split_001.html",
+     "kind": "全",
+     "desc": "扑翼飞机从沙丘顶掠过，机影在月下起伏",
+     "b": "24",
+     "mode": "现场"
+    },
+    {
+     "id": "D116",
+     "p": 314,
+     "file": "text/part0006_split_001.html",
+     "kind": "小",
+     "desc": "保罗调整呼吸，嘴唇组成一句很短的命令",
+     "b": "24",
+     "mode": "现场"
+    },
+    {
+     "id": "D117",
+     "p": 322,
+     "file": "text/part0006_split_001.html",
+     "kind": "叙",
+     "desc": "杰西卡把脸转向仪表灯，让听不见的守卫读唇",
+     "b": "24",
+     "mode": "现场"
+    },
+    {
+     "id": "D118",
+     "p": 346,
+     "file": "text/part0006_split_001.html",
+     "kind": "小",
+     "desc": "母子抬头，舱顶隐约可见岳家的纹样",
+     "b": "24",
+     "mode": "现场"
+    },
+    {
+     "id": "D119",
+     "p": 354,
+     "file": "text/part0006_split_001.html",
+     "kind": "全",
+     "desc": "两人跳到沙地，抓住包裹时天际又出现一架飞机",
+     "b": "24",
+     "mode": "现场"
+    }
+   ],
+   "bridge": "母子带着包落地 → 时间倒回，跟岳医生回到飞机旁。保留包上同一条缝线。"
+  },
+  {
+   "i": 20,
+   "title": "藏在座位下的东西",
+   "note": "倒回稍早的时间。画边换成冷灰，让读者看见逃亡得以发生的原因。",
+   "vol": 1,
+   "list": [
+    {
+     "id": "D120",
+     "p": 382,
+     "file": "text/part0006_split_001.html",
+     "kind": "叙",
+     "desc": "岳医生从伪装的卫兵中低头挤过，目光扫向机坪",
+     "b": "25",
+     "mode": "时间回退"
+    },
+    {
+     "id": "D121",
+     "p": 408,
+     "file": "text/part0006_split_001.html",
+     "kind": "小",
+     "desc": "掀开前座下的工具包，戒指紧贴纸条藏进去",
+     "b": "25",
+     "mode": "时间回退"
+    },
+    {
+     "id": "D122",
+     "p": 411,
+     "file": "text/part0006_split_001.html",
+     "kind": "全",
+     "desc": "岳裹起披风走回火光，远处棕榈树正在燃烧",
+     "b": "25",
+     "mode": "时间回退"
+    }
+   ],
+   "bridge": "藏包的手被火光吞没 → 顺着舷窗里同一片火光转入男爵所在的场景。"
+  },
+  {
+   "i": 21,
+   "title": "公爵想起的风筝",
+   "note": "把最后一段快乐的回忆画得比冲突更明亮。风筝线接到陶罐的裂纹。",
+   "vol": 1,
+   "list": [
+    {
+     "id": "D123",
+     "p": 424,
+     "file": "text/part0006_split_001.html",
+     "kind": "全",
+     "desc": "男爵站在停泊的飞船里，从舷窗望向火光通明的厄拉奇恩",
+     "b": "26",
+     "mode": "现场"
+    },
+    {
+     "id": "D124",
+     "p": 467,
+     "file": "text/part0006_split_001.html",
+     "kind": "叙",
+     "desc": "岳的影子倾斜倒下，画面停在桌脚和鞋尖",
+     "b": "26",
+     "mode": "现场"
+    },
+    {
+     "id": "D125",
+     "p": 473,
+     "file": "text/part0006_split_001.html",
+     "kind": "叙",
+     "desc": "雷托走进来，制服上只剩曾经缝过鹰饰的针脚",
+     "b": "26",
+     "mode": "现场"
+    },
+    {
+     "id": "D126",
+     "p": 533,
+     "file": "text/part0006_split_001.html",
+     "kind": "小",
+     "desc": "男爵低头，注意到公爵指根处的空位",
+     "b": "26",
+     "mode": "现场"
+    },
+    {
+     "id": "D127",
+     "p": 556,
+     "file": "text/part0006_split_001.html",
+     "kind": "梦",
+     "desc": "卡拉丹的风把天线风筝拉高，年幼的保罗仰头大笑",
+     "b": "26",
+     "mode": "回忆"
+    },
+    {
+     "id": "D128",
+     "p": 564,
+     "file": "text/part0006_split_001.html",
+     "kind": "梦",
+     "desc": "公爵听见远处陶罐碎裂，眼前景象沿着裂纹分开",
+     "b": "26",
+     "mode": "临终感受"
+    },
+    {
+     "id": "D129",
+     "p": 576,
+     "file": "text/part0006_split_001.html",
+     "kind": "叙",
+     "desc": "男爵贴住密门，隔壁的气流搅动衣摆",
+     "b": "26",
+     "mode": "现场"
+    }
+   ],
+   "bridge": "父亲没有回来 → 帐篷里缩小到一张纸和一枚戒指。先知道，过很久才落泪。"
+  },
+  {
+   "i": 22,
+   "title": "帐篷里的一滴水",
+   "note": "收住整卷的声音。父亲留下的东西依次落在纸面、男孩的手里和脸上。",
+   "vol": 1,
+   "list": [
+    {
+     "id": "D130",
+     "p": 649,
+     "file": "text/part0006_split_001.html",
+     "kind": "全",
+     "desc": "透过蒸馏帐篷的透明边缝，只看见月下的一圈岩石",
+     "b": "27",
+     "mode": "现场"
+    },
+    {
+     "id": "D131",
+     "p": 653,
+     "file": "text/part0006_split_001.html",
+     "kind": "梦",
+     "desc": "在保罗的回忆里，艾达荷从舱口探出头来",
+     "b": "27",
+     "mode": "回忆"
+    },
+    {
+     "id": "D132",
+     "p": 658,
+     "file": "text/part0006_split_001.html",
+     "kind": "小",
+     "desc": "纸条摊平，戒面压在折痕旁",
+     "b": "27",
+     "mode": "现场"
+    },
+    {
+     "id": "D133",
+     "p": 689,
+     "file": "text/part0006_split_001.html",
+     "kind": "叙",
+     "desc": "杰西卡搜寻频道，接收器的绿光落在两人之间",
+     "b": "27",
+     "mode": "现场"
+    },
+    {
+     "id": "D134",
+     "p": 743,
+     "file": "text/part0006_split_001.html",
+     "kind": "梦",
+     "desc": "儿时看过的薄纱迎风起伏，在布面上分出许多条路",
+     "b": "28",
+     "mode": "回忆"
+    },
+    {
+     "id": "D135",
+     "p": 795,
+     "file": "text/part0006_split_001.html",
+     "kind": "叙",
+     "desc": "母子隔着背包相望，儿子先看向帐篷之外",
+     "b": "28",
+     "mode": "现场"
+    },
+    {
+     "id": "D136",
+     "p": 838,
+     "file": "text/part0006_split_001.html",
+     "kind": "梦",
+     "desc": "一角黑绿战旗展开成无数面旗，远处的人缩成沙粒",
+     "b": "28",
+     "mode": "可能的未来"
+    },
+    {
+     "id": "D137",
+     "p": 846,
+     "file": "text/part0006_split_001.html",
+     "kind": "小",
+     "desc": "保罗闭上双眼，泪水终于越过脸颊",
+     "b": "28",
+     "mode": "现场"
+    }
+   ],
+   "bridge": "第一卷收在帐内的泪滴 → 第二卷仍从那顶帐篷起笔，岩尖比先前露得更少。"
+  },
+  {
+   "i": 23,
+   "title": "把门开在沙子里",
+   "note": "从一小块能透光的缝隙开始，慢慢把整片星空还给母子。",
+   "vol": 2,
+   "list": [
+    {
+     "id": "D138",
+     "p": 23,
+     "file": "text/part0007_split_000.html",
+     "kind": "小",
+     "desc": "岩尖快被沙盖住，保罗摸到颈边的饮水管",
+     "b": "29",
+     "mode": "现场"
+    },
+    {
+     "id": "D139",
+     "p": 27,
+     "file": "text/part0007_split_000.html",
+     "kind": "梦",
+     "desc": "杰西卡在流沙上写下雷托的名字，笔画随风散开",
+     "b": "29",
+     "mode": "梦境"
+    },
+    {
+     "id": "D140",
+     "p": 45,
+     "file": "text/part0007_split_000.html",
+     "kind": "叙",
+     "desc": "沙墙上开出圆洞，保罗从星光里伸手接应母亲",
+     "b": "29",
+     "mode": "现场"
+    },
+    {
+     "id": "D141",
+     "p": 76,
+     "file": "text/part0007_split_000.html",
+     "kind": "全",
+     "desc": "战舰般的山岩亮起紫光，机翼黑影掠过头顶",
+     "b": "29",
+     "mode": "现场"
+    }
+   ],
+   "bridge": "紫光照亮岩面 → 暂时换到哈瓦特一行。不把另一地的晨色当作母子刚经历的日出。"
+  },
+  {
+   "i": 24,
+   "title": "掌心的小信使",
+   "note": "机动部队与一只小蝙蝠用同一方向飞过画面。让读者自己发现它们的差别。",
+   "vol": 2,
+   "list": [
+    {
+     "id": "D142",
+     "p": 92,
+     "file": "text/part0007_split_000.html",
+     "kind": "全",
+     "desc": "粉色晨崖下，哈瓦特与一名弗雷曼人蹲坐交谈",
+     "b": "30",
+     "mode": "现场"
+    },
+    {
+     "id": "D143",
+     "p": 218,
+     "file": "text/part0007_split_000.html",
+     "kind": "叙",
+     "desc": "长袍人举拳到耳边，订下水之契约",
+     "b": "30",
+     "mode": "现场"
+    },
+    {
+     "id": "D144",
+     "p": 221,
+     "file": "text/part0007_split_000.html",
+     "kind": "叙",
+     "desc": "四个身影从石壁滑下，石台上顿时空出一块地方",
+     "b": "30",
+     "mode": "现场"
+    },
+    {
+     "id": "D145",
+     "p": 245,
+     "file": "text/part0007_split_000.html",
+     "kind": "小",
+     "desc": "全蓝眼的小蝙蝠在掌心展开翅膀，头边带着传讯管",
+     "b": "30",
+     "mode": "现场"
+    },
+    {
+     "id": "D146",
+     "p": 283,
+     "file": "text/part0007_split_000.html",
+     "kind": "全",
+     "desc": "被夺来的扑翼飞机收翼俯冲，一线金焰划过盆地",
+     "b": "30",
+     "mode": "现场"
+    },
+    {
+     "id": "D147",
+     "p": 286,
+     "file": "text/part0007_split_000.html",
+     "kind": "叙",
+     "desc": "蓝衣身影像雨点落下，视野边缘从四面暗去",
+     "b": "30",
+     "mode": "现场"
+    }
+   ],
+   "bridge": "哈瓦特眼前暗下去 → 回到月下的母子身边。两地飞行器不能画成同一架。"
+  },
+  {
+   "i": 25,
+   "title": "实验站的灯",
+   "note": "灯光从月白换到金黄，再在墙上逐个熄灭。留给邓肯的最后一个画面是门。",
+   "vol": 2,
+   "list": [
+    {
+     "id": "D148",
+     "p": 301,
+     "file": "text/part0007_split_000.html",
+     "kind": "全",
+     "desc": "铅灰色扑翼飞机将两翼收成杯状，向月下沙地降落",
+     "b": "31",
+     "mode": "现场"
+    },
+    {
+     "id": "D149",
+     "p": 308,
+     "file": "text/part0007_split_000.html",
+     "kind": "叙",
+     "desc": "地平线骤然亮白，艾达荷把母子扑倒在沙上",
+     "b": "31",
+     "mode": "现场"
+    },
+    {
+     "id": "D150",
+     "p": 338,
+     "file": "text/part0007_split_000.html",
+     "kind": "叙",
+     "desc": "厚石门后出现实验台，墙边层层叠着小笼子",
+     "b": "31",
+     "mode": "现场"
+    },
+    {
+     "id": "D151",
+     "p": 343,
+     "file": "text/part0007_split_000.html",
+     "kind": "小",
+     "desc": "笼里的褐色翅膀舒展开，原来是蝙蝠",
+     "b": "31",
+     "mode": "现场"
+    },
+    {
+     "id": "D152",
+     "p": 387,
+     "file": "text/part0007_split_000.html",
+     "kind": "叙",
+     "desc": "球灯下保罗与凯恩斯相对而坐，桌面承接两人的手势",
+     "b": "32",
+     "mode": "现场"
+    },
+    {
+     "id": "D153",
+     "p": 422,
+     "file": "text/part0007_split_000.html",
+     "kind": "叙",
+     "desc": "邓肯守在门的另一边，画内只剩一线屏蔽场的光",
+     "b": "32",
+     "mode": "现场"
+    },
+    {
+     "id": "D154",
+     "p": 449,
+     "file": "text/part0007_split_000.html",
+     "kind": "小",
+     "desc": "手掠过墙面，一枚箭头变暗，前方另一枚亮起",
+     "b": "32",
+     "mode": "现场"
+    },
+    {
+     "id": "D155",
+     "p": 511,
+     "file": "text/part0007_split_000.html",
+     "kind": "全",
+     "desc": "从驾驶舱后方看，扑翼飞机迎着整堵沙暴飞去",
+     "b": "32",
+     "mode": "现场"
+    }
+   ],
+   "bridge": "机头扎进沙暴 → 原书在这里切去男爵的舱室。把飞机姿态记到 D161 再接。"
+  },
+  {
+   "i": 26,
+   "title": "没有椅子的会客室",
+   "note": "看谁能坐，谁必须站着。用家具讲清这间屋子的权力关系。",
+   "vol": 2,
+   "list": [
+    {
+     "id": "D156",
+     "p": 524,
+     "file": "text/part0007_split_000.html",
+     "kind": "全",
+     "desc": "护卫舰如蛋壳剖开一角，舱内织物和珍玩层层围拢",
+     "b": "33",
+     "mode": "现场"
+    },
+    {
+     "id": "D157",
+     "p": 526,
+     "file": "text/part0007_split_000.html",
+     "kind": "叙",
+     "desc": "男爵从吊床上撑起身，卫队长内福德站在外侧",
+     "b": "33",
+     "mode": "现场"
+    },
+    {
+     "id": "D158",
+     "p": 604,
+     "file": "text/part0007_split_000.html",
+     "kind": "梦",
+     "desc": "谈起哈瓦特的命运，水杯和解药在桌面投下重影",
+     "b": "33",
+     "mode": "谋划图解"
+    },
+    {
+     "id": "D159",
+     "p": 623,
+     "file": "text/part0007_split_000.html",
+     "kind": "叙",
+     "desc": "拉班左右张望，四壁空空，连一把椅子也没有",
+     "b": "33",
+     "mode": "现场"
+    },
+    {
+     "id": "D160",
+     "p": 730,
+     "file": "text/part0007_split_000.html",
+     "kind": "梦",
+     "desc": "侄儿离开，男爵想象欢呼的人群已经转向另一个人",
+     "b": "33",
+     "mode": "设想"
+    }
+   ],
+   "bridge": "男爵设想中的秩序 → 机舱里乱跳的姿态球。接回 D155 的机翼方向。"
+  },
+  {
+   "i": 27,
+   "title": "背包被埋住了",
+   "note": "把沙崩后的救援拆成几步。真正要找回的是一包能让两人活下去的东西。",
+   "vol": 2,
+   "list": [
+    {
+     "id": "D161",
+     "p": 747,
+     "file": "text/part0007_split_000.html",
+     "kind": "小",
+     "desc": "姿态球在震动，杰西卡的目光紧紧跟随",
+     "b": "34",
+     "mode": "现场"
+    },
+    {
+     "id": "D162",
+     "p": 777,
+     "file": "text/part0007_split_000.html",
+     "kind": "全",
+     "desc": "扑翼飞机翻覆，机头埋进沙丘，折损的左翼在下，右翼指向星空",
+     "b": "34",
+     "mode": "现场"
+    },
+    {
+     "id": "D163",
+     "p": 793,
+     "file": "text/part0007_split_000.html",
+     "kind": "全",
+     "desc": "母子缩在岩洞边，沙浪卷过飞机留下的痕迹",
+     "b": "34",
+     "mode": "现场"
+    },
+    {
+     "id": "D164",
+     "p": 824,
+     "file": "text/part0007_split_000.html",
+     "kind": "叙",
+     "desc": "两人走到悬崖边，保罗指向左方",
+     "b": "34",
+     "mode": "现场"
+    },
+    {
+     "id": "D165",
+     "p": 884,
+     "file": "text/part0007_split_000.html",
+     "kind": "叙",
+     "desc": "沙坡塌下，男孩沿弯曲岩面伏身寻找母亲",
+     "b": "34",
+     "mode": "现场"
+    },
+    {
+     "id": "D166",
+     "p": 891,
+     "file": "text/part0007_split_000.html",
+     "kind": "小",
+     "desc": "细沙从杰西卡口鼻旁簌簌滑落，她重新吸气",
+     "b": "35",
+     "mode": "现场"
+    },
+    {
+     "id": "D167",
+     "p": 921,
+     "file": "text/part0007_split_000.html",
+     "kind": "小",
+     "desc": "绿色泡沫从罗盘上拆掉按钮的小孔涌出来，固定松沙",
+     "b": "35",
+     "mode": "现场"
+    },
+    {
+     "id": "D168",
+     "p": 943,
+     "file": "text/part0007_split_000.html",
+     "kind": "叙",
+     "desc": "两个人先后抓住背带，把沉重的工具包往上拖",
+     "b": "35",
+     "mode": "现场"
+    },
+    {
+     "id": "D169",
+     "p": 983,
+     "file": "text/part0007_split_000.html",
+     "kind": "小",
+     "desc": "保罗端详自己的手，远处隆起的沙脊占满地平线",
+     "b": "35",
+     "mode": "现场"
+    }
+   ],
+   "bridge": "手和巨虫相差悬殊 → 换成哥尼的手。暂时让读者离开沙漠，回到幸存者这一线。"
+  },
+  {
+   "i": 28,
+   "title": "哥尼还有一把琴",
+   "note": "留出一整块没有图案的地方，让观众听见一首很轻的曲子。",
+   "vol": 2,
+   "list": [
+    {
+     "id": "D170",
+     "p": 999,
+     "file": "text/part0007_split_000.html",
+     "kind": "全",
+     "desc": "图克坐在金属桌后，圆形洞壁弹出一把凹背折椅",
+     "b": "36",
+     "mode": "现场"
+    },
+    {
+     "id": "D171",
+     "p": 1074,
+     "file": "text/part0007_split_000.html",
+     "kind": "小",
+     "desc": "哥尼把右手掌心朝上，拇指叠起，答应合作",
+     "b": "36",
+     "mode": "现场"
+    },
+    {
+     "id": "D172",
+     "p": 1097,
+     "file": "text/part0007_split_000.html",
+     "kind": "叙",
+     "desc": "穿过担架和行李，军官把九弦巴厘琴捧到哥尼面前",
+     "b": "36",
+     "mode": "现场"
+    },
+    {
+     "id": "D173",
+     "p": 1113,
+     "file": "text/part0007_split_000.html",
+     "kind": "叙",
+     "desc": "哥尼为马泰拨弦，背景里的站姿渐渐模糊",
+     "b": "36",
+     "mode": "现场"
+    }
+   ],
+   "bridge": "琴音渐停 → 母子在夜里埋下会自己敲响的沙槌。"
+  },
+  {
+   "i": 29,
+   "title": "沙丘也会打鼓",
+   "note": "脚步、鼓沙和沙虫是三种大小的圆纹。最后的主角只是一只跳鼠。",
+   "vol": 2,
+   "list": [
+    {
+     "id": "D174",
+     "p": 1149,
+     "file": "text/part0007_split_000.html",
+     "kind": "小",
+     "desc": "手形月亮升起，岩缝里的沙槌还没开始敲",
+     "b": "37",
+     "mode": "现场"
+    },
+    {
+     "id": "D175",
+     "p": 1164,
+     "file": "text/part0007_split_000.html",
+     "kind": "全",
+     "desc": "两行长短不一的脚印横过迎风坡，忽远忽近",
+     "b": "37",
+     "mode": "现场"
+    },
+    {
+     "id": "D176",
+     "p": 1187,
+     "file": "text/part0007_split_000.html",
+     "kind": "叙",
+     "desc": "脚下的鼓沙响起来，地面泛起层叠圆纹",
+     "b": "37",
+     "mode": "现场"
+    },
+    {
+     "id": "D177",
+     "p": 1205,
+     "file": "text/part0007_split_000.html",
+     "kind": "全",
+     "desc": "岩滩前一弯银灰色巨口破沙而出，沙像水一样流",
+     "b": "37",
+     "mode": "现场"
+    },
+    {
+     "id": "D178",
+     "p": 1227,
+     "file": "text/part0007_split_000.html",
+     "kind": "叙",
+     "desc": "第二处沙槌响了，弯曲的沙浪改道，退到鞍部后面",
+     "b": "37",
+     "mode": "现场"
+    },
+    {
+     "id": "D179",
+     "p": 1265,
+     "file": "text/part0007_split_000.html",
+     "kind": "小",
+     "desc": "月光落在绿叶上，几只小耗子跳进跳出阴影",
+     "b": "37",
+     "mode": "现场"
+    },
+    {
+     "id": "D180",
+     "p": 1276,
+     "file": "text/part0007_split_000.html",
+     "kind": "叙",
+     "desc": "灰鸟贴地掠过，岩石上方有人开口，母子同时抬头",
+     "b": "37",
+     "mode": "现场"
+    }
+   ],
+   "bridge": "岩上有人开口 → 先跟凯恩斯走完这段路，D187 再回到母子抬头的地点。"
+  },
+  {
+   "i": 30,
+   "title": "土地在呼吸",
+   "note": "不画临终创伤。父亲的声音从科学草图里出现，最后把地平线交给群鹰。",
+   "vol": 2,
+   "list": [
+    {
+     "id": "D181",
+     "p": 1301,
+     "file": "text/part0007_split_000.html",
+     "kind": "全",
+     "desc": "烈日下，凯恩斯双臂撑起身体，在沙丘半坡摇摇晃晃站住",
+     "b": "38",
+     "mode": "现场"
+    },
+    {
+     "id": "D182",
+     "p": 1302,
+     "file": "text/part0007_split_000.html",
+     "kind": "叙",
+     "desc": "他对着空旷的地平线报出自己的姓名和职责",
+     "b": "38",
+     "mode": "现场"
+    },
+    {
+     "id": "D183",
+     "p": 1328,
+     "file": "text/part0007_split_000.html",
+     "kind": "梦",
+     "desc": "父亲的声音变成根须、风向和水汽交织的透明剖面",
+     "b": "38",
+     "mode": "听觉与图解"
+    },
+    {
+     "id": "D184",
+     "p": 1333,
+     "file": "text/part0007_split_000.html",
+     "kind": "梦",
+     "desc": "视角潜入地下，一只气泡把沙层慢慢顶起",
+     "b": "38",
+     "mode": "地下剖面"
+    },
+    {
+     "id": "D185",
+     "p": 1356,
+     "file": "text/part0007_split_000.html",
+     "kind": "小",
+     "desc": "鹰收翅落在身旁，忽然又向后跳开",
+     "b": "38",
+     "mode": "现场"
+    },
+    {
+     "id": "D186",
+     "p": 1379,
+     "file": "text/part0007_split_000.html",
+     "kind": "全",
+     "desc": "群鹰俯看鼓起的地表，炽黄的沙旋渐渐转成幽蓝",
+     "b": "38",
+     "mode": "现场"
+    }
+   ],
+   "bridge": "从鹰眼下的荒漠切回 D180 的灰鸟和岩石。两个场景之间隔着时间与距离。"
+  },
+  {
+   "i": 31,
+   "title": "岩石后面的笑声",
+   "note": "照应第三节的梦。第一次看清契尼时，洞口弧线、眼睛高度和留白都要对上。",
+   "vol": 2,
+   "list": [
+    {
+     "id": "D187",
+     "p": 6,
+     "file": "text/part0007_split_001.html",
+     "kind": "全",
+     "desc": "黑色石块间接连站起人影，斯第尔格说出名字",
+     "b": "39",
+     "mode": "现场"
+    },
+    {
+     "id": "D188",
+     "p": 43,
+     "file": "text/part0007_split_001.html",
+     "kind": "叙",
+     "desc": "杰西卡佯装倒下，顺势转身制住首领",
+     "b": "39",
+     "mode": "现场"
+    },
+    {
+     "id": "D189",
+     "p": 45,
+     "file": "text/part0007_split_001.html",
+     "kind": "叙",
+     "desc": "保罗夺下武器，侧身沿岩缝向上爬",
+     "b": "39",
+     "mode": "现场"
+    },
+    {
+     "id": "D190",
+     "p": 86,
+     "file": "text/part0007_split_001.html",
+     "kind": "小",
+     "desc": "裂缝上方传来一句轻声抱怨，黑影悄悄退去",
+     "b": "39",
+     "mode": "现场"
+    },
+    {
+     "id": "D191",
+     "p": 115,
+     "file": "text/part0007_split_001.html",
+     "kind": "叙",
+     "desc": "契尼走入月光，保罗认出了梦里那张脸，这次她带着笑意",
+     "b": "39",
+     "mode": "现场"
+    },
+    {
+     "id": "D192",
+     "p": 127,
+     "file": "text/part0007_split_001.html",
+     "kind": "小",
+     "desc": "两块方薄纱被拎起，分别给母子系上",
+     "b": "39",
+     "mode": "现场"
+    },
+    {
+     "id": "D193",
+     "p": 144,
+     "file": "text/part0007_split_001.html",
+     "kind": "全",
+     "desc": "长袍队伍绕过盆地，契尼回头指给保罗看别碰的枝叶",
+     "b": "39",
+     "mode": "现场"
+    }
+   ],
+   "bridge": "契尼提醒保罗避开枝叶 → 队伍收窄，侧身进洞。保留两人的先后位置。"
+  },
+  {
+   "i": 32,
+   "title": "山洞外的另一片天",
+   "note": "远处骑手只留一丝浮影，把真正看清的机会留给第三卷。",
+   "vol": 2,
+   "list": [
+    {
+     "id": "D194",
+     "p": 172,
+     "file": "text/part0007_split_001.html",
+     "kind": "全",
+     "desc": "整支队伍侧身穿过石缝，守卫往高处爬",
+     "b": "40",
+     "mode": "现场"
+    },
+    {
+     "id": "D195",
+     "p": 178,
+     "file": "text/part0007_split_001.html",
+     "kind": "叙",
+     "desc": "杰西卡在高高的洞口迎接升起的太阳",
+     "b": "40",
+     "mode": "现场"
+    },
+    {
+     "id": "D196",
+     "p": 203,
+     "file": "text/part0007_split_001.html",
+     "kind": "梦",
+     "desc": "热气托起绿叶和长虫，背上似有飘动的衣袍",
+     "b": "40",
+     "mode": "海市蜃楼"
+    },
+    {
+     "id": "D197",
+     "p": 264,
+     "file": "text/part0007_split_001.html",
+     "kind": "小",
+     "desc": "保罗回味契尼给的食物，叶子包着鸟肉、谷物和香料蜜",
+     "b": "40",
+     "mode": "现场"
+    },
+    {
+     "id": "D198",
+     "p": 278,
+     "file": "text/part0007_split_001.html",
+     "kind": "梦",
+     "desc": "保罗倚着石壁，无数条未来从身旁像扇骨一样散开",
+     "b": "40",
+     "mode": "预见"
+    }
+   ],
+   "bridge": "未来分成许多条路 → 岩洞里的众人让出一条路。这一回保罗必须作出选择。"
+  },
+  {
+   "i": 33,
+   "title": "他给自己取了一个名字",
+   "note": "先画一圈向内看的眼睛，最后同一圈人走上前来，离开自己的位置。",
+   "vol": 2,
+   "list": [
+    {
+     "id": "D199",
+     "p": 322,
+     "file": "text/part0007_split_001.html",
+     "kind": "叙",
+     "desc": "詹米在暗洞里提出挑战，几个背影错开让出通路",
+     "b": "41",
+     "mode": "现场"
+    },
+    {
+     "id": "D200",
+     "p": 358,
+     "file": "text/part0007_split_001.html",
+     "kind": "全",
+     "desc": "球形灯一盏盏转黄，队伍围成一个圆",
+     "b": "41",
+     "mode": "现场"
+    },
+    {
+     "id": "D201",
+     "p": 360,
+     "file": "text/part0007_split_001.html",
+     "kind": "小",
+     "desc": "契尼把一柄晶牙匕放进保罗手里",
+     "b": "41",
+     "mode": "现场"
+    },
+    {
+     "id": "D202",
+     "p": 364,
+     "file": "text/part0007_split_001.html",
+     "kind": "叙",
+     "desc": "少年赤足独立，脚尖试探脚下的岩面",
+     "b": "41",
+     "mode": "现场"
+    },
+    {
+     "id": "D203",
+     "p": 415,
+     "file": "text/part0007_split_001.html",
+     "kind": "叙",
+     "desc": "詹米跃起，右手虚晃，匕首已在左手，动作映上岩壁",
+     "b": "42",
+     "mode": "现场"
+    },
+    {
+     "id": "D204",
+     "p": 431,
+     "file": "text/part0007_split_001.html",
+     "kind": "小",
+     "desc": "母亲一句话，欢呼停了，保罗垂下目光",
+     "b": "42",
+     "mode": "现场"
+    },
+    {
+     "id": "D205",
+     "p": 454,
+     "file": "text/part0007_split_001.html",
+     "kind": "梦",
+     "desc": "保罗比画跳鼠，选择「保罗-穆阿迪布」，手边重现那串小足印",
+     "b": "42",
+     "mode": "记忆叠画"
+    },
+    {
+     "id": "D206",
+     "p": 460,
+     "file": "text/part0007_split_001.html",
+     "kind": "叙",
+     "desc": "族人依次拥抱保罗，轻唤他在族内的名字「友索」",
+     "b": "42",
+     "mode": "现场"
+    }
+   ],
+   "bridge": "刚才围成圈的人开始拥抱 → 同一群人又围成一圈，中央换成詹米的遗物。"
+  },
+  {
+   "i": 34,
+   "title": "为詹米留下的水",
+   "note": "这一节的圆形从咖啡盆变成泪珠，再变成计水环，最终铺成整池水。",
+   "vol": 2,
+   "list": [
+    {
+     "id": "D207",
+     "p": 552,
+     "file": "text/part0007_split_001.html",
+     "kind": "全",
+     "desc": "詹米的物品在洞心排开，折叠背包旁躺着一把巴厘琴",
+     "b": "43",
+     "mode": "现场"
+    },
+    {
+     "id": "D208",
+     "p": 557,
+     "file": "text/part0007_split_001.html",
+     "kind": "小",
+     "desc": "斯第尔格捧起詹米扁平的绿色咖啡盆，指定日后交给保罗",
+     "b": "43",
+     "mode": "现场"
+    },
+    {
+     "id": "D209",
+     "p": 575,
+     "file": "text/part0007_split_001.html",
+     "kind": "叙",
+     "desc": "保罗拾起詹米的琴，琴弦碰响了旁边的遗物，他含泪说起詹米",
+     "b": "43",
+     "mode": "现场"
+    },
+    {
+     "id": "D210",
+     "p": 584,
+     "file": "text/part0007_split_001.html",
+     "kind": "小",
+     "desc": "几只手迟疑着伸过来，轻触少年的泪珠",
+     "b": "43",
+     "mode": "现场"
+    },
+    {
+     "id": "D211",
+     "p": 616,
+     "file": "text/part0007_split_001.html",
+     "kind": "叙",
+     "desc": "契尼在指头上举起计水环，周围的人会心而笑",
+     "b": "44",
+     "mode": "现场"
+    },
+    {
+     "id": "D212",
+     "p": 636,
+     "file": "text/part0007_split_001.html",
+     "kind": "叙",
+     "desc": "契尼把手搭上保罗的手臂，水滴落下，他认出梦中那座洞厅",
+     "b": "44",
+     "mode": "现场"
+    },
+    {
+     "id": "D213",
+     "p": 649,
+     "file": "text/part0007_split_001.html",
+     "kind": "全",
+     "desc": "流量计下的细水淌进庞大蓄水池，人缩成一排小点",
+     "b": "44",
+     "mode": "现场"
+    },
+    {
+     "id": "D214",
+     "p": 697,
+     "file": "text/part0007_split_001.html",
+     "kind": "全",
+     "desc": "星光下保罗唱起哥尼的晚祷，杰西卡在远处听",
+     "b": "44",
+     "mode": "现场"
+    }
+   ],
+   "bridge": "保罗在星空下唱歌 → 杰第主星的节庆人声。以人群的距离区分哀悼与围观。"
+  },
+  {
+   "i": 35,
+   "title": "黑手套与白手套",
+   "note": "杰第主星换成正对称的纸剧场。给观众足够时间看清黑白两只手的位置。",
+   "vol": 2,
+   "list": [
+    {
+     "id": "D215",
+     "p": 714,
+     "file": "text/part0007_split_001.html",
+     "kind": "全",
+     "desc": "节庆街道旁的窄巷里，黑水映出褐色墙壁",
+     "b": "45",
+     "mode": "现场"
+    },
+    {
+     "id": "D216",
+     "p": 744,
+     "file": "text/part0007_split_001.html",
+     "kind": "叙",
+     "desc": "芬伦夫妇在人群里交换暗语，眼睛各看向一侧",
+     "b": "45",
+     "mode": "现场"
+    },
+    {
+     "id": "D217",
+     "p": 849,
+     "file": "text/part0007_split_001.html",
+     "kind": "全",
+     "desc": "俯望椭圆竞技场，金色包厢像一只眼睛",
+     "b": "45",
+     "mode": "现场"
+    },
+    {
+     "id": "D218",
+     "p": 854,
+     "file": "text/part0007_split_001.html",
+     "kind": "小",
+     "desc": "菲德举刀，右手黑手套配长刀，左手白手套配短刀",
+     "b": "45",
+     "mode": "现场"
+    },
+    {
+     "id": "D219",
+     "p": 860,
+     "file": "text/part0007_split_001.html",
+     "kind": "小",
+     "desc": "扔下的钥匙接在手里，整个看台静了",
+     "b": "45",
+     "mode": "现场"
+    },
+    {
+     "id": "D220",
+     "p": 885,
+     "file": "text/part0007_split_001.html",
+     "kind": "叙",
+     "desc": "红门敞开，绿衣战士身上的鹰记号露出来",
+     "b": "46",
+     "mode": "现场"
+    },
+    {
+     "id": "D221",
+     "p": 916,
+     "file": "text/part0007_split_001.html",
+     "kind": "叙",
+     "desc": "从看台边缘看双影绕圈，地上两道弧线慢慢交叉",
+     "b": "46",
+     "mode": "现场"
+    },
+    {
+     "id": "D222",
+     "p": 920,
+     "file": "text/part0007_split_001.html",
+     "kind": "小",
+     "desc": "对手扳住戴白手套的手，他以为危险藏在那把短刀上",
+     "b": "46",
+     "mode": "现场"
+    },
+    {
+     "id": "D223",
+     "p": 945,
+     "file": "text/part0007_split_001.html",
+     "kind": "叙",
+     "desc": "菲德挥手拦住助手，示意把刀留给这位战士",
+     "b": "46",
+     "mode": "现场"
+    }
+   ],
+   "bridge": "竞技场的观众席 → 换回夜间行进的队伍。下一次聚集的人群是穴地里的居民。"
+  },
+  {
+   "i": 36,
+   "title": "住在山里的孩子们",
+   "note": "这次把光留给做饭、工作和上课的人。穴地是一座有人生活的城。",
+   "vol": 2,
+   "list": [
+    {
+     "id": "D224",
+     "p": 1026,
+     "file": "text/part0007_split_001.html",
+     "kind": "全",
+     "desc": "鸟鸣和鼠跳般的暗号得到回应，队伍进入泰布穴地",
+     "b": "47",
+     "mode": "现场"
+    },
+    {
+     "id": "D225",
+     "p": 1038,
+     "file": "text/part0007_split_001.html",
+     "kind": "叙",
+     "desc": "保罗见大家放下兜帽，从身边人的神情听懂凯恩斯的死讯",
+     "b": "47",
+     "mode": "现场"
+    },
+    {
+     "id": "D226",
+     "p": 1063,
+     "file": "text/part0007_split_001.html",
+     "kind": "小",
+     "desc": "哈拉一动，耳边的金环和计水环跟着摇晃",
+     "b": "47",
+     "mode": "现场"
+    },
+    {
+     "id": "D227",
+     "p": 1119,
+     "file": "text/part0007_split_001.html",
+     "kind": "全",
+     "desc": "穿过几重发光的拱门，先见露水收集器，再见织布机",
+     "b": "47",
+     "mode": "现场"
+    },
+    {
+     "id": "D228",
+     "p": 1124,
+     "file": "text/part0007_split_001.html",
+     "kind": "叙",
+     "desc": "黄衣老师用投影笔指着图形，孩子们辨认树、草、风和沙丘",
+     "b": "47",
+     "mode": "现场"
+    },
+    {
+     "id": "D229",
+     "p": 1156,
+     "file": "text/part0007_split_001.html",
+     "kind": "小",
+     "desc": "帘下探出两张男孩的脸，两只小手各按着一把刀柄",
+     "b": "47",
+     "mode": "现场"
+    }
+   ],
+   "bridge": "孩子从帘子下探头 → 仪式上让视线穿过大人的衣摆，看见平台。"
+  },
+  {
+   "i": 37,
+   "title": "记忆的长廊",
+   "note": "生命之水用颜料在湿纸上扩散来画，画到尽头，再回到两个人的距离。",
+   "vol": 2,
+   "list": [
+    {
+     "id": "D230",
+     "p": 1184,
+     "file": "text/part0007_split_001.html",
+     "kind": "全",
+     "desc": "高处球灯照见拥挤洞厅，平台上展开的地毯扬起细灰",
+     "b": "48",
+     "mode": "现场"
+    },
+    {
+     "id": "D231",
+     "p": 1202,
+     "file": "text/part0007_split_001.html",
+     "kind": "叙",
+     "desc": "契尼俯身搀住从轿中起身的老圣母拉马罗",
+     "b": "48",
+     "mode": "现场"
+    },
+    {
+     "id": "D232",
+     "p": 1234,
+     "file": "text/part0007_split_001.html",
+     "kind": "小",
+     "desc": "司水员托住沉重的皮袋，盘绕的喷嘴露出来",
+     "b": "48",
+     "mode": "现场"
+    },
+    {
+     "id": "D233",
+     "p": 1257,
+     "file": "text/part0007_split_001.html",
+     "kind": "叙",
+     "desc": "契尼用力一按皮袋，杰西卡咽下第一口水，周围的动作一齐凝住",
+     "b": "48",
+     "mode": "现场"
+    },
+    {
+     "id": "D234",
+     "p": 1273,
+     "file": "text/part0007_split_001.html",
+     "kind": "梦",
+     "desc": "一滴深蓝在湿纸里分开，流出另一种颜色",
+     "b": "48",
+     "mode": "体内感知"
+    },
+    {
+     "id": "D235",
+     "p": 1323,
+     "file": "text/part0007_split_001.html",
+     "kind": "梦",
+     "desc": "两代女性的侧影渐渐重叠，旁边又亮起一个小光点",
+     "b": "49",
+     "mode": "意识相接"
+    },
+    {
+     "id": "D236",
+     "p": 1349,
+     "file": "text/part0007_split_001.html",
+     "kind": "梦",
+     "desc": "记忆展开成走廊，每道门后都有一张不同的面孔",
+     "b": "49",
+     "mode": "传承记忆"
+    },
+    {
+     "id": "D237",
+     "p": 1379,
+     "file": "text/part0007_split_001.html",
+     "kind": "叙",
+     "desc": "契尼扶着保罗离开人群，球灯把小路染成淡金",
+     "b": "49",
+     "mode": "现场"
+    },
+    {
+     "id": "D238",
+     "p": 1411,
+     "file": "text/part0007_split_001.html",
+     "kind": "梦",
+     "desc": "两人相拥，远处一根绷紧的细线越过无底的蓝",
+     "b": "49",
+     "mode": "预见"
+    }
+   ],
+   "bridge": "细线尽头留白，卷间有时间跳跃。换卷先回杰第主星，再让读者从人物变化感觉时间过去了。"
+  },
+  {
+   "i": 38,
+   "title": "高窗下的叔侄",
+   "note": "让菲德眼里映出叔父的脸，回应前面竞技场里他判断对手的目光。",
+   "vol": 3,
+   "list": [
+    {
+     "id": "D239",
+     "p": 8,
+     "file": "text/part0008_split_000.html",
+     "kind": "全",
+     "desc": "午后的高窗把光切成一道道长条，男爵怒冲冲地走过",
+     "b": "50",
+     "mode": "现场"
+    },
+    {
+     "id": "D240",
+     "p": 13,
+     "file": "text/part0008_split_000.html",
+     "kind": "叙",
+     "desc": "音乐突然停住，内福德从矮沙发边起身，脸色发白",
+     "b": "50",
+     "mode": "现场"
+    },
+    {
+     "id": "D241",
+     "p": 43,
+     "file": "text/part0008_split_000.html",
+     "kind": "小",
+     "desc": "男爵打了个响指，内福德的目光钉在那两根手指上",
+     "b": "50",
+     "mode": "现场"
+    },
+    {
+     "id": "D242",
+     "p": 144,
+     "file": "text/part0008_split_000.html",
+     "kind": "叙",
+     "desc": "菲德望着叔父得意的眼睛，脸色沉下来",
+     "b": "50",
+     "mode": "现场"
+    }
+   ],
+   "bridge": "叔侄讨论哈瓦特 → 下一幅终于从这位老人的角度看男爵。"
+  },
+  {
+   "i": 39,
+   "title": "开给两个人的宴席",
+   "note": "还记得哈瓦特第一次进训练室吗？他还会留意座位和门的距离，只是坐在他对面的人变了。",
+   "vol": 3,
+   "list": [
+    {
+     "id": "D243",
+     "p": 159,
+     "file": "text/part0008_split_000.html",
+     "kind": "全",
+     "desc": "四面红墙内，哈瓦特从一桌丰盛的食物看向男爵",
+     "b": "51",
+     "mode": "现场"
+    },
+    {
+     "id": "D244",
+     "p": 204,
+     "file": "text/part0008_split_000.html",
+     "kind": "梦",
+     "desc": "桌布上的点聚成一簇簇沙粒，藏在南方的人数越算越多",
+     "b": "51",
+     "mode": "数量图解"
+    },
+    {
+     "id": "D245",
+     "p": 238,
+     "file": "text/part0008_split_000.html",
+     "kind": "叙",
+     "desc": "哈瓦特靠回椅里，合眼片刻，又突然睁眼",
+     "b": "51",
+     "mode": "现场"
+    },
+    {
+     "id": "D246",
+     "p": 262,
+     "file": "text/part0008_split_000.html",
+     "kind": "全",
+     "desc": "门框只剩一道红边，老人独自思量着厄拉科斯的事",
+     "b": "51",
+     "mode": "现场"
+    }
+   ],
+   "bridge": "老人的思绪飞向厄拉科斯 → 先听见水环声，再分辨保罗身边哪些属于记忆。"
+  },
+  {
+   "i": 40,
+   "title": "等一座山走来",
+   "note": "先听到水环和琴，再听沙槌。把画面拉远到看不清保罗的表情，让人等着远方有什么要来。",
+   "vol": 3,
+   "list": [
+    {
+     "id": "D247",
+     "p": 295,
+     "file": "text/part0008_split_000.html",
+     "kind": "梦",
+     "desc": "记忆中契尼转身，颈间的水环还在彼此轻碰",
+     "b": "52",
+     "mode": "梦与记忆"
+    },
+    {
+     "id": "D248",
+     "p": 355,
+     "file": "text/part0008_split_000.html",
+     "kind": "叙",
+     "desc": "夜里，另一顶帐篷传来琴声，保罗听出弹琴的人是卡特",
+     "b": "52",
+     "mode": "现场"
+    },
+    {
+     "id": "D249",
+     "p": 371,
+     "file": "text/part0008_split_000.html",
+     "kind": "叙",
+     "desc": "他吻了吻契尼的手心，系紧面罩，掀开密封帘",
+     "b": "52",
+     "mode": "现场"
+    },
+    {
+     "id": "D250",
+     "p": 393,
+     "file": "text/part0008_split_000.html",
+     "kind": "梦",
+     "desc": "契尼说起南方营地，画出陶器作坊里一双双沾泥的手",
+     "b": "52",
+     "mode": "转述"
+    },
+    {
+     "id": "D251",
+     "p": 421,
+     "file": "text/part0008_split_000.html",
+     "kind": "全",
+     "desc": "斯第尔格扛着绿黑军旗，旗杆上还带着一根水管",
+     "b": "53",
+     "mode": "现场"
+    },
+    {
+     "id": "D252",
+     "p": 445,
+     "file": "text/part0008_split_000.html",
+     "kind": "叙",
+     "desc": "保罗在迎风坡弯下腰，把沙槌深埋进结实的沙层",
+     "b": "53",
+     "mode": "现场"
+    },
+    {
+     "id": "D253",
+     "p": 452,
+     "file": "text/part0008_split_000.html",
+     "kind": "小",
+     "desc": "插销刚刚抽出，第一圈细纹从沙槌旁推开",
+     "b": "53",
+     "mode": "现场"
+    },
+    {
+     "id": "D254",
+     "p": 456,
+     "file": "text/part0008_split_000.html",
+     "kind": "全",
+     "desc": "东南方的曙光里，一道长得望不见尾的沙浪渐渐拱起",
+     "b": "53",
+     "mode": "现场"
+    }
+   ],
+   "bridge": "沙浪逼近 → 原著插入南方的一幕。记住沙坡、风向、矛钩和保罗站的位置。"
+  },
+  {
+   "i": 41,
+   "title": "母亲的袍角",
+   "note": "让沙槌的响声停一整节。这里是南方，帘后传来的是为新生儿而响的铃声。",
+   "vol": 3,
+   "list": [
+    {
+     "id": "D255",
+     "p": 477,
+     "file": "text/part0008_split_000.html",
+     "kind": "小",
+     "desc": "帘后伸出一只手，把一杯热咖啡搁到杰西卡身旁",
+     "b": "54",
+     "mode": "现场"
+    },
+    {
+     "id": "D256",
+     "p": 494,
+     "file": "text/part0008_split_000.html",
+     "kind": "叙",
+     "desc": "厄莉娅跟着哈拉进来，神情像极了年幼的保罗",
+     "b": "54",
+     "mode": "现场"
+    },
+    {
+     "id": "D257",
+     "p": 507,
+     "file": "text/part0008_split_000.html",
+     "kind": "梦",
+     "desc": "哈拉讲起刚才的事，小手轻轻一碰，婴儿就安静了",
+     "b": "54",
+     "mode": "转述"
+    },
+    {
+     "id": "D258",
+     "p": 526,
+     "file": "text/part0008_split_000.html",
+     "kind": "叙",
+     "desc": "小女孩往母亲身边挤了挤，困得快要睡着",
+     "b": "54",
+     "mode": "现场"
+    },
+    {
+     "id": "D259",
+     "p": 556,
+     "file": "text/part0008_split_000.html",
+     "kind": "小",
+     "desc": "厄莉娅用母亲的长袍抹掉眼泪，又把弄皱的袍角仔细拉平",
+     "b": "54",
+     "mode": "现场"
+    },
+    {
+     "id": "D260",
+     "p": 591,
+     "file": "text/part0008_split_000.html",
+     "kind": "全",
+     "desc": "萨萨掀起帘子，杰西卡才看见外面密密站满了人",
+     "b": "54",
+     "mode": "现场"
+    }
+   ],
+   "bridge": "厄莉娅拉平袍角 → 画面换回 D254 的迎风坡，沙虫已逼到眼前。"
+  },
+  {
+   "i": 42,
+   "title": "第一次骑上造物主",
+   "note": "回到迎风坡，保罗仍站在上次沙漠画面里那一侧。先让读者看懂他怎样上去，再画他有多高。",
+   "vol": 3,
+   "list": [
+    {
+     "id": "D261",
+     "p": 642,
+     "file": "text/part0008_split_000.html",
+     "kind": "全",
+     "desc": "环节一节节逼近，沙虫的身体像一面从地上升起的峭壁",
+     "b": "55",
+     "mode": "现场"
+    },
+    {
+     "id": "D262",
+     "p": 645,
+     "file": "text/part0008_split_000.html",
+     "kind": "叙",
+     "desc": "钩尖挂住环甲，保罗双脚蹬住虫身，身体斜悬在外",
+     "b": "55",
+     "mode": "现场"
+    },
+    {
+     "id": "D263",
+     "p": 647,
+     "file": "text/part0008_split_000.html",
+     "kind": "全",
+     "desc": "环甲转到上方，保罗立在巨虫背上，脚下是一整片沙海",
+     "b": "55",
+     "mode": "现场"
+    },
+    {
+     "id": "D264",
+     "p": 658,
+     "file": "text/part0008_split_000.html",
+     "kind": "小",
+     "desc": "同伴们上来了，斯第尔格伸手拍拍保罗的肩膀",
+     "b": "55",
+     "mode": "现场"
+    },
+    {
+     "id": "D265",
+     "p": 662,
+     "file": "text/part0008_split_000.html",
+     "kind": "叙",
+     "desc": "保罗挪动双钩，左侧的人一齐向下探身，巨虫开始转弯",
+     "b": "56",
+     "mode": "现场"
+    },
+    {
+     "id": "D266",
+     "p": 671,
+     "file": "text/part0008_split_000.html",
+     "kind": "叙",
+     "desc": "保罗回头，在身后的队伍里认出契尼的脸",
+     "b": "56",
+     "mode": "现场"
+    },
+    {
+     "id": "D267",
+     "p": 730,
+     "file": "text/part0008_split_000.html",
+     "kind": "全",
+     "desc": "最后一个人沿虫背往后跑，顺着飞泻的沙幕跳下",
+     "b": "56",
+     "mode": "现场"
+    },
+    {
+     "id": "D268",
+     "p": 734,
+     "file": "text/part0008_split_000.html",
+     "kind": "小",
+     "desc": "隔着斗篷的窄缝看天，那架飞机上没有任何标志",
+     "b": "56",
+     "mode": "现场"
+    }
+   ],
+   "bridge": "保罗从斗篷里看飞机 → 下一幅换到哥尼的望远镜，暂时不画两人同框。"
+  },
+  {
+   "i": 43,
+   "title": "认出一个人的声音",
+   "note": "让读者先认出哥尼，让哥尼迟一点认出保罗。重逢以后，先后出现的两柄匕首要能分得清。",
+   "vol": 3,
+   "list": [
+    {
+     "id": "D269",
+     "p": 764,
+     "file": "text/part0008_split_000.html",
+     "kind": "叙",
+     "desc": "机车控制室内，哥尼把双筒望远镜的焦距调向山脊",
+     "b": "57",
+     "mode": "现场"
+    },
+    {
+     "id": "D270",
+     "p": 795,
+     "file": "text/part0008_split_000.html",
+     "kind": "叙",
+     "desc": "哥尼拔出的刀停在半空，面罩后的声音听来很熟",
+     "b": "57",
+     "mode": "现场"
+    },
+    {
+     "id": "D271",
+     "p": 799,
+     "file": "text/part0008_split_000.html",
+     "kind": "梦",
+     "desc": "过滤器拉开，一瞬间哥尼仿佛看见了当年的雷托公爵",
+     "b": "57",
+     "mode": "一瞬错认"
+    },
+    {
+     "id": "D272",
+     "p": 816,
+     "file": "text/part0008_split_000.html",
+     "kind": "叙",
+     "desc": "两人紧紧拥抱，手掌重重拍在对方背上",
+     "b": "57",
+     "mode": "现场"
+    },
+    {
+     "id": "D273",
+     "p": 855,
+     "file": "text/part0008_split_000.html",
+     "kind": "全",
+     "desc": "沙虫像一尾大鱼拱起香料田，身后一节节翻出浪花",
+     "b": "57",
+     "mode": "现场"
+    },
+    {
+     "id": "D274",
+     "p": 925,
+     "file": "text/part0008_split_000.html",
+     "kind": "叙",
+     "desc": "警铃打断谈话，保罗转身冲出洞室",
+     "b": "58",
+     "mode": "现场"
+    },
+    {
+     "id": "D275",
+     "p": 938,
+     "file": "text/part0008_split_000.html",
+     "kind": "小",
+     "desc": "保罗把从哥尼手中接过的短刀高高举起，细黄纹迎着光",
+     "b": "58",
+     "mode": "现场"
+    },
+    {
+     "id": "D276",
+     "p": 991,
+     "file": "text/part0008_split_000.html",
+     "kind": "叙",
+     "desc": "保罗用左手把这柄匕首递给斯第尔格，让他作决定",
+     "b": "58",
+     "mode": "现场"
+    },
+    {
+     "id": "D277",
+     "p": 1016,
+     "file": "text/part0008_split_000.html",
+     "kind": "小",
+     "desc": "斯第尔格的手掌摊开，刀落在石头地上",
+     "b": "58",
+     "mode": "现场"
+    }
+   ],
+   "bridge": "黑匕首落地 → 在公开场合交回的是另一把乳白晶牙匕，形状和材质都要分开。"
+  },
+  {
+   "i": 44,
+   "title": "终于戴上戒指",
+   "note": "从众人面前的宣告转到帘子后面的一次误会。保罗刚处理好眼前的事，却发现自己没能预见它。",
+   "vol": 3,
+   "list": [
+    {
+     "id": "D278",
+     "p": 1049,
+     "file": "text/part0008_split_000.html",
+     "kind": "小",
+     "desc": "杰西卡从儿子的住处出来，悄悄把信筒塞进长袍",
+     "b": "59",
+     "mode": "现场"
+    },
+    {
+     "id": "D279",
+     "p": 17,
+     "file": "text/part0008_split_001.html",
+     "kind": "全",
+     "desc": "洞厅里的脚步声渐渐停下，保罗抬起头",
+     "b": "59",
+     "mode": "现场"
+    },
+    {
+     "id": "D280",
+     "p": 55,
+     "file": "text/part0008_split_001.html",
+     "kind": "小",
+     "desc": "从志贺藤绳取下的印章戒指戴上手指，手握成拳",
+     "b": "59",
+     "mode": "现场"
+    },
+    {
+     "id": "D281",
+     "p": 74,
+     "file": "text/part0008_split_001.html",
+     "kind": "叙",
+     "desc": "斯第尔格伸手，从公爵手里郑重接过乳白色的晶牙匕",
+     "b": "59",
+     "mode": "现场"
+    },
+    {
+     "id": "D282",
+     "p": 101,
+     "file": "text/part0008_split_001.html",
+     "kind": "叙",
+     "desc": "帘内，杰西卡忽然站定，身后的哥尼还以为她背叛了公爵",
+     "b": "59",
+     "mode": "现场"
+    },
+    {
+     "id": "D283",
+     "p": 128,
+     "file": "text/part0008_split_001.html",
+     "kind": "小",
+     "desc": "听到真相，哥尼原本稳稳的手臂开始颤抖",
+     "b": "60",
+     "mode": "现场"
+    },
+    {
+     "id": "D284",
+     "p": 169,
+     "file": "text/part0008_split_001.html",
+     "kind": "叙",
+     "desc": "同一双手重新落到巴厘琴上，试拨了几根弦",
+     "b": "60",
+     "mode": "现场"
+    },
+    {
+     "id": "D285",
+     "p": 200,
+     "file": "text/part0008_split_001.html",
+     "kind": "叙",
+     "desc": "保罗在通道里回头，母亲最喜欢的老歌从门帘后传来",
+     "b": "60",
+     "mode": "现场"
+    },
+    {
+     "id": "D286",
+     "p": 207,
+     "file": "text/part0008_split_001.html",
+     "kind": "梦",
+     "desc": "保罗想起储水池旁那条小造物主，四周都是隔开它的水沟",
+     "b": "60",
+     "mode": "决心与设想"
+    }
+   ],
+   "bridge": "保罗决意尝试 → 省略过程，让契尼抵达后从别人口中得知他昏迷的时长。"
+  },
+  {
+   "i": 45,
+   "title": "一滴水唤醒一个人",
+   "note": "省去书中也没有正面交代的三周。跟着赶回来的契尼进门，读者到床边才知道发生了什么。",
+   "vol": 3,
+   "list": [
+    {
+     "id": "D287",
+     "p": 218,
+     "file": "text/part0008_split_001.html",
+     "kind": "全",
+     "desc": "黎明前，契尼走出哈班亚盆地，送她来的飞机在背后远去",
+     "b": "61",
+     "mode": "现场"
+    },
+    {
+     "id": "D288",
+     "p": 226,
+     "file": "text/part0008_split_001.html",
+     "kind": "叙",
+     "desc": "奥塞姆领她穿过密封门，转过弯，拨开门帘",
+     "b": "61",
+     "mode": "现场"
+    },
+    {
+     "id": "D289",
+     "p": 270,
+     "file": "text/part0008_split_001.html",
+     "kind": "叙",
+     "desc": "已经三周了。床垫上的保罗一动不动，黑袍盖到胸口，两臂露在外面",
+     "b": "61",
+     "mode": "现场"
+    },
+    {
+     "id": "D290",
+     "p": 300,
+     "file": "text/part0008_split_001.html",
+     "kind": "小",
+     "desc": "契尼的指尖沾着一滴尚未转化的生命之水，轻触保罗上唇",
+     "b": "61",
+     "mode": "现场"
+    },
+    {
+     "id": "D291",
+     "p": 305,
+     "file": "text/part0008_split_001.html",
+     "kind": "叙",
+     "desc": "保罗突然睁眼，第一眼看到契尼",
+     "b": "61",
+     "mode": "现场"
+    },
+    {
+     "id": "D292",
+     "p": 332,
+     "file": "text/part0008_split_001.html",
+     "kind": "梦",
+     "desc": "保罗的意识裹住母亲的意识，一同向那片暗处延伸",
+     "b": "61",
+     "mode": "意识相接"
+    },
+    {
+     "id": "D293",
+     "p": 356,
+     "file": "text/part0008_split_001.html",
+     "kind": "梦",
+     "desc": "岩顶上显出皇帝与舰队的轮廓，保罗看见的是此刻",
+     "b": "61",
+     "mode": "感知现在"
+    }
+   ],
+   "bridge": "意识里的军营 → 同一片营地出现在望远镜里。先认出飞船，再认出前景的掩体。"
+  },
+  {
+   "i": 46,
+   "title": "风暴先到的地方",
+   "note": "把刚才的视象接到望远镜。镜头随后留在掩体里，战场上最重要的消息是通过耳机传来的。",
+   "vol": 3,
+   "list": [
+    {
+     "id": "D294",
+     "p": 387,
+     "file": "text/part0008_split_001.html",
+     "kind": "全",
+     "desc": "目镜里一艘大飞船半明半暗，金属营房从它脚下向外展开",
+     "b": "62",
+     "mode": "现场"
+    },
+    {
+     "id": "D295",
+     "p": 403,
+     "file": "text/part0008_split_001.html",
+     "kind": "叙",
+     "desc": "从上方看凹地底部的半透明伪装，洞口旁堆着通讯设备",
+     "b": "62",
+     "mode": "现场"
+    },
+    {
+     "id": "D296",
+     "p": 493,
+     "file": "text/part0008_split_001.html",
+     "kind": "小",
+     "desc": "风声停了一瞬，第一股细沙从掩体边缘漏下来",
+     "b": "62",
+     "mode": "现场"
+    },
+    {
+     "id": "D297",
+     "p": 504,
+     "file": "text/part0008_split_001.html",
+     "kind": "小",
+     "desc": "哥尼的手按下起爆器",
+     "b": "62",
+     "mode": "现场"
+    },
+    {
+     "id": "D298",
+     "p": 509,
+     "file": "text/part0008_split_001.html",
+     "kind": "叙",
+     "desc": "岩壁剧震后，保罗搂住通讯员往里撤，沙粒打在脸上",
+     "b": "62",
+     "mode": "现场"
+    },
+    {
+     "id": "D299",
+     "p": 525,
+     "file": "text/part0008_split_001.html",
+     "kind": "小",
+     "desc": "通讯员把耳机紧压在耳朵上，努力听清断续的字音",
+     "b": "62",
+     "mode": "现场"
+    },
+    {
+     "id": "D300",
+     "p": 530,
+     "file": "text/part0008_split_001.html",
+     "kind": "叙",
+     "desc": "保罗说出儿子的死讯和妹妹被俘的消息，哥尼就在身旁",
+     "b": "62",
+     "mode": "现场"
+    }
+   ],
+   "bridge": "通讯里得知厄莉娅被俘 → 转到皇帝一侧，从御座的高度降到孩子的视线。"
+  },
+  {
+   "i": 47,
+   "title": "御座低处的孩子",
+   "note": "视线降到厄莉娅的高度。屋内大人们的脸离她很远，台阶和门却近在眼前。",
+   "vol": 3,
+   "list": [
+    {
+     "id": "D301",
+     "p": 548,
+     "file": "text/part0008_split_001.html",
+     "kind": "全",
+     "desc": "侍从抬来整块蓝绿石英雕成的御座，金色纹理像凝固的火",
+     "b": "63",
+     "mode": "现场"
+    },
+    {
+     "id": "D302",
+     "p": 587,
+     "file": "text/part0008_split_001.html",
+     "kind": "叙",
+     "desc": "御座左后方的小门开了，两个萨多卡人带来黑袍小女孩",
+     "b": "63",
+     "mode": "现场"
+    },
+    {
+     "id": "D303",
+     "p": 596,
+     "file": "text/part0008_split_001.html",
+     "kind": "小",
+     "desc": "厄莉娅坐在高台边，两只脚在半空里轻轻晃",
+     "b": "63",
+     "mode": "现场"
+    },
+    {
+     "id": "D304",
+     "p": 645,
+     "file": "text/part0008_split_001.html",
+     "kind": "叙",
+     "desc": "御座忽然摇动，通道那头落下一道沙瀑",
+     "b": "63",
+     "mode": "现场"
+    },
+    {
+     "id": "D305",
+     "p": 651,
+     "file": "text/part0008_split_001.html",
+     "kind": "小",
+     "desc": "盯着小女孩的手，一根黑色的戈姆刺落了下去",
+     "b": "63",
+     "mode": "现场"
+    },
+    {
+     "id": "D306",
+     "p": 658,
+     "file": "text/part0008_split_001.html",
+     "kind": "叙",
+     "desc": "沙尘灌进房间，厄莉娅趁乱向门外跑",
+     "b": "63",
+     "mode": "现场"
+    },
+    {
+     "id": "D307",
+     "p": 664,
+     "file": "text/part0008_split_001.html",
+     "kind": "全",
+     "desc": "皇帝指向沙雾，发光的弧线变成一排排驮着骑手的巨虫",
+     "b": "63",
+     "mode": "现场"
+    }
+   ],
+   "bridge": "骑手从沙雾中冲来 → 战后的旧大厅，先听见架设通讯仪的动静。"
+  },
+  {
+   "i": 48,
+   "title": "大厅的两端",
+   "note": "再进第一卷那间屋子。给胜利留一把可能属于父亲的旧椅子，给全书的最后一幅留下两个女人说话的距离。",
+   "vol": 3,
+   "list": [
+    {
+     "id": "D308",
+     "p": 691,
+     "file": "text/part0008_split_001.html",
+     "kind": "全",
+     "desc": "回到厄拉奇恩的大厅，通讯员在大壁炉旁摆开仪器",
+     "b": "64",
+     "mode": "现场"
+    },
+    {
+     "id": "D309",
+     "p": 701,
+     "file": "text/part0008_split_001.html",
+     "kind": "叙",
+     "desc": "保罗靠墙坐上从前餐厅里的椅子，拉起长袍遮住疲态",
+     "b": "64",
+     "mode": "现场"
+    },
+    {
+     "id": "D310",
+     "p": 768,
+     "file": "text/part0008_split_001.html",
+     "kind": "小",
+     "desc": "他伸手触到契尼的脸，才知道她一直在哭",
+     "b": "64",
+     "mode": "现场"
+    },
+    {
+     "id": "D311",
+     "p": 791,
+     "file": "text/part0008_split_001.html",
+     "kind": "全",
+     "desc": "皇帝带人走入大厅，没了头盔，一头红发凌乱",
+     "b": "64",
+     "mode": "现场"
+    },
+    {
+     "id": "D312",
+     "p": 803,
+     "file": "text/part0008_split_001.html",
+     "kind": "叙",
+     "desc": "越过来人的肩膀，保罗的目光停在高挑的金发公主身上",
+     "b": "64",
+     "mode": "现场"
+    },
+    {
+     "id": "D313",
+     "p": 823,
+     "file": "text/part0008_split_001.html",
+     "kind": "小",
+     "desc": "哈瓦特倒在保罗臂弯里，向皇帝摊开左手，露出指间的小针",
+     "b": "64",
+     "mode": "现场"
+    },
+    {
+     "id": "D314",
+     "p": 874,
+     "file": "text/part0008_split_001.html",
+     "kind": "叙",
+     "desc": "保罗和圣母再次对视，沿用卡拉丹晨起室里的两道视线",
+     "b": "64",
+     "mode": "现场"
+    },
+    {
+     "id": "D315",
+     "p": 919,
+     "file": "text/part0008_split_001.html",
+     "kind": "小",
+     "desc": "杰西卡握稳刀鞘，保罗从中抽出晶牙匕",
+     "b": "65",
+     "mode": "现场"
+    },
+    {
+     "id": "D316",
+     "p": 953,
+     "file": "text/part0008_split_001.html",
+     "kind": "全",
+     "desc": "俯视两双赤脚在地板上绕圈，远处的衣摆围成第二个圆",
+     "b": "65",
+     "mode": "现场"
+    },
+    {
+     "id": "D317",
+     "p": 1000,
+     "file": "text/part0008_split_001.html",
+     "kind": "叙",
+     "desc": "保罗撑地站起，画面只收进他起伏的肩和握刀的手",
+     "b": "65",
+     "mode": "现场"
+    },
+    {
+     "id": "D318",
+     "p": 1012,
+     "file": "text/part0008_split_001.html",
+     "kind": "叙",
+     "desc": "芬伦涨红了脸，迎着皇帝的眼睛平静地回绝他",
+     "b": "65",
+     "mode": "现场"
+    },
+    {
+     "id": "D319",
+     "p": 1045,
+     "file": "text/part0008_split_001.html",
+     "kind": "梦",
+     "desc": "看着契尼，保罗又想起她从前抱着小雷托的样子",
+     "b": "65",
+     "mode": "回忆"
+    },
+    {
+     "id": "D320",
+     "p": 1047,
+     "file": "text/part0008_split_001.html",
+     "kind": "全",
+     "desc": "契尼望着大厅对面的伊勒琅，杰西卡在她身边轻声说话",
+     "b": "65",
+     "mode": "现场"
+    }
+   ],
+   "bridge": "止在杰西卡和契尼身旁。让对面的公主留在远处，不再补一幅加冕、离去或沙漠远景。"
+  }
+ ],
+ "ba": [
+  {
+   "b": "01",
+   "chapter": 1,
+   "from": "D001",
+   "to": "D004",
+   "count": 4,
+   "title": "夜访与盒子"
+  },
+  {
+   "b": "02",
+   "chapter": 1,
+   "from": "D005",
+   "to": "D008",
+   "count": 4,
+   "title": "夜访与盒子"
+  },
+  {
+   "b": "03",
+   "chapter": 1,
+   "from": "D009",
+   "to": "D012",
+   "count": 4,
+   "title": "夜访与盒子"
+  },
+  {
+   "b": "04",
+   "chapter": 2,
+   "from": "D013",
+   "to": "D017",
+   "count": 5,
+   "title": "桌上的星球"
+  },
+  {
+   "b": "05",
+   "chapter": 3,
+   "from": "D018",
+   "to": "D021",
+   "count": 4,
+   "title": "老师也会流泪"
+  },
+  {
+   "b": "06",
+   "chapter": 4,
+   "from": "D022",
+   "to": "D028",
+   "count": 7,
+   "title": "训练室里的乐声"
+  },
+  {
+   "b": "07",
+   "chapter": 5,
+   "from": "D029",
+   "to": "D033",
+   "count": 5,
+   "title": "掌心里的书"
+  },
+  {
+   "b": "08",
+   "chapter": 6,
+   "from": "D034",
+   "to": "D037",
+   "count": 4,
+   "title": "父亲的雨天"
+  },
+  {
+   "b": "09",
+   "chapter": 7,
+   "from": "D038",
+   "to": "D044",
+   "count": 7,
+   "title": "拆箱的第一天"
+  },
+  {
+   "b": "10",
+   "chapter": 8,
+   "from": "D045",
+   "to": "D049",
+   "count": 5,
+   "title": "二十棵枣椰树"
+  },
+  {
+   "b": "11",
+   "chapter": 9,
+   "from": "D050",
+   "to": "D054",
+   "count": 5,
+   "title": "不能动的房间"
+  },
+  {
+   "b": "12",
+   "chapter": 10,
+   "from": "D055",
+   "to": "D060",
+   "count": 6,
+   "title": "不该存在的花园"
+  },
+  {
+   "b": "13",
+   "chapter": 11,
+   "from": "D061",
+   "to": "D064",
+   "count": 4,
+   "title": "控制塔下"
+  },
+  {
+   "b": "14",
+   "chapter": 12,
+   "from": "D065",
+   "to": "D071",
+   "count": 7,
+   "title": "长桌上的沙漠"
+  },
+  {
+   "b": "15",
+   "chapter": 13,
+   "from": "D072",
+   "to": "D075",
+   "count": 4,
+   "title": "清晨的收露人"
+  },
+  {
+   "b": "16",
+   "chapter": 14,
+   "from": "D076",
+   "to": "D079",
+   "count": 4,
+   "title": "早餐前的秘密"
+  },
+  {
+   "b": "17",
+   "chapter": 15,
+   "from": "D080",
+   "to": "D083",
+   "count": 4,
+   "title": "第一次看见沙虫"
+  },
+  {
+   "b": "18",
+   "chapter": 15,
+   "from": "D084",
+   "to": "D086",
+   "count": 3,
+   "title": "第一次看见沙虫"
+  },
+  {
+   "b": "19",
+   "chapter": 15,
+   "from": "D087",
+   "to": "D090",
+   "count": 4,
+   "title": "第一次看见沙虫"
+  },
+  {
+   "b": "20",
+   "chapter": 16,
+   "from": "D091",
+   "to": "D095",
+   "count": 5,
+   "title": "一杯水的晚宴"
+  },
+  {
+   "b": "21",
+   "chapter": 16,
+   "from": "D096",
+   "to": "D100",
+   "count": 5,
+   "title": "一杯水的晚宴"
+  },
+  {
+   "b": "22",
+   "chapter": 17,
+   "from": "D101",
+   "to": "D107",
+   "count": 7,
+   "title": "一把有椅套的椅子"
+  },
+  {
+   "b": "23",
+   "chapter": 18,
+   "from": "D108",
+   "to": "D112",
+   "count": 5,
+   "title": "夜班结束以前"
+  },
+  {
+   "b": "24",
+   "chapter": 19,
+   "from": "D113",
+   "to": "D119",
+   "count": 7,
+   "title": "被带往夜色深处"
+  },
+  {
+   "b": "25",
+   "chapter": 20,
+   "from": "D120",
+   "to": "D122",
+   "count": 3,
+   "title": "藏在座位下的东西"
+  },
+  {
+   "b": "26",
+   "chapter": 21,
+   "from": "D123",
+   "to": "D129",
+   "count": 7,
+   "title": "公爵想起的风筝"
+  },
+  {
+   "b": "27",
+   "chapter": 22,
+   "from": "D130",
+   "to": "D133",
+   "count": 4,
+   "title": "帐篷里的一滴水"
+  },
+  {
+   "b": "28",
+   "chapter": 22,
+   "from": "D134",
+   "to": "D137",
+   "count": 4,
+   "title": "帐篷里的一滴水"
+  },
+  {
+   "b": "29",
+   "chapter": 23,
+   "from": "D138",
+   "to": "D141",
+   "count": 4,
+   "title": "把门开在沙子里"
+  },
+  {
+   "b": "30",
+   "chapter": 24,
+   "from": "D142",
+   "to": "D147",
+   "count": 6,
+   "title": "掌心的小信使"
+  },
+  {
+   "b": "31",
+   "chapter": 25,
+   "from": "D148",
+   "to": "D151",
+   "count": 4,
+   "title": "实验站的灯"
+  },
+  {
+   "b": "32",
+   "chapter": 25,
+   "from": "D152",
+   "to": "D155",
+   "count": 4,
+   "title": "实验站的灯"
+  },
+  {
+   "b": "33",
+   "chapter": 26,
+   "from": "D156",
+   "to": "D160",
+   "count": 5,
+   "title": "没有椅子的会客室"
+  },
+  {
+   "b": "34",
+   "chapter": 27,
+   "from": "D161",
+   "to": "D165",
+   "count": 5,
+   "title": "背包被埋住了"
+  },
+  {
+   "b": "35",
+   "chapter": 27,
+   "from": "D166",
+   "to": "D169",
+   "count": 4,
+   "title": "背包被埋住了"
+  },
+  {
+   "b": "36",
+   "chapter": 28,
+   "from": "D170",
+   "to": "D173",
+   "count": 4,
+   "title": "哥尼还有一把琴"
+  },
+  {
+   "b": "37",
+   "chapter": 29,
+   "from": "D174",
+   "to": "D180",
+   "count": 7,
+   "title": "沙丘也会打鼓"
+  },
+  {
+   "b": "38",
+   "chapter": 30,
+   "from": "D181",
+   "to": "D186",
+   "count": 6,
+   "title": "土地在呼吸"
+  },
+  {
+   "b": "39",
+   "chapter": 31,
+   "from": "D187",
+   "to": "D193",
+   "count": 7,
+   "title": "岩石后面的笑声"
+  },
+  {
+   "b": "40",
+   "chapter": 32,
+   "from": "D194",
+   "to": "D198",
+   "count": 5,
+   "title": "山洞外的另一片天"
+  },
+  {
+   "b": "41",
+   "chapter": 33,
+   "from": "D199",
+   "to": "D202",
+   "count": 4,
+   "title": "他给自己取了一个名字"
+  },
+  {
+   "b": "42",
+   "chapter": 33,
+   "from": "D203",
+   "to": "D206",
+   "count": 4,
+   "title": "他给自己取了一个名字"
+  },
+  {
+   "b": "43",
+   "chapter": 34,
+   "from": "D207",
+   "to": "D210",
+   "count": 4,
+   "title": "为詹米留下的水"
+  },
+  {
+   "b": "44",
+   "chapter": 34,
+   "from": "D211",
+   "to": "D214",
+   "count": 4,
+   "title": "为詹米留下的水"
+  },
+  {
+   "b": "45",
+   "chapter": 35,
+   "from": "D215",
+   "to": "D219",
+   "count": 5,
+   "title": "黑手套与白手套"
+  },
+  {
+   "b": "46",
+   "chapter": 35,
+   "from": "D220",
+   "to": "D223",
+   "count": 4,
+   "title": "黑手套与白手套"
+  },
+  {
+   "b": "47",
+   "chapter": 36,
+   "from": "D224",
+   "to": "D229",
+   "count": 6,
+   "title": "住在山里的孩子们"
+  },
+  {
+   "b": "48",
+   "chapter": 37,
+   "from": "D230",
+   "to": "D234",
+   "count": 5,
+   "title": "记忆的长廊"
+  },
+  {
+   "b": "49",
+   "chapter": 37,
+   "from": "D235",
+   "to": "D238",
+   "count": 4,
+   "title": "记忆的长廊"
+  },
+  {
+   "b": "50",
+   "chapter": 38,
+   "from": "D239",
+   "to": "D242",
+   "count": 4,
+   "title": "高窗下的叔侄"
+  },
+  {
+   "b": "51",
+   "chapter": 39,
+   "from": "D243",
+   "to": "D246",
+   "count": 4,
+   "title": "开给两个人的宴席"
+  },
+  {
+   "b": "52",
+   "chapter": 40,
+   "from": "D247",
+   "to": "D250",
+   "count": 4,
+   "title": "等一座山走来"
+  },
+  {
+   "b": "53",
+   "chapter": 40,
+   "from": "D251",
+   "to": "D254",
+   "count": 4,
+   "title": "等一座山走来"
+  },
+  {
+   "b": "54",
+   "chapter": 41,
+   "from": "D255",
+   "to": "D260",
+   "count": 6,
+   "title": "母亲的袍角"
+  },
+  {
+   "b": "55",
+   "chapter": 42,
+   "from": "D261",
+   "to": "D264",
+   "count": 4,
+   "title": "第一次骑上造物主"
+  },
+  {
+   "b": "56",
+   "chapter": 42,
+   "from": "D265",
+   "to": "D268",
+   "count": 4,
+   "title": "第一次骑上造物主"
+  },
+  {
+   "b": "57",
+   "chapter": 43,
+   "from": "D269",
+   "to": "D273",
+   "count": 5,
+   "title": "认出一个人的声音"
+  },
+  {
+   "b": "58",
+   "chapter": 43,
+   "from": "D274",
+   "to": "D277",
+   "count": 4,
+   "title": "认出一个人的声音"
+  },
+  {
+   "b": "59",
+   "chapter": 44,
+   "from": "D278",
+   "to": "D282",
+   "count": 5,
+   "title": "终于戴上戒指"
+  },
+  {
+   "b": "60",
+   "chapter": 44,
+   "from": "D283",
+   "to": "D286",
+   "count": 4,
+   "title": "终于戴上戒指"
+  },
+  {
+   "b": "61",
+   "chapter": 45,
+   "from": "D287",
+   "to": "D293",
+   "count": 7,
+   "title": "一滴水唤醒一个人"
+  },
+  {
+   "b": "62",
+   "chapter": 46,
+   "from": "D294",
+   "to": "D300",
+   "count": 7,
+   "title": "风暴先到的地方"
+  },
+  {
+   "b": "63",
+   "chapter": 47,
+   "from": "D301",
+   "to": "D307",
+   "count": 7,
+   "title": "御座低处的孩子"
+  },
+  {
+   "b": "64",
+   "chapter": 48,
+   "from": "D308",
+   "to": "D314",
+   "count": 7,
+   "title": "大厅的两端"
+  },
+  {
+   "b": "65",
+   "chapter": 48,
+   "from": "D315",
+   "to": "D320",
+   "count": 6,
+   "title": "大厅的两端"
+  }
+ ],
+ "vols": [
+  "沙丘",
+  "穆阿迪布",
+  "先知"
+ ],
+ "kinds": {
+  "全": "全景",
+  "叙": "叙事",
+  "小": "小景",
+  "梦": "心象"
+ },
+ "op": [
+  [
+   "01",
+   "夜访与梦",
+   "在 D001 的小窗里定下光的颜色。D002 到 D003 考察能否看出孩子其实醒着。D004 收在水滴，梦中不露少女正脸。"
+  ],
+  [
+   "02",
+   "从窗帘到黑盒",
+   "先检查 D005 与 D006 是同一间卧室。D007 换了房间，D008 母亲必须离场。两次换景都留一个读者认得出的东西。"
+  ],
+  [
+   "03",
+   "右手与左手",
+   "把三张相邻画摊开，按右手入盒、左手攥拳、针先撤走、右手抽出逐一核对。最后从杰西卡的视线收束。"
+  ]
+ ],
+ "extra": [
+  {
+   "id": "S01",
+   "location": "本册扉页",
+   "title": "从海到沙",
+   "desc": "把一条蓝绿色潮线画到纸张中央，退潮留下的细纹在另一侧慢慢变成沙脊。给书名留出大块纸白。"
+  },
+  {
+   "id": "S02",
+   "location": "卷一卷首",
+   "title": "窗里的水乡",
+   "desc": "一扇石窗、一段弯河和远处的山。视线刚越过窗台，压低的树梢把它引回室内。"
+  },
+  {
+   "id": "S03",
+   "location": "卷二卷首",
+   "title": "帐篷的一道缝",
+   "desc": "从一小段透明接缝看一角星空。沙粒逐渐淹没岩尖，和 D130、D138 的观察位置相同。"
+  },
+  {
+   "id": "S04",
+   "location": "卷三卷首",
+   "title": "环与年轮",
+   "desc": "把水环压在折起的布上，只留下几道深浅不同的圆印。让时间过去，不预告这一卷谁会登上高位。"
+  },
+  {
+   "id": "S05",
+   "location": "卷末图鉴",
+   "title": "蒸馏服里的旅程",
+   "desc": "脚踝、过滤器和饮水管放在同一条细线旁，用一滴水让人顺着找回循环。回看 D081、D138。"
+  },
+  {
+   "id": "S06",
+   "location": "卷末图鉴",
+   "title": "一只靴子走过沙面",
+   "desc": "上半页两排等距脚印，下半页是母子走出的不规则足迹。只让读者用手指敲敲看哪一行有节奏。回看 D175。"
+  },
+  {
+   "id": "S07",
+   "location": "卷末图鉴",
+   "title": "扑翼飞机怎样降落",
+   "desc": "把滑行、减速和收翼三种翼姿放在同一片天空下，保持机舱尺度。回看 D088、D148。"
+  },
+  {
+   "id": "S08",
+   "location": "卷末图鉴",
+   "title": "谁把矿机带走",
+   "desc": "用一个工人、一架扑翼飞机、一台采收工厂和一艘运载器排出相对大小。标明这是比例示意，现场运载器缺席。回看 D067、D085。"
+  },
+  {
+   "id": "S09",
+   "location": "卷末图鉴",
+   "title": "沙槌的声音能走多远",
+   "desc": "从拔掉的插销向下看，纸面上用疏密不同的圆线表示振动。远处只露一条移动的沙脊。回看 D253。"
+  },
+  {
+   "id": "S10",
+   "location": "卷末图鉴",
+   "title": "一枚钩子如何转动一座山",
+   "desc": "放大相邻的两片环甲和钩尖，再往页边画转动方向。让读者明白骑手怎样站稳。回看 D262、D265。"
+  },
+  {
+   "id": "S11",
+   "location": "卷末图鉴",
+   "title": "一个名字的来处",
+   "desc": "月下跳鼠的耳朵、后腿和落脚点，与少年比画的手并列。把「友索」与「保罗-穆阿迪布」的用途写在图外。回看 D179、D205、D206。"
+  },
+  {
+   "id": "S12",
+   "location": "卷末图鉴",
+   "title": "掌心里的邮差",
+   "desc": "小蝙蝠张开翅膀，脑袋旁系着传讯小管。把人的指纹画清楚，读者便知道它有多小。回看 D145、D151。"
+  },
+  {
+   "id": "S13",
+   "location": "卷末图鉴",
+   "title": "一棵树要喝几个人的水",
+   "desc": "树下画五只等量水壶。按书中岳医生的说法标明一棵枣椰树与五人的日用水之比。回看 D046、D047。"
+  },
+  {
+   "id": "S14",
+   "location": "卷末图鉴",
+   "title": "水也能戴在手上",
+   "desc": "几枚大小不同的计水环摊在布上，另一侧是蓄水池的一小片反光。回看 D211、D213。"
+  },
+  {
+   "id": "S15",
+   "location": "卷末图鉴",
+   "title": "两把琴的声音",
+   "desc": "哥尼的九弦巴厘琴与詹米的遗琴分列，分别用琴拨和折起的背包识别。回看 D024、D172、D207。"
+  },
+  {
+   "id": "S16",
+   "location": "卷末图鉴",
+   "title": "一枚戒指的路",
+   "desc": "父亲的手、前座下的包、纸条和志贺藤绳沿着折痕排开，最后只画一只握紧的手。回看 D112、D121、D132、D280。"
+  }
+ ],
+ "art": [
+  [
+   "纸与笔",
+   "用水彩铺远处和阴影，干水粉点亮窗沿、杯口和沙脊。用略有断续的彩铅线画手和眼角。人物有真实的年龄与比例。让孩子能看懂动作，也给成年人留出读表情的时间。"
+  ],
+  [
+   "视角",
+   "跟着当事人看。保罗装睡时，门框在枕头上方。发现沙虫时，先透过机窗找沙波。大场景里始终留一个看得懂大小的东西，例如一双手、一扇门或一辆矿机。"
+  ],
+  [
+   "明暗",
+   "让卡拉丹的蓝绿和湿灰慢慢退去。厄拉奇恩有暖石、泛白的日光和落灰的阴影。露天沙地偏赭，夜沙偏靛蓝。进了穴地，把蜜黄色留给人和他们正在做的事。"
+  ],
+  [
+   "危险",
+   "不把困难的情节抹掉。画刀换到另一只手、围观者停住、一个人原来坐的位置空了。读者能看清因果，画面不用展示伤口。政治场景多看座位、物件和谁先移开目光。"
+  ],
+  [
+   "画幅",
+   "全景以横幅 3∶2 交代空间，叙事以 4∶3 跟动作，小景以方形纸白托住一件东西，心象可用 4∶5 竖幅。用独立单幅适配电子书，人物脸和关键动作避开中缝。"
+  ]
+ ],
+ "tech": [
+  [
+   "先看原文",
+   "每批阅读定位点前后的完整场景。标注人物在场与离场、已知与未知、左右手、物件归属、光源、衣物和伤损。遇到文字与本稿有出入，以对应段落为准。"
+  ],
+  [
+   "先画相连的四幅",
+   "从 D001 到 D004 按顺序画。用 D002 确立门、床和两人的位置，D003 直接沿用这张画的人物参考。每张画单独保存，不让一张拼图充当多幅。"
+  ],
+  [
+   "比对上一张",
+   "每次取上一幅确认过的画、同一人物的参考和房间草图。交接处记录人物的进出方向、视线终点、手持物与天色。换场时可以改变视角，留一个可以认出的物件或声音。"
+  ],
+  [
+   "把文字遮住",
+   "前一批末两幅、当前批和下一幅草图按顺序排成一行。遮住说明，再看能否讲清谁做了什么，结果是什么。若看起来像换了人或凭空换手，先重画出错的那一幅。"
+  ],
+  [
+   "再放回书页",
+   "按源段定位，遇到连续对话、诗行或悬念可向后移至自然停顿。先用手机宽度试排，保留原文与脚注顺序。插图不内嵌排版文字，另写简短替代说明。等整卷通过后再制作单独的插图版 EPUB。"
+  ]
+ ],
+ "rules": [
+  [
+   "同一双眼睛",
+   "D003 · D019 · D191 · D291",
+   "保罗十五岁，黑发绿眼，脸比父亲圆，身量偏小。先从被沿看人。香料的影响随生活环境变化，不能在卡拉丹就画成全蓝。契尼先在讲述的梦里露面，第一次相见则从兜帽阴影中走进月光。梦里和相见时的眼高相同，表情不同。"
+  ],
+  [
+   "杰西卡的手",
+   "D005 · D007 · D043 · D315",
+   "发顶有黑丝带，头发深如青铜。她最细微的表情常在手和肩膀上。先是拎外套、握肩，再是用右手接过带鞘的晶牙匕，最后稳稳握住刀鞘。不同场合的刀不能仅凭颜色认定为同一柄。"
+  ],
+  [
+   "一枚印章的去向",
+   "D112 · D121 · D126 · D132 · D280",
+   "岳取下雷托的戒指，藏入机舱前座下的工具包。男爵看到的是空手指。帐内出现纸条和印章，保罗没有立即戴上。直到洞厅宣告时，他才从志贺藤绳上取下它，戴好握拳。男爵转动星球仪的戒指另画。"
+  ],
+  [
+   "从一张桌子到一把椅子",
+   "D039 · D091 · D099 · D309",
+   "雷托高瘦，深灰眼，黑发。早期的红鹰缀在黑色衣服上。搬家时先认出牛头与祖父画像，晚宴再见。重返厄拉奇恩时只辨认出旧餐厅的椅型，保罗也不能肯定那就是父亲坐过的那把。"
+  ],
+  [
+   "水的轻重",
+   "D004 · D006 · D047 · D070 · D097 · D137 · D210 · D212 · D213",
+   "先把河画得可以漫出纸外，再把一口唾液、一杯水和一滴泪依次放大。斯第尔格的礼节要让艾达荷的回礼解释清楚。到詹米的悼念仪式，别人伸手触泪，随后保罗在洞厅再听见水滴。重复开篇 D004 的球灯高度和拱顶轮廓，给契尼搭在他手臂上的手留出位置。下一页才看见整池水。"
+  ],
+  [
+   "脚印和两个名字",
+   "D175 · D179 · D205 · D206",
+   "母子的脚步要故意错开节拍。托诺盆地的小动物在月下跳跃，保罗后来用手比画它。那串脚印是画师的呼应。公开的名字保留父亲给他的「保罗」，族人相拥时轻唤的是「友索」。"
+  ],
+  [
+   "同样的琴声",
+   "D024 · D172 · D209 · D248 · D284",
+   "哥尼下巴有长疤，九弦琴上插着琴拨。詹米的遗琴和哥尼的琴分开记录。第三卷夜里的演奏令保罗想起哥尼，实际演奏者是卡特。重逢前不把哥尼画进那顶帐篷。"
+  ],
+  [
+   "沙虫有多大",
+   "D084 · D089 · D169 · D196 · D254 · D261–D268",
+   "先借沙波、矿机、手掌比较尺度。第二卷从高处看到的骑手是蜃景，轮廓不清。第三卷等钩尖勾住、双脚撑住、环节翻转之后才给骑手完整全景。上下两场之间要保留南方的插叙。"
+  ],
+  [
+   "两柄匕首",
+   "D275 · D276 · D277 · D281",
+   "先画乌黑的萨多卡匕首和细黄纹章。保罗用左手递出，斯第尔格摊手让它落在石地上。公开仪式上接过的是乳白的晶牙匕。不能用同一张道具图替换。"
+  ],
+  [
+   "一家人的时间",
+   "D235 · D247 · D256 · D289 · D302 · D319",
+   "两代圣母的记忆间还有尚未出生的厄莉娅，不能让她站在仪式现场。换卷后按幼童体态画她，黑发、蓝眼，神情近似小时候的保罗。第三卷有约两岁和看上去约四岁的不同描述，保持同一张脸。小雷托是契尼和保罗的孩子，与老公爵分开建档。"
+  ],
+  [
+   "可以相信哪一幅",
+   "D004 · D019 · D131 · D196 · D238 · D271 · D293",
+   "梦境让纸边洇开，记忆用淡褐细框，可能的未来用分叉线，蜃景只扭曲远方空气。哥尼认错人是一瞬的错觉。保罗醒来时感知到的是当时的军营，下一场用实景重复同一轮廓。"
+  ],
+  [
+   "最后的观看位置",
+   "D012 · D259 · D303 · D314 · D320",
+   "第一次试炼从母亲靠门收住，南方一节从小女孩擦平袍角看她的心事。结尾从圣母与保罗的对视，移到杰西卡和契尼身边。伊勒琅留在大厅另一端，不借用电影另写收尾。"
+  ]
+ ]
+}</script>
+<script>
+const $=id=>document.getElementById(id);
+const {ch,ba,vols,kinds,op,extra,art,tech,rules}=JSON.parse($('data').textContent);
+const pad=n=>String(n).padStart(2,'0');
+const offer=(s,t,v)=>$(s).add(new Option(t,v));
+const file=x=>x.file.slice(5)+'　¶'+x.p;
+const h=(tag,v,c='')=>'<'+tag+' class="'+c+'">'+v+'</'+tag+'>';
+let full=false,showAll=false,printing=[];
+const opening=()=>{
+ $('op').innerHTML=op.map(([b,t,f],i)=>'<details '+((i===0||showAll)?'open':'')+'><summary><span class="eyebrow">'+b+'</span><b>'+t+'</b><small>第 '+b+' 批 · 4 幅</small></summary><div class="frames">'+ch[0].list.filter(x=>x.b===b).map(x=>h('article',h('div',h('div',x.id+'　/　'+kinds[x.kind]+'　·　'+x.mode,'eyebrow')+h('h3',x.brief[0]))+h('p',x.brief[1])+h('div',x.brief[2],'cue')+h('div',file(x),'file'),'paper frame')).join('')+'</div>'+h('p','连起来看　'+f,'subhead tiny')+'</details>').join('');
+ $('allopen').textContent=showAll?'只展开第一批':'展开开篇全部 12 幅';
+};
+const toggle=(v)=>document.querySelectorAll('#scenes details').forEach(x=>x.open=v);
+function render(){
+ let q=$('search').value.trim().toLowerCase(),k=$('kind').value,v=$('vol').value,b=$('batch').value,total=0,secs=0,cur=0,html='';
+ for(let c of ch){
+  if((!full&&c.i>1)||(v&&+v!==c.vol))continue;
+  let rows=c.list.filter(x=>(!k||k===x.kind)&&(!b||b===x.b)&&(!q||[x.id,c.title,x.desc,x.mode,...(x.brief||[])].join(' ').toLowerCase().includes(q)));
+  if(!rows.length)continue;
+  if(cur!==c.vol){cur=c.vol;html+=h('div','卷'+('一二三'[cur-1])+'　'+vols[cur-1],'volhead')}
+  total+=rows.length;secs++;
+  html+='<details '+(q||k||b||!full?'open':'')+'><summary><span class="eyebrow">'+pad(c.i)+'</span><b>'+c.title+'</b><small>'+rows.length+' 幅</small></summary>'+h('p',c.note,'intro')+rows.map(x=>h('article',h('span',x.id+' / 批 '+x.b)+h('div',h('span',kinds[x.kind]+(x.mode==='现场'?'':' · '+x.mode),'tag')+x.desc)+h('span',file(x),'file'),'shot')).join('')+h('p','本节翻页　'+c.bridge,'cue')+'</details>';
+ }
+ $('count').textContent=secs+' 节　/　'+total+' 幅'+(!full?'　·　仅开篇':'');
+ $('scenes').innerHTML=html||'<p>没有匹配的画面。试试只选一卷，或清除筛选。</p>';
+}
+function reset(){for(let x of ['search','kind','vol','batch'])$(x).value='';render()}
+$('unlock').onclick=()=>{full=!full;$('filters').classList.toggle('off',!full);$('unlock').textContent=full?'恢复仅看开篇':'查看全书 · 含剧透';if(!full){$('links').open=false;document.querySelector('#extra details').open=false}reset()};
+$('allopen').onclick=()=>{showAll=!showAll;opening()};
+vols.forEach((v,i)=>offer('vol',v,i+1));for(let b of ba)offer('batch','批 '+b.b+' · '+b.from+'–'+b.to,b.b);
+for(let k in kinds)offer('kind',kinds[k],k);
+$('vol').onchange=()=>{$('batch').value='';render()};$('batch').onchange=()=>{$('vol').value='';render()};$('kind').onchange=render;$('search').oninput=render;$('clear').onclick=reset;
+$('expand').onclick=()=>toggle(true);$('fold').onclick=()=>toggle(false);
+const notes=list=>list.map(a=>h('article',(a.length===3?h('small',a[1],'eyebrow'):'')+h('h3',a[0])+h('p',a.at(-1)))).join('');
+$('artbody').innerHTML=notes(art);$('tech').innerHTML=notes(tech);$('rules').innerHTML=notes(rules);
+$('supp').innerHTML=extra.map(x=>h('article',h('span',x.id+' · '+x.location)+h('div',h('b',x.title)+'　'+x.desc)+h('span','批 '+(66+Math.floor((+x.id.slice(1)-1)/4)),'file'),'shot')).join('');
+$('csv').onclick=()=>{
+ let lines=[['编号','卷或位置','分镜单元','标题','批次','画幅','场景性质','分镜','参考文件','建议置于第几个p后','开篇构图','开篇衔接','本节翻页','状态']];
+ for(let c of ch)for(let x of c.list)lines.push([x.id,vols[c.vol-1],c.i,c.title,x.b,kinds[x.kind],x.mode,x.desc,x.file,x.p,x.brief?.[1]||'',x.brief?.[2]||'',c.bridge,'待绘']);
+ for(let [i,x] of extra.entries())lines.push([x.id,x.location,'',x.title,66+Math.floor(i/4),x.location,'补充',x.desc,'','','','','','待绘']);
+ let csv=lines.map(l=>l.map(t=>'"'+String(t).replaceAll('"','""')+'"').join(',')).join('\r\n');
+ let a=document.createElement('a');a.download='Dune-01-336.csv';a.href=URL.createObjectURL(new Blob(['\uFEFF',csv],{type:'text/csv;charset=utf-8'}));a.click();setTimeout(()=>URL.revokeObjectURL(a.href),4000);
+};
+window.addEventListener('beforeprint',()=>{printing=Array.from(document.querySelectorAll('#scenes details:not([open]),#op details:not([open])'));printing.forEach(x=>x.open=true)});
+window.addEventListener('afterprint',()=>printing.forEach(x=>x.open=false));
+$('print').onclick=()=>window.print();opening();render();
+</script>
+</html>
