@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f8f4ea">
+  <title>与罗摩相会 · 第一章 太空卫士</title>
+  <style>
+    :root {
+      --paper: #f8f4ea;
+      --ink: #233751;
+      --accent: #904f35;
+      --edge: clamp(12px, 2.5vmin, 32px);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: "Songti SC", "STSong", "Noto Serif CJK SC", SimSun, serif;
+    }
+    main {
+      height: 100vh;
+      height: 100dvh;
+      padding: max(var(--edge), env(safe-area-inset-top))
+               max(var(--edge), env(safe-area-inset-right))
+               max(var(--edge), env(safe-area-inset-bottom))
+               max(var(--edge), env(safe-area-inset-left));
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      gap: clamp(10px, 2vh, 25px);
+    }
+    #art {
+      width: 100%;
+      min-height: 0;
+      object-fit: contain;
+      touch-action: pan-y pinch-zoom;
+      user-select: none;
+      -webkit-user-select: none;
+    }
+    nav {
+      display: grid;
+      grid-template-columns: 48px minmax(0, 1fr) 48px;
+      align-items: center;
+      width: min(100%, 29rem);
+      text-align: center;
+    }
+    #caption {
+      margin: 0;
+      font-size: clamp(16px, 2.5vmin, 22px);
+      line-height: 1.45;
+      font-weight: 500;
+      letter-spacing: .06em;
+    }
+    #folio {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      margin-top: 4px;
+      font: 14px/1.2 Georgia, "Times New Roman", serif;
+      font-variant-numeric: tabular-nums;
+      color: var(--accent);
+    }
+    #folio::before { content: ""; order: 1; width: 32px; height: 1px; background: #bd9d85; }
+    #total { order: 2; }
+    button {
+      display: grid;
+      place-items: center;
+      height: 48px;
+      padding: 0;
+      border: none;
+      border-radius: 50%;
+      background: transparent;
+      color: inherit;
+      cursor: pointer;
+      touch-action: manipulation;
+    }
+    button:disabled { opacity: .22; cursor: default; }
+    button:focus-visible { outline: 2px solid var(--accent); }
+    button:not(:disabled):hover { background: #ede6d7; }
+    button::before {
+      content: "";
+      width: 12px;
+      height: 12px;
+      border-top: 1.5px solid;
+      border-right: 1.5px solid;
+      transform: rotate(45deg);
+    }
+    #prev::before { transform: rotate(-135deg); }
+    @media (max-height: 480px) {
+      :root { --edge: 6px; }
+      main { gap: 2px; }
+      #caption, #folio { display: inline-flex; vertical-align: middle; }
+      #folio { margin: 0 0 0 12px; }
+    }
+  </style>
+</head>
+<body>
+  <main aria-label="与罗摩相会，第一章 太空卫士">
+    <img id="art" src="01-01.png" alt="林海边缘亮了" draggable="false">
+    <nav aria-label="插画翻页">
+      <button id="prev" aria-label="上一幅" disabled></button>
+      <div aria-live="polite" aria-atomic="true">
+        <h1 id="caption">林海边缘亮了</h1>
+        <div id="folio"><span id="current">01</span><span id="total">07</span></div>
+      </div>
+      <button id="next" aria-label="下一幅"></button>
+    </nav>
+  </main>
+  <script>
+    const titles = [
+      '林海边缘亮了', '另一片森林', '早晨多了一个亮点',
+      '天空中留下的长痕', '平原尽头', '水里的拱窗', '这一次，人们抬头守望'
+    ];
+    const descriptions = [
+      "红果和冷杉之间，一条河蜿蜒穿过夏林。远处的闪光照亮树冠，三只鸟振翅飞起。",
+      "雪压在红果和松枝上。山岭上方，一道细长的白色火迹在末端分开。",
+      "红花和蓝色水壶放在窗台上。两个人倚着露台的矮墙，望向右上方拖着烟尾的火球。",
+      "山脊上方的火球裂成几块，一道浅褐色的烟柱斜穿过蓝天。",
+      "金黄色的田野间，一条小路绕过农舍。平原尽头腾起烟尘，桥下的河水映着亮光。",
+      "海水已经打上高处的青绿窗扇。波浪间，一枝红花和一只蓝色搪瓷壶随水起伏。",
+      "暮色染红了山边。一人在红灯下捧着记录本，一人调整望远镜，另一人抬头望向星空。"
+    ];
+    const art = document.getElementById('art');
+    const prev = document.getElementById('prev');
+    const next = document.getElementById('next');
+    const caption = document.getElementById('caption');
+    const current = document.getElementById('current');
+    const number = i => String(i + 1).padStart(2, '0');
+    let page = 0;
+
+    function show(i) {
+      if (i < 0 || i >= titles.length) return;
+      page = i;
+      art.src = '01-' + number(i) + '.png';
+      caption.textContent = titles[i];
+      art.alt = descriptions[i];
+      document.title = titles[i] + ' · 太空卫士 · 与罗摩相会';
+      current.textContent = number(i);
+      prev.disabled = i === 0;
+      next.disabled = i === titles.length - 1;
+    }
+
+    prev.onclick = () => show(page - 1);
+    next.onclick = () => show(page + 1);
+    document.addEventListener('keydown', e => {
+      if (e.altKey || e.ctrlKey || e.metaKey || e.shiftKey) return;
+      switch (e.key) {
+        case 'ArrowLeft': case 'PageUp': show(page - 1); break;
+        case 'ArrowRight': case 'PageDown': show(page + 1); break;
+        case 'Home': show(0); break;
+        case 'End': show(titles.length - 1); break;
+        default: return;
+      }
+      e.preventDefault();
+    });
+
+    let start = null;
+    art.addEventListener('pointerdown', e => {
+      if (!e.isPrimary || e.button !== 0) { start = null; return; }
+      art.setPointerCapture(e.pointerId);
+      start = { id: e.pointerId, x: e.clientX, y: e.clientY };
+    });
+    art.addEventListener('pointercancel', () => { start = null; });
+    art.addEventListener('pointerup', e => {
+      if (!start || start.id !== e.pointerId) return;
+      const dx = e.clientX - start.x;
+      const dy = e.clientY - start.y;
+      start = null;
+      if (Math.abs(dx) > 36 && Math.abs(dx) > 1.5 * Math.abs(dy)) {
+        show(page + (dx < 0 ? 1 : -1));
+      } else if (Math.hypot(dx, dy) < 8) {
+        const box = art.getBoundingClientRect();
+        show(page + (e.clientX < box.left + box.width / 2 ? -1 : 1));
+      }
+    });
+    show(0);
+  </script>
+</body>
+</html>
