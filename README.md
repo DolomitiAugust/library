@@ -17,3 +17,12 @@
 
 - [开篇《夜访与盒子》十二幅连续分镜](dune/01-dune/first-batch.md)
 - [三卷分镜与 65 批制作索引](dune/01-dune/storyboard.md) · [人物、道具与跨卷呼应](dune/01-dune/continuity.md)（含后续情节）
+
+## 特德·姜
+
+**[呼吸 · 插画本](ted-chiang/exhalation/README.md)**　九篇小说　·　李克勤、耿辉、姚向辉、Ent 译
+
+第一批收录封面与正文插画共 96 幅，保留九篇全文、后记和注释。可以读整本书，也可以单独按篇翻看插画。
+
+- [下载 EPUB](https://github.com/DolomitiAugust/library/blob/main/ted-chiang/exhalation/Exhalation.zh-Hans.epub?raw=1) · [逐篇看图](ted-chiang/exhalation/gallery.md)
+- [分镜与进度](ted-chiang/exhalation/storyboard.md)（含剧透）
