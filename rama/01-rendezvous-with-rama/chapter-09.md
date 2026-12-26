@@ -383,3 +383,5 @@
 ---
 
 [第八章　穿过中轴区](chapter-08.md)　·　[回到目录](README.md)
+
+[接着读第十章《深入黑暗》](chapter-10.md)　·　[在线翻页](https://dolomitiaugust.github.io/library/rama/01-rendezvous-with-rama/#10-01)
