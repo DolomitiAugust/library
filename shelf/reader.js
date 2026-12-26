@@ -24,12 +24,15 @@ const studies = [[["环口的几秒","盯住环口，等袖子从另一边出来
  [["枝头的应答","先找那根细枝，再数下面的鸟。",17,18],["一点光","目光留在瞳孔的反光上，直到星星出现。",36,37,38]],
  [["指尖的记忆","从掌心的蛤壳，看到指尖下断开的年轮。",58,93,94],["轨道中央","沿着轨道走一圈，再回来看中心。",71,72]],
  [["门口的老师","老师始终站在门口。三次回到这间屋子，留意丹娜的手。",14,183,187]]]
+const canStudy=b=>window.ShotStudy&&(b.id==='exhalation'||window.ShotPairs?.[b.id])
 function studyLink(b,i,s){
+ if(!canStudy(b))return ''
  if(b.id!=='exhalation')return '<button class="study-link" data-study="0" aria-haspopup="dialog">'+(s?'对照':'镜头对照')+'</button>'
  const group=s?studies[i-1].findIndex(([, , ...ids])=>ids.includes(s.seq)):0
  return group<0?'':'<button class="study-link" data-study="'+group+'" aria-haspopup="dialog">'+(s?'对照':'镜头对照')+'</button>'
 }
-function shotIndex(b,s,idx) {
+function shotIndex(b,s) {
+ if(!canStudy(b))return '<span>'+s.code+'</span>'
  if(b.id!=='exhalation')return '<button class="find-shot" aria-label="查找镜头，当前 '+s.code+'" data-study="-1" aria-haspopup="dialog"><span>'+s.code+'</span>'+mark('M5 9l7 7 7-7',15)+'</button>'
  const count=b.shots.filter(t=>t.i===s.i).length
  return '<button class="find-shot" aria-label="查找本篇镜头，当前 '+s.code+'，共 '+count+' 镜" data-study="-1" aria-haspopup="dialog"><span>'+Number(s.code.split('.')[1])+' / '+count+'</span>'+mark('M5 9l7 7 7-7',15)+'</button>'
@@ -71,7 +74,7 @@ function shelf(){
 function chapter(b,i){
  const rs=b.shots.filter(s=>s.i===i)
  app.className=clean?'clean':''
- const edition=b.id==='exhalation'?'<a class="reading" href="'+(solo?'':'ted-chiang/exhalation/')+'read/'+String(i).padStart(2,'0')+'.html">读正文 '+right+'</a>':'<button class="study-link" data-study="-1" aria-haspopup="dialog">找镜头</button>'
+ const edition=b.id==='exhalation'?'<a class="reading" href="'+(solo?'':'ted-chiang/exhalation/')+'read/'+String(i).padStart(2,'0')+'.html">读正文 '+right+'</a>':canStudy(b)?'<button class="study-link" data-study="-1" aria-haspopup="dialog">找镜头</button>':''
  const choice='<label class="switch"><span>目录</span><select aria-label="选择篇目" id="pick">'+b.names.map((n,k)=>'<option value="'+(k+1)+'" '+(k+1===i?'selected':'')+'>'+('0'+(k+1)).slice(-2)+'　'+esc(n)+'</option>').join('')+'</select>'+mark('M5 9l7 7 7-7')+'</label>'
  const back=solo?'<span class="brand">'+b.title+'</span>':button('#home',left+'书架','class="link"')
  const links=b.links.map(t=>'<a href="'+t[1]+'" '+(t[1].endsWith('.epub')?'download':'')+'>'+t[0]+'</a>').join('')
@@ -130,7 +133,7 @@ function focusShot(b,s){
   if(!navigator.connection?.saveData) for(const a of neighbours)picture(a)
  }
  app.querySelector('.top .link').href=state.close
- app.querySelector('.pager').innerHTML=button(prev,left+'上一镜')+shotIndex(b,s,idx)+button(next,'下一镜'+right)
+ app.querySelector('.pager').innerHTML=button(prev,left+'上一镜')+shotIndex(b,s)+button(next,'下一镜'+right)
  if(!focus.firstChild || (img.complete && img.naturalWidth))show()
  else img.decode().then(show,show)
 }
@@ -146,7 +149,7 @@ function advance(h){
  render()
 }
 function render(){
- ShotStudy.close()
+ window.ShotStudy?.close()
  let [id,sect,num]=location.hash.slice(1).split('/')
  if(!solo&&id==='hyperion'){
   const p=[{"tag":"H","n":18},{"tag":"P","n":36},{"tag":"K","n":36},{"tag":"S","n":36},{"tag":"R","n":36},{"tag":"J","n":42},{"tag":"M","n":48},{"tag":"E","n":18}][+sect-1]
@@ -210,7 +213,7 @@ app.addEventListener('click',e=>{
  if(nav){e.preventDefault();advance(nav.hash)}
 })
 window.addEventListener('keydown',e=>{
- if(ShotStudy.active||!current||e.altKey||e.ctrlKey||e.metaKey)return
+ if(window.ShotStudy?.active||!current||e.altKey||e.ctrlKey||e.metaKey)return
  const key={ArrowLeft:current.prev,ArrowRight:current.next,Escape:current.close}[e.key]
  if(key){e.preventDefault();advance(key)}
 })

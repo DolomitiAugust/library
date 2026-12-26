@@ -80,7 +80,8 @@ function open({shots,groups,here,group,select,find,book,chapter,label}){
    })
   }
   keys.onclick=e=>{if(e.target.matches('[data-cut]')){active=+e.target.dataset.cut;display()}}
-  body.onkeydown=e=>{
+  // WebKit can keep focus on the dialog after clicking the shot buttons.
+  dlg.onkeydown=e=>{
    if(!one || e.target===menu || !['ArrowLeft','ArrowRight'].includes(e.key))return
    e.preventDefault()
    active=(active+(e.key==='ArrowRight'?1:-1)+ids.length)%ids.length
@@ -117,7 +118,7 @@ function open({shots,groups,here,group,select,find,book,chapter,label}){
   window.removeEventListener('resize',fitFinder)
  }
  function index(){
-  body.onkeydown=null
+  dlg.onkeydown=null
   body.innerHTML='<input type="search" enterkeyhint="search" aria-label="按镜号或标题查找" placeholder="本篇镜号或标题" autocomplete="off"><div class="shot-list">'+
    shots.map(s=>'<button data-shot="'+s.seq+'" '+(s.seq===here?'aria-current="true"':'')+'><b>'+s.code+'</b>'+esc(s.title)+right+'</button>').join('')+'</div><p class="empty" hidden>本篇没有匹配的镜头</p>'
   const field=body.querySelector('input'), list=body.querySelector('.shot-list')
