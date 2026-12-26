@@ -1,6 +1,6 @@
 # 沙丘 · 不能动的房间
 
-[从第五十镜开始](https://dolomitiaugust.github.io/library/dune/01-dune/#D050)　·　[看上一组](boards-10.md)　·　[五幅原画](gallery.md#batch-11)　·　[打印版](https://dolomitiaugust.github.io/library/dune/01-dune/boards-11.html)
+[从第五十镜开始](https://dolomitiaugust.github.io/library/dune/01-dune/#D050)　·　[看上一组](boards-10.md)　·　[下一组](boards-12.md)　·　[五幅原画](gallery.md#batch-11)　·　[打印版](https://dolomitiaugust.github.io/library/dune/01-dune/boards-11.html)
 
 [![第五十、五十一镜。床单下藏着一片药，保罗下床后，木头刻的鱼倒在了枕头上。](boards/11-1.png)](boards/11-1.png)
 
