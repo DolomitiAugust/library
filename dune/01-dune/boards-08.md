@@ -1,6 +1,6 @@
 # 沙丘 · 父亲的雨天
 
-[从第三十四镜开始](https://dolomitiaugust.github.io/library/dune/01-dune/#D034)　·　[看上一组](boards-07.md)　·　[四幅原画](gallery.md#batch-08)　·　[打印版](https://dolomitiaugust.github.io/library/dune/01-dune/boards-08.html)
+[从第三十四镜开始](https://dolomitiaugust.github.io/library/dune/01-dune/#D034)　·　[看上一组](boards-07.md)　·　[下一组](boards-09.md)　·　[四幅原画](gallery.md#batch-08)　·　[打印版](https://dolomitiaugust.github.io/library/dune/01-dune/boards-08.html)
 
 [![第三十四、三十五镜。雷托走向地图桌，父子抬头看雨。](boards/08-1.png)](boards/08-1.png)
 
