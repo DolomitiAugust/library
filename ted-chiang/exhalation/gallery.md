@@ -264,99 +264,271 @@
 
 `02.03`　特写　两只肺并排放好，焦点停在接口。
 
+[![一个人换肺](images/02-004.jpg)](https://dolomitiaugust.github.io/library/#exhalation/2/24)
+
+`02.04`　中近景　他垂下头，肺在胸口前停了一停。
+
 [![补给站的闲谈](images/02-005.jpg)](https://dolomitiaugust.github.io/library/#exhalation/2/4)
 
-`02.04`　双人中景　两人谈兴正浓，跟着那只肺换手。
+`02.05`　双人中景　两人谈兴正浓，跟着那只肺换手。
 
 [![世界尽头](images/02-006.jpg)](https://dolomitiaugust.github.io/library/#exhalation/2/5)
 
-`02.05`　仰拍远景　从脚下的墙根往上摇，直到视野被墙占满。
+`02.06`　仰拍远景　从脚下的墙根往上摇，直到视野被墙占满。
 
 > 旁白　我走到过世界尽头，却从没看见过墙顶。
 
 [![提前响起的钟声](images/02-007.jpg)](https://dolomitiaugust.github.io/library/#exhalation/2/6)
 
-`02.06`　中景　钟声响时，公告员手里的诗稿还剩几行。
+`02.07`　中景　钟声响时，公告员手里的诗稿还剩几行。
+
+[![钟表匠的目镜](images/02-008.jpg)](https://dolomitiaugust.github.io/library/#exhalation/2/25)
+
+`02.08`　特写　从表盘横移，跟着目镜查过每一齿。
 
 [![解剖学家的难题](images/02-010.jpg)](https://dolomitiaugust.github.io/library/#exhalation/2/7)
 
-`02.07`　过肩　从学生身后，跟着连杆看手指张开。
+`02.09`　过肩　从学生身后，跟着连杆看手指张开。
 
 [![互为教材](images/02-011.jpg)](https://dolomitiaugust.github.io/library/#exhalation/2/8)
 
-`02.08`　反打　换到讲师这边，学生们的目光随指尖移动。
+`02.10`　反打　换到讲师这边，学生们的目光随指尖移动。
 
 > 旁白　一个世纪前，我坐在台下。如今我打开自己的手臂给学生看。
 
+[![透过金箔的光](images/02-012.jpg)](https://dolomitiaugust.github.io/library/#exhalation/2/26)
+
+`02.11`　微距　镊尖把残片举到灯前，光透成了绿。
+
+[![细调](images/02-013.jpg)](https://dolomitiaugust.github.io/library/#exhalation/2/27)
+
+`02.12`　近景　手指慢慢拧动旋钮，镜头贴近金箔。
+
+> 旁白　我也盼着能从上面读出一个字。
+
+[![假如记忆是开关](images/02-015.jpg)](https://dolomitiaugust.github.io/library/#exhalation/2/28)
+
+`02.13`　想象特写　沿一排开关平移，一根手指悬在半途。
+
+[![另一座钟楼](images/02-016.jpg)](https://dolomitiaugust.github.io/library/#exhalation/2/29)
+
+`02.14`　特写　随一滴水银落下，停在碗心的波纹上。
+
+> 旁白　水银钟也先响了。我决定做实验。
+
 [![视线的回路](images/02-017.jpg)](https://dolomitiaugust.github.io/library/#exhalation/2/9)
 
-`02.09`　主观镜头　沿四块棱镜转一圈，回到眼睛的位置。
+`02.15`　主观镜头　沿四块棱镜转一圈，回到眼睛的位置。
+
+[![指下一动](images/02-018.jpg)](https://dolomitiaugust.github.io/library/#exhalation/2/30)
+
+`02.16`　手部特写　手指轻推操纵杆，镜头随之右移。
+
+[![隔着一张桌子](images/02-019.jpg)](https://dolomitiaugust.github.io/library/#exhalation/2/31)
+
+`02.17`　侧面中景　顺着连杆上摇，落在脑后的机械手上。
+
+> 旁白　我一动手指，脑后那只手也动了。
+
+[![我要看的那个人](images/02-020.jpg)](https://dolomitiaugust.github.io/library/#exhalation/2/32)
+
+`02.18`　主观镜头　暗下四周，钳尖从视野上方伸入。
+
+> 旁白　我只能拿自己做这场实验。
 
 [![六天的准备](images/02-021.jpg)](https://dolomitiaugust.github.io/library/#exhalation/2/10)
 
-`02.10`　低机位　沿桌下十二只肺平移，停在椅边的脚。
+`02.19`　低机位　沿桌下十二只肺平移，停在椅边的脚。
 
 > 旁白　我约了同事六天后来家里做客。
 
+[![第一块外壳](images/02-022.jpg)](https://dolomitiaugust.github.io/library/#exhalation/2/33)
+
+`02.20`　近景　机械手稳住弧形外壳，向上提起。
+
+[![窄缝里的光](images/02-022b.jpg)](https://dolomitiaugust.github.io/library/#exhalation/2/34)
+
+`02.21`　大特写　靠近缝隙，在一线金光上停住。
+
+> 旁白　这一眼，竟让我忘了动手。
+
+[![正中央](images/02-023.jpg)](https://dolomitiaugust.github.io/library/#exhalation/2/35)
+
+`02.22`　俯拍　周围的部件挡住去路，焦点落在中央。
+
+[![断开](images/02-024a.jpg)](https://dolomitiaugust.github.io/library/#exhalation/2/36)
+
+`02.23`　固定特写　拔下短管，长管口对准接头。
+
+> 旁白　那点存气，能撑多久？
+
+[![接通](images/02-024b.jpg)](https://dolomitiaugust.github.io/library/#exhalation/2/37)
+
+`02.24`　固定特写　同一机位，金属套贴紧接口。
+
 [![移开第一组](images/02-024.jpg)](https://dolomitiaugust.github.io/library/#exhalation/2/11)
 
-`02.11`　微距　贴近机械钳，第一组部件移开，软管拉长。
+`02.25`　微距　提起第一个部件，两根长管随之舒展。
+
+[![还差一点](images/02-025.jpg)](https://dolomitiaugust.github.io/library/#exhalation/2/38)
+
+`02.26`　近景　第一组已经吊起，镜头仍伸不进去。
 
 [![悬挂的六个部件](images/02-026.jpg)](https://dolomitiaugust.github.io/library/#exhalation/2/12)
 
-`02.12`　全景　拉开，六个部件悬在半空，软管仍相连。
+`02.27`　全景　拉开，六个部件悬在半空，软管仍相连。
+
+[![目镜里的手](images/02-027.jpg)](https://dolomitiaugust.github.io/library/#exhalation/2/39)
+
+`02.28`　匹配剪辑　从悬架切到镜面，钳尖在反光里合拢。
+
+> 旁白　镜头到了那儿，我的眼睛也到了那儿。
+
+[![管道之间](images/02-028.jpg)](https://dolomitiaugust.github.io/library/#exhalation/2/40)
+
+`02.29`　主观微距　焦点越过气管，缝里漾起一点金光。
+
+[![记忆的叶片](images/02-029.jpg)](https://dolomitiaugust.github.io/library/#exhalation/2/41)
+
+`02.30`　微距　顺着细管靠近，停在两片斜悬的金叶上。
+
+> 旁白　只要气还托着它们，我就记得。
 
 [![思绪的格架](images/02-030.jpg)](https://dolomitiaugust.github.io/library/#exhalation/2/13)
 
-`02.13`　微距　跟着一股气流穿过金叶间的缝隙。
+`02.31`　微距　跟着一股气流穿过金叶间的缝隙。
+
+[![借道](images/02-030b.jpg)](https://dolomitiaugust.github.io/library/#exhalation/2/42)
+
+`02.32`　固定微距　金叶偏转，银白的气流向上拐去。
+
+[![改道](images/02-031.jpg)](https://dolomitiaugust.github.io/library/#exhalation/2/43)
+
+`02.33`　固定微距　一片叶子翻身，同一股气流折向下方。
+
+> 旁白　我正看着自己思考。
+
+[![铜屑](images/02-032.jpg)](https://dolomitiaugust.github.io/library/#exhalation/2/44)
+
+`02.34`　插入特写　切回铜板，沿刻针看那一卷铜屑。
+
+[![停风之前](images/02-033a.jpg)](https://dolomitiaugust.github.io/library/#exhalation/2/45)
+
+`02.35`　固定微距　切回格架，记住每片金叶的朝向。
 
 [![一齐垂落](images/02-033.jpg)](https://dolomitiaugust.github.io/library/#exhalation/2/14)
 
-`02.14`　主观微距　切回同一排金叶。等它们垂稳。
+`02.36`　主观微距　切回同一排金叶。等它们垂稳。
 
 > 旁白　空气可以补回来，刚才的念头却找不回了。
 
+[![薄下去的气垫](images/02-034.jpg)](https://dolomitiaugust.github.io/library/#exhalation/2/46)
+
+`02.37`　微距　气流渐弱，金叶迟了一瞬才摆过去。
+
 [![谁慢了下来](images/02-035.jpg)](https://dolomitiaugust.github.io/library/#exhalation/2/15)
 
-`02.15`　并置镜头　从钟面摇向钟摆，停够三个来回。
+`02.38`　并置镜头　从钟面摇向钟摆，停够三个来回。
 
 > 旁白　钟走得和从前一样。是我们想得慢了。
 
+[![调节阀](images/02-037.jpg)](https://dolomitiaugust.github.io/library/#exhalation/2/47)
+
+`02.39`　近景　从肺口沿管道上移，依次掠过三道减压阀。
+
+> 旁白　变的会不会是外面的气压？
+
 [![穹顶](images/02-038.jpg)](https://dolomitiaugust.github.io/library/#exhalation/2/16)
 
-`02.16`　剖面远景　沿铬墙向上，再拉开到城下的储气槽。
+`02.40`　剖面远景　沿铬墙向上，再拉开到城下的储气槽。
+
+[![两端](images/02-039.jpg)](https://dolomitiaugust.github.io/library/#exhalation/2/48)
+
+`02.41`　剖面特写　沿着细管，从稠密的一侧移向稀薄的一侧。
+
+> 旁白　让我活着的，是这两端的气压差。
+
+[![抬手](images/02-040.jpg)](https://dolomitiaugust.github.io/library/#exhalation/2/49)
+
+`02.42`　特写　手刚抬起，一缕气从肘关节的缝隙里散开。
 
 [![视野里只剩桌面](images/02-041.jpg)](https://dolomitiaugust.github.io/library/#exhalation/2/17)
 
-`02.17`　主观镜头　急摇离开格架，停在桌面的三枚螺钉上。
+`02.43`　主观镜头　急摇离开格架，停在桌面的三枚螺钉上。
 
 [![气压的证词](images/02-042.jpg)](https://dolomitiaugust.github.io/library/#exhalation/2/18)
 
-`02.18`　特写　锁住刻度和指针，让背景声渐弱。
+`02.44`　特写　锁住刻度和指针，让背景声渐弱。
+
+[![制止](images/02-043.jpg)](https://dolomitiaugust.github.io/library/#exhalation/2/50)
+
+`02.45`　双人近景　两人迎面。抬起的手隔在两张脸之间。
 
 [![逆转的代价](images/02-044.jpg)](https://dolomitiaugust.github.io/library/#exhalation/2/19)
 
-`02.19`　低角度　从进气管摇过飞轮，落到出口那只肺上。
+`02.46`　低角度　从进气管摇过飞轮，落到出口那只肺上。
+
+[![落到底](images/02-045.jpg)](https://dolomitiaugust.github.io/library/#exhalation/2/51)
+
+`02.47`　近景　沿飞轮边缘的绳索下移，停在将要触底的重物上。
+
+> 旁白　再把它提起来，又要用掉一口气。
 
 [![宇宙的一口气](images/02-047.jpg)](https://dolomitiaugust.github.io/library/#exhalation/2/20)
 
-`02.20`　大全景　飞轮叠化成穹顶里的金叶，气流向外散开。
+`02.48`　大全景　飞轮叠化成穹顶里的金叶，气流向外散开。
 
 > 旁白　宇宙的第一口气，至今还没呼完。
 
+[![最后一句](images/02-049.jpg)](https://dolomitiaugust.github.io/library/#exhalation/2/52)
+
+`02.49`　特写　切近两只相对的声匣，中间留白。
+
+> 旁白　这口气，留着想一想，还是说给你听？
+
 [![最后的气息](images/02-050.jpg)](https://dolomitiaugust.github.io/library/#exhalation/2/21)
 
-`02.21`　中近景　回到补给站原机位，空出右边的位置。
+`02.50`　中近景　回到补给站原机位，空出右边的位置。
+
+[![平衡](images/02-051.jpg)](https://dolomitiaugust.github.io/library/#exhalation/2/53)
+
+`02.51`　大特写　回到脑内，停在垂直静止的金箔上。
+
+[![铬的另一边](images/02-053.jpg)](https://dolomitiaugust.github.io/library/#exhalation/2/54)
+
+`02.52`　大远景　从钟楼向后拉，铬层深处浮出另一道弧。
+
+> 旁白　也许，还有另一座气室。
+
+[![假想的阀门](images/02-054.jpg)](https://dolomitiaugust.github.io/library/#exhalation/2/55)
+
+`02.53`　近景　沿想象中的管道横移，跟着气流穿过阀门。
 
 [![尚未停下的刻针](images/02-055.jpg)](https://dolomitiaugust.github.io/library/#exhalation/2/22)
 
-`02.22`　俯拍特写　回到开头的刻针，拉开，铜片已有一叠。
+`02.54`　俯拍特写　回到开头的刻针，拉开，铜片已有一叠。
+
+[![来客](images/02-056.jpg)](https://dolomitiaugust.github.io/library/#exhalation/2/56)
+
+`02.55`　远景　设想有人走进静止的街道，停在钟楼前。
+
+[![读到这里](images/02-057.jpg)](https://dolomitiaugust.github.io/library/#exhalation/2/57)
+
+`02.56`　俯拍特写　来客的指影掠过铜板，停在末行。
+
+> 旁白　我盼你读懂这些刻痕。
 
 [![再听一遍钟声](images/02-058.jpg)](https://dolomitiaugust.github.io/library/#exhalation/2/23)
 
-`02.23`　叠化远景　从铜片移向广场，昔日的人群淡淡浮现。
+`02.57`　叠化远景　从铜片移向广场，昔日的人群淡淡浮现。
 
 > 旁白　读到这里，你能听见那天的钟声吗？
+
+[![收刀](images/02-061.jpg)](https://dolomitiaugust.github.io/library/#exhalation/2/58)
+
+`02.58`　大特写　切回刻写时。刀尖抬离铜面，留一卷铜屑。
+
+> 旁白　刻下这句话的时候，我正为能思考而欢喜。
 
 [返回篇目](#呼吸--分镜图册)
 
