@@ -229,3 +229,5 @@
 ---
 
 [第四章　会合](chapter-04.md)　·　[回到目录](README.md)
+
+[接着读第六章《委员会》](chapter-06.md)　·　[在线翻页](https://dolomitiaugust.github.io/library/rama/01-rendezvous-with-rama/#06-01)
