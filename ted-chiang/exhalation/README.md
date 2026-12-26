@@ -14,6 +14,8 @@
 
 《软件体的生命周期》共 111 镜。先看[安娜抱住贾克斯](https://dolomitiaugust.github.io/library/#exhalation/4/26)，再看[贾克斯抱住安娜](https://dolomitiaugust.github.io/library/#exhalation/4/47)。两场戏用了同一个机位。
 
+《达西的新型自动机器保姆》共 50 镜。先看[空着的半间屋子](https://dolomitiaugust.github.io/library/#exhalation/5/31)，再从[机器保姆回来](https://dolomitiaugust.github.io/library/#exhalation/5/33)往后翻，留意埃德蒙的目光。
+
 [![《商人和炼金术士之门》开场五镜](preview.jpg)](https://dolomitiaugust.github.io/library/#exhalation/1)
 
 | 九篇小说 | 分镜 | 手稿起页 |
@@ -22,14 +24,14 @@
 | [呼吸](https://dolomitiaugust.github.io/library/#exhalation/2) | 58 | 13 |
 | [前路迢迢](https://dolomitiaugust.github.io/library/#exhalation/3) | 28 | 25 |
 | [软件体的生命周期](https://dolomitiaugust.github.io/library/#exhalation/4) | 111 | 30 |
-| [达西的新型自动机器保姆](https://dolomitiaugust.github.io/library/#exhalation/5) | 8 | 55 |
-| [双面真相](https://dolomitiaugust.github.io/library/#exhalation/6) | 25 | 57 |
-| [大寂静](https://dolomitiaugust.github.io/library/#exhalation/7) | 8 | 62 |
-| [脐](https://dolomitiaugust.github.io/library/#exhalation/8) | 18 | 64 |
-| [焦虑是自由引起的眩晕](https://dolomitiaugust.github.io/library/#exhalation/9) | 29 | 67 |
+| [达西的新型自动机器保姆](https://dolomitiaugust.github.io/library/#exhalation/5) | 50 | 55 |
+| [双面真相](https://dolomitiaugust.github.io/library/#exhalation/6) | 25 | 67 |
+| [大寂静](https://dolomitiaugust.github.io/library/#exhalation/7) | 8 | 72 |
+| [脐](https://dolomitiaugust.github.io/library/#exhalation/8) | 18 | 74 |
+| [焦虑是自由引起的眩晕](https://dolomitiaugust.github.io/library/#exhalation/9) | 29 | 77 |
 
 [逐篇翻图](gallery.md)　·　[镜头调度与旁白](storyboard.md)（含剧透）
 
-手稿共 72 页，336 镜中有 121 段按情节另写的旁白。电子书将画面插在对应段落之后，九篇小说、后记、注释及原有六幅资料图均保留。文字采用嵌入式楷体，显示效果取决于阅读器设置。
+手稿共 82 页，378 镜中有 144 段按情节另写的旁白。电子书将画面插在对应段落之后，九篇小说、后记、注释及原有六幅资料图均保留。文字采用嵌入式楷体，显示效果取决于阅读器设置。
 
 离线阅读时，下载本目录，保留图片文件夹和网页的相对位置，打开 `index.html`。点图可逐镜翻看，支持方向键与左右滑动。

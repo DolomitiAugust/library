@@ -1210,35 +1210,249 @@
 
 `05.02`　特写　沿着喇叭口推近，停在拾音针上。
 
+[![学习机草图](images/05-002b.jpg)](https://dolomitiaugust.github.io/library/#exhalation/5/9)
+
+`05.03`　俯拍　顺着笔尖，从喇叭口移到一排算轮。
+
+> 旁白　达西想让机器分担老师的活儿。
+
+[![药匙](images/05-004.jpg)](https://dolomitiaugust.github.io/library/#exhalation/5/10)
+
+`05.04`　近景　药匙从阴影里伸来，莱昂内尔闭紧了嘴。
+
+> 旁白　原来保姆一直在拿药粉惩罚他的儿子。
+
 [![工作室里的父亲](images/05-005.jpg)](https://dolomitiaugust.github.io/library/#exhalation/5/3)
 
-`05.03`　中景　越过笔尖，接孩子抬头的视线。
+`05.05`　中景　越过笔尖，接孩子抬头的视线。
 
 > 旁白　达西纳闷，保姆说的真是这孩子吗？
 
+[![倒置的钟摆](images/05-005b.jpg)](https://dolomitiaugust.github.io/library/#exhalation/5/11)
+
+`05.06`　插入特写　翻开笔记，摆锤左右偏得越来越远。
+
+[![正中](images/05-005c.jpg)](https://dolomitiaugust.github.io/library/#exhalation/5/12)
+
+`05.07`　固定特写　笔尖停在摆锤旁，摆杆竖了起来。
+
+> 旁白　达西想，能不能让它一直立着？
+
+[![一双胳膊](images/05-006.jpg)](https://dolomitiaugust.github.io/library/#exhalation/5/13)
+
+`05.08`　近景　切到交叠的两条铜臂，孩子已经睡着了。
+
+[![父亲不在时](images/05-007.jpg)](https://dolomitiaugust.github.io/library/#exhalation/5/14)
+
+`05.09`　中景　莱昂内尔高举木鸟，保姆皱起眉。
+
 [![交叉的手臂](images/05-010.jpg)](https://dolomitiaugust.github.io/library/#exhalation/5/4)
 
-`05.04`　近景　从达西的手移向交叉的摇篮臂。
+`05.10`　近景　从达西的手移向交叉的摇篮臂。
+
+[![大摇柄](images/05-010b.jpg)](https://dolomitiaugust.github.io/library/#exhalation/5/15)
+
+`05.11`　特写　手指握住腰间的摇柄，给主发条上弦。
+
+[![小摇柄](images/05-010c.jpg)](https://dolomitiaugust.github.io/library/#exhalation/5/16)
+
+`05.12`　匹配剪辑　沿着同一只手，切到耳旁的小摇柄。
+
+> 旁白　这回响起了摇篮曲。
+
+[![三月的广告](images/05-011.jpg)](https://dolomitiaugust.github.io/library/#exhalation/5/17)
+
+`05.13`　俯拍　翻到一九〇一年的报纸，机器保姆占了正中。
+
+[![出厂](images/05-015.jpg)](https://dolomitiaugust.github.io/library/#exhalation/5/18)
+
+`05.14`　全景　一只木箱运出门，后面还有一只。
+
+> 旁白　头半年就卖出去一百五十多台。
 
 [![断裂的主发条](images/05-016.jpg)](https://dolomitiaugust.github.io/library/#exhalation/5/5)
 
-`05.05`　微距　沿着一圈圈钢带移到轴心。
+`05.15`　微距　沿着钢带往里推。咔哒一声，停住。
+
+> 旁白　九月，主发条突然折断。小奈杰尔没能活下来。
+
+[![原路退回](images/05-016b.jpg)](https://dolomitiaugust.github.io/library/#exhalation/5/19)
+
+`05.16`　固定全景　回到同一扇门。木箱上多了一张退货签。
+
+> 旁白　从那以后，退货的信一封接一封。
+
+[![查验](images/05-016c.jpg)](https://dolomitiaugust.github.io/library/#exhalation/5/20)
+
+`05.17`　近景　顺着达西的笔，找到翘起的钢带。
+
+> 旁白　有人动过这台机器，好让发条多走些时候。
+
+[![求婚](images/05-017.jpg)](https://dolomitiaugust.github.io/library/#exhalation/5/21)
+
+`05.18`　中景　达西摊开图纸，戒指盒就在旁边。
+
+> 旁白　他想把下一个孩子交给机器保姆。
+
+[![留下的戒指](images/05-017b.jpg)](https://dolomitiaugust.github.io/library/#exhalation/5/22)
+
+`05.19`　特写　推向敞着的盒子，戒指还在原处。
+
+[![收起来](images/05-018.jpg)](https://dolomitiaugust.github.io/library/#exhalation/5/23)
+
+`05.20`　固定全景　蒙布垂下来，遮住最后一截摇柄。
+
+[![多年后的报纸](images/05-019.jpg)](https://dolomitiaugust.github.io/library/#exhalation/5/24)
+
+`05.21`　中近景　回到那幅广告的构图。这回读报的是儿子。
+
+> 旁白　一九二五年，报上把父亲的发明当成了笑话。
+
+[![给报社的信](images/05-019b.jpg)](https://dolomitiaugust.github.io/library/#exhalation/5/25)
+
+`05.22`　俯拍　莱昂内尔的笔尖重重落在纸上。
+
+[![翻修](images/05-020.jpg)](https://dolomitiaugust.github.io/library/#exhalation/5/26)
+
+`05.23`　中景　扳手贴上肩轴。还是父亲那副摇篮臂。
+
+> 旁白　有人提议换成电机。他坚持用发条。
+
+[![等待领养](images/05-021.jpg)](https://dolomitiaugust.github.io/library/#exhalation/5/27)
+
+`05.24`　固定中景　小木鸟摆在保姆面前，等着孩子来。
+
+> 旁白　莱昂内尔宣布，他要领养一个孩子。
+
+[![两岁那年](images/05-022.jpg)](https://dolomitiaugust.github.io/library/#exhalation/5/28)
+
+`05.25`　近景　埃德蒙还伸着手，黄铜关节退出画面。
+
+> 旁白　埃德蒙两岁那年，父亲收起了机器保姆。
+
+[![量身高](images/05-023.jpg)](https://dolomitiaugust.github.io/library/#exhalation/5/29)
+
+`05.26`　特写　铅笔抵住木尺，和旧线只差一点。
+
+[![护士的怀抱](images/05-024.jpg)](https://dolomitiaugust.github.io/library/#exhalation/5/30)
+
+`05.27`　双人近景　护士俯身揽住他。他一直望着地面。
+
+> 旁白　护士们悉心照料了两年，他几乎没长个儿。
+
+[![少了谁](images/05-025.jpg)](https://dolomitiaugust.github.io/library/#exhalation/5/31)
+
+`05.28`　固定全景　把孩子留在左边，右边空出来。
+
+> 旁白　医生想，他是不是在想念机器保姆？
+
+[![孤儿院的记录](images/05-026.jpg)](https://dolomitiaugust.github.io/library/#exhalation/5/32)
+
+`05.29`　俯拍　笔尖停在生母的名字旁。她在达西家做过女佣。
+
+> 旁白　医生这才猜到，埃德蒙可能是莱昂内尔的亲生儿子。
+
+[![空位上多了谁](images/05-027a.jpg)](https://dolomitiaugust.github.io/library/#exhalation/5/33)
+
+`05.30`　固定全景　回到原来的机位。埃德蒙一下抬起头。
+
+[![跑过去](images/05-027b.jpg)](https://dolomitiaugust.github.io/library/#exhalation/5/34)
+
+`05.31`　固定全景　他张开手臂，脚尖刚刚离地。
 
 [![认出来了](images/05-027.jpg)](https://dolomitiaugust.github.io/library/#exhalation/5/6)
 
-`05.06`　中近景　让孩子扑进画面，抱住它才停机。
+`05.32`　中近景　让孩子扑进画面，抱住它才停机。
 
 > 旁白　换了地方，埃德蒙还是一眼就认出了它。
 
+[![木鸟又动了](images/05-027c.jpg)](https://dolomitiaugust.github.io/library/#exhalation/5/35)
+
+`05.33`　固定全景　贴着保姆的底座，小木鸟往前滚。
+
+> 旁白　只要她在旁边，他就玩得很开心。
+
+[![几个月以后](images/05-027d.jpg)](https://dolomitiaugust.github.io/library/#exhalation/5/36)
+
+`05.34`　特写　切回木尺。铅笔在高处画下新线。
+
+[![隔着玻璃](images/05-029.jpg)](https://dolomitiaugust.github.io/library/#exhalation/5/37)
+
+`05.35`　全景　两只遥控机械手悬在容器上方。
+
+> 旁白　一九四六年，医生在实验室里看到了它。
+
+[![合拢](images/05-029b.jpg)](https://dolomitiaugust.github.io/library/#exhalation/5/38)
+
+`05.36`　特写　钳口慢慢合拢，稳稳夹住瓶颈。
+
+[![当面说话](images/05-030a.jpg)](https://dolomitiaugust.github.io/library/#exhalation/5/39)
+
+`05.37`　中景　护士在等。埃德蒙的眼睛仍然朝下。
+
+[![一只手伸下来](images/05-030b.jpg)](https://dolomitiaugust.github.io/library/#exhalation/5/40)
+
+`05.38`　固定中景　机械手降到桌面上方，孩子抬起头。
+
+[![熟悉的杂音](images/05-030c.jpg)](https://dolomitiaugust.github.io/library/#exhalation/5/41)
+
+`05.39`　特写　推近扬声器。先是沙沙声，再是人声。
+
+> 旁白　护士让声音听起来像保姆头里的留声机。
+
+[![听见了](images/05-030d.jpg)](https://dolomitiaugust.github.io/library/#exhalation/5/42)
+
+`05.40`　反打近景　回到埃德蒙脸上，等他笑出来。
+
 [![找到一种语言](images/05-030.jpg)](https://dolomitiaugust.github.io/library/#exhalation/5/7)
 
-`05.07`　视线匹配　循着埃德蒙的目光，落到机械手上。
+`05.41`　视线匹配　循着埃德蒙的目光，落到机械手上。
 
-> 旁白　盒子里传出护士的声音。这次他听进去了。
+[![举起来了](images/05-030e.jpg)](https://dolomitiaugust.github.io/library/#exhalation/5/43)
+
+`05.42`　特写　方块离开桌面，影子留在原处。
+
+> 旁白　原来一直是大人没找到跟他说话的办法。
+
+[![来访](images/05-031.jpg)](https://dolomitiaugust.github.io/library/#exhalation/5/44)
+
+`05.43`　双人中景　越过机械手，看玻璃后面站着的莱昂内尔。
+
+[![对不起，父亲](images/05-031b.jpg)](https://dolomitiaugust.github.io/library/#exhalation/5/45)
+
+`05.44`　近景　停在镜片后慢慢闭上的眼睛。
+
+> 旁白　莱昂内尔轻声说，父亲，对不起。
+
+[![再回到工作室](images/05-031c.jpg)](https://dolomitiaugust.github.io/library/#exhalation/5/46)
+
+`05.45`　回闪　沿着同一支笔，切回小时候的莱昂内尔。
+
+> 旁白　父亲当年给他的关心，影响了他一生。
+
+[![家里的话筒](images/05-032a.jpg)](https://dolomitiaugust.github.io/library/#exhalation/5/47)
+
+`05.46`　近景　话筒凑近嘴边，莱昂内尔先笑了。
 
 [![回家](images/05-032.jpg)](https://dolomitiaugust.github.io/library/#exhalation/5/8)
 
-`05.08`　反打　保持孩子的位置，玻璃后换成父亲。
+`05.47`　反打　保持孩子的位置，玻璃后换成父亲。
+
+[![交到手里](images/05-032b.jpg)](https://dolomitiaugust.github.io/library/#exhalation/5/48)
+
+`05.48`　特写　机械手松开一点，木鸟向掌心移去。
+
+[![二十年](images/05-032c.jpg)](https://dolomitiaugust.github.io/library/#exhalation/5/49)
+
+`05.49`　固定中景　留住对讲机的位置，父亲的头发渐渐白了。
+
+> 旁白　从接他回家那天起，父子俩就这样说话。
+
+[![展柜](images/05-033.jpg)](https://dolomitiaugust.github.io/library/#exhalation/5/50)
+
+`05.50`　固定远景　退到展柜外，只留下机器保姆和说明牌。
+
+> 旁白　展柜里这一台，是医生当年为埃德蒙买的。
 
 [返回篇目](#呼吸--分镜图册)
 
