@@ -18,4 +18,13 @@
 
 在 iPhone 16e 上对照《商人和炼金术士之门》[滚动后](16e-16-scroll.png)和[转回竖屏](16e-18-return.png)两张截图，正文停在同一段附近。iPhone 16 有一次从第 5 镜退回列表时回到了篇首。[c4bb3de](https://github.com/DolomitiAugust/library/commit/c4bb3de) 增加了浏览器恢复滚动位置后的校正，并调整小高度横屏书架。
 
+## iPhone 17 最终复测
+
+[测试运行记录](https://github.com/DolomitiAugust/library/actions/runs/51892898256) · iOS 26.2 · Safari
+
+- [横屏书架](17-02-wide.png)的三本书封面完整可见。
+- 横屏滑动依次显示[第 4 镜](17-07-rotate.png)、[第 5 镜](17-08-turn.png)、[第 4 镜](17-09-back.png)，控件在可视区域内。
+- 点击下一镜、转回竖屏后显示[第 5 镜](17-13-upright.png)，[退出单镜](17-14-return.png)后第 5 镜仍在屏幕中间。
+- [滚动后](17-16-scroll.png)切到[横屏](17-17-reading.png)，再[转回竖屏](17-18-return.png)，原来阅读的段落仍在视野内。
+
 测试抽查了代表性场景。模拟器的录屏帧率随画面变化，未用于计算真机帧率。
