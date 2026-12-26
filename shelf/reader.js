@@ -93,11 +93,13 @@ function openStudy(b,i,group){
   pending=0
   if(!dlg.open || !dlg.classList.contains('finding'))return
   const available=viewport?.height || innerHeight
-  const height=Math.min(596,Math.floor(available*.94))
+  // With tabs and the keyboard open, Safari can report less than one line.
+  const height=Math.max(26,Math.min(596,Math.floor(available*.94)))
   dlg.style.setProperty('--find-height',height+'px')
-  dlg.style.setProperty('--find-top',Math.round((viewport?.offsetTop || 0)+(available-height)/2)+'px')
+  dlg.style.setProperty('--find-top',Math.round((viewport?.offsetTop || 0)+Math.max(0,(available-height)/2))+'px')
   dlg.classList.toggle('short',height<188)
   dlg.classList.toggle('strip',height<92)
+  dlg.classList.toggle('line',height<46)
  }
  function fitFinder(){
   if(!pending)pending=requestAnimationFrame(syncBounds)
@@ -116,6 +118,20 @@ function openStudy(b,i,group){
   body.innerHTML='<input type="search" enterkeyhint="search" aria-label="按镜号或标题查找" placeholder="本篇镜号或标题" autocomplete="off"><div class="shot-list">'+
    shots.map(s=>'<button data-shot="'+s.seq+'" '+(s.seq===here?'aria-current="true"':'')+'><b>'+s.code+'</b>'+esc(s.title)+right+'</button>').join('')+'</div><p class="empty" hidden>本篇没有匹配的镜头</p>'
   const field=body.querySelector('input'), list=body.querySelector('.shot-list')
+  // In landscape, jump by number without bringing up the system keyboard.
+  const digits=document.createElement('div')
+  digits.className='shot-digits'
+  digits.innerHTML=Array.from('1234567890',n=>'<button aria-label="镜号键 '+n+'">'+n+'</button>').join('')+
+   '<button aria-label="删除末位">'+mark('M9 5H22V19H9L2 12ZM12 9L18 15M18 9L12 15',20)+'</button>'
+  field.after(digits)
+  digits.onclick=e=>{
+   const key=e.target.closest('button')
+   if(!key)return
+   const n=key.textContent
+   const q=field.value
+   field.value=n?(/^[0-9]+$/.test(q)?q+n:n):Array.from(q).slice(0,-1).join('')
+   field.dispatchEvent(new Event('input'))
+  }
   const view=()=>{
    const row=list.querySelector('[aria-current]')
    if(!row||field.value.trim()||!list.clientHeight)return
@@ -136,11 +152,16 @@ function openStudy(b,i,group){
    body.querySelector('.empty').hidden=!empty
    list.hidden=empty
    if(!q)view()
+   // Wait until a number cannot be extended to another valid shot.
+   if(!empty && dlg.classList.contains('strip') && /^[0-9]+$/.test(q) &&
+      +q*10>shots.length && document.activeElement===field)field.blur()
   }
   field.onkeydown=e=>{
    if(e.key==='Enter'&&!e.isComposing){
     e.preventDefault()
-    list.querySelector('button:not([hidden])')?.click()
+    const matches=list.querySelectorAll('button:not([hidden])')
+    if(matches.length===1)matches[0].click()
+    else field.blur()
    }
   }
  }
