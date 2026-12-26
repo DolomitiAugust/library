@@ -1,5 +1,7 @@
 # Library · 小说插画
 
+[打开在线书架](https://dolomitiaugust.github.io/library/)　·　[呼吸](https://dolomitiaugust.github.io/library/#exhalation/1)　·　[沙丘](https://dolomitiaugust.github.io/library/#dune/1)　·　[与罗摩相会](https://dolomitiaugust.github.io/library/#rama/1)
+
 ## 罗摩系列
 
 **第一部　[与罗摩相会](rama/01-rendezvous-with-rama/README.md)**　阿瑟·克拉克
@@ -22,9 +24,8 @@
 
 ## 特德·姜
 
-**[呼吸 · 插画本](ted-chiang/exhalation/README.md)**　九篇小说　·　李克勤、耿辉、姚向辉、Ent 译
+**[呼吸 · 分镜插画本](ted-chiang/exhalation/README.md)**　九篇小说　·　李克勤、耿辉、姚向辉、Ent 译
 
-第一批收录封面与正文插画共 96 幅，保留九篇全文、后记和注释。可以读整本书，也可以单独按篇翻看插画。
+[在线阅读](https://dolomitiaugust.github.io/library/#exhalation/1)　·　[40 页分镜手稿 PDF](ted-chiang/exhalation/Storyboard.pdf)　·　[下载插画本 EPUB](https://dolomitiaugust.github.io/library/ted-chiang/exhalation/Exhalation.zh-Hans.epub)
 
-- [下载 EPUB](https://github.com/DolomitiAugust/library/blob/main/ted-chiang/exhalation/Exhalation.zh-Hans.epub?raw=1) · [逐篇看图](ted-chiang/exhalation/gallery.md)
-- [分镜与进度](ted-chiang/exhalation/storyboard.md)（含剧透）
+九篇共 191 镜，63 段旁白收在[分镜与场记](ted-chiang/exhalation/storyboard.md)里。电子书保留小说全文、后记、注释与六幅资料图。
