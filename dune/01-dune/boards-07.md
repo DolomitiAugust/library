@@ -1,6 +1,6 @@
 # 沙丘 · 掌心里的书
 
-[从第二十九镜开始](https://dolomitiaugust.github.io/library/dune/01-dune/#D029)　·　[看上一组](boards-06.md)　·　[五幅原画](gallery.md#batch-07)　·　[打印版](https://dolomitiaugust.github.io/library/dune/01-dune/boards-07.html)
+[从第二十九镜开始](https://dolomitiaugust.github.io/library/dune/01-dune/#D029)　·　[看上一组](boards-06.md)　·　[下一组](boards-08.md)　·　[五幅原画](gallery.md#batch-07)　·　[打印版](https://dolomitiaugust.github.io/library/dune/01-dune/boards-07.html)
 
 [![第二十九、三十镜。岳医生的银环和厄拉科斯的北半球。](boards/07-1.png)](boards/07-1.png)
 
