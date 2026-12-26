@@ -540,25 +540,143 @@
 
 `03.01`　静物远景　留住桌面的空处，等那一点绿光。
 
+[![先读完它](images/03-002.jpg)](https://dolomitiaugust.github.io/library/#exhalation/3/6)
+
+`03.02`　俯拍　按住纸角，手指停在第一行。
+
+> 旁白　先别把这页纸放下。
+
+[![掌心里的预测器](images/03-003.jpg)](https://dolomitiaugust.github.io/library/#exhalation/3/7)
+
+`03.03`　近景　翻开手掌，露出一盏小灯和一枚按钮。
+
+[![亮了](images/03-003b.jpg)](https://dolomitiaugust.github.io/library/#exhalation/3/8)
+
+`03.04`　固定特写　灯闪了一下。看右边，指尖还悬着。
+
+[![一秒以后](images/03-003c.jpg)](https://dolomitiaugust.github.io/library/#exhalation/3/9)
+
+`03.05`　固定特写　绿光熄灭，指腹才贴上按钮。
+
+> 旁白　每一次，都隔着整整一秒。
+
+[![这回等它](images/03-004.jpg)](https://dolomitiaugust.github.io/library/#exhalation/3/10)
+
+`03.06`　固定近景　手指悬在半空，等绿灯先亮。
+
+[![窗影过去了](images/03-004b.jpg)](https://dolomitiaugust.github.io/library/#exhalation/3/11)
+
+`03.07`　固定近景　指尖没挪，窗影从左边移到右边。
+
+> 旁白　只管等下去，它就一直暗着。
+
+[![抢先](images/03-004c.jpg)](https://dolomitiaugust.github.io/library/#exhalation/3/12)
+
+`03.08`　大特写　他忽然决定抢按。瞳孔里已映出绿光。
+
+[![还是迟了](images/03-004d.jpg)](https://dolomitiaugust.github.io/library/#exhalation/3/13)
+
+`03.09`　匹配剪辑　从瞳孔切到圆形按钮，手指落下。
+
+> 旁白　这一回，也分毫不差。
+
 [![早到一秒的光](images/03-005.jpg)](https://dolomitiaugust.github.io/library/#exhalation/3/2)
 
-`03.02`　大特写　镜头贴近绿灯，右边的按钮没有动。
+`03.10`　大特写　倒回一秒。灯亮时，按钮还没动。
+
+[![伸手之前](images/03-006.jpg)](https://dolomitiaugust.github.io/library/#exhalation/3/14)
+
+`03.11`　大特写　盯住指尖和按钮之间的空隙。
+
+> 旁白　听过多少遍，都比不上亲手试一次。
 
 [![桌前的较量](images/03-007.jpg)](https://dolomitiaugust.github.io/library/#exhalation/3/3)
 
-`03.03`　俯拍　两只手都停一下，别碰到按钮。
+`03.12`　俯拍　绿灯闪过。两只手都还没碰到按钮。
 
 > 旁白　谁都想抢在那一秒前面。
 
+[![一秒到了](images/03-007a.jpg)](https://dolomitiaugust.github.io/library/#exhalation/3/15)
+
+`03.13`　固定俯拍　一秒过去，红袖那只手按下按钮。
+
+[![收手](images/03-007b.jpg)](https://dolomitiaugust.github.io/library/#exhalation/3/16)
+
+`03.14`　固定中景　两只手退开，预测器留在桌子中央。
+
+[![差一点](images/03-007c.jpg)](https://dolomitiaugust.github.io/library/#exhalation/3/17)
+
+`03.15`　近景　手伸向饭勺，在碰到柄前停住。
+
+[![一碗饭](images/03-007d.jpg)](https://dolomitiaugust.github.io/library/#exhalation/3/18)
+
+`03.16`　固定镜头　窗影慢慢移过桌面，勺子还在原处。
+
+> 旁白　有的人连一口饭也不再往嘴里送。
+
+[![目光](images/03-008.jpg)](https://dolomitiaugust.github.io/library/#exhalation/3/19)
+
+`03.17`　近景　指尖从枕边划过，只有眼珠跟着转。
+
+[![床边的劝说](images/03-009a.jpg)](https://dolomitiaugust.github.io/library/#exhalation/3/20)
+
+`03.18`　双人近景　医生伸手比画，他转头望向医生。
+
+[![最后几个字](images/03-009b.jpg)](https://dolomitiaugust.github.io/library/#exhalation/3/21)
+
+`03.19`　特写　推近他的侧脸，等那句话说完。
+
+> 旁白　那时候，我还不知道这件事。
+
 [![无言的病房](images/03-009.jpg)](https://dolomitiaugust.github.io/library/#exhalation/3/4)
 
-`03.04`　双人中景　医生等着回答，病人的视线移向窗外。
+`03.20`　双人中景　医生等他再开口。他转头望向窗外。
+
+[![另一只手](images/03-010.jpg)](https://dolomitiaugust.github.io/library/#exhalation/3/22)
+
+`03.21`　匹配剪辑　回到那碗饭。换成红袖口，勺子抬起。
+
+> 旁白　也有人照旧吃饭，照旧过日子。
+
+[![归于一点](images/03-011.jpg)](https://dolomitiaugust.github.io/library/#exhalation/3/23)
+
+`03.22`　示意镜头　弧线一圈圈收紧，最后停在一点。
+
+[![另一条轨迹](images/03-011b.jpg)](https://dolomitiaugust.github.io/library/#exhalation/3/24)
+
+`03.23`　示意镜头　同样的底色，另一条线反复折回。
+
+> 旁白　即使算不出下一步，轨迹也早已定了。
 
 [![给一年前的信](images/03-012.jpg)](https://dolomitiaugust.github.io/library/#exhalation/3/5)
 
-`03.05`　叠化　信号向左倒走，落回一年前。
+`03.24`　叠化　信号向左倒走，落回一年前。
 
-> 旁白　我从一年后发来这封信。现在，请把它当成你自己的选择。
+> 旁白　你读到这封信的时候，离我写下它还差一年。
+
+[![读到这里](images/03-012b.jpg)](https://dolomitiaugust.github.io/library/#exhalation/3/25)
+
+`03.25`　俯拍　回到开头那张纸，指尖已移到下方。
+
+> 旁白　请照常做决定。就当你的每个决定都要紧。
+
+[![那一点距离](images/03-013.jpg)](https://dolomitiaugust.github.io/library/#exhalation/3/26)
+
+`03.26`　回闪　回到那只手，勺柄仍在指尖之外。
+
+> 旁白　这封信改变不了会有多少人停下来。
+
+[![发送之前](images/03-013b.jpg)](https://dolomitiaugust.github.io/library/#exhalation/3/27)
+
+`03.27`　固定近景　切回发信端，指尖悬在通信键上方。
+
+> 旁白　那么，我为什么还要发出这封信？
+
+[![按下](images/03-014.jpg)](https://dolomitiaugust.github.io/library/#exhalation/3/28)
+
+`03.28`　固定近景　手指落下。通信键沉到底，停住。
+
+> 旁白　连我也没得选。
 
 [返回篇目](#呼吸--分镜图册)
 
