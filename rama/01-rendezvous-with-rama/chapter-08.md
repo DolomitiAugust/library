@@ -251,3 +251,5 @@
 ---
 
 [第七章　两个妻子](chapter-07.md)　·　[回到目录](README.md)
+
+[接着读第九章《勘察》](chapter-09.md)　·　[在线翻页](https://dolomitiaugust.github.io/library/rama/01-rendezvous-with-rama/#09-01)

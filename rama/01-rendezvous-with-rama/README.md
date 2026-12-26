@@ -2,9 +2,9 @@
 
 阿瑟·克拉克　·　罗摩系列第一部　·　46 章
 
-**[在线阅读《穿过中轴区》](https://dolomitiaugust.github.io/library/rama/01-rendezvous-with-rama/#08-01)**　·　[从第一章开始](https://dolomitiaugust.github.io/library/rama/01-rendezvous-with-rama/#01-01)　·　[全部章节分镜](storyboard.md)（含剧透）
+**[在线阅读《勘察》](https://dolomitiaugust.github.io/library/rama/01-rendezvous-with-rama/#09-01)**　·　[从第一章开始](https://dolomitiaugust.github.io/library/rama/01-rendezvous-with-rama/#01-01)　·　[全部章节分镜](storyboard.md)（含剧透）
 
-[![照明弹照出环绕诺顿的圆筒世界](../../shelf/rama/08-22.webp)](https://dolomitiaugust.github.io/library/rama/01-rendezvous-with-rama/#08-01)
+[![暗蓝的柱面海中央，纽约岛的高塔投下长影](../../shelf/rama/09-13.webp)](https://dolomitiaugust.github.io/library/rama/01-rendezvous-with-rama/#09-01)
 
 | 章节 | 分镜 | 手稿 PDF | 制作记录 |
 |---|---|---|---|
@@ -16,10 +16,11 @@
 | [第六章　委员会](chapter-06.md) | 12 场 36 镜 | [12 页](output/pdf/committee-storyboard.pdf) | [旁白与场记](chapter-06-script.md) · [画风与道具](chapter-06-art.md) |
 | [第七章　两个妻子](chapter-07.md) | 9 场 27 镜 | [9 页](output/pdf/two-wives-storyboard.pdf) | [旁白与场记](chapter-07-script.md) · [画风与道具](chapter-07-art.md) |
 | [第八章　穿过中轴区](chapter-08.md) | 11 场 33 镜 | [11 页](output/pdf/axis-storyboard.pdf) | [旁白与场记](chapter-08-script.md) · [画风与道具](chapter-08-art.md) |
+| [第九章　勘察](chapter-09.md) | 17 场 51 镜 | [17 页](output/pdf/survey-storyboard.pdf) | [旁白与场记](chapter-09-script.md) · [画风与道具](chapter-09-art.md) |
 
 阅读时点画面两侧或用左右键翻页，手机可滑动。点页码选镜头，点“导演手记”查看取景、音效和整章手稿。旁白据小说改写，声效以文字标注。
 
-**已完成 225 镜**，共 222 幅独立原画。全书暂按 35 批、388 镜和 1 幅封面规划。下一章是第 9 章《勘察》。
+**已完成 276 镜**，共 273 幅独立原画。全书暂按 35 批、435 镜和 1 幅封面规划。下一章是第 10 章《深入黑暗》。
 
 ## 画面怎么讲故事
 
@@ -33,7 +34,7 @@
 | 章节 | 读图线索 | 正文镜数 |
 |---|---|---:|
 | 1–5 | 天空里的陌生来客 | 129 |
-| 6–10 | 第一道门后 | 106 |
+| 6–10 | 第一道门后 | 153 |
 | 11–15 | 阶梯、平原和海岸 | 21 |
 | 16–20 | 罗摩的清晨 | 19 |
 | 21–25 | 渡海与试飞 | 23 |
@@ -41,7 +42,7 @@
 | 31–36 | 营救与新发现 | 26 |
 | 37–41 | 迫近的危机 | 17 |
 | 42–46 | 最后一次探访 | 22 |
-| **合计** | **46 章** | **388** |
+| **合计** | **46 章** | **435** |
 
 选图时给需要“等待”的段落留空间。比如第 5 章，手轮陷在墙里、被拉出来、转不动、换方向、门缝亮起，这组动作必须能按顺序认出来。遇到会议场景，只画能帮助理解新发现的物件或人物反应。
 
