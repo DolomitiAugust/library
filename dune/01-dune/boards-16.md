@@ -1,6 +1,6 @@
 # 沙丘 · 早餐前的秘密
 
-[从第七十六镜开始](https://dolomitiaugust.github.io/library/dune/01-dune/#D076)　·　[看上一组](boards-15.md)　·　[四幅原画](gallery.md#batch-16)　·　[打印版](https://dolomitiaugust.github.io/library/dune/01-dune/boards-16.html)
+[从第七十六镜开始](https://dolomitiaugust.github.io/library/dune/01-dune/#D076)　·　[看上一组](boards-15.md)　·　[下一章](boards-17.md)　·　[四幅原画](gallery.md#batch-16)　·　[打印版](https://dolomitiaugust.github.io/library/dune/01-dune/boards-16.html)
 
 [![第七十六、七十七镜。验毒仪的探臂悬在盘子上方。保罗想起进城那天，街边的人仰头望着他。](boards/16-1.png)](boards/16-1.png)
 
