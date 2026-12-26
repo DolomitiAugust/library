@@ -52,4 +52,12 @@
 
 [从散落的画纸读起](https://dolomitiaugust.github.io/library/fall-of-hyperion/#F109)　·　[九页手稿](chapter-06/Fall-of-Hyperion-06.pdf)　·　[二十七幅画](chapter-06/gallery.md)　·　[旁白与场记](chapter-06/continuity.md)　·　[绘制记录](chapter-06/art-direction.md)　·　[前六章原画与离线版](https://github.com/DolomitiAugust/library/releases/tag/fall-of-hyperion-06)
 
-六章共 135 镜，45 页手稿，试排 21 分 52 秒。点画面放大，用方向键或左右轻扫翻镜。「看手稿」可以按页翻阅。书签保存在当前浏览器。
+## [第七章　被取代的神](chapter-07/README.md)
+
+[![星海里的会议桌](chapter-07/images/F136.webp)](https://dolomitiaugust.github.io/library/fall-of-hyperion/#F136)
+
+散会了，屋里只剩下赛文。前线的声音忽然大了起来。
+
+[从灰地毯读起](https://dolomitiaugust.github.io/library/fall-of-hyperion/#F136)　·　[十页手稿](chapter-07/Fall-of-Hyperion-07.pdf)　·　[三十幅画](chapter-07/gallery.md)　·　[旁白与场记](chapter-07/continuity.md)　·　[绘制记录](chapter-07/art-direction.md)　·　[前七章原画与离线版](https://github.com/DolomitiAugust/library/releases/tag/fall-of-hyperion-07)
+
+七章共 165 镜，55 页手稿，试排 27 分 32 秒。点画面放大，用方向键或左右轻扫翻镜。「看手稿」可以按页翻阅。书签保存在当前浏览器。

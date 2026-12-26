@@ -180,3 +180,7 @@ html:has(dialog[open]){overflow:hidden}dialog{color:var(--ink);background:var(--
 @media(min-width:751px) and (max-width:840px),(max-width:312px){
  #chapters a{display:grid;gap:.1rem}
 }
+@media(min-width:1240px),(min-width:490px) and (max-width:750px){
+ #chapters{grid-template-columns:repeat(4,minmax(0,1fr));column-gap:.54rem}
+ #chapters a strong{font-size:clamp(16px,1.23vw,21px)}
+}
