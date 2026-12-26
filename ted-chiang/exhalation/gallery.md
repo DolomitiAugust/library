@@ -2798,128 +2798,976 @@
 
 `09.02`　过肩　先对焦钟面，再移向奈特的手机。
 
+[![头一声铃](images/09-003.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/30)
+
+`09.03`　中景　橙色衣领从门铃下经过。奈特抬头。
+
+> 旁白　进来的不是莫罗。
+
+[![有人卖棱镜](images/09-005.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/31)
+
+`09.04`　近景　将箱子转半圈，让读数朝向奈特。
+
+[![还有九成](images/09-005b.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/32)
+
+`09.05`　特写　贴近箱子的一端，手指停在余量条下。
+
+> 旁白　才激活半年。数据簿还剩九成。
+
+[![等上线](images/09-006.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/33)
+
+`09.06`　双人中景　把钟留在两人之间。橙衫男人先开口。
+
+[![就绪](images/09-008.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/34)
+
+`09.07`　特写　一排按键下，另一盏小灯亮了。
+
+[![回信](images/09-010.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/35)
+
+`09.08`　插入　第一行下面，隔了几秒才跳出第二行。
+
+[![接通了](images/09-012.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/36)
+
+`09.09`　主观近景　切到视频。先认出她的脸。
+
+> 旁白　屏幕那头也坐着一个奈特。
+
 [![另一边的项链](images/09-015.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/3)
 
-`09.03`　过肩　越过奈特的肩头，推近屏幕上的项链。
+`09.10`　过肩　越过奈特的肩头，推近屏幕上的项链。
+
+[![报价](images/09-016.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/37)
+
+`09.11`　反打　回到柜台对面。男人垂下眼。
+
+> 旁白　这和他想的价钱差得远了。
+
+[![第二声铃](images/09-028.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/38)
+
+`09.12`　中景　还是那个门口。橙衫男人把箱子带走了。
+
+[![第三声铃](images/09-030.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/39)
+
+`09.13`　中景　门铃再响。这次纸箱后面露出一副眼镜。
+
+> 旁白　总算赶到了。
+
+[![还差几秒](images/09-033.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/40)
+
+`09.14`　全景　三个隔间并排，先看中间那只钟。
+
+[![四点整](images/09-033b.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/41)
+
+`09.15`　全景　分针到顶。三块屏幕同时亮起来。
+
+[![回到办公室](images/09-034.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/42)
+
+`09.16`　双人中景　柜台退出画面。莫罗在桌旁坐下。
+
+[![疗养院](images/09-041.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/43)
+
+`09.17`　插入　莫罗的话音还在。切到靠着枕头的老人。
+
+> 旁白　听看护说，她可能只剩一两个月。
+
+[![有个主意](images/09-043.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/44)
+
+`09.18`　近景　莫罗摸着下巴，眼睛转向奈特。
+
+[![今晚呢](images/09-048.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/45)
+
+`09.19`　近景　她略一耸肩。说到互助会就打住。
+
+> 旁白　她觉得有点进展了。
 
 [![棱镜展开](images/09-050.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/4)
 
-`09.04`　物件特写　箱盖抬起，等其中一盏灯亮。
+`09.20`　物件特写　箱盖抬起，等其中一盏灯亮。
 
-> 旁白　同一只箱子，那一边却亮了另一种颜色。
+[![红与蓝](images/09-050b.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/46)
+
+`09.21`　并置　只留同一台棱镜的两排灯，左右各亮一盏。
+
+> 旁白　灯色不同的那一刻起，两边可以互通消息。
+
+[![用掉一位](images/09-051.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/47)
+
+`09.22`　示意　一颗亮点离开队列，原位空着。
+
+> 旁白　传一比特，就少一个可用的离子。
+
+[![共用的便笺簿](images/09-052.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/48)
+
+`09.23`　插入　手指掀起第一页。露出底下整叠纸。
+
+[![撕到最后](images/09-052b.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/49)
+
+`09.24`　插入　再掀一页。下面只剩硬纸板。
+
+> 旁白　纸用完了，谁也递不出下一句话。
+
+[![几小时](images/09-053.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/50)
+
+`09.25`　并置　把屏幕上的脸和薄薄的纸叠放在一起。
+
+> 旁白　光打字够用一辈子，视频通话几小时就能用光。
+
+[![四点钟](images/09-055.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/51)
+
+`09.26`　空镜　先看分针，再落到空着的扶手椅上。
+
+[![开门见山](images/09-056.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/52)
+
+`09.27`　过肩　越过丹娜的肩，看特蕾莎刚坐下便开了口。
+
+> 旁白　她中午去了一趟水晶球公司。
+
+[![五年前的求婚](images/09-058.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/53)
+
+`09.28`　插入　从她的话切到一枚戒指，留出两侧的空白。
+
+> 旁白　要是那时答应了安德鲁呢？
+
+[![往前找](images/09-060.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/54)
+
+`09.29`　示意　从求婚前激活的棱镜，分出两个特蕾莎。
 
 [![没有找到的婚礼](images/09-064.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/5)
 
-`09.05`　双人全景　空椅留在两人之间，等特蕾莎抬头。
+`09.30`　双人全景　空椅留在两人之间，等特蕾莎抬头。
+
+[![一声叹息](images/09-068.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/55)
+
+`09.31`　特写　她垂下眼睛，终于吐出一口气。
+
+> 旁白　只要找到那个人，她就一定会追问下去。
+
+[![害怕的答案](images/09-072.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/56)
+
+`09.32`　插入　切回那枚戒指。旁边多了一枚素圈。
+
+> 旁白　她最怕听说，那边的婚姻很幸福。
+
+[![等她开口](images/09-078.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/57)
+
+`09.33`　双人中景　丹娜没有接话。让中间的小桌多留一会儿。
+
+[![轮到丹娜](images/09-093.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/58)
+
+`09.34`　近景　从特蕾莎的追问切到丹娜合下的眼睛。
+
+> 旁白　哪一次选错了，丹娜自己清楚。
+
+[![第一台](images/09-097.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/59)
+
+`09.35`　示意　把镜头压低。一点光将穿过偏光滤镜。
+
+> 旁白　斯利通加准备用这台棱镜等上整整一年。
+
+[![半年后](images/09-098.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/60)
+
+`09.36`　插入　翻到另一个月份。这次只等一个月。
+
+> 旁白　他又激活一台，专门用来比对天气。
+
+[![第一杯](images/09-101.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/61)
+
+`09.37`　手部特写　莱尔把刚倒好的咖啡递给奈特。
+
+[![蓝灯亮了](images/09-102.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/62)
+
+`09.38`　回忆特写　切到莱尔当初盯着的指示灯。
+
+> 旁白　十个月前，蓝灯亮了。莱尔就换了工作。
+
+[![前排](images/09-103.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/63)
+
+`09.39`　空镜　在人群中间找出两张挨着的折叠椅。
 
 [![开会之前](images/09-106.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/6)
 
-`09.06`　中景　沿着两只杯子移到相邻的座位。
+`09.40`　中景　沿着两只杯子移到相邻的座位。
+
+[![我先来](images/09-108.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/64)
+
+`09.41`　近景　椅子还没坐热，莱尔就接过了话。
+
+[![周六下午](images/09-116.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/65)
+
+`09.42`　双人中景　贝卡笑起来，莱尔也笑了。
+
+[![说个不停](images/09-117.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/66)
+
+`09.43`　双人中景　两杯咖啡都没动，贝卡往后靠了一点。
+
+> 旁白　他竟然想让另一个贝卡替自己说几句好话。
+
+[![嫉妒](images/09-126.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/67)
+
+`09.44`　近景　从咖啡馆切回会场。莱尔没再看别人。
+
+[![奈特的设计](images/09-129.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/68)
+
+`09.45`　俯拍　奈特开口。一对耳环落在画面中央。
+
+> 旁白　她确实有家网店，这一点经得起查。
 
 [![同一对耳环](images/09-134.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/7)
 
-`09.07`　双人近景　莱尔看向奈特，叠入一对耳环。
+`09.46`　双人近景　莱尔看向奈特，叠入一对耳环。
 
 [![没有球袋的球台](images/09-136.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/8)
 
-`09.08`　顶拍　顺着球路，看两条轨迹渐渐分开。
+`09.47`　顶拍　顺着球路，看两条轨迹渐渐分开。
+
+[![两个氧分子](images/09-137.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/69)
+
+`09.48`　并置　接台球的走向。一边碰上，一边擦过。
+
+[![一小股风](images/09-138.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/70)
+
+`09.49`　示意　把镜头拉开，几道气流绕着一点打转。
+
+[![一个月后](images/09-139.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/71)
+
+`09.50`　同景对照　两边对齐同一幢楼。一边出太阳，一边落雨。
+
+> 旁白　一个月后，同一天的两份天气预报已经大不相同。
+
+[![换一位来访者](images/09-142.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/72)
+
+`09.51`　中景　来访者换成豪尔赫。丹娜的嘴角松了些。
 
 [![停车场](images/09-143.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/9)
 
-`09.09`　远景　沿停车线移向车轮，豪尔赫留在远处。
+`09.52`　远景　沿停车线移向车轮，豪尔赫留在远处。
 
 > 旁白　四个星期前，停车场里只有豪尔赫一个人。
 
+[![万花筒](images/09-144.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/73)
+
+`09.53`　过肩　豪尔赫先低头，才提起那家代理公司。
+
+> 旁白　他想知道，别的自己会不会也扎破轮胎。
+
+[![六段录像](images/09-148.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/74)
+
+`09.54`　插入　六张相同的脸并排出现，各停在一帧。
+
+> 旁白　六个人都动过念头。没有一个真动了手。
+
+[![忍住的那一个](images/09-150.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/75)
+
+`09.55`　特写　切到另一个停车场，轮胎还是圆的。
+
+[![安心](images/09-158.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/76)
+
+`09.56`　近景　仰起一点下巴，嘴角弯起来。
+
+[![没解释的症状](images/09-165.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/77)
+
+`09.57`　过肩　丹娜顺着他的比喻，接着问了一句。
+
+> 旁白　可当初那些症状，又是从哪儿来的？
+
+[![同一个名字](images/09-172.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/78)
+
+`09.58`　并置　两条分支里，襁褓向不同的方向偏了一点。
+
+> 旁白　两边都叫他迪伦。两个迪伦却是兄弟。
+
+[![一年到期](images/09-173.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/79)
+
+`09.59`　示意　将两份结果上下对照。亮格的位置错开。
+
+> 旁白　这段时间里，两边一直没有通信。
+
+[![剩下的几家](images/09-176.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/80)
+
+`09.60`　全景　隔板从中间切开桌面。两台棱镜闲着。
+
+> 旁白　如今，想用棱镜的人大多在家就能用。
+
 [![病床上的通话](images/09-178.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/10)
 
-`09.10`　侧面中景　从枕边的脸移向屏幕里的脸。
+`09.61`　侧面中景　从枕边的脸移向屏幕里的脸。
+
+[![门外的耳机](images/09-178b.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/81)
+
+`09.62`　并置　隔一道墙，把视线从屏幕引到莫罗耳边。
+
+[![收好机器](images/09-181.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/82)
+
+`09.63`　俯拍　合上棱镜。纸箱的两片侧翼还敞着。
+
+[![临走前的建议](images/09-183.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/83)
+
+`09.64`　中景　回到病床边。纸箱隔在两人中间。
+
+> 旁白　莫罗提议把遗产留给另一边的她。
+
+[![一条假消息](images/09-189.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/84)
+
+`09.65`　插入　给那篇假报道一个近景。手指压住纸边。
+
+> 旁白　他说，下个月再转，就得缴一半的税。
+
+[![事先说好](images/09-192.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/85)
+
+`09.66`　特写　切回店里。第二条消息在屏幕上冒出来。
+
+> 旁白　他得请另一个自己把这场戏演下去。
+
+[![三个月前](images/09-194.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/86)
+
+`09.67`　特写　倒回传单钉上公告板的那天。
+
+[![咖啡还热着](images/09-198.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/87)
+
+`09.68`　中景　让传单退到左边。莫罗侧耳听。
+
+> 旁白　莱尔说，在他连着的分支里，死的是斯科特。
+
+[![去首映式的路上](images/09-201.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/88)
+
+`09.69`　插入　只留两道迎面扫来的车灯。
+
+[![去交个朋友](images/09-202.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/89)
+
+`09.70`　双人中景　回到办公室。传单又摆在两人面前。
+
+> 旁白　莫罗把接近莱尔的差事交给了奈特。
+
+[![留下的客机](images/09-206.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/90)
+
+`09.71`　远景　机轮停在跑道上，不切到事故现场。
+
+> 旁白　另一边传来消息。这一边赶得及停飞。
+
+[![两份头条](images/09-208.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/91)
+
+`09.72`　俯拍　摊开同一天的两份报纸。指尖沿着头条走。
+
+[![头一回来](images/09-212.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/92)
+
+`09.73`　近景　留在奈特脸上。她握着杯子，忍住没插嘴。
+
+> 旁白　一开始，她不大明白这些人有什么好难过的。
+
+[![三封录取信](images/09-215.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/93)
+
+`09.74`　示意　三封信摊开。扎蕾娜只想着没来的那一封。
+
+> 旁白　另一个分支里，扎蕾娜的侄女进了最想去的学校。
 
 [![说到侄女时](images/09-217.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/11)
 
-`09.11`　手部特写　纸巾越来越碎，咖啡杯留在旁边。
+`09.75`　手部特写　纸巾越来越碎，咖啡杯留在旁边。
+
+[![求助](images/09-222.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/94)
+
+`09.76`　中景　莱尔转向丹娜。她把话题拉回申请材料。
+
+[![谁能料到](images/09-236.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/95)
+
+`09.77`　特写　手又伸向了碎纸，这一回停住了。
+
+[![面试那天](images/09-243.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/96)
+
+`09.78`　插入　一双舞鞋。旁边立着姐姐的水瓶。
+
+> 旁白　那次，她偷偷往姐姐的水里加了咖啡因。
+
+[![失态的一瞬](images/09-244.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/97)
+
+`09.79`　特写　丹娜闭了闭眼，嘴角绷紧。
+
+[![有人看见](images/09-245.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/98)
+
+`09.80`　特写　丹娜恢复了平静。画面左边露出奈特的脸。
+
+> 旁白　奈特想知道，丹娜做过什么。
+
+[![暂不通话](images/09-247.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/99)
+
+`09.81`　静物　箱子层层叠放。保持几秒安静。
+
+> 旁白　有的机器一开就收起来，等上好几年才值钱。
+
+[![近况](images/09-249.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/100)
+
+`09.82`　并置　左边是留下的相框，右边是刚更新的照片。
+
+> 旁白　有人付钱，只想知道爱人如今会是什么样子。
+
+[![空下来的病房](images/09-251.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/101)
+
+`09.83`　空镜　回到疗养院。床边只剩空桌。
+
+> 旁白　老太太去世了，钱早已转进了假账户。
+
+[![午餐](images/09-252.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/102)
+
+`09.84`　俯拍　两份卷饼，两杯汽水。莫罗先开口。
+
+[![等不下去了](images/09-260.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/103)
+
+`09.85`　中景　莫罗往前倾，杯子留在两个人中间。
+
+> 旁白　他想把莱尔的生活弄得更糟，逼他放手。
+
+[![再见几次](images/09-263.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/104)
+
+`09.86`　近景　切到奈特。她抬眼看向桌子那头。
+
+> 旁白　万一只剩这点盼头，莱尔还肯卖吗？
 
 [![卷饼午餐](images/09-266.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/12)
 
-`09.12`　低机位　纸团掠过桌面，跟到废纸篓边。
+`09.87`　低机位　纸团掠过桌面，跟到废纸篓边。
+
+[![说是卖了](images/09-269.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/105)
+
+`09.88`　中景　奈特宣布卖掉了棱镜，悄悄看莱尔的反应。
 
 [![回望走廊](images/09-271.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/13)
 
-`09.13`　侧面中景　钥匙停在锁里，焦点转到走廊尽头。
+`09.89`　侧面中景　钥匙停在锁里，焦点转到走廊尽头。
+
+[![学费](images/09-278.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/106)
+
+`09.90`　中景　文妮莎催着要学费。丹娜还站在门边。
+
+[![看着她走](images/09-288.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/107)
+
+`09.91`　过肩　文妮莎走远了，丹娜还望着她。
+
+> 旁白　丹娜已经答应，明天就给她钱。
+
+[![那时的她们](images/09-289.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/108)
+
+`09.92`　回忆近景　从空走廊切到两张凑在一起的笑脸。
+
+> 旁白　高中时，她们什么话都肯告诉对方。
+
+[![房门开了](images/09-291.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/109)
+
+`09.93`　俯拍　梳妆台上两排药片。老师的影子从左边压进来。
+
+[![推给她](images/09-295.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/110)
+
+`09.94`　过肩　越过老师的肩，只留丹娜一个人开口。
+
+> 旁白　她说，药片全是文妮莎的。
 
 [![门卡与两排药片](images/09-296.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/14)
 
-`09.14`　低机位　从两排药片抬起，停在文妮莎脸上。
+`09.95`　低机位　从两排药片抬起，停在文妮莎脸上。
 
-> 旁白　十五年前，丹娜本有时间把那句话收回去。
+> 旁白　那时候，丹娜原本来得及改口。
+
+[![欠她的](images/09-300.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/111)
+
+`09.96`　近景　回到教堂走廊。那块亮光里已没有人。
+
+> 旁白　她明白文妮莎为什么总来找她。她还是肯给。
+
+[![借手机掩护](images/09-302.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/112)
+
+`09.97`　中景　奈特靠着墙，手机举到耳边。
+
+[![追出去](images/09-303.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/113)
+
+`09.98`　中景　换到楼外，让前面的人停下来回头。
 
 [![两杯酒水](images/09-313.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/15)
 
-`09.15`　插入镜头　横移，先拍威士忌，再拍蔓越莓汽水。
+`09.99`　插入镜头　横移，先拍威士忌，再拍蔓越莓汽水。
+
+[![酒吧里](images/09-316.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/114)
+
+`09.100`　双人近景　文妮莎忽然提高嗓门。后座有人转头。
+
+> 旁白　那天晚上，丹娜的话，她一直记到现在。
+
+[![旧钥匙](images/09-320.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/115)
+
+`09.101`　插入　切到奈特记得的那把锁。钥匙不动。
+
+> 旁白　她也怪过父母。谁叫他们换了锁呢？
+
+[![成年礼](images/09-322.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/116)
+
+`09.102`　俯拍　把合着的箱子摆在襁褓旁边。
+
+> 旁白　商家劝父母现在激活，等孩子长大再打开。
+
+[![各做一半](images/09-323.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/117)
+
+`09.103`　俯拍　隔着分界，两根手指对照各自的成果。
+
+> 旁白　有时活儿干完了，数据簿却不够传回成果了。
+
+[![第一个发言](images/09-329.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/118)
+
+`09.104`　中景　莱尔先开口，咖啡还端在手上。
+
+[![听到一半](images/09-332.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/119)
+
+`09.105`　特写　奈特看向画外。眼睛一眨不眨。
+
+> 旁白　他打算和另一个自己做朋友吗？
+
+[![说完了](images/09-333.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/120)
+
+`09.106`　近景　切回莱尔。他低下头，接着把话说完。
+
+> 旁白　莱尔决定卖掉棱镜。
+
+[![松口气](images/09-334.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/121)
+
+`09.107`　特写　切回同一机位。奈特合了合眼。
+
+[![散会了](images/09-342.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/122)
+
+`09.108`　双人中景　等中间的椅子空下来，奈特才提到那家店。
+
+[![见过这张传单](images/09-345.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/123)
+
+`09.109`　插入　推近公告板，认出传单上的小提箱。
 
 [![赴约](images/09-350.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/16)
 
-`09.16`　纵深构图　让莱尔提着蓝箱子走近，奈特留在前景。
+`09.110`　纵深构图　让莱尔提着蓝箱子走近，奈特留在前景。
 
 > 旁白　忙了几个月，到手的箱子这么普通。
 
+[![蓝色提手](images/09-352.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/124)
+
+`09.111`　特写　顺着莱尔的手臂，落到蓝箱的提手上。
+
+[![放上柜台](images/09-355.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/125)
+
+`09.112`　中景　提手松开，箱子放到莫罗面前。
+
+[![检查得有点久](images/09-357.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/126)
+
+`09.113`　俯拍　两只手还在敲键盘。留住这几秒。
+
+> 旁白　奈特知道，检查机器早该结束了。
+
+[![朝窗外看](images/09-358.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/127)
+
+`09.114`　近景　莱尔在画外道别。奈特一直看着窗外。
+
+> 旁白　她不敢和莫罗对视。
+
+[![两杯咖啡](images/09-362.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/128)
+
+`09.115`　空镜　店里的谈话渐远。两杯咖啡冒着热气。
+
+> 旁白　奈特打算再去一回互助会就走。
+
 [![只找到一张报纸](images/09-365.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/17)
 
-`09.17`　俯拍　指尖点住头版，右边留一块空桌面。
+`09.116`　俯拍　指尖点住头版，右边留一块空桌面。
+
+[![库房深处](images/09-366.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/129)
+
+`09.117`　中景　蓝箱搁到架子里面。手慢慢抽回来。
+
+[![有人进店](images/09-374.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/130)
+
+`09.118`　中景　门铃一晃，奈特转过去招呼来客。
+
+> 旁白　来人是厄尔森夫人的儿子格伦。
+
+[![枪口](images/09-385.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/131)
+
+`09.119`　过肩　格伦从夹克里拔出手枪。停在莫罗的脸上。
 
 [![两双举起的手](images/09-386.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/18)
 
-`09.18`　过肩　从厄尔森身后拍两人同时举手。
+`09.120`　过肩　从厄尔森身后拍两人同时举手。
+
+[![隔间里](images/09-390.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/132)
+
+`09.121`　主观镜头　从奈特的位置望过去，有人悄悄拿起手机。
+
+[![柜台上的手机](images/09-392.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/133)
+
+`09.122`　俯拍　第二部手机挨着第一部放下。
+
+> 旁白　格伦只想拿回母亲的两万美元。
+
+[![他走了](images/09-405.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/134)
+
+`09.123`　中景　门口一空，铃还在晃。莫罗松了口气。
+
+[![又响了一次](images/09-408.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/135)
+
+`09.124`　特写　切近门铃。铃舌撞向另一边。
 
 [![再次折返](images/09-409.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/19)
 
-`09.19`　近景　门铃轻晃，奈特回头。枪声留在画外。
+`09.125`　近景　门铃轻晃，奈特回头。枪声留在画外。
+
+[![库存里少了一个](images/09-411.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/136)
+
+`09.126`　近景　店里开始清点，切到家里那只蓝箱子。
+
+> 旁白　莱尔的箱子已经在奈特手里。
+
+[![在这边打字的人](images/09-412.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/137)
+
+`09.127`　近景　键盘两边各一只手。消息从右边送出。
+
+> 旁白　她得告诉莫罗，另一个他已经死了。
+
+[![等他回话](images/09-414.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/138)
+
+`09.128`　固定镜头　双手撤走。隔了很久，左边才多出几行。
 
 [![两份报纸](images/09-418.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/20)
 
-`09.20`　俯拍　从纸上移到屏幕，比较头版上的两张脸。
+`09.129`　俯拍　从纸上移到屏幕，比较头版上的两张脸。
 
 > 旁白　同一场车祸，那份报纸上死的是另一个人。
 
+[![六个月前](images/09-421.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/139)
+
+`09.130`　插入　相框里，斯科特和罗德里克挨得很近。
+
+> 旁白　从那场车祸起，奥内尔只给一个人当助理了。
+
+[![第三个人](images/09-423.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/140)
+
+`09.131`　想象　相框换成屏幕。斯科特站在屏幕外。
+
+> 旁白　倘若两个人都还活着，他去了，又算什么呢？
+
+[![门开了](images/09-426.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/141)
+
+`09.132`　中景　先露出蓝箱子，再看清提箱子的人。
+
+> 旁白　奥内尔没想到，奈特是个女人。
+
+[![先看到莫罗](images/09-429.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/142)
+
+`09.133`　过肩　奈特推过棱镜。对面的人戴着眼镜。
+
 [![同一间客厅](images/09-430.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/21)
 
-`09.21`　双人近景　画框位置对齐，两边的奥内尔穿着相同。
+`09.134`　双人近景　画框位置对齐，两边的奥内尔穿着相同。
+
+[![同一场首映](images/09-435.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/143)
+
+`09.135`　并置　把两份报纸摊平，视线停在两张照片上。
+
+> 旁白　连撞车的司机都一样。活下来的却换了人。
+
+[![试完再说](images/09-439.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/144)
+
+`09.136`　近景　莫罗回到屏幕前。奥内尔把棱镜推回去。
+
+> 旁白　莫罗坚持，等他们见过面再开价。
 
 [![台阶上的问题](images/09-441.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/22)
 
-`09.22`　低角度　沿扶手仰拍，奈特提着棱镜停在半途。
+`09.137`　低角度　沿扶手仰拍，奈特提着棱镜停在半途。
+
+[![还有一件事](images/09-442.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/145)
+
+`09.138`　反打　奈特在台阶上回头。让门沿留在右边。
+
+[![还是那杯咖啡](images/09-446.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/146)
+
+`09.139`　特写　杯口冒着热气。奈特伸出手。
+
+> 旁白　她又来了，原本只想说一声以后不来了。
+
+[![抢在一起](images/09-448.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/147)
+
+`09.140`　双人中景　两人一同开口，又一同停住。
+
+[![头一个发言](images/09-451.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/148)
+
+`09.141`　近景　留在奈特脸上。过一会儿，她才说下去。
+
+> 旁白　她这次没编故事。她说同事遇害了。
 
 [![第一次先发言](images/09-452.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/23)
 
-`09.23`　全景　奈特说完，听众都静了下来。
+`09.142`　全景　奈特说完，听众都静了下来。
+
+[![她想问的事](images/09-467.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/149)
+
+`09.143`　特写　声音突然高了。奈特停下，吸了口气。
+
+> 旁白　她只想弄清楚，自己怎么选，到底有没有用。
+
+[![转向丹娜](images/09-468.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/150)
+
+`09.144`　双人近景　沿着奈特的目光切到丹娜，等她想一想。
+
+[![多找的零钱](images/09-474.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/151)
+
+`09.145`　俯拍　切入丹娜举的例子。两枚硬币推过柜台。
+
+[![留下来](images/09-475.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/152)
+
+`09.146`　俯拍　从另一边伸来一只手，指尖压住硬币。
+
+> 旁白　奈特想来想去，觉得自己大概都会收下。
+
+[![推回去](images/09-479.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/153)
+
+`09.147`　俯拍　同一只手，试着把硬币推向收银台。
+
+> 旁白　今天还了，下次也许就容易一点。
+
+[![杯子还在手里](images/09-484.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/154)
+
+`09.148`　中景　回到地下室。奈特对丹娜点了点头。
+
+[![第二次来访](images/09-486.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/155)
+
+`09.149`　双人中景　挂画没换。奈特面前坐着斯科特。
+
+[![招手](images/09-487.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/156)
+
+`09.150`　中景　两个奥内尔同时招呼身旁的人靠过来。
+
+[![罗德里克](images/09-488.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/157)
+
+`09.151`　主观特写　男人出现在屏幕里。泪水顺着面颊淌下来。
+
+[![斯科特](images/09-488b.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/158)
+
+`09.152`　反打特写　在同一高度接住另一张脸上的泪痕。
+
+> 旁白　他们都已经独自过了半年。
+
+[![开价](images/09-492.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/159)
+
+`09.153`　近景　莫罗报出数字。注意奈特抬起的眉毛。
 
 [![握紧的手](images/09-494.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/24)
 
-`09.24`　双人近景　从屏幕移到斯科特和奥内尔握着的手。
+`09.154`　双人近景　从屏幕移到斯科特和奥内尔握着的手。
+
+[![关机](images/09-495.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/160)
+
+`09.155`　空镜　屏幕骤然暗下。挂画还在原处。
+
+> 旁白　没收到钱，莫罗不肯把棱镜留下。
+
+[![转账](images/09-498.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/161)
+
+`09.156`　俯拍　左边点了发送。右边亮起来，没人去按。
+
+[![奥内尔的疑问](images/09-504.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/162)
+
+`09.157`　双人中景　奥内尔看着奈特。奈特一直盯着桌面。
+
+> 旁白　她能理解莫罗为什么要收钱。可是奈特呢？
+
+[![听完](images/09-512.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/163)
+
+`09.158`　近景　奥内尔说完最后一句，奈特仍没抬眼。
 
 [![悬停](images/09-513.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/25)
 
-`09.25`　大特写　俯拍两部手机，手指悬停，先别切。
+`09.159`　大特写　俯拍两部手机，手指悬停，先别切。
 
-> 旁白　只差最后一步。奈特迟迟没有按下去。
+> 旁白　就差一步。奈特的手指停住了。
+
+[![几周后](images/09-515.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/164)
+
+`09.160`　双人中景　回到两把椅子之间。谁都没提那辆车。
+
+[![再查一次](images/09-516.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/165)
+
+`09.161`　近景　豪尔赫先开了口。丹娜的肩膀留在右边。
+
+> 旁白　他还想知道别的自己最近有没有动手。
+
+[![车轮](images/09-520.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/166)
+
+`09.162`　回想　掠过停车线，停到那辆车的左边。
+
+> 旁白　经理又惹火了他。
+
+[![这个房间里](images/09-523.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/167)
+
+`09.163`　反打　丹娜摊开一只手，话说得很慢。
+
+> 旁白　她想先谈谈，坐在眼前的这个人做了什么。
+
+[![静了一分钟](images/09-528.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/168)
+
+`09.164`　双人中景　回到原来的距离。豪尔赫低下头。
+
+[![他听成了什么](images/09-530.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/169)
+
+`09.165`　特写　眉梢抬高，话还没问完。
+
+> 旁白　他以为丹娜要他去向经理坦白。
+
+[![点头](images/09-534.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/170)
+
+`09.166`　近景　豪尔赫看着地面，小幅度地点头。
+
+> 旁白　他承认，那件事一直压在心上。
+
+[![接下来呢](images/09-534b.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/171)
+
+`09.167`　近景　不换机位。等他自己把头抬起来。
 
 [![咨询室的停顿](images/09-537.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/26)
 
-`09.26`　反打　越过豪尔赫的肩，等丹娜露出微笑。
+`09.168`　反打　越过豪尔赫的肩，等丹娜露出微笑。
+
+[![另一座城市](images/09-539.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/172)
+
+`09.169`　中景　窗边的纸箱还没有拆开。奈特站了一会儿。
+
+> 旁白　她没再去和莱尔他们告别。
+
+[![更大的一圈](images/09-540.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/173)
+
+`09.170`　全景　从人肩头望进去。奈特已经坐下。
+
+[![新面孔](images/09-542.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/174)
+
+`09.171`　近景　胡子灰白的组长转向新来的人。
+
+[![举手](images/09-543.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/175)
+
+`09.172`　近景　一只手举过头顶。让她自己报名字。
+
+> 旁白　她好几年没来过了，也一直没再碰毒品。
+
+[![还有话](images/09-544.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/176)
+
+`09.173`　近景　手落下。组长没催。她把后半句说出来。
+
+> 旁白　有些人她伤过，也许再没机会补偿了。
+
+[![那一秒](images/09-545.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/177)
+
+`09.174`　回想　回到那部手机。还没碰到按钮就切走。
+
+> 旁白　她试着想，一个更好的人会怎么做。
+
+[![平常的决定](images/09-546.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/178)
+
+`09.175`　近景　从指尖切回奈特。让她把话讲完。
+
+> 旁白　为什么做好事这么费劲？她想改的就是这个。
+
+[![欢迎](images/09-547.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/179)
+
+`09.176`　反打　组长朝她点头。把空隙留给下一位。
 
 [![转身倾听](images/09-548.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/27)
 
-`09.27`　中景　奈特转身，把画面让给开口的新人。
-
-> 旁白　搬家以后，奈特去了一场戒毒互助会。
+`09.177`　中景　奈特转身，把画面让给开口的新人。
 
 [![匿名包裹](images/09-550.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/28)
 
-`09.28`　俯拍　沿纸箱折边缓缓移向那张便笺。
+`09.178`　俯拍　沿纸箱折边缓缓移向那张便笺。
+
+[![只有收件人](images/09-550b.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/180)
+
+`09.179`　俯拍　便笺揭下来。屏幕上只有几段录像。
+
+> 旁白　纸箱上找不到寄件人。
+
+[![第一段](images/09-551.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/181)
+
+`09.180`　特写　从左上角开始。指尖点亮第一个图标。
+
+[![自己的声音](images/09-551b.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/182)
+
+`09.181`　过肩　平板上一张熟悉的脸，慢慢说起十五年前。
+
+> 旁白　又一个丹娜。她也记得那天晚上。
+
+[![她一个人](images/09-552.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/183)
+
+`09.182`　回忆　老师站在门口。丹娜把手指向自己。
+
+> 旁白　这一次，她把止痛药全认在自己名下。
+
+[![躲开](images/09-553.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/184)
+
+`09.183`　中景　走廊上，文妮莎把脸别向另一边。
+
+> 旁白　文妮莎每次见她都觉得内疚，后来干脆躲着她。
+
+[![要是一起担呢](images/09-554.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/185)
+
+`09.184`　屏幕特写　回到第一段录像，停在她皱起的眉间。
+
+> 旁白　她一直在想，也许当时该把实话说出来。
+
+[![第二段](images/09-555.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/186)
+
+`09.185`　特写　手指微微发颤，向右移了一个位置。
+
+[![她们两个人](images/09-556.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/187)
+
+`09.186`　回忆　还是那两排药片。这次手指转向两人之间。
+
+> 旁白　这个丹娜说了实话。两个人都被停学。
+
+[![发火](images/09-557.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/188)
+
+`09.187`　双人近景　文妮莎抬起下巴，丹娜垂下眼睛。
+
+> 旁白　文妮莎觉得，她们原本可以一起脱身。
+
+[![要是没说呢](images/09-558.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/189)
+
+`09.188`　屏幕特写　同样的取景，换一张略微倾斜的脸。
+
+> 旁白　她后悔的，恰好是当时说了实话。
+
+[![还有几段](images/09-559.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/190)
+
+`09.189`　过肩　再退回列表，逐个点开余下的文件。
+
+> 旁白　有的故事里压根没有止痛药。她们却都在自责。
+
+[![看完以后](images/09-560.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/191)
+
+`09.190`　近景　屏幕转向她。我们只能看见平板的背面。
+
+> 旁白　也许她不用再为文妮莎的一生负责。
+
+[![整整十五年](images/09-561.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/192)
+
+`09.191`　特写　切到文件信息。一格一年，数到第十五格。
+
+> 旁白　每段录像都来自十五年前激活的棱镜。
+
+[![一直存着](images/09-562.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/193)
+
+`09.192`　静物　暗处放着一只旧箱子。再看一眼指示灯。
+
+> 旁白　那时候的机器，存不了多少数据。
+
+[![剩下的纸](images/09-562b.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/194)
+
+`09.193`　插入　回到开头的便笺簿。最后一张翘起了角。
+
+> 旁白　也许传完这些录像，就连一页也不剩了。
 
 [![谁寄来的](images/09-563.jpg)](https://dolomitiaugust.github.io/library/#exhalation/9/29)
 
-`09.29`　近景　平板里外各留一张脸，纸箱仍在桌上。
+`09.194`　近景　平板里外各留一张脸，纸箱仍在桌上。
 
-> 旁白　这些棱镜启动至今，都恰好十五年。
+> 旁白　谁肯为她花这么多钱呢？
 
 [返回篇目](#呼吸--分镜图册)

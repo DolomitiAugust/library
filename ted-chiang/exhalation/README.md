@@ -22,6 +22,8 @@
 
 《脐》共 100 镜。先看[威廉敏娜递来的蛤壳](https://dolomitiaugust.github.io/library/#exhalation/8/58)，再翻到[木屋里的回想](https://dolomitiaugust.github.io/library/#exhalation/8/93)。往后翻一镜，看看指尖停在哪儿。
 
+《焦虑是自由引起的眩晕》共 194 镜。看过[丹娜记得的那一晚](https://dolomitiaugust.github.io/library/#exhalation/9/14)，再看平板上的[第一段录像](https://dolomitiaugust.github.io/library/#exhalation/9/182)和[第二段录像](https://dolomitiaugust.github.io/library/#exhalation/9/186)。门口站的还是那位老师。
+
 [![《商人和炼金术士之门》开场五镜](preview.jpg)](https://dolomitiaugust.github.io/library/#exhalation/1)
 
 | 九篇小说 | 分镜 | 手稿起页 |
@@ -34,10 +36,10 @@
 | [双面真相](https://dolomitiaugust.github.io/library/#exhalation/6) | 97 | 67 |
 | [大寂静](https://dolomitiaugust.github.io/library/#exhalation/7) | 56 | 88 |
 | [脐](https://dolomitiaugust.github.io/library/#exhalation/8) | 100 | 101 |
-| [焦虑是自由引起的眩晕](https://dolomitiaugust.github.io/library/#exhalation/9) | 29 | 121 |
+| [焦虑是自由引起的眩晕](https://dolomitiaugust.github.io/library/#exhalation/9) | 194 | 121 |
 
 [逐篇翻图](gallery.md)　·　[镜头调度与旁白](storyboard.md)（含剧透）
 
-手稿共 126 页，580 镜中有 272 段按情节另写的旁白。电子书将画面插在对应段落之后，九篇小说、后记、注释及原有六幅资料图均保留。文字采用嵌入式楷体，显示效果取决于阅读器设置。
+手稿共 162 页，745 镜中有 366 段按情节另写的旁白。电子书将画面插在对应段落之后，九篇小说、后记、注释及原有六幅资料图均保留。文字采用嵌入式楷体，显示效果取决于阅读器设置。
 
 离线阅读时，下载本目录，保留图片文件夹和网页的相对位置，打开 `index.html`。点图可逐镜翻看，支持方向键与左右滑动。
