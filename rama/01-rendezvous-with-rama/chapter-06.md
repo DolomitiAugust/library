@@ -273,3 +273,5 @@
 ---
 
 [第五章　首次出舱](chapter-05.md)　·　[回到目录](README.md)
+
+[接着读第七章《两个妻子》](chapter-07.md)　·　[在线翻页](https://dolomitiaugust.github.io/library/rama/01-rendezvous-with-rama/#07-01)
