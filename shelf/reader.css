@@ -175,3 +175,18 @@ body:has(.study[open]){overflow:hidden}
  .shot-digits button:active{background:var(--edge);color:var(--pencil)}
  .finding:not(.short) input{margin-bottom:0}
 }
+
+/* Four volumes */
+@media(min-width:661px) and (max-width:859px) and (min-height:501px){
+ .home .shelf{grid-template-columns:repeat(2,minmax(0,1fr));gap:38px 8%;max-width:540px;margin-top:3rem}
+ .home .meta{font-size:14px}
+}
+@media(min-width:860px), (orientation:landscape) and (max-height:500px){
+ .home .shelf{grid-template-columns:repeat(4,minmax(0,1fr));gap:3.6%}
+}
+@media(orientation:landscape) and (max-height:500px){
+ .home .shelf{width:min(100%,calc((100dvh - 94px - env(safe-area-inset-bottom))*3.18))}
+}
+@media(orientation:landscape) and (max-height:350px){
+ .home .shelf{width:min(100%,calc((100dvh - 64px - env(safe-area-inset-bottom))*3.15))}
+}
