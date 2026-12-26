@@ -43,7 +43,7 @@ function open({shots,groups,here,group,select,find,book,chapter,label}){
  const body=dlg.querySelector('.study-body')
  const tabs=dlg.querySelectorAll('[data-tab]')
  if(!groups.length)tabs[0].hidden=true
- let one=false, active=0
+ let one=false, active=-1, tab=-1, query='', resultTop=0
  function choose(){
   const [title,hint,...ids]=groups[group]
   const options=groups.map(([name,,first],k)=>'<option value="'+k+'">'+(oldBook?'':first+'　')+esc(name)+'</option>').join('')
@@ -52,9 +52,9 @@ function open({shots,groups,here,group,select,find,book,chapter,label}){
   const menu=body.querySelector('select')
   if(menu){
    menu.value=group
-   menu.onchange=()=>{group=+menu.value;choose();body.querySelector('select').focus()}
+   menu.onchange=()=>{group=+menu.value;active=-1;choose();body.querySelector('select').focus()}
   }
-  active=Math.max(0,ids.indexOf(here))
+  if(active<0)active=Math.max(0,ids.indexOf(here))
   const flip=body.querySelector('.flip')
   flip.onclick=()=>{
    one=!one
@@ -164,6 +164,11 @@ function open({shots,groups,here,group,select,find,book,chapter,label}){
    if(!empty && dlg.classList.contains('low-strip') && /^[0-9]+$/.test(q) &&
       +q*10>(chapter?shots.filter(s=>s.chapter===chapter).length:shots.length) && document.activeElement===field)field.blur()
   }
+  if(query){
+   field.value=query
+   field.oninput()
+   list.scrollTop=resultTop
+  }
   field.onkeydown=e=>{
    if(e.key==='Enter'&&!e.isComposing){
     e.preventDefault()
@@ -174,6 +179,12 @@ function open({shots,groups,here,group,select,find,book,chapter,label}){
   }
  }
  function switchTab(idx){
+  if(idx===tab)return
+  if(tab===1){
+   query=body.querySelector('input').value
+   resultTop=body.querySelector('.shot-list').scrollTop
+  }
+  tab=idx
   stopFinder()
   tabs.forEach((t,k)=>t.setAttribute('aria-pressed',String(k===idx)))
   dlg.classList.toggle('finding',idx===1)
