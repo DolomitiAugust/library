@@ -1,6 +1,6 @@
 # 沙丘 · 藏在座位下的东西
 
-[从第一百二十镜开始](https://dolomitiaugust.github.io/library/dune/01-dune/#D120)　·　[看上一组](boards-24.md)　·　[三幅原画](gallery.md#batch-25)　·　[打印版](https://dolomitiaugust.github.io/library/dune/01-dune/boards-25.html)
+[从第一百二十镜开始](https://dolomitiaugust.github.io/library/dune/01-dune/#D120)　·　[看上一组](boards-24.md)　·　[下一章](boards-26.md)　·　[三幅原画](gallery.md#batch-25)　·　[打印版](https://dolomitiaugust.github.io/library/dune/01-dune/boards-25.html)
 
 <a name="batch-25"></a>
 
