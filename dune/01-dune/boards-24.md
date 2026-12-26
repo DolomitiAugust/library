@@ -1,6 +1,6 @@
 # 沙丘 · 被带往夜色深处
 
-[从第一百一十三镜开始](https://dolomitiaugust.github.io/library/dune/01-dune/#D113)　·　[看上一组](boards-23.md)　·　[七幅原画](gallery.md#batch-24)　·　[打印版](https://dolomitiaugust.github.io/library/dune/01-dune/boards-24.html)
+[从第一百一十三镜开始](https://dolomitiaugust.github.io/library/dune/01-dune/#D113)　·　[看上一组](boards-23.md)　·　[下一章](boards-25.md)　·　[七幅原画](gallery.md#batch-24)　·　[打印版](https://dolomitiaugust.github.io/library/dune/01-dune/boards-24.html)
 
 <a name="batch-24"></a>
 
