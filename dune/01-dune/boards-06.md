@@ -1,6 +1,6 @@
 # 沙丘 · 训练室里的乐声
 
-[从第二十二镜开始](https://dolomitiaugust.github.io/library/dune/01-dune/#D022)　·　[看上一组](boards-05.md)　·　[七幅原画](gallery.md#batch-06)　·　[打印版](https://dolomitiaugust.github.io/library/dune/01-dune/boards-06.html)
+[从第二十二镜开始](https://dolomitiaugust.github.io/library/dune/01-dune/#D022)　·　[看上一组](boards-05.md)　·　[下一组](boards-07.md)　·　[七幅原画](gallery.md#batch-06)　·　[打印版](https://dolomitiaugust.github.io/library/dune/01-dune/boards-06.html)
 
 [![第二十二、二十三镜。哈瓦特的两声轻咳和一把椅子。](boards/06-1.png)](boards/06-1.png)
 
