@@ -1,0 +1,184 @@
+name: Library Safari reading test
+on:
+  push:
+    branches: ['qa/iphone-library-3232755']
+permissions:
+  contents: read
+jobs:
+  Safari:
+    runs-on: macos-26
+    timeout-minutes: 24
+    strategy:
+      fail-fast: false
+      matrix:
+        size: [standard, compact]
+    steps:
+      - name: Launch iOS Simulator and Safari
+        env:
+          SIZE: ${{ matrix.size }}
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/shots" "$RUNNER_TEMP/sun"
+          cd "$RUNNER_TEMP/sun"
+          ls -d /Applications/Xcode*app
+          for v in 26.2 26.3 26.4 26.1 26; do
+            X="/Applications/Xcode_$v.app/Contents/Developer"
+            if [[ -d "$X" ]]; then export DEVELOPER_DIR="$X"; sudo xcode-select -s "$X"; break; fi
+          done
+          echo "DEVELOPER_DIR=$DEVELOPER_DIR" >> "$GITHUB_ENV"
+          xcodebuild -version
+          xcrun simctl list runtimes
+          xcrun simctl list devices available -j > devices.json
+          python3 - <<'PY' | tee "$RUNNER_TEMP/shots/device.txt"
+          import os,json
+          d=json.load(open('devices.json'))['devices']
+          choices=['iPhone 16','iPhone 17','iPhone 16 Pro','iPhone 15'] if os.environ['SIZE']=='standard' else ['iPhone SE (3rd generation)','iPhone 13 mini','iPhone 16e','iPhone 17 Pro Max']
+          items=[(0 if k.endswith('iOS-26-2') else 1,choices.index(a['name']) if a['name'] in choices else 20,k,a['name'],a['udid']) for k,ds in d.items() if 'iOS-26-' in k for a in ds if a['name'].startswith('iPhone')]
+          _,_,runtime,name,udid=min(items)
+          print(name,runtime,udid)
+          open('udid','w').write(udid)
+          PY
+          udid=$(cat udid)
+          echo "UDID=$udid" >> "$GITHUB_ENV"
+          xcrun simctl boot "$udid"
+          open -a "$DEVELOPER_DIR/Applications/Simulator.app" --args -CurrentDeviceUDID "$udid"
+          xcrun simctl bootstatus "$udid" -b
+          url='https://dolomitiaugust.github.io/library/?qa=first0899079'
+          curl -fsSL --retry 3 "$url" | grep -F 'shelf/reader.js'
+          xcrun simctl openurl "$udid" "$url" || true
+      - name: Rotate, read and capture both orientations
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/sun"
+          if ! ruby -e 'require "xcodeproj"' 2>/dev/null; then gem install --user-install --no-document xcodeproj -v 1.27.0; fi
+          cat > Test.swift <<'SWIFT'
+          import XCTest
+          import Foundation
+          final class LibraryTests: XCTestCase {
+              @MainActor func testRead() {
+                  continueAfterFailure = true
+                  let d = XCUIDevice.shared
+                  d.orientation = .portrait
+                  let app = XCUIApplication(bundleIdentifier:"com.apple.mobilesafari")
+                  let web = app.webViews.firstMatch
+                  app.activate()
+                  func pause(_ s:Double=1.0) { Thread.sleep(forTimeInterval:s) }
+                  func shot(_ name:String) {
+                      pause(0.55)
+                      let a = XCTAttachment(screenshot:XCUIScreen.main.screenshot())
+                      a.name=name;a.lifetime = .keepAlways;add(a)
+                      let m = XCTAttachment(string:String(app.debugDescription.prefix(44000)))
+                      m.name=name+"-tree";m.lifetime = .keepAlways;add(m)
+                      print("SHELF \(name) \(d.orientation.rawValue) \(app.frame) \(web.exists ? web.frame : .zero)")
+                  }
+                  @discardableResult func tap(_ label:String)->Bool {
+                      let q=web.descendants(matching:.any).matching(NSPredicate(format:"label CONTAINS %@",label)).firstMatch
+                      if q.exists && q.isHittable { q.tap();return true }
+                      print("MISS \(label)");return false
+                  }
+                  func turn(_ o:UIDeviceOrientation) { d.orientation=o; pause(1.3) }
+                  func drag(_ x:Double,_ y:Double,_ x2:Double,_ y2:Double) {
+                      let a=app.coordinate(withNormalizedOffset:CGVector(dx:x,dy:y))
+                      let b=app.coordinate(withNormalizedOffset:CGVector(dx:x2,dy:y2))
+                      a.press(forDuration:0.035,thenDragTo:b,withVelocity:.fast,thenHoldForDuration:0.05)
+                      pause(0.45)
+                  }
+                  func flip(_ forward:Bool=true) { drag(forward ? 0.77:0.23,0.47,forward ? 0.23:0.77,0.47) }
+                  func openPage(_ suffix:String) {
+                      let host=XCUIApplication()
+                      host.launchEnvironment=["TEST_URL":"https://dolomitiaugust.github.io/library/"+suffix]
+                      host.launch()
+                      pause(2.5)
+                      app.activate()
+                      pause(1.0)
+                  }
+                  pause(2)
+                  for _ in 0..<4 {
+                      if web.links.firstMatch.exists && web.links.firstMatch.isHittable {break}
+                      for label in ["Close","Continue","Start Using Safari","Not Now","Start Browsing","Continue to Safari","继续","暂不"]{
+                          let el=app.buttons[label].firstMatch
+                          if el.exists && el.isHittable {el.tap();break}
+                      }
+                      pause()
+                  }
+                  shot("01-shelf")
+                  turn(.landscapeLeft); shot("02-wide")
+                  turn(.portrait)
+                  if !tap("阅读呼吸"){openPage("?qa=first0899079#exhalation/1")}
+                  pause(); shot("03-chapter")
+                  if !tap("放大 01.01"){openPage("?qa=first0899079#exhalation/1/1")}
+                  shot("04-first");flip();shot("05-swipe");flip();flip();shot("06-third")
+                  turn(.landscapeLeft);shot("07-rotate")
+                  flip();shot("08-turn");flip(false);shot("09-back")
+                  tap("只看画面");shot("10-clean")
+                  turn(.landscapeRight);shot("11-wide-right")
+                  tap("显示笔记");tap("下一镜");shot("12-notes")
+                  turn(.portrait);shot("13-upright");tap("分镜");shot("14-return")
+                  openPage("ted-chiang/exhalation/read/01.html?qa=first0899079")
+                  shot("15-text");drag(0.55,0.72,0.55,0.32);pause();shot("16-scroll")
+                  turn(.landscapeLeft);shot("17-reading");turn(.portrait);shot("18-return")
+                  openPage("?qa=first0899079#rama/1/1")
+                  shot("19-rama");flip();shot("20-rama-next");turn(.landscapeLeft);shot("21-rama-wide")
+                  flip();shot("22-rama-wide-next")
+                  openPage("dune/01-dune/?qa=first0899079")
+                  shot("23-dune");tap("下一幅");shot("24-dune-next")
+                  turn(.portrait);shot("25-dune-up");flip();shot("26-dune-turn")
+              }
+          }
+          SWIFT
+          ruby - <<'RUBY'
+          require 'xcodeproj'
+          File.write("Host.swift", <<~SWIFT)
+          import UIKit
+          @main class AppDelegate: UIResponder, UIApplicationDelegate {
+            var window:UIWindow?
+            func application(_ app:UIApplication, didFinishLaunchingWithOptions options:[UIApplication.LaunchOptionsKey:Any]?) -> Bool {
+              let win=UIWindow(frame:UIScreen.main.bounds)
+              win.rootViewController=UIViewController()
+              win.makeKeyAndVisible()
+              window=win
+              if let raw=ProcessInfo.processInfo.environment["TEST_URL"], let url=URL(string:raw) {
+                DispatchQueue.main.asyncAfter(deadline:.now()+0.5) { UIApplication.shared.open(url) }
+              }
+              return true
+            }
+          }
+          SWIFT
+          p=Xcodeproj::Project.new('ShelfQA.xcodeproj')
+          a=p.new_target(:application,'ShelfQA',:ios,'17.0')
+          t=p.new_target(:ui_test_bundle,'ShelfUITests',:ios,'17.0')
+          t.add_dependency(a)
+          p.root_object.attributes['TargetAttributes']={t.uuid=>{'TestTargetID'=>a.uuid}}
+          [[a,'Host.swift'],[t,'Test.swift']].each do |target,file|
+            target.add_file_references([p.main_group.new_file(file)])
+            target.build_configurations.each do |c|
+              c.build_settings.update('PRODUCT_NAME'=>'$(TARGET_NAME)','PRODUCT_BUNDLE_IDENTIFIER'=>"org.august.shelf.#{target.name.downcase}",'GENERATE_INFOPLIST_FILE'=>'YES','SWIFT_VERSION'=>'5.0','TARGETED_DEVICE_FAMILY'=>'1','SUPPORTED_PLATFORMS'=>'iphonesimulator','MARKETING_VERSION'=>'1.0','CURRENT_PROJECT_VERSION'=>'1')
+            end
+          end
+          a.build_configurations.each{|c| c.build_settings['INFOPLIST_KEY_UILaunchScreen_Generation']='YES'}
+          t.build_configurations.each{|c| c.build_settings['TEST_TARGET_NAME']=a.name}
+          p.save
+          s=Xcodeproj::XCScheme.new
+          s.configure_with_targets(a,t,launch_target:true)
+          s.save_as('ShelfQA.xcodeproj',a.name,true)
+          RUBY
+          xcrun simctl io "$UDID" screenshot "$RUNNER_TEMP/shots/open.png" || true
+          xcrun simctl io "$UDID" recordVideo --codec=h264 "$RUNNER_TEMP/shots/session.mov" > /tmp/mov.log 2>&1 &
+          pid=$!
+          trap 'kill -INT "$pid" || true; wait "$pid" || true' EXIT
+          xcodebuild test -project ShelfQA.xcodeproj -scheme ShelfQA -destination "platform=iOS Simulator,id=$UDID" -parallel-testing-enabled NO -derivedDataPath "$RUNNER_TEMP/derived" -resultBundlePath qa.xcresult 2>&1 | tee log.txt || { tail -70 log.txt; exit 1; }
+      - name: Export original screenshots
+        if: ${{ !cancelled() }}
+        run: |
+          cd "$RUNNER_TEMP/sun"
+          xcrun simctl io "$UDID" screenshot "$RUNNER_TEMP/shots/end.png" || true
+          if [[ -d qa.xcresult ]]; then
+            xcrun xcresulttool export attachments --path qa.xcresult --output-path "$RUNNER_TEMP/shots/attachments"
+          fi
+          ls -lR "$RUNNER_TEMP/shots" | head -80
+      - uses: actions/upload-artifact@v4
+        if: ${{ !cancelled() }}
+        with:
+          name: Safari-${{ matrix.size }}
+          path: ${{ runner.temp }}/shots
+          retention-days: 1
