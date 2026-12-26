@@ -44,4 +44,12 @@
 
 [从夜视镜读起](https://dolomitiaugust.github.io/library/fall-of-hyperion/#F085)　·　[八页手稿](chapter-05/Fall-of-Hyperion-05.pdf)　·　[二十四幅画](chapter-05/gallery.md)　·　[旁白与场记](chapter-05/continuity.md)　·　[绘制记录](chapter-05/art-direction.md)　·　[前五章原画与离线版](https://github.com/DolomitiAugust/library/releases/tag/fall-of-hyperion-05)
 
-五章共 108 镜，36 页手稿，试排 17 分 31 秒。点画面放大，用方向键或左右轻扫翻镜。「看手稿」可以按页翻阅。书签保存在当前浏览器。
+## [第六章　水上的名字](chapter-06/README.md)
+
+[![济慈的倒影](chapter-06/images/F119.webp)](https://dolomitiaugust.github.io/library/fall-of-hyperion/#F109)
+
+他们要他报上真名。等他终于说出约翰·济慈，屋里却没一个人听说过这名字。
+
+[从散落的画纸读起](https://dolomitiaugust.github.io/library/fall-of-hyperion/#F109)　·　[九页手稿](chapter-06/Fall-of-Hyperion-06.pdf)　·　[二十七幅画](chapter-06/gallery.md)　·　[旁白与场记](chapter-06/continuity.md)　·　[绘制记录](chapter-06/art-direction.md)　·　[前六章原画与离线版](https://github.com/DolomitiAugust/library/releases/tag/fall-of-hyperion-06)
+
+六章共 135 镜，45 页手稿，试排 21 分 52 秒。点画面放大，用方向键或左右轻扫翻镜。「看手稿」可以按页翻阅。书签保存在当前浏览器。
