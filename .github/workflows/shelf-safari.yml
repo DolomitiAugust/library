@@ -44,13 +44,13 @@ jobs:
           xcrun simctl boot "$udid"
           open -a "$DEVELOPER_DIR/Applications/Simulator.app" --args -CurrentDeviceUDID "$udid"
           xcrun simctl bootstatus "$udid" -b
-          url='https://dolomitiaugust.github.io/library/fall-of-hyperion/?qa=fall01'
+          url='https://dolomitiaugust.github.io/library/fall-of-hyperion/?qa=fall02'
           curl -fsSL --retry 3 "$url" | grep -F 'folio.js'
-          for tries in {1..100}; do
-            curl -fsSL "https://dolomitiaugust.github.io/library/shelf/studies.js?qa=fall01" | grep -F '镜号键' && break
-            sleep 5
+          for tries in {1..58}; do
+            curl -fsSL "https://dolomitiaugust.github.io/library/fall-of-hyperion/?qa=fall02-$tries" | grep -F 'folio.js?v=3' && break
+            sleep 10
           done
-          curl -fsSL "https://dolomitiaugust.github.io/library/shelf/studies.js?qa=fall01" | grep -F '镜号键'
+          curl -fsSL "https://dolomitiaugust.github.io/library/fall-of-hyperion/?qa=fall02-$tries" | grep -F 'folio.js?v=3'
           xcrun simctl openurl "$udid" "$url#F002" || true
       - name: Rotate, read and capture both orientations
         run: |
@@ -124,7 +124,7 @@ jobs:
                       pause(0.32)
                   }
                   let start=web.buttons.matching(NSPredicate(format:"label CONTAINS %@","镜头对照")).firstMatch
-                  if !start.waitForExistence(timeout:5) {openPage("fall-of-hyperion/?qa=fall01a#F002")}
+                  if !start.waitForExistence(timeout:5) {openPage("fall-of-hyperion/?qa=fall02a#F002")}
                   verify(2,"01-start")
                   swipeArt(true);verify(3,"02-swipe")
                   XCTAssertTrue(hit("上一镜"));verify(2,"03-back")
@@ -132,35 +132,44 @@ jobs:
                   XCTAssertTrue(hit("切换看"))
                   XCTAssertTrue(hit("F015"));shot("05-flip")
                   turn(.landscapeLeft);shot("06-rotate")
-                  XCTAssertTrue(hit("阅读 F015"));verify(15,"07-wide")
-                  swipeArt(true);verify(16,"08-swipe-wide")
-                  swipeArt(false);verify(15,"09-prev-wide")
-                  XCTAssertTrue(hit("找镜头"));shot("10-find-wide")
-                  XCTAssertTrue(hit("镜号键 1"))
-                  XCTAssertTrue(hit("镜号键 2"))
-                  XCTAssertTrue(hit("删除末位"))
-                  XCTAssertTrue(hit("镜号键 3"));shot("11-result")
-                  XCTAssertTrue(hit("F013"));verify(13,"12-jump")
-                  XCTAssertTrue(hit("镜头对照"));shot("13-three")
-                  XCTAssertTrue(hit("切换看"))
-                  XCTAssertTrue(hit("F014"));shot("14-switch-wide")
-                  XCTAssertTrue(hit("找镜头"));shot("15-find")
-                  turn(.portrait);shot("16-rotate")
+                  XCTAssertTrue(hit("找镜头"))
+                  XCTAssertTrue(hit("镜号键 1"));XCTAssertTrue(hit("镜号键 3"))
+                  XCTAssertTrue(hit("找镜头"));shot("07-kept-query")
+                  XCTAssertTrue(hit("镜头对照"));shot("08-kept-pair")
+                  XCTAssertTrue(hit("找镜头"));shot("09-return-query")
+                  XCTAssertTrue(hit("镜头对照"))
+                  XCTAssertTrue(hit("阅读 F015"));verify(15,"10-wide")
+                  let art=web.buttons.matching(NSPredicate(format:"label CONTAINS %@","放大画面")).firstMatch
+                  if art.waitForExistence(timeout:3) {
+                      let edge=art.coordinate(withNormalizedOffset:CGVector(dx:1,dy:0.5)).withOffset(CGVector(dx:14,dy:0))
+                      let end=art.coordinate(withNormalizedOffset:CGVector(dx:0.43,dy:0.5))
+                      print("SHELF margin \(edge.screenPoint) to \(end.screenPoint) image \(art.frame)")
+                      edge.press(forDuration:0.04,thenDragTo:end,withVelocity:.fast,thenHoldForDuration:0.02)
+                      verify(16,"11-margin-wide")
+                      XCTAssertTrue(hit("上一镜"));verify(15,"12-back")
+                  }else{XCTFail("No image for margin gesture")}
+                  XCTAssertTrue(hit("找镜头"))
+                  XCTAssertTrue(hit("镜号键 1"));XCTAssertTrue(hit("镜号键 3"))
+                  XCTAssertTrue(hit("F013"));verify(13,"13-jump")
+                  XCTAssertTrue(hit("镜头对照"));shot("14-three")
+                  XCTAssertTrue(hit("切换看"));XCTAssertTrue(hit("F014"))
+                  turn(.portrait);shot("15-rotate")
+                  XCTAssertTrue(hit("阅读 F014"));verify(14,"16-read")
+                  XCTAssertTrue(hit("找镜头"))
                   let field=web.searchFields.firstMatch
                   if field.exists && field.isHittable {
-                      field.tap();pause(0.35)
-                      field.typeText("F004");pause(0.3)
-                      shot("17-kbd")
-                      field.typeText("\n");pause(0.35)
+                      field.tap();pause(0.5)
+                      field.typeText("4");shot("17-kbd")
+                      field.typeText("\n");pause(0.4)
                       verify(4,"18-read")
-                  }else{shot("missing-kbd");XCTFail("Missing field")}
-                  XCTAssertTrue(hit("放大画面"));shot("19-large")
-                  XCTAssertTrue(hit("下一镜"));verify(5,"20-next")
-                  XCTAssertTrue(hit("镜头对照"));shot("21-large-pair")
-                  XCTAssertTrue(hit("找镜头"));turn(.landscapeRight);shot("22-rotate")
-                  XCTAssertTrue(hit("镜号键 7"));XCTAssertTrue(hit("F007"));verify(7,"23-large-wide")
-                  XCTAssertTrue(hit("关闭"));verify(7,"24-return-wide")
-                  turn(.portrait);verify(7,"25-return")
+                  }else{shot("missing-input");XCTFail("Missing search input")}
+                  XCTAssertTrue(hit("放大画面"))
+                  XCTAssertTrue(hit("镜头对照"));shot("19-large-pair")
+                  XCTAssertTrue(hit("阅读 F007"));verify(7,"20-large")
+                  turn(.landscapeRight);shot("21-large-wide")
+                  XCTAssertTrue(hit("下一镜"));verify(8,"22-next")
+                  XCTAssertTrue(hit("关闭"));verify(8,"23-return-wide")
+                  turn(.portrait);verify(8,"24-return")
               }
           }
           SWIFT
@@ -217,6 +226,6 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: ${{ !cancelled() }}
         with:
-          name: Safari-fall01
+          name: Safari-fall02
           path: ${{ runner.temp }}/shots
           retention-days: 7
