@@ -39,9 +39,9 @@
 
 **第一部　[沙丘](dune/01-dune/README.md)**　弗兰克·赫伯特　·　潘振华 译
 
-沿小说三卷编排的水彩绘本。计划 320 幅正文插画和 16 幅扉页、卷首及图鉴，第一卷 137 幅已绘完。
+沿小说三卷编排的水彩绘本。计划 320 幅正文插画和 16 幅扉页、卷首及图鉴，已绘 141 幅，第二卷开始连载。
 
-- [在线翻阅](https://dolomitiaugust.github.io/library/dune/01-dune/) · [从第一卷末章《帐篷里的一滴水》开始](https://dolomitiaugust.github.io/library/dune/01-dune/#D130) · [五页分镜手稿](dune/01-dune/boards-27.md)
+- [在线翻阅](https://dolomitiaugust.github.io/library/dune/01-dune/) · [从第二卷开篇《把门开在沙子里》开始](https://dolomitiaugust.github.io/library/dune/01-dune/#D138) · [三页分镜手稿](dune/01-dune/boards-29.md)
 - [开篇《夜访与盒子》十二幅连续分镜](dune/01-dune/first-batch.md)
 - [三卷分镜与 65 批制作索引](dune/01-dune/storyboard.md) · [人物、道具与跨卷呼应](dune/01-dune/continuity.md)（含后续情节）
 

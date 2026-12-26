@@ -1,6 +1,6 @@
 # 沙丘 · 帐篷里的一滴水
 
-[从第一百三十镜开始](https://dolomitiaugust.github.io/library/dune/01-dune/#D130)　·　[看上一组](boards-26.md)　·　[八幅原画](gallery.md#batch-27)　·　[打印版](https://dolomitiaugust.github.io/library/dune/01-dune/boards-27.html)
+[从第一百三十镜开始](https://dolomitiaugust.github.io/library/dune/01-dune/#D130)　·　[看上一组](boards-26.md)　·　[下一章](boards-29.md)　·　[八幅原画](gallery.md#batch-27)　·　[打印版](https://dolomitiaugust.github.io/library/dune/01-dune/boards-27.html)
 
 <a name="batch-27"></a>
 
