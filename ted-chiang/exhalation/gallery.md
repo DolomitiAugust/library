@@ -698,217 +698,501 @@
 
 `04.03`　双人全景　从玻璃外看两个人拥抱。
 
+[![地上的球](images/04-024.jpg)](https://dolomitiaugust.github.io/library/#exhalation/4/52)
+
+`04.04`　中景　罗宾在星儿面前蹲下，球慢慢停住。
+
+[![星儿的球](images/04-027.jpg)](https://dolomitiaugust.github.io/library/#exhalation/4/53)
+
+`04.05`　近景　罗宾摊开手，星儿把球往怀里一抱。
+
 [![门后的幼儿园](images/04-029.jpg)](https://dolomitiaugust.github.io/library/#exhalation/4/4)
 
-`04.04`　过肩　越过罗宾肩头，看星儿推走积木。
+`04.06`　过肩　越过罗宾肩头，看星儿推走积木。
 
 [![初生的房间](images/04-038.jpg)](https://dolomitiaugust.github.io/library/#exhalation/4/5)
 
-`04.05`　反打　从熊猫背后看墙上的新生儿录像。
+`04.07`　反打　从熊猫背后看墙上的新生儿录像。
 
 [![第一辆玩具车](images/04-039.jpg)](https://dolomitiaugust.github.io/library/#exhalation/4/6)
 
-`04.06`　特写　贴地跟住小车，画外响起熊猫的笑声。
+`04.08`　特写　贴地跟住小车，画外响起熊猫的笑声。
+
+[![轮到贾克斯](images/04-068.jpg)](https://dolomitiaugust.github.io/library/#exhalation/4/54)
+
+`04.09`　中景　安娜招手，积木在两人之间出现。
+
+> 旁白　一年后，他们在温习学过的东西。
+
+[![蓝色的尖角](images/04-070.jpg)](https://dolomitiaugust.github.io/library/#exhalation/4/55)
+
+`04.10`　近景　顺着贾克斯的视线落到三角形上。
+
+[![红色的方块](images/04-072.jpg)](https://dolomitiaugust.github.io/library/#exhalation/4/56)
+
+`04.11`　特写　跟着那只铜手，停在方块的棱上。
+
+[![绿色的圆](images/04-074.jpg)](https://dolomitiaugust.github.io/library/#exhalation/4/57)
+
+`04.12`　近景　圆片举到脸旁，贾克斯张圆了嘴。
+
+[![答对了](images/04-075.jpg)](https://dolomitiaugust.github.io/library/#exhalation/4/58)
+
+`04.13`　近景　安娜摊开掌心，贾克斯抬起双手。
 
 [![形状课](images/04-078.jpg)](https://dolomitiaugust.github.io/library/#exhalation/4/7)
 
-`04.07`　俯拍　从散落的图形移向贾克斯的脸。
+`04.14`　俯拍　从散落的图形移向贾克斯的脸。
+
+[![坡上有动静](images/04-083.jpg)](https://dolomitiaugust.github.io/library/#exhalation/4/59)
+
+`04.15`　过肩远景　越过贾克斯肩头，看小伙伴滚下坡。
+
+[![翻个跟头](images/04-084.jpg)](https://dolomitiaugust.github.io/library/#exhalation/4/60)
+
+`04.16`　跟拍　沿着斜坡下摇，跟住翻滚的贾克斯。
+
+> 旁白　头一回没成，几次以后就会了。
+
+[![看见了吗](images/04-085.jpg)](https://dolomitiaugust.github.io/library/#exhalation/4/61)
+
+`04.17`　中近景　他跑回安娜身边，仰起脸等她回应。
 
 [![安娜看了？](images/04-088.jpg)](https://dolomitiaugust.github.io/library/#exhalation/4/8)
 
-`04.08`　近景　从抬起的小手移到安娜的掌心。
+`04.18`　近景　从抬起的小手移到安娜的掌心。
 
 [![被抹去的三天](images/04-098.jpg)](https://dolomitiaugust.github.io/library/#exhalation/4/9)
 
-`04.09`　叠化　坡面不动，滚下的身影逐渐淡去。
+`04.19`　叠化　坡面不动，滚下的身影逐渐淡去。
 
 > 旁白　三天前的他，还没学会从山坡上滚下来。
 
 [![形影不离](images/04-101.jpg)](https://dolomitiaugust.github.io/library/#exhalation/4/10)
 
-`04.10`　背拍　让两个背影挨着，望向远处的桥。
+`04.20`　背拍　让两个背影挨着，望向远处的桥。
 
 [![金币雨里的人](images/04-107.jpg)](https://dolomitiaugust.github.io/library/#exhalation/4/11)
 
-`04.11`　侧近景　金币聚拢，露出人的轮廓。
+`04.21`　侧近景　金币聚拢，露出人的轮廓。
 
 [![第一副身体](images/04-129.jpg)](https://dolomitiaugust.github.io/library/#exhalation/4/12)
 
-`04.12`　全景　从亮起的门切到亮起的头盔。
+`04.22`　全景　从亮起的门切到亮起的头盔。
 
 > 旁白　这一回，轮到他走进安娜的世界。
 
+[![陌生的声音](images/04-130.jpg)](https://dolomitiaugust.github.io/library/#exhalation/4/62)
+
+`04.23`　近景　头盔一歪，等他说完第二声惊叹。
+
+> 旁白　连自己说话的声音都变了。
+
+[![原来你长这样](images/04-132.jpg)](https://dolomitiaugust.github.io/library/#exhalation/4/63)
+
+`04.24`　双人近景　贾克斯仰起头，安娜也在看他。
+
+[![手臂上的细毛](images/04-138.jpg)](https://dolomitiaugust.github.io/library/#exhalation/4/64)
+
+`04.25`　主观特写　隔着手臂看他靠近，留一点对焦声。
+
+[![没能捏住](images/04-140.jpg)](https://dolomitiaugust.github.io/library/#exhalation/4/65)
+
+`04.26`　大特写　两根金属手指合拢，绒毛又滑出去。
+
+[![对不起](images/04-142.jpg)](https://dolomitiaugust.github.io/library/#exhalation/4/66)
+
+`04.27`　反打　安娜皱眉，贾克斯抬眼看她。
+
+[![窗前](images/04-144.jpg)](https://dolomitiaugust.github.io/library/#exhalation/4/67)
+
+`04.28`　全景　留出一大片光，贾克斯从右边走近。
+
+[![退半步](images/04-145.jpg)](https://dolomitiaugust.github.io/library/#exhalation/4/68)
+
+`04.29`　固定全景　刚迈进光里，他就缩回身子。
+
 [![同一个太阳](images/04-146.jpg)](https://dolomitiaugust.github.io/library/#exhalation/4/13)
 
-`04.13`　低机位　手先探进光里，身体往后躲。
+`04.30`　低机位　手先探进光里，身体往后躲。
+
+[![再试一次](images/04-147.jpg)](https://dolomitiaugust.github.io/library/#exhalation/4/69)
+
+`04.31`　固定全景　这次眯起眼睛，小心地走回光里。
+
+> 旁白　原来，太阳还能亮到这个地步。
+
+[![手心里的重量](images/04-151.jpg)](https://dolomitiaugust.github.io/library/#exhalation/4/70)
+
+`04.32`　近景　安娜轻抚头盔，他靠过来抱住她的腿。
+
+> 旁白　这一次，安娜的手接住了他的分量。
 
 [![鞋带那头](images/04-158.jpg)](https://dolomitiaugust.github.io/library/#exhalation/4/14)
 
-`04.14`　大特写　跟着两根手指，把鞋带拉紧。
+`04.33`　大特写　跟着两根手指，把鞋带拉紧。
+
+[![地毯](images/04-161.jpg)](https://dolomitiaugust.github.io/library/#exhalation/4/71)
+
+`04.34`　微距　指垫陷进绒面，沿一排绒圈滑过去。
 
 [![台阶上的砂粒](images/04-162.jpg)](https://dolomitiaugust.github.io/library/#exhalation/4/15)
 
-`04.15`　大特写　沿砂面移动，停在指垫上。
+`04.35`　大特写　沿砂面移动，停在指垫上。
 
 [![新学会的表情](images/04-175.jpg)](https://dolomitiaugust.github.io/library/#exhalation/4/16)
 
-`04.16`　特写　头盔稍歪，等眼神变了再切。
+`04.36`　特写　头盔稍歪，等眼神变了再切。
 
 [![等待领养](images/04-190.jpg)](https://dolomitiaugust.github.io/library/#exhalation/4/17)
 
-`04.17`　远景　焦点越过空椅，落到门里的小家伙身上。
+`04.37`　远景　焦点越过空椅，落到门里的小家伙身上。
 
 > 旁白　新主人不常来。小家伙们却一直在这里。
 
 [![消失的一个月](images/04-198.jpg)](https://dolomitiaugust.github.io/library/#exhalation/4/18)
 
-`04.18`　过肩　越过同伴的肩，提波的手放了下来。
+`04.38`　过肩　越过同伴的肩，提波的手放了下来。
+
+[![开跑](images/04-208.jpg)](https://dolomitiaugust.github.io/library/#exhalation/4/72)
+
+`04.39`　全景　安娜挥手放行，贾克斯和马可一齐跑开。
+
+[![折返](images/04-209.jpg)](https://dolomitiaugust.github.io/library/#exhalation/4/73)
+
+`04.40`　中景　马可跑出画，贾克斯收住脚，转向安娜。
+
+> 旁白　贾克斯想去工作。
+
+[![给你](images/04-217.jpg)](https://dolomitiaugust.github.io/library/#exhalation/4/74)
+
+`04.41`　近景　贴着安娜的肩看贾克斯抬起眼睛。
 
 [![贾克斯的心意](images/04-220.jpg)](https://dolomitiaugust.github.io/library/#exhalation/4/19)
 
-`04.19`　双人中景　把视线收在两人相接的手上。
+`04.42`　双人中景　把视线收在两人相接的手上。
 
 > 旁白　要是我也能付钱，安娜会多陪我一会儿吗？
 
 [![各自要照料的生命](images/04-228.jpg)](https://dolomitiaugust.github.io/library/#exhalation/4/20)
 
-`04.20`　侧面双人　罗宾先笑，安娜这才接过她的手。
+`04.43`　侧面双人　罗宾先笑，安娜这才接过她的手。
 
 [![沿途的几何课](images/04-246.jpg)](https://dolomitiaugust.github.io/library/#exhalation/4/21)
 
-`04.21`　车内侧拍　跟着马可的视线移向窗外的消防栓。
+`04.44`　车内侧拍　跟着马可的视线移向窗外的消防栓。
+
+[![后脑勺](images/04-258.jpg)](https://dolomitiaugust.github.io/library/#exhalation/4/75)
+
+`04.45`　特写　安娜摸了摸头盔，马可把头往她手边靠。
+
+[![交还](images/04-261.jpg)](https://dolomitiaugust.github.io/library/#exhalation/4/76)
+
+`04.46`　全景　镜头压低，马可踏上充电座，头盔暗下。
+
+[![轮到扎弗](images/04-268.jpg)](https://dolomitiaugust.github.io/library/#exhalation/4/77)
+
+`04.47`　中景　小豹子的脸亮了，跟拍扎弗跑下充电座。
 
 [![透明的叶脉](images/04-273.jpg)](https://dolomitiaugust.github.io/library/#exhalation/4/22)
 
-`04.22`　特写　贴近叶片，让光穿过细脉。
+`04.48`　特写　贴近叶片，让光穿过细脉。
 
 [![一起笑出声](images/04-289.jpg)](https://dolomitiaugust.github.io/library/#exhalation/4/23)
 
-`04.23`　低机位　先听见笑声，再看安娜笑起来。
+`04.49`　低机位　先听见笑声，再看安娜笑起来。
+
+[![黑屏](images/04-302.jpg)](https://dolomitiaugust.github.io/library/#exhalation/4/78)
+
+`04.50`　过肩镜头　从贾克斯背后看去，电视已经熄灭。
+
+[![半句话](images/04-305.jpg)](https://dolomitiaugust.github.io/library/#exhalation/4/79)
+
+`04.51`　中景　镜头留在贾克斯消失的地方，马可伸出手。
+
+> 旁白　安娜挂起了贾克斯。
 
 [![两个熄灭的窗口](images/04-307.jpg)](https://dolomitiaugust.github.io/library/#exhalation/4/24)
 
-`04.24`　主观镜头　手指移过屏幕，两个窗口接连暗下。
+`04.52`　主观镜头　手指移过屏幕，两个窗口接连暗下。
 
 [![游客中心的夜班](images/04-309.jpg)](https://dolomitiaugust.github.io/library/#exhalation/4/25)
 
-`04.25`　远景　从门口望进去，安娜守在他们身边。
+`04.53`　远景　从门口望进去，安娜守在他们身边。
 
 > 旁白　还有几只醒着。得先带他们躲远些。
 
+[![重新亮起](images/04-313.jpg)](https://dolomitiaugust.github.io/library/#exhalation/4/80)
+
+`04.54`　中景　越过安娜的电脑，贾克斯的脸在头盔上亮起。
+
+> 旁白　在安娜这边，已经过去了一个小时。
+
+[![换了双手](images/04-316.jpg)](https://dolomitiaugust.github.io/library/#exhalation/4/81)
+
+`04.55`　近景　贾克斯低下头，看见一双机械手。
+
 [![我只是想保护你](images/04-320.jpg)](https://dolomitiaugust.github.io/library/#exhalation/4/26)
 
-`04.26`　近景　安娜收紧双臂。记住她低头的角度。
+`04.56`　近景　安娜收紧双臂。记住她低头的角度。
 
 [![没人来上课的岛](images/04-324.jpg)](https://dolomitiaugust.github.io/library/#exhalation/4/27)
 
-`04.27`　高机位　越过窗台，跟一本飞起来的书。
+`04.57`　高机位　越过窗台，跟一本飞起来的书。
 
 [![不回到上星期](images/04-343.jpg)](https://dolomitiaugust.github.io/library/#exhalation/4/28)
 
-`04.28`　正面全景　桥还在原处，熊猫却向两头走开。
+`04.58`　正面全景　桥还在原处，熊猫却向两头走开。
 
 > 旁白　德雷克想把这次争吵也留给他们。
 
 [![想说话的人](images/04-346.jpg)](https://dolomitiaugust.github.io/library/#exhalation/4/29)
 
-`04.29`　侧近景　盯住德雷克，叠出安娜的侧影。
+`04.59`　侧近景　盯住德雷克，叠出安娜的侧影。
+
+[![初次见面](images/04-356.jpg)](https://dolomitiaugust.github.io/library/#exhalation/4/82)
+
+`04.60`　双人中景　贾克斯走近大脑袋的矮人，抬手打招呼。
+
+[![又绕了一圈](images/04-359.jpg)](https://dolomitiaugust.github.io/library/#exhalation/4/83)
+
+`04.61`　中景　贾克斯的手还抬着，德雷塔已在一旁跑起圈来。
+
+> 旁白　问他什么，他都只说想解谜。
+
+[![脚还没落地](images/04-360.jpg)](https://dolomitiaugust.github.io/library/#exhalation/4/84)
+
+`04.62`　近景　手指伸来，德雷塔缩成图标，弹回物品栏。
 
 [![云顶的屈膝礼](images/04-375.jpg)](https://dolomitiaugust.github.io/library/#exhalation/4/30)
 
-`04.30`　正面全景　舞步停下，等他屈膝再起掌声。
+`04.63`　正面全景　舞步停下，等他屈膝再起掌声。
 
 [![两副身体](images/04-416.jpg)](https://dolomitiaugust.github.io/library/#exhalation/4/31)
 
-`04.31`　正面中景　两张脸接连亮起，机身都留在画内。
+`04.64`　正面中景　两张脸接连亮起，机身都留在画内。
 
 [![能不能成为法人](images/04-432.jpg)](https://dolomitiaugust.github.io/library/#exhalation/4/32)
 
-`04.32`　过肩　越过德雷克的肩，看马可伸手追问。
+`04.65`　过肩　越过德雷克的肩，看马可伸手追问。
 
 [![午餐的消息](images/04-463.jpg)](https://dolomitiaugust.github.io/library/#exhalation/4/33)
 
-`04.33`　双人中景　安娜说完，给德雷克多留一拍。
+`04.66`　双人中景　安娜说完，给德雷克多留一拍。
+
+[![四只手的舞步](images/04-467.jpg)](https://dolomitiaugust.github.io/library/#exhalation/4/85)
+
+`04.67`　全景　上面一双手举起，下面一双手相碰。
+
+> 旁白　贾克斯在四元霹雳交了新朋友。
 
 [![进不去的新世界](images/04-471.jpg)](https://dolomitiaugust.github.io/library/#exhalation/4/34)
 
-`04.34`　大远景　人群没入亮处，他站着没动。
+`04.68`　大远景　人群没入亮处，他站着没动。
 
 > 旁白　两个世界就要合并。蓝色伽马却早已关门，谁来替他们移植？
 
+[![撑不住的手腕](images/04-474.jpg)](https://dolomitiaugust.github.io/library/#exhalation/4/86)
+
+`04.69`　近景　他低头，用另一只手托住松动的腕节。
+
 [![深夜的裂缝](images/04-483.jpg)](https://dolomitiaugust.github.io/library/#exhalation/4/35)
 
-`04.35`　反打　从裂缝下摇到贾克斯的手腕。
+`04.70`　反打　从裂缝下摇到贾克斯的手腕。
+
+[![头盔暗了](images/04-486.jpg)](https://dolomitiaugust.github.io/library/#exhalation/4/87)
+
+`04.71`　固定中景　头盔上的脸暗下去，墙上的裂缝还在。
+
+> 旁白　踏上去之前，他轻声说，那可不是数据地球。
+
+[![还是那座广场](images/04-488.jpg)](https://dolomitiaugust.github.io/library/#exhalation/4/88)
+
+`04.72`　远景　回到云顶的圆台，四周空了。
+
+> 旁白　大陆可以照原样复制。朋友们却一个个走了。
+
+[![隔着一段录像](images/04-489.jpg)](https://dolomitiaugust.github.io/library/#exhalation/4/89)
+
+`04.73`　过肩近景　拉远，露出进度条和贾克斯的后脑勺。
+
+> 旁白　他还能收到录像，却没法跟着大家一起即兴跳了。
 
 [![隔着一副键盘](images/04-490.jpg)](https://dolomitiaugust.github.io/library/#exhalation/4/36)
 
-`04.36`　特写　压低镜头，让键盘挡在画面前沿。
+`04.74`　特写　压低镜头，让键盘挡在画面前沿。
 
 [![给陌兽画过头像的人](images/04-516.jpg)](https://dolomitiaugust.github.io/library/#exhalation/4/37)
 
-`04.37`　插入镜头　顺着三条腿向上摇到卷尾。
+`04.75`　插入镜头　顺着三条腿向上摇到卷尾。
 
 [![醒来的是哪一只](images/04-539.jpg)](https://dolomitiaugust.github.io/library/#exhalation/4/38)
 
-`04.38`　侧面近景　小鼠醒了，焦点转到贾克斯。
+`04.76`　侧面近景　小鼠醒了，焦点转到贾克斯。
+
+[![他低下了头](images/04-561.jpg)](https://dolomitiaugust.github.io/library/#exhalation/4/90)
+
+`04.77`　双人中景　空广场上，两人停步，贾克斯垂下眼。
+
+> 旁白　你有没有想过，要是没照顾过我就好了？
+
+[![等他抬眼](images/04-562.jpg)](https://dolomitiaugust.github.io/library/#exhalation/4/91)
+
+`04.78`　双人近景　贾克斯抬起头。等他看着自己的脸，安娜才开口。
+
+> 旁白　少了你，日子会省心些，可我也少了许多快乐。我爱你，贾克斯。
 
 [![空城里的回答](images/04-563.jpg)](https://dolomitiaugust.github.io/library/#exhalation/4/39)
 
-`04.39`　大远景　两人走向深处，身后广场空下来。
+`04.79`　大远景　两人走向深处，身后广场空下来。
 
-> 旁白　贾克斯想一觉睡过去，又怕错过什么。
+> 旁白　我也爱你。
 
 [![工作的条件](images/04-584.jpg)](https://dolomitiaugust.github.io/library/#exhalation/4/40)
 
-`04.40`　插入特写　切到贴片，一角已经揭开。
+`04.80`　插入特写　切到贴片，一角已经揭开。
+
+[![零重力壁球](images/04-588.jpg)](https://dolomitiaugust.github.io/library/#exhalation/4/92)
+
+`04.81`　全景　球划过半空，两只熊猫向场边落下。
+
+[![发来的合同](images/04-636.jpg)](https://dolomitiaugust.github.io/library/#exhalation/4/93)
+
+`04.82`　插入特写　文件图标弹出，签名栏还是空的。
 
 [![安娜的顾虑](images/04-639.jpg)](https://dolomitiaugust.github.io/library/#exhalation/4/41)
 
-`04.41`　过肩　从安娜身后推向讲台，等她开口。
+`04.83`　过肩　从安娜身后推向讲台，等她开口。
+
+[![我也能犯错](images/04-684.jpg)](https://dolomitiaugust.github.io/library/#exhalation/4/94)
+
+`04.84`　近景　马可抬起手，目光没有躲开。
+
+> 旁白　马可想要的，还包括犯错的自由。
+
+[![听完再说](images/04-690.jpg)](https://dolomitiaugust.github.io/library/#exhalation/4/95)
+
+`04.85`　反打　德雷克低下头，听马可说完。
 
 [![犯错的自由](images/04-692.jpg)](https://dolomitiaugust.github.io/library/#exhalation/4/42)
 
-`04.42`　平视双人　降低机位，让两人的目光相接。
+`04.86`　平视双人　降低机位，让两人的目光相接。
 
 [![谁是谁的副本](images/04-708.jpg)](https://dolomitiaugust.github.io/library/#exhalation/4/43)
 
-`04.43`　反打　马可指向波罗，顺势横移。
+`04.87`　反打　马可指向波罗，顺势横移。
 
 > 旁白　在马可看来，眼前就有另一个自己。
 
+[![等人时的舞步](images/04-726.jpg)](https://dolomitiaugust.github.io/library/#exhalation/4/96)
+
+`04.88`　全景　单脚点地，贾克斯又从头跳起。
+
+[![跳给你看](images/04-731.jpg)](https://dolomitiaugust.github.io/library/#exhalation/4/97)
+
+`04.89`　中景　他转过身来，朝安娜踢起一条腿。
+
+> 旁白　他看出安娜紧张，想逗她开心。
+
 [![传送门打开了](images/04-733.jpg)](https://dolomitiaugust.github.io/library/#exhalation/4/44)
 
-`04.44`　全景　门一开，舞步停下，安娜迎上去。
+`04.90`　全景　门一开，舞步停下，安娜迎上去。
 
 [![跳舞的合成器](images/04-742.jpg)](https://dolomitiaugust.github.io/library/#exhalation/4/45)
 
-`04.45`　低机位　跟着舞步上摇，光柱应声亮起。
+`04.91`　低机位　跟着舞步上摇，光柱应声亮起。
 
 [![仓库里的另一个贾克斯](images/04-747.jpg)](https://dolomitiaugust.github.io/library/#exhalation/4/46)
 
-`04.46`　叠化　让库房退向远处，铜色小脸浮现。
+`04.92`　叠化　让库房退向远处，铜色小脸浮现。
+
+[![鞋带又绷紧了](images/04-770.jpg)](https://dolomitiaugust.github.io/library/#exhalation/4/98)
+
+`04.93`　回闪　闪回那天下午，定在鞋带被拉紧的一刻。
+
+> 旁白　他们想买到的本事，是这样一天一天学来的。
+
+[![会面以后](images/04-778.jpg)](https://dolomitiaugust.github.io/library/#exhalation/4/99)
+
+`04.94`　中景　桌旁的头盔亮了，安娜还没开口。
+
+[![你还好吗](images/04-782.jpg)](https://dolomitiaugust.github.io/library/#exhalation/4/100)
+
+`04.95`　双人近景　安娜低着头，贾克斯先伸出手。
 
 [![这次换我抱你](images/04-783.jpg)](https://dolomitiaugust.github.io/library/#exhalation/4/47)
 
-`04.47`　近景　回到上次拥抱的机位，这回由他伸手。
+`04.96`　近景　回到上次拥抱的机位，这回由他伸手。
 
 > 旁白　这一次，轮到他安慰安娜了。
 
+[![空白的屏幕](images/04-783b.jpg)](https://dolomitiaugust.github.io/library/#exhalation/4/101)
+
+`04.97`　固定中景　回到桌边。头盔暗下，安娜仍坐着。
+
+[![叫他们过来](images/04-800.jpg)](https://dolomitiaugust.github.io/library/#exhalation/4/102)
+
+`04.98`　中景　屏幕挡住前景，两张熊猫脸并排看过来。
+
+[![波罗的回答](images/04-805.jpg)](https://dolomitiaugust.github.io/library/#exhalation/4/103)
+
+`04.99`　近景　越过德雷克的肩，等波罗回答。
+
+[![还在等什么](images/04-809.jpg)](https://dolomitiaugust.github.io/library/#exhalation/4/104)
+
+`04.100`　固定特写　手指停在屏幕前，签名栏依旧空着。
+
+> 旁白　马可在催他。德雷克还在犹豫。
+
 [![签下名字](images/04-814.jpg)](https://dolomitiaugust.github.io/library/#exhalation/4/48)
 
-`04.48`　俯拍　手指在签名旁停一拍，按下发送键。
+`04.101`　俯拍　手指在签名旁停一拍，按下发送键。
 
 [![没能飞过山涧](images/04-816.jpg)](https://dolomitiaugust.github.io/library/#exhalation/4/49)
 
-`04.49`　仰拍　从谷底跟住第二辆翻滚的车。
+`04.102`　仰拍　从谷底跟住第二辆翻滚的车。
+
+[![空挡](images/04-818.jpg)](https://dolomitiaugust.github.io/library/#exhalation/4/105)
+
+`04.103`　远景　一辆车停在崖边，另一辆绕上山路。
+
+[![没发出的回复](images/04-820.jpg)](https://dolomitiaugust.github.io/library/#exhalation/4/106)
+
+`04.104`　特写　手指悬在键盘上，迟迟没有落下。
+
+> 旁白　她想说德雷克不会这么做。
 
 [![下一场比赛](images/04-822.jpg)](https://dolomitiaugust.github.io/library/#exhalation/4/50)
 
-`04.50`　特写　跟住飞过山涧的车，画外传来贾克斯的声音。
+`04.105`　特写　跟住飞过山涧的车，画外传来贾克斯的声音。
+
+[![接通](images/04-824.jpg)](https://dolomitiaugust.github.io/library/#exhalation/4/107)
+
+`04.106`　过肩中景　电话窗口打开，安娜一眼看见他的脸。
+
+> 旁白　她已经知道答案了。
+
+[![沉默](images/04-840.jpg)](https://dolomitiaugust.github.io/library/#exhalation/4/108)
+
+`04.107`　近景　推近德雷克，等他回答。
+
+[![关掉窗口](images/04-841.jpg)](https://dolomitiaugust.github.io/library/#exhalation/4/109)
+
+`04.108`　中景　切回安娜这边，屏幕暗下去。
+
+[![还在练习](images/04-842.jpg)](https://dolomitiaugust.github.io/library/#exhalation/4/110)
+
+`04.109`　跟拍　跟着贾克斯的车冲上坡顶。
+
+> 旁白　她什么也没说，只看着他玩。
+
+[![几分钟以后](images/04-845.jpg)](https://dolomitiaugust.github.io/library/#exhalation/4/111)
+
+`04.110`　固定特写　手指伸向对讲机，停在按键之前。
 
 [![该做功课了](images/04-846.jpg)](https://dolomitiaugust.github.io/library/#exhalation/4/51)
 
-`04.51`　特写　对讲键亮起，画面停在她的指尖。
+`04.111`　特写　对讲键亮起，画面停在她的指尖。
 
 > 旁白　往后的事还很远。眼下，贾克斯得做功课了。
 
