@@ -27,6 +27,7 @@ for (const [i,c] of books.entries()){
 function render(){
  const idx=frames.findIndex(f=>f.id===location.hash.slice(1).toUpperCase())
  const first=idx<0
+ if($('#volume-two'))$('#volume-two').hidden=!(first||idx===frames.length-1)
  current=idx;home.hidden=!first;reader.hidden=first
  for(const x of ['.top-title','#toc','#sheet','#continuity','#pdf'])$(x).hidden=first
  $('#downloads').hidden=!first
@@ -53,7 +54,7 @@ function render(){
  $('.plate .counter').textContent=pad(s.j+1)+' / '+c.shots.length
  for(const [dir,cl] of [[-1,'.prev'],[1,'.next']]){
   const b=$('.plate '+cl),f=frames[idx+dir]
-  b.disabled=!f;b.textContent=f&&f.c!==c?(dir>0?'下一章':'上一章'):(dir>0?'下一镜':'上一镜')
+  b.disabled=!f&&dir<0;b.textContent=!f&&dir>0?'第二部':f&&f.c!==c?(dir>0?'下一章':'上一章'):(dir>0?'下一镜':'上一镜')
  }
  if(light.open)drawLight()
  if(!navigator.connection?.saveData && frames[idx+1]){cached=new Image();cached.src=frames[idx+1].art}
@@ -68,6 +69,7 @@ function turn(dir){
  if(gallery.open)return
  if(current<0)return
  const s=frames[current]
+ if(!light.open&&current===frames.length-1&&dir>0){location.href='../fall-of-hyperion/#F001';return}
  if(sheet&&light.open){
   let k=current-s.j%3+3*dir
   if(!frames[k]||frames[k].c!==s.c)return

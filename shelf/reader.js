@@ -65,11 +65,12 @@ for(const book of library){
  }
 }
 const hyperion={id:'hyperion',title:'海伯利安',author:'丹·西蒙斯',label:'全书',count:270,color:'#263454',cover:'hyperion/epilogue/images/E008.webp',page:'hyperion/'}
+const fallOfHyperion={id:'fall-of-hyperion',title:'海伯利安的陨落',author:'丹·西蒙斯',label:'第一章',count:18,color:'#19433f',cover:'fall-of-hyperion/chapter-01/images/F002.webp',page:'fall-of-hyperion/'}
 function shelf(){
  document.title='分镜书架'
  app.className='home'
  app.innerHTML='<header class="top"><h1 class="brand">'+logo+'分镜书架</h1><a class="link" href="https://github.com/DolomitiAugust/library">GitHub '+mark('M6 18L18 6M6 6H18V18',16)+'</a></header>'+
- '<div class="shelf">'+[...library,hyperion].map(b=>'<a class="volume" href="'+(b.page||(b.id==='dune'?'dune/01-dune/':url(b)))+'" aria-label="阅读'+b.title+'"><div class="cover" style="--jacket:'+b.color+'"><h2 class="'+(b.title.length<=2?'short':'')+'">'+b.title+'</h2><img src="'+b.cover+'" alt=""><span>'+b.author+'</span></div><div class="meta"><b data-title="'+b.title+'">'+b.label+'　·　'+(b.count||b.shots.length)+' 镜</b>'+right+'</div></a>').join('')+'</div>'
+ '<div class="shelf">'+[...library,hyperion,fallOfHyperion].map(b=>'<a class="volume" href="'+(b.page||(b.id==='dune'?'dune/01-dune/':url(b)))+'" aria-label="阅读'+b.title+'"><div class="cover" style="--jacket:'+b.color+'"><h2 class="'+(b.title.length<=2?'short':'')+'">'+b.title+'</h2><img src="'+b.cover+'" alt=""><span>'+b.author+'</span></div><div class="meta"><b data-title="'+b.title+'">'+b.label+'　·　'+(b.count||b.shots.length)+' 镜</b>'+right+'</div></a>').join('')+'</div>'
 }
 function chapter(b,i){
  const rs=b.shots.filter(s=>s.i===i)
@@ -151,6 +152,7 @@ function advance(h){
 function render(){
  window.ShotStudy?.close()
  let [id,sect,num]=location.hash.slice(1).split('/')
+ if(!solo&&id==='fall-of-hyperion'){location.replace(fallOfHyperion.page+(sect==1?'#F'+String(+num>=1&&+num<=18?+num:1).padStart(3,'0'):''));return}
  if(!solo&&id==='hyperion'){
   const p=[{"tag":"H","n":18},{"tag":"P","n":36},{"tag":"K","n":36},{"tag":"S","n":36},{"tag":"R","n":36},{"tag":"J","n":42},{"tag":"M","n":48},{"tag":"E","n":18}][+sect-1]
   location.replace('hyperion/'+(p?'#'+p.tag+String(+num>0&&+num<=p.n?+num:1).padStart(3,'0'):''))

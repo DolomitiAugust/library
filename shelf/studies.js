@@ -22,7 +22,7 @@ function launch(book,items,here,select,find=false){
  const distances=groups.map(([, , ...ids])=>Math.min(...ids.map(id=>Math.abs(shots.findIndex(s=>s.code===id)-shots.indexOf(ref)))))
  const group=distances.indexOf(Math.min(...distances))
  open({shots,groups,group,here:ref.code,select,find,book,chapter:ref.chapter,
-  label:({rama:'与罗摩相会',dune:'沙丘',hyperion:'海伯利安'})[book]})
+  label:({rama:'与罗摩相会',dune:'沙丘',hyperion:'海伯利安',fall:'海伯利安的陨落'})[book]})
 }
 const mark=(path,w=18)=>'<svg width="'+w+'" height="'+w+'" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="'+path+'"/></svg>'
 const right=mark('M3 12H20M13 5l7 7-7 7'), left=mark('M21 12H4M11 5l-7 7 7 7')

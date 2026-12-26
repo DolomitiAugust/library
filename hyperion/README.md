@@ -2,7 +2,7 @@
 
 丹·西蒙斯　原著
 
-[在线翻阅](https://dolomitiaugust.github.io/library/hyperion/)　·　[八册原稿与离线版](https://github.com/DolomitiAugust/library/releases/tag/hyperion-v1)　·　[回到书架](../README.md)
+[在线翻阅](https://dolomitiaugust.github.io/library/hyperion/)　·　[八册原稿与离线版](https://github.com/DolomitiAugust/library/releases/tag/hyperion-v1)　·　[第二部　海伯利安的陨落](../fall-of-hyperion/README.md)　·　[回到书架](../README.md)
 
 从沼泽里的一段钢琴声，到山谷里六个人的歌声。全书九十场，二百七十幅水彩。按分镜试排约 42 分 11 秒。
 

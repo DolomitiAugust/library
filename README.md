@@ -1,14 +1,20 @@
 # Library · 小说插画
 
-[打开在线书架](https://dolomitiaugust.github.io/library/)　·　[呼吸](https://dolomitiaugust.github.io/library/#exhalation/1)　·　[沙丘](https://dolomitiaugust.github.io/library/dune/01-dune/)　·　[与罗摩相会](https://dolomitiaugust.github.io/library/#rama/1)　·　[海伯利安](https://dolomitiaugust.github.io/library/hyperion/)
+[打开在线书架](https://dolomitiaugust.github.io/library/)　·　[呼吸](https://dolomitiaugust.github.io/library/#exhalation/1)　·　[沙丘](https://dolomitiaugust.github.io/library/dune/01-dune/)　·　[与罗摩相会](https://dolomitiaugust.github.io/library/#rama/1)　·　[海伯利安](https://dolomitiaugust.github.io/library/hyperion/)　·　[海伯利安的陨落](https://dolomitiaugust.github.io/library/fall-of-hyperion/)
 
-## 海伯利安
+## 海伯利安系列
 
 **[海伯利安](hyperion/README.md)**　丹·西蒙斯
 
 序章、六位朝圣者的故事和尾声。九十页导演手稿，共 270 幅水彩。
 
 [在线翻阅](https://dolomitiaugust.github.io/library/hyperion/)　·　[尾声](https://dolomitiaugust.github.io/library/hyperion/#E001)　·　[分章 PDF 与场记](hyperion/README.md)　·　[下载八册原稿](https://github.com/DolomitiAugust/library/releases/tag/hyperion-v1)
+
+**[海伯利安的陨落](fall-of-hyperion/README.md)**　丹·西蒙斯
+
+第一章《鹿苑的晚宴》共 18 镜，6 页手稿。上一册山脊的最后一道亮光，落在赛文手里的请帖上。
+
+[在线翻阅](https://dolomitiaugust.github.io/library/fall-of-hyperion/)　·　[手稿 PDF](fall-of-hyperion/chapter-01/Fall-of-Hyperion-01.pdf)　·　[场记](fall-of-hyperion/chapter-01/continuity.md)　·　[原稿与离线版](https://github.com/DolomitiAugust/library/releases/tag/fall-of-hyperion-01)
 
 ## 罗摩系列
 
