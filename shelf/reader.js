@@ -18,7 +18,7 @@ function shelf(){
  document.title='分镜书架'
  app.className='home'
  app.innerHTML='<header class="top"><h1 class="brand">'+logo+'分镜书架</h1><a class="link" href="https://github.com/DolomitiAugust/library">GitHub '+mark('M6 18L18 6M6 6H18V18',16)+'</a></header>'+
- '<div class="shelf">'+library.map(b=>'<a class="volume" href="'+url(b)+'" aria-label="阅读'+b.title+'"><div class="cover" style="--jacket:'+b.color+'"><h2 class="'+(b.title.length<=2?'short':'')+'">'+b.title+'</h2><img src="'+b.cover+'" alt=""><span>'+b.author+'</span></div><div class="meta"><b data-title="'+b.title+'">'+b.label+'　·　'+b.shots.length+' 镜</b>'+right+'</div></a>').join('')+'</div>'
+ '<div class="shelf">'+library.map(b=>'<a class="volume" href="'+(b.id==='dune'?'dune/01-dune/':url(b))+'" aria-label="阅读'+b.title+'"><div class="cover" style="--jacket:'+b.color+'"><h2 class="'+(b.title.length<=2?'short':'')+'">'+b.title+'</h2><img src="'+b.cover+'" alt=""><span>'+b.author+'</span></div><div class="meta"><b data-title="'+b.title+'">'+b.label+'　·　'+b.shots.length+' 镜</b>'+right+'</div></a>').join('')+'</div>'
 }
 function chapter(b,i){
  const rs=b.shots.filter(s=>s.i===i)
