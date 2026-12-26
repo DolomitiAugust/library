@@ -25,168 +25,41 @@ const studies = [[["环口的几秒","盯住环口，等袖子从另一边出来
  [["指尖的记忆","从掌心的蛤壳，看到指尖下断开的年轮。",58,93,94],["轨道中央","沿着轨道走一圈，再回来看中心。",71,72]],
  [["门口的老师","老师始终站在门口。三次回到这间屋子，留意丹娜的手。",14,183,187]]]
 function studyLink(b,i,s){
- if(b.id!=='exhalation')return ''
+ if(b.id!=='exhalation')return '<button class="study-link" data-study="0" aria-haspopup="dialog">'+(s?'对照':'镜头对照')+'</button>'
  const group=s?studies[i-1].findIndex(([, , ...ids])=>ids.includes(s.seq)):0
  return group<0?'':'<button class="study-link" data-study="'+group+'" aria-haspopup="dialog">'+(s?'对照':'镜头对照')+'</button>'
 }
 function shotIndex(b,s,idx) {
- if(b.id!=='exhalation')return '<span>'+(idx+1)+' / '+b.shots.length+'</span>'
+ if(b.id!=='exhalation')return '<button class="find-shot" aria-label="查找镜头，当前 '+s.code+'" data-study="-1" aria-haspopup="dialog"><span>'+s.code+'</span>'+mark('M5 9l7 7 7-7',15)+'</button>'
  const count=b.shots.filter(t=>t.i===s.i).length
  return '<button class="find-shot" aria-label="查找本篇镜头，当前 '+s.code+'，共 '+count+' 镜" data-study="-1" aria-haspopup="dialog"><span>'+Number(s.code.split('.')[1])+' / '+count+'</span>'+mark('M5 9l7 7 7-7',15)+'</button>'
 }
-let studyDialog=null
 function openStudy(b,i,group){
- const shots=b.shots.filter(s=>s.i===i), groups=studies[i-1]
- const here=current?.seq, find=group<0
- if(group<0)group=Math.max(0,groups.findIndex(([, , ...ids])=>ids.includes(here)))
- const dlg=document.createElement('dialog')
- dlg.className='study'
- dlg.setAttribute('aria-label',b.names[i-1]+' · 镜头手记')
- dlg.innerHTML='<div class="study-tabs"><button data-tab="compare">镜头对照</button><button data-tab="index">找镜头</button><button class="dismiss" aria-label="关闭">'+mark('M5 5L19 19M19 5L5 19',20)+'</button></div><div class="study-body"></div>'
- const body=dlg.querySelector('.study-body')
- const tabs=dlg.querySelectorAll('[data-tab]')
- let one=false, active=0
- function choose(){
-  const [title,hint,...ids]=groups[group]
-  const options=groups.map(([name],k)=>'<option value="'+k+'">'+esc(name)+'</option>').join('')
-  body.innerHTML='<div class="study-method">'+(groups.length>1?'<select aria-label="对照组">'+options+'</select>':'<b>'+title+'</b>')+'<button class="flip" aria-pressed="'+one+'">'+(one?'并排看':'切换看')+'</button></div>'+
-    '<p class="prompt">'+hint+'</p><div class="cuts" style="--count:'+ids.length+'"></div><div class="alternate"></div>'
-  const menu=body.querySelector('select')
-  if(menu){
-   menu.value=group
-   menu.onchange=()=>{group=+menu.value;choose();body.querySelector('select').focus()}
-  }
-  active=Math.max(0,ids.indexOf(here))
-  const flip=body.querySelector('.flip')
-  flip.onclick=()=>{
-   one=!one
-   flip.setAttribute('aria-pressed',String(one))
-   flip.textContent=one?'并排看':'切换看'
-   display()
-  }
-  const cuts=body.querySelector('.cuts'), keys=body.querySelector('.alternate')
-  const frames=ids.map(n=>shots.find(s=>s.seq===n))
-  cuts.innerHTML=frames.map(s=>'<button data-shot="'+s.seq+'" aria-label="阅读 '+s.code+' '+esc(s.title)+'"><img src="'+s.file+'" alt="'+esc(s.title)+'"><span><b>'+s.code+'</b>'+esc(s.title)+right+'</span></button>').join('')
-  keys.innerHTML=frames.map((s,k)=>'<button data-cut="'+k+'">'+s.code+'</button>').join('')
-  function display(){
-   cuts.classList.toggle('one',one)
-   keys.hidden=!one
-   frames.forEach((s,k)=>{
-    cuts.children[k].hidden=one && k!==active
-    keys.children[k].setAttribute('aria-pressed',String(k===active))
-   })
-  }
-  keys.onclick=e=>{if(e.target.matches('[data-cut]')){active=+e.target.dataset.cut;display()}}
-  body.onkeydown=e=>{
-   if(!one || e.target===menu || !['ArrowLeft','ArrowRight'].includes(e.key))return
-   e.preventDefault()
-   active=(active+(e.key==='ArrowRight'?1:-1)+ids.length)%ids.length
-   display();keys.children[active].focus()
-  }
-  display()
+ const here=current?.seq
+ if(b.id==='exhalation'){
+  ShotStudy.open({shots:b.shots.filter(s=>s.i===i),groups:studies[i-1],here,
+   group,find:group<0,label:b.names[i-1],book:b.id,
+   select:n=>{if(n!==here)advance(url(b,i,n))}})
+  return
  }
- // Safari moves and shrinks the visual viewport when its keyboard opens.
- // Fit the finder to the visible area without chasing every input event.
- const viewport=window.visualViewport
- let pending=0
- function syncBounds(){
-  pending=0
-  if(!dlg.open || !dlg.classList.contains('finding'))return
-  const available=viewport?.height || innerHeight
-  // With tabs and the keyboard open, Safari can report less than one line.
-  const height=Math.max(26,Math.min(596,Math.floor(available*.94)))
-  dlg.style.setProperty('--find-height',height+'px')
-  dlg.style.setProperty('--find-top',Math.round((viewport?.offsetTop || 0)+Math.max(0,(available-height)/2))+'px')
-  dlg.classList.toggle('short',height<188)
-  dlg.classList.toggle('strip',height<92)
-  dlg.classList.toggle('line',height<46)
- }
- function fitFinder(){
-  if(!pending)pending=requestAnimationFrame(syncBounds)
- }
- let listObserver
- function stopFinder(){
-  listObserver?.disconnect()
-  cancelAnimationFrame(pending)
-  pending=0
-  viewport?.removeEventListener('resize',fitFinder)
-  viewport?.removeEventListener('scroll',fitFinder)
-  window.removeEventListener('resize',fitFinder)
- }
- function index(){
-  body.onkeydown=null
-  body.innerHTML='<input type="search" enterkeyhint="search" aria-label="按镜号或标题查找" placeholder="本篇镜号或标题" autocomplete="off"><div class="shot-list">'+
-   shots.map(s=>'<button data-shot="'+s.seq+'" '+(s.seq===here?'aria-current="true"':'')+'><b>'+s.code+'</b>'+esc(s.title)+right+'</button>').join('')+'</div><p class="empty" hidden>本篇没有匹配的镜头</p>'
-  const field=body.querySelector('input'), list=body.querySelector('.shot-list')
-  // In landscape, jump by number without bringing up the system keyboard.
-  const digits=document.createElement('div')
-  digits.className='shot-digits'
-  digits.innerHTML=Array.from('1234567890',n=>'<button aria-label="镜号键 '+n+'">'+n+'</button>').join('')+
-   '<button aria-label="删除末位">'+mark('M9 5H22V19H9L2 12ZM12 9L18 15M18 9L12 15',20)+'</button>'
-  field.after(digits)
-  digits.onclick=e=>{
-   const key=e.target.closest('button')
-   if(!key)return
-   const n=key.textContent
-   const q=field.value
-   field.value=n?(/^[0-9]+$/.test(q)?q+n:n):Array.from(q).slice(0,-1).join('')
-   field.dispatchEvent(new Event('input'))
-  }
-  const view=()=>{
-   const row=list.querySelector('[aria-current]')
-   if(!row||field.value.trim()||!list.clientHeight)return
-   list.scrollTop=row.offsetTop-(list.clientHeight-row.offsetHeight)/2
-  }
-  listObserver=new ResizeObserver(view)
-  listObserver.observe(list)
-  viewport?.addEventListener('resize',fitFinder)
-  viewport?.addEventListener('scroll',fitFinder)
-  window.addEventListener('resize',fitFinder)
-  if(dlg.open)syncBounds()
-  field.oninput=()=>{
-   const q=field.value.trim()
-   shots.forEach((s,k)=>{
-    list.children[k].hidden=!!q && !(s.title.includes(q)||s.code===q||s.code.replace(/^0/,'')===q||(/^[0-9]+$/.test(q)&&+q===Number(s.code.split('.')[1])))
-   })
-   const empty=!list.querySelector('button:not([hidden])')
-   body.querySelector('.empty').hidden=!empty
-   list.hidden=empty
-   if(!q)view()
-   // Wait until a number cannot be extended to another valid shot.
-   if(!empty && dlg.classList.contains('strip') && /^[0-9]+$/.test(q) &&
-      +q*10>shots.length && document.activeElement===field)field.blur()
-  }
-  field.onkeydown=e=>{
-   if(e.key==='Enter'&&!e.isComposing){
-    e.preventDefault()
-    const matches=list.querySelectorAll('button:not([hidden])')
-    if(matches.length===1)matches[0].click()
-    else field.blur()
-   }
+ const target=b.shots.find(s=>s.i===i && s.seq===here)||b.shots.find(s=>s.i===i)
+ const items=b.shots.map(s=>({...s,keywords:b.names[s.i-1],chapter:b.id==='rama'?s.code.slice(0,2):null}))
+ ShotStudy.launch(b.id,items,target.code,code=>{
+  const s=b.shots.find(s=>s.code===code)
+  if(!current||s!==target)advance(url(b,s.i,s.seq))
+ },group<0)
+}
+// Keep the old scene and URL keys while displaying the full chapter's shot number.
+for(const book of library){
+ const numbers=new Map()
+ for(const s of book.shots){
+  if(book.id==='dune')s.code=s.file.split('/').pop().split('.')[0]
+  if(book.id==='rama'){
+   const ch=s.file.split('/').pop().slice(0,2)
+   numbers.set(ch,(numbers.get(ch)||0)+1)
+   s.code=ch+'.'+String(numbers.get(ch)).padStart(2,'0')
   }
  }
- function switchTab(idx){
-  stopFinder()
-  tabs.forEach((t,k)=>t.setAttribute('aria-pressed',String(k===idx)))
-  dlg.classList.toggle('finding',idx===1)
-  if(idx)index();else choose()
-  body.scrollTop=0
- }
- tabs.forEach((t,k)=>t.onclick=()=>switchTab(k))
- dlg.addEventListener('click',e=>{
-  const target=e.target.closest('[data-shot]')
-  if(target){
-   const n=+target.dataset.shot
-   dlg.close()
-   if(n!==here)advance(url(b,i,n))
-  }else if(e.target===dlg || e.target.closest('.dismiss'))dlg.close()
- })
- dlg.onclose=()=>{stopFinder();dlg.remove();if(studyDialog===dlg)studyDialog=null}
- studyDialog=dlg
- document.body.append(dlg)
- switchTab(find?1:0)
- dlg.showModal()
- syncBounds()
 }
 const hyperion={id:'hyperion',title:'海伯利安',author:'丹·西蒙斯',label:'全书',count:270,color:'#263454',cover:'hyperion/epilogue/images/E008.webp',page:'hyperion/'}
 function shelf(){
@@ -198,7 +71,7 @@ function shelf(){
 function chapter(b,i){
  const rs=b.shots.filter(s=>s.i===i)
  app.className=clean?'clean':''
- const edition=b.id==='exhalation'?'<a class="reading" href="'+(solo?'':'ted-chiang/exhalation/')+'read/'+String(i).padStart(2,'0')+'.html">读正文 '+right+'</a>':'<span class="footnote">'+b.author+'</span>'
+ const edition=b.id==='exhalation'?'<a class="reading" href="'+(solo?'':'ted-chiang/exhalation/')+'read/'+String(i).padStart(2,'0')+'.html">读正文 '+right+'</a>':'<button class="study-link" data-study="-1" aria-haspopup="dialog">找镜头</button>'
  const choice='<label class="switch"><span>目录</span><select aria-label="选择篇目" id="pick">'+b.names.map((n,k)=>'<option value="'+(k+1)+'" '+(k+1===i?'selected':'')+'>'+('0'+(k+1)).slice(-2)+'　'+esc(n)+'</option>').join('')+'</select>'+mark('M5 9l7 7 7-7')+'</label>'
  const back=solo?'<span class="brand">'+b.title+'</span>':button('#home',left+'书架','class="link"')
  const links=b.links.map(t=>'<a href="'+t[1]+'" '+(t[1].endsWith('.epub')?'download':'')+'>'+t[0]+'</a>').join('')
@@ -273,7 +146,7 @@ function advance(h){
  render()
 }
 function render(){
- if(studyDialog?.open)studyDialog.close()
+ ShotStudy.close()
  let [id,sect,num]=location.hash.slice(1).split('/')
  if(!solo&&id==='hyperion'){
   const p=[{"tag":"H","n":18},{"tag":"P","n":36},{"tag":"K","n":36},{"tag":"S","n":36},{"tag":"R","n":36},{"tag":"J","n":42},{"tag":"M","n":48},{"tag":"E","n":18}][+sect-1]
@@ -337,7 +210,7 @@ app.addEventListener('click',e=>{
  if(nav){e.preventDefault();advance(nav.hash)}
 })
 window.addEventListener('keydown',e=>{
- if(studyDialog?.open||!current||e.altKey||e.ctrlKey||e.metaKey)return
+ if(ShotStudy.active||!current||e.altKey||e.ctrlKey||e.metaKey)return
  const key={ArrowLeft:current.prev,ArrowRight:current.next,Escape:current.close}[e.key]
  if(key){e.preventDefault();advance(key)}
 })
