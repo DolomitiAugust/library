@@ -6,10 +6,11 @@
 
 **第一部　[与罗摩相会](rama/01-rendezvous-with-rama/README.md)**　阿瑟·克拉克
 
-第一章《太空卫士》已完成 6 场、18 镜。水彩原画配中文旁白和导演手记。
+《太空卫士》和《入侵者》共 45 镜，配中文旁白和导演手记。
 
-- [阅读第一章《太空卫士》](rama/01-rendezvous-with-rama/gallery.md)
-- [六页导演分镜手稿 PDF](rama/01-rendezvous-with-rama/output/pdf/spaceguard-storyboard.pdf) · [旁白与场记](rama/01-rendezvous-with-rama/first-batch.md)
+- [在线翻页](https://dolomitiaugust.github.io/library/rama/01-rendezvous-with-rama/) · [从第二章开始](https://dolomitiaugust.github.io/library/rama/01-rendezvous-with-rama/#02-01)
+- [第一章《太空卫士》](rama/01-rendezvous-with-rama/gallery.md) · [六页导演手稿](rama/01-rendezvous-with-rama/output/pdf/spaceguard-storyboard.pdf)
+- [第二章《入侵者》](rama/01-rendezvous-with-rama/chapter-02.md) · [九页导演手稿](rama/01-rendezvous-with-rama/output/pdf/intruder-storyboard.pdf) · [旁白与场记](rama/01-rendezvous-with-rama/chapter-02-script.md)
 - [全书分镜与制作进度](rama/01-rendezvous-with-rama/storyboard.md)（含后续情节）
 
 ## 沙丘系列

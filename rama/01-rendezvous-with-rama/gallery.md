@@ -141,3 +141,5 @@
 ---
 
 两片森林里的红果、窗边的蓝壶、桌上的水碗和山顶的望远镜，都是为这组分镜设计的细节。下一章《入侵者》。
+
+[接着读第二章《入侵者》](chapter-02.md)　·　[在线翻页](https://dolomitiaugust.github.io/library/rama/01-rendezvous-with-rama/#02-01)
