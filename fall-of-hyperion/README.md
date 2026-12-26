@@ -60,4 +60,12 @@
 
 [从灰地毯读起](https://dolomitiaugust.github.io/library/fall-of-hyperion/#F136)　·　[十页手稿](chapter-07/Fall-of-Hyperion-07.pdf)　·　[三十幅画](chapter-07/gallery.md)　·　[旁白与场记](chapter-07/continuity.md)　·　[绘制记录](chapter-07/art-direction.md)　·　[前七章原画与离线版](https://github.com/DolomitiAugust/library/releases/tag/fall-of-hyperion-07)
 
-七章共 165 镜，55 页手稿，试排 27 分 32 秒。点画面放大，用方向键或左右轻扫翻镜。「看手稿」可以按页翻阅。书签保存在当前浏览器。
+## [第八章　没有来的飞船](chapter-08/README.md)
+
+[![谷口上空](chapter-08/images/F180.webp)](https://dolomitiaugust.github.io/library/fall-of-hyperion/#F166)
+
+先飞起来的是诗人的帽子。接着是帐篷。领事仰着头，等的那艘船一直没来。
+
+[从沙丘读起](https://dolomitiaugust.github.io/library/fall-of-hyperion/#F166)　·　[十页手稿](chapter-08/Fall-of-Hyperion-08.pdf)　·　[三十幅画](chapter-08/gallery.md)　·　[旁白与场记](chapter-08/continuity.md)　·　[绘制记录](chapter-08/art-direction.md)　·　[前八章原画与离线版](https://github.com/DolomitiAugust/library/releases/tag/fall-of-hyperion-08)
+
+八章共 195 镜，65 页手稿，试排 32 分 38 秒。点章名直接读，点右侧箭头选择场次。翻镜用方向键或左右轻扫。点画面放大，点「手稿」按页翻阅。查找、镜头对照和下载在右上角的「···」里。书签保存在当前浏览器。

@@ -47,47 +47,76 @@ const remember=id=>{last=id;try{localStorage.setItem(key,id)}catch{}}
 try{last=localStorage.getItem(key)||''}catch{}
 let chosen=books.length-1
 const tag=c=>'fall-of-hyperion-'+c.path.slice(8)
-const archive=c=>release+'download/'+tag(c)+'/'+c.pdf.replace('.pdf','.zip')
+const tools=$('#tools')
+document.addEventListener('click',e=>{
+ if(!e.target.closest('#tools')||e.target.closest('.menu button,.menu a'))tools.open=false
+})
+document.addEventListener('focusin',e=>{if(!tools.contains(e.target))tools.open=false})
+function selectChapter(i){
+ chosen=i
+ const c=books[chosen],mark=frames.find(s=>s.id===last),start='#'+c.shots[0].id
+ const resume=mark?.k===i&&mark.j<c.shots.length-1
+ all('.chapter-link').forEach((a,k)=>k===i?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current'))
+ const cover=$('.frontispiece')
+ cover.href=start;cover.setAttribute('aria-label','从'+c.label+'读起')
+ const img=cover.querySelector('img')
+ img.src=c.path+'/images/'+c.cover+'.webp'
+ img.alt=c.desc
+ $('#resume').href=resume?'#'+last:start
+ t('#current-title',label(c))
+ t('#resume',resume?'接着读 · '+pad(mark.j+1):'从这里读')
+ $('#pdf').href=c.path+'/'+c.pdf;t('#pdf',c.label+'手稿 PDF')
+ $('#continuity').href=repo+c.path+'/continuity.md'
+ $('#archive').href=release+'tag/'+tag(c)
+}
+function expand(i){
+ const panels=all('.parts'),buttons=all('.expand')
+ panels.forEach((panel,k)=>{
+  panel.hidden=k!==i
+  buttons[k].setAttribute('aria-expanded',String(k===i))
+ })
+}
 for(const [i,c] of books.entries()){
  vol.add(new Option(label(c),String(i)))
- const a=document.createElement('a')
- a.href='#'+c.path
- a.innerHTML='<small>'+c.label+'</small><strong>'+c.title+'</strong>'
- $('#chapters').append(a)
+ const line=document.createElement('div')
+ line.className='chapter-line'
+ line.innerHTML='<a class="chapter-link" href="#'+c.shots[0].id+'"><small>'+c.label+'</small><strong>'+c.title+'</strong></a>'+
+ '<button class="expand" aria-expanded="false" aria-controls="parts-'+i+'" aria-label="'+c.label+'场次"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 9 7 7 7-7"/></svg></button>'
+ const panel=document.createElement('div')
+ panel.className='parts';panel.id='parts-'+i;panel.hidden=true
+ const button=line.querySelector('button')
+ button.onclick=()=>{
+  const open=panel.hidden
+  selectChapter(i);expand(open?i:-1)
+  const rect=line.getBoundingClientRect()
+  if(rect.top<0||rect.bottom>innerHeight-50)line.scrollIntoView({block:'start'})
+ }
+ c.scenes.forEach((scene,n)=>{
+  const f=frames.find(x=>x.k===i&&x.n===n)
+  const a=document.createElement('a')
+  a.href='#'+f.id;a.className='part'
+  a.innerHTML='<span>'+pad(n+1)+'</span><span>'+scene.title+'</span><em>'+fmt(f.time)+'</em>'
+  panel.append(a)
+ })
+ const meta=document.createElement('p')
+ meta.textContent=c.scenes.length+' 页　·　'+c.shots.length+' 镜　·　'+fmt(c.shots.reduce((n,s)=>n+s.sec,0))
+ panel.append(meta)
+ $('#chapters').append(line,panel)
 }
 function contents(){
  const mark=frames.find(s=>s.id===last)
  const selected=books.findIndex(c=>c.path===location.hash.slice(1))
- chosen=selected!==-1?selected:mark&&mark.j===mark.c.shots.length-1&&books[mark.k+1]?mark.k+1:mark?.k??books.length-1
- const c=books[chosen],start='#'+c.shots[0].id,resume=mark?.k===chosen&&mark.j<c.shots.length-1
- all('#chapters a').forEach((a,i)=>i===chosen?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'))
- $('#parts').replaceChildren()
- c.scenes.forEach((scene,n)=>{
-  const f=frames.find(x=>x.k===chosen&&x.n===n)
-  const a=document.createElement('a')
-  a.href='#'+f.id;a.className='part'
-  a.innerHTML='<span>'+pad(n+1)+'</span><div><strong>'+scene.title+'</strong><small>'+scene.place+'</small></div><em>'+fmt(f.time)+'</em>'
-  $('#parts').append(a)
- })
- t('#duration',c.scenes.length+' 页　·　'+c.shots.length+' 镜　·　'+fmt(c.shots.reduce((n,s)=>n+s.sec,0)))
- const cover=$('.frontispiece')
- cover.href=start;cover.setAttribute('aria-label','从'+c.label+'读起')
- cover.querySelector('img').src=c.path+'/images/'+c.cover+'.webp'
- cover.querySelector('img').alt=c.desc
- $('#teaser').replaceChildren(...c.teaser.match(/[^。]+。?/g).map(line=>{const el=document.createElement('span');el.textContent=line;return el}))
- $('#resume').href=resume?'#'+last:start
- t('#resume',resume?'接着读　'+pad(mark.j+1)+' · '+mark.title:'从'+c.label+'读起')
- $('#pdf').href=c.path+'/'+c.pdf;t('#pdf',c.label+' PDF')
- $('#continuity').href=repo+c.path+'/continuity.md'
- $('#archive').href=release+'tag/'+tag(c);t('#archive','原稿与离线版')
- $('#downloads').href=$('#archive').href
+ const next=mark&&mark.j===mark.c.shots.length-1&&books[mark.k+1]
+ selectChapter(selected!==-1?selected:next?mark.k+1:mark?.k??books.length-1)
+ expand(selected)
 }
 function render(){
  const idx=frames.findIndex(f=>f.id===location.hash.slice(1).toUpperCase())
  const first=idx<0, dir=current>=0&&idx<current?-1:1
  current=idx;home.hidden=!first;reader.hidden=first
- for(const x of ['.top-title','#toc','#sheet'])$(x).hidden=first
- $('#downloads').hidden=!first
+ tools.open=false
+ for(const x of ['#chapter','#toc','#sheet','#home'])$(x).hidden=first
+ for(const x of ['.shelf','#credit'])$(x).hidden=!first
  if(first){
   nearby.clear()
   if(light.open)light.close()
@@ -97,16 +126,18 @@ function render(){
  }
  const s=frames[idx],c=s.c
  document.title=s.title+' · 海伯利安的陨落 · '+c.label
- t('#chapter',label(c)+'　／　'+pad(s.n+1)+'　'+s.scene.title)
+ t('#chapter',label(c))
+ $('#chapter').setAttribute('aria-label',label(c)+' · 分镜总览')
+ t('.scene',pad(s.n+1)+'　'+s.scene.title)
  t('#time',fmt(s.time)+' – '+fmt(s.time+s.sec))
  picture($('#art'),s.art,s.alt||s.title);remember(s.id)
- t('.scene-text p',s.alt);$('.scene-text').hidden=!s.voice;t('.location',s.scene.place);t('#no',pad(idx+1));t('#title',s.title)
+ t('.scene-text',s.alt);$('.scene-text').hidden=!s.voice;t('.location',s.scene.place);t('#no',pad(idx+1));t('#title',s.title)
  t('.camera',s.camera+'　·　'+(s.sec<1?Math.round(s.sec*24)+' 格':s.sec+' 秒'))
  t('.speaker',s.voice?(s.speaker||'旁白'):'画面');t('.dialogue',s.voice||s.alt)
  t('.audio b',s.sound);$('.audio').hidden=!s.sound;t('.pencil',s.note);t('.memo p',s.scene.note)
- t('#pdf','本章 PDF');$('footer #pdf').href=c.path+'/'+c.pdf+'#page='+(s.n+1)
+ t('#pdf','本章手稿 PDF');$('#pdf').href=c.path+'/'+c.pdf+'#page='+(s.n+1)
  $('#continuity').href=repo+c.path+'/continuity.md'
- $('#archive').href=archive(c);t('#archive','下载原稿与离线版')
+ $('#archive').href=release+'tag/'+tag(c)
  $('.plate .counter').textContent=pad(s.j+1)+' / '+c.shots.length
  for(const [dir,cl] of [[-1,'.prev'],[1,'.next']]){
   const b=$('.plate '+cl),f=frames[idx+dir]
@@ -119,7 +150,7 @@ function move(n){
  if(!frames[n])return
  history.replaceState(null,'','#'+frames[n].id)
  render()
- if(!light.open&&$('#open').getBoundingClientRect().top<0)$('#open').scrollIntoView({block:'start'})
+ if(!light.open&&window.scrollY>0)window.scrollTo(0,0)
 }
 function turn(dir){
  if(gallery.open)return
@@ -177,6 +208,10 @@ for(const d of [gallery,light]){
 }
 light.onclose=()=>{sheet=false}
 document.addEventListener('keydown',e=>{
+ if(tools.open){
+  if(e.key==='Escape'){tools.open=false;tools.querySelector('summary').focus();e.preventDefault()}
+  return
+ }
  if(window.ShotStudy?.active||e.metaKey||e.ctrlKey||e.altKey||gallery.open||current<0||e.defaultPrevented)return
  if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();turn(e.key==='ArrowRight'?1:-1)}
  if(!light.open && e.key==='Escape')location.hash='contents'
