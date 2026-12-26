@@ -4,7 +4,7 @@
 
 [![画页预览，门边的两道身影和被沿的三针黄线](images/D002.png)](gallery.md)
 
-**[在线翻阅](https://dolomitiaugust.github.io/library/dune/01-dune/)**　·　[从《清晨的收露人》开始](https://dolomitiaugust.github.io/library/dune/01-dune/#D072)　·　[人物与画风](art-direction.md)　·　[开篇十二幅](first-batch.md)
+**[在线翻阅](https://dolomitiaugust.github.io/library/dune/01-dune/)**　·　[从《早餐前的秘密》开始](https://dolomitiaugust.github.io/library/dune/01-dune/#D076)　·　[人物与画风](art-direction.md)　·　[开篇十二幅](first-batch.md)
 
 以弗兰克·赫伯特《沙丘六部曲》中潘振华译的第一本《沙丘》为底本。三卷共 48 个叙事单元，按题记划分。这里的编号和小标题为插画编排所加。
 
@@ -34,7 +34,9 @@
 
 [第十五组《清晨的收露人》](gallery.md#batch-15)里，哈瓦特有一封信不知该怎么念给雷托听。等雷托回到那张长桌前，保罗已经睡熟了。天快亮了，机场那头的花田里走进来几个人。
 
-正文共 320 幅，另有本册扉页 1 幅、卷首 3 幅、卷末图鉴 12 幅。共计划 336 幅，前十五组 D001–D075 已绘，余下 261 幅待绘。
+[第十六组《早餐前的秘密》](gallery.md#batch-16)还在那间会议室。雷托有句话要保罗带给母亲。现在不能说。保罗听明白了，只有父亲再也没法亲口告诉她的时候，才轮到他开口。
+
+正文共 320 幅，另有本册扉页 1 幅、卷首 3 幅、卷末图鉴 12 幅。共计划 336 幅，前十六组 D001–D079 已绘，余下 257 幅待绘。
 
 **全书索引**　[65 批分镜与卷内定位](storyboard.md) · [连续性手册](continuity.md) · [16 幅扉页与图鉴](extras.md)　以下链接涉及完整情节。
 
@@ -44,7 +46,7 @@
 | [卷二　穆阿迪布](vol-02.md) | 23–37 | D138–D238 | 29–49 | 101 |
 | [卷三　先知](vol-03.md) | 38–48 | D239–D320 | 50–65 | 82 |
 
-[阅读页](index.html) 和同级 images 目录保存在一起即可离线翻页、搜索场景、按批次查看或导出清单。在 GitHub 可直接看[七十五幅画](gallery.md)，以及[《卡拉丹的清晨》](boards-02.md)、[《戈姆刺》](boards-03.md)、[《桌上的星球》](boards-04.md)、[《老师也会流泪》](boards-05.md)、[《训练室里的乐声》](boards-06.md)、[《掌心里的书》](boards-07.md)、[《父亲的雨天》](boards-08.md)、[《拆箱的第一天》](boards-09.md)、[《二十棵枣椰树》](boards-10.md)、[《不能动的房间》](boards-11.md)、[《不该存在的花园》](boards-12.md)、[《控制塔下》](boards-13.md)、[《长桌上的沙漠》](boards-14.md)与[《清晨的收露人》](boards-15.md)的分镜手稿。
+[阅读页](index.html) 和同级 images 目录保存在一起即可离线翻页、搜索场景、按批次查看或导出清单。在 GitHub 可直接看[七十九幅画](gallery.md)，以及[《卡拉丹的清晨》](boards-02.md)、[《戈姆刺》](boards-03.md)、[《桌上的星球》](boards-04.md)、[《老师也会流泪》](boards-05.md)、[《训练室里的乐声》](boards-06.md)、[《掌心里的书》](boards-07.md)、[《父亲的雨天》](boards-08.md)、[《拆箱的第一天》](boards-09.md)、[《二十棵枣椰树》](boards-10.md)、[《不能动的房间》](boards-11.md)、[《不该存在的花园》](boards-12.md)、[《控制塔下》](boards-13.md)、[《长桌上的沙漠》](boards-14.md)、[《清晨的收露人》](boards-15.md)与[《早餐前的秘密》](boards-16.md)的分镜手稿。
 
 ## 绘本的画法
 

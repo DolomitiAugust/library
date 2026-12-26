@@ -1,6 +1,6 @@
 # 沙丘 · 清晨的收露人
 
-[从第七十二镜开始](https://dolomitiaugust.github.io/library/dune/01-dune/#D072)　·　[看上一组](boards-14.md)　·　[四幅原画](gallery.md#batch-15)　·　[打印版](https://dolomitiaugust.github.io/library/dune/01-dune/boards-15.html)
+[从第七十二镜开始](https://dolomitiaugust.github.io/library/dune/01-dune/#D072)　·　[看上一组](boards-14.md)　·　[下一组](boards-16.md)　·　[四幅原画](gallery.md#batch-15)　·　[打印版](https://dolomitiaugust.github.io/library/dune/01-dune/boards-15.html)
 
 [![第七十二、七十三镜。哈瓦特关上门，说起一封被酸液蚀去大半的密信。](boards/15-1.png)](boards/15-1.png)
 
