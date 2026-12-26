@@ -85,13 +85,48 @@ function openStudy(b,i,group){
   }
   display()
  }
+ // Safari moves and shrinks the visual viewport when its keyboard opens.
+ // Fit the finder to the visible area without chasing every input event.
+ const viewport=window.visualViewport
+ let pending=0
+ function syncBounds(){
+  pending=0
+  if(!dlg.open || !dlg.classList.contains('finding'))return
+  const available=viewport?.height || innerHeight
+  const height=Math.min(596,Math.floor(available*.94))
+  dlg.style.setProperty('--find-height',height+'px')
+  dlg.style.setProperty('--find-top',Math.round((viewport?.offsetTop || 0)+(available-height)/2)+'px')
+  dlg.classList.toggle('short',height<188)
+  dlg.classList.toggle('strip',height<92)
+ }
+ function fitFinder(){
+  if(!pending)pending=requestAnimationFrame(syncBounds)
+ }
+ let listObserver
+ function stopFinder(){
+  listObserver?.disconnect()
+  cancelAnimationFrame(pending)
+  pending=0
+  viewport?.removeEventListener('resize',fitFinder)
+  viewport?.removeEventListener('scroll',fitFinder)
+  window.removeEventListener('resize',fitFinder)
+ }
  function index(){
   body.onkeydown=null
-  body.innerHTML='<input type="search" aria-label="按镜号或标题查找" placeholder="本篇镜号或标题" autocomplete="off"><div class="shot-list">'+
+  body.innerHTML='<input type="search" enterkeyhint="search" aria-label="按镜号或标题查找" placeholder="本篇镜号或标题" autocomplete="off"><div class="shot-list">'+
    shots.map(s=>'<button data-shot="'+s.seq+'" '+(s.seq===here?'aria-current="true"':'')+'><b>'+s.code+'</b>'+esc(s.title)+right+'</button>').join('')+'</div><p class="empty" hidden>本篇没有匹配的镜头</p>'
   const field=body.querySelector('input'), list=body.querySelector('.shot-list')
-  const view=()=>{const row=list.querySelector('[aria-current]');if(row)list.scrollTop=row.offsetTop-list.clientHeight/2+row.offsetHeight/2}
-  requestAnimationFrame(view)
+  const view=()=>{
+   const row=list.querySelector('[aria-current]')
+   if(!row||field.value.trim()||!list.clientHeight)return
+   list.scrollTop=row.offsetTop-(list.clientHeight-row.offsetHeight)/2
+  }
+  listObserver=new ResizeObserver(view)
+  listObserver.observe(list)
+  viewport?.addEventListener('resize',fitFinder)
+  viewport?.addEventListener('scroll',fitFinder)
+  window.addEventListener('resize',fitFinder)
+  if(dlg.open)syncBounds()
   field.oninput=()=>{
    const q=field.value.trim()
    shots.forEach((s,k)=>{
@@ -103,10 +138,14 @@ function openStudy(b,i,group){
    if(!q)view()
   }
   field.onkeydown=e=>{
-   if(e.key==='Enter'&&!e.isComposing)list.querySelector('button:not([hidden])')?.click()
+   if(e.key==='Enter'&&!e.isComposing){
+    e.preventDefault()
+    list.querySelector('button:not([hidden])')?.click()
+   }
   }
  }
  function switchTab(idx){
+  stopFinder()
   tabs.forEach((t,k)=>t.setAttribute('aria-pressed',String(k===idx)))
   dlg.classList.toggle('finding',idx===1)
   if(idx)index();else choose()
@@ -121,11 +160,12 @@ function openStudy(b,i,group){
    if(n!==here)advance(url(b,i,n))
   }else if(e.target===dlg || e.target.closest('.dismiss'))dlg.close()
  })
- dlg.onclose=()=>{dlg.remove();if(studyDialog===dlg)studyDialog=null}
+ dlg.onclose=()=>{stopFinder();dlg.remove();if(studyDialog===dlg)studyDialog=null}
  studyDialog=dlg
  document.body.append(dlg)
  switchTab(find?1:0)
  dlg.showModal()
+ syncBounds()
 }
 function shelf(){
  document.title='分镜书架'

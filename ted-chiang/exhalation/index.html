@@ -114,9 +114,20 @@ body:has(.study[open]){overflow:hidden}
 .cuts b,.shot-list b,.alternate button{color:var(--pencil);font:14px ui-monospace,Consolas,monospace}
 .cuts svg,.shot-list svg{margin-left:auto;color:var(--muted)}
 .alternate{justify-content:center;gap:16px}.alternate button{color:var(--muted);padding:0 10px}
-.study.finding{width:min(94vw,504px)}
-.finding input{width:100%;font-family:inherit;font-size:16px;background:transparent;border:0;border-bottom:1px solid var(--edge);border-radius:0;height:48px;color:var(--ink);padding:0 4px;margin-bottom:6px}
-.shot-list{overflow:auto;position:relative;max-height:min(54vh,520px);overscroll-behavior:contain}
+.study.finding{
+ width:min(94vw,504px);height:var(--find-height,min(90dvh,596px));max-height:none;
+ position:fixed;top:var(--find-top,5dvh);bottom:auto;margin-block:0;overflow:hidden
+}
+.finding .study-body{display:flex;flex-direction:column;min-height:0;overflow:hidden;flex:1}
+.finding input{flex:none;width:100%;font-family:inherit;font-size:16px;background:transparent;border:0;border-bottom:1px solid var(--edge);border-radius:0;height:48px;color:var(--ink);padding:0 4px;margin-bottom:6px}
+.shot-list{flex:1;overflow:auto;position:relative;min-height:0;overscroll-behavior:contain;overflow-anchor:none}
+/* A landscape keyboard can leave room for just one row. */
+.finding.short .study-tabs{position:absolute;right:12px;top:0;padding:0;border:0;z-index:1}
+.finding.short .study-tabs [data-tab]{display:none}
+.finding.short .study-tabs .dismiss{margin:0}
+.finding.short input{height:42px;margin:0 0 2px;width:calc(100% - 48px)}
+.finding.short .study-body{padding-bottom:0}
+.finding.short .empty{padding:8px 0}
 .shot-list button{width:100%;gap:20px;min-height:46px;text-align:left;font:17px var(--kai);padding:0 6px;outline-offset:-2px}
 .shot-list [aria-current],.shot-list button:hover{background:#eae6d9}
 .empty{color:var(--muted);padding:20px 0;text-align:center}
@@ -129,15 +140,35 @@ body:has(.study[open]){overflow:hidden}
  .prompt{font-size:16px;margin-bottom:10px}
  .study-body{padding-bottom:8px}
  .cuts span{min-height:34px;font-size:15px}
+ /* Keep three related images in sight even with both Safari bars showing. */
+ .cuts:not(.one):has(>button:nth-child(3)) button{
+  display:grid;grid-template-columns:minmax(0,1fr) 5.2em;gap:10px;align-items:center;
+  font-size:15px;max-width:calc((92dvh - 180px)*2/3 + 5.2em + 10px);margin-inline:auto;width:100%
+ }
+ .cuts:not(.one):has(>button:nth-child(3)) span{flex-direction:column;align-items:start;gap:5px;line-height:1.35;text-wrap:balance}
+ .cuts:not(.one):has(>button:nth-child(3)) svg{margin:0}
 }
 @media(orientation:landscape) and (max-height:550px){
+ .finding.strip .study-body{display:grid;grid-template-columns:36% minmax(0,1fr);gap:10px;padding-right:56px;align-items:center}
+ .finding.strip input{width:100%;margin:0}
+ .finding.strip .shot-list{height:100%}
+ .finding.strip .shot-list button{gap:8px}
  .study{max-height:96dvh}.study-tabs button{height:42px;min-height:42px}
  .study-method{margin:0}.study-method select,.study-method b{font-size:17px}
  .prompt{font-size:15px;margin:-1px 0 8px}.cuts span{min-height:30px;font-size:14px;gap:6px}
  .cuts:not(.one) img{max-height:calc(96dvh - 156px);object-fit:contain}
- .cuts.one img{max-height:calc(96dvh - 201px);object-fit:contain}
  .study-body{padding-bottom:5px}
- .shot-list{max-height:calc(96dvh - 112px)}
+ /* Let the illustration take the full height when flipping in place. */
+ .study-body:has(.cuts.one){
+  display:grid;grid-template-columns:minmax(0,1fr) minmax(198px,32%);
+  align-content:center;column-gap:clamp(12px,2vw,22px);row-gap:6px
+ }
+ .cuts.one{grid-area:1 / 1 / 4 / 2;min-width:0;width:100%;max-width:min(100%,calc(192dvh - 174px))}
+ .cuts.one img{height:auto;max-height:calc(96dvh - 87px);object-fit:contain}
+ .study-body:has(.cuts.one) .study-method{align-self:end}
+ .study-body:has(.cuts.one) .prompt{margin:0;align-self:center}
+ .alternate{gap:4px;align-self:start}
+ .alternate button{padding:0 3px;flex:1}
 }
 </style>
 </head>
@@ -232,13 +263,48 @@ function openStudy(b,i,group){
   }
   display()
  }
+ // Safari moves and shrinks the visual viewport when its keyboard opens.
+ // Fit the finder to the visible area without chasing every input event.
+ const viewport=window.visualViewport
+ let pending=0
+ function syncBounds(){
+  pending=0
+  if(!dlg.open || !dlg.classList.contains('finding'))return
+  const available=viewport?.height || innerHeight
+  const height=Math.min(596,Math.floor(available*.94))
+  dlg.style.setProperty('--find-height',height+'px')
+  dlg.style.setProperty('--find-top',Math.round((viewport?.offsetTop || 0)+(available-height)/2)+'px')
+  dlg.classList.toggle('short',height<188)
+  dlg.classList.toggle('strip',height<92)
+ }
+ function fitFinder(){
+  if(!pending)pending=requestAnimationFrame(syncBounds)
+ }
+ let listObserver
+ function stopFinder(){
+  listObserver?.disconnect()
+  cancelAnimationFrame(pending)
+  pending=0
+  viewport?.removeEventListener('resize',fitFinder)
+  viewport?.removeEventListener('scroll',fitFinder)
+  window.removeEventListener('resize',fitFinder)
+ }
  function index(){
   body.onkeydown=null
-  body.innerHTML='<input type="search" aria-label="按镜号或标题查找" placeholder="本篇镜号或标题" autocomplete="off"><div class="shot-list">'+
+  body.innerHTML='<input type="search" enterkeyhint="search" aria-label="按镜号或标题查找" placeholder="本篇镜号或标题" autocomplete="off"><div class="shot-list">'+
    shots.map(s=>'<button data-shot="'+s.seq+'" '+(s.seq===here?'aria-current="true"':'')+'><b>'+s.code+'</b>'+esc(s.title)+right+'</button>').join('')+'</div><p class="empty" hidden>本篇没有匹配的镜头</p>'
   const field=body.querySelector('input'), list=body.querySelector('.shot-list')
-  const view=()=>{const row=list.querySelector('[aria-current]');if(row)list.scrollTop=row.offsetTop-list.clientHeight/2+row.offsetHeight/2}
-  requestAnimationFrame(view)
+  const view=()=>{
+   const row=list.querySelector('[aria-current]')
+   if(!row||field.value.trim()||!list.clientHeight)return
+   list.scrollTop=row.offsetTop-(list.clientHeight-row.offsetHeight)/2
+  }
+  listObserver=new ResizeObserver(view)
+  listObserver.observe(list)
+  viewport?.addEventListener('resize',fitFinder)
+  viewport?.addEventListener('scroll',fitFinder)
+  window.addEventListener('resize',fitFinder)
+  if(dlg.open)syncBounds()
   field.oninput=()=>{
    const q=field.value.trim()
    shots.forEach((s,k)=>{
@@ -250,10 +316,14 @@ function openStudy(b,i,group){
    if(!q)view()
   }
   field.onkeydown=e=>{
-   if(e.key==='Enter'&&!e.isComposing)list.querySelector('button:not([hidden])')?.click()
+   if(e.key==='Enter'&&!e.isComposing){
+    e.preventDefault()
+    list.querySelector('button:not([hidden])')?.click()
+   }
   }
  }
  function switchTab(idx){
+  stopFinder()
   tabs.forEach((t,k)=>t.setAttribute('aria-pressed',String(k===idx)))
   dlg.classList.toggle('finding',idx===1)
   if(idx)index();else choose()
@@ -268,11 +338,12 @@ function openStudy(b,i,group){
    if(n!==here)advance(url(b,i,n))
   }else if(e.target===dlg || e.target.closest('.dismiss'))dlg.close()
  })
- dlg.onclose=()=>{dlg.remove();if(studyDialog===dlg)studyDialog=null}
+ dlg.onclose=()=>{stopFinder();dlg.remove();if(studyDialog===dlg)studyDialog=null}
  studyDialog=dlg
  document.body.append(dlg)
  switchTab(find?1:0)
  dlg.showModal()
+ syncBounds()
 }
 function shelf(){
  document.title='分镜书架'
