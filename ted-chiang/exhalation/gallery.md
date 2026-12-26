@@ -1464,117 +1464,499 @@
 
 `06.01`　远景　从小屋向右横移，越过小路，带出高楼。
 
+[![读到这儿](images/06-002.jpg)](https://dolomitiaugust.github.io/library/#exhalation/6/26)
+
+`06.02`　俯拍　一只小手伸上来，压住文章的下半页。
+
+> 旁白　那时，我们担心妮可以后连字都不用学了。
+
 [![不用键盘](images/06-003.jpg)](https://dolomitiaugust.github.io/library/#exhalation/6/2)
 
-`06.02`　主观镜头　手指停在字行中，旧键盘留在左下。
+`06.03`　主观镜头　手指停在字行中，旧键盘留在左下。
 
 > 旁白　妮可长大了。写字再也用不着我的键盘。
 
+[![换回键盘](images/06-003b.jpg)](https://dolomitiaugust.github.io/library/#exhalation/6/27)
+
+`06.04`　固定特写　把键盘推到她面前。手指没有落下。
+
+[![个人摄像头](images/06-007.jpg)](https://dolomitiaugust.github.io/library/#exhalation/6/28)
+
+`06.05`　大特写　衣襟上一点红光，跟着呼吸起伏。
+
+[![上次去海边](images/06-008.jpg)](https://dolomitiaugust.github.io/library/#exhalation/6/29)
+
+`06.06`　主观镜头　画面左下角浮出海面和一把红伞。
+
+> 旁白　刚提到那片海，浪就翻了上来。
+
+[![找到钥匙](images/06-009.jpg)](https://dolomitiaugust.github.io/library/#exhalation/6/30)
+
+`06.07`　特写　沿桌边移过去，停在那串钥匙上。
+
+> 旁白　它还想替我记住什么？
+
+[![木薯田那头](images/06-015.jpg)](https://dolomitiaugust.github.io/library/#exhalation/6/31)
+
+`06.08`　远景　从叶尖上方看去，几只箱子接连移过。
+
+> 旁白　吉金基十三岁那年，村里来了位传教士。
+
 [![箱子里的书](images/06-016.jpg)](https://dolomitiaugust.github.io/library/#exhalation/6/3)
 
-`06.03`　中景　让书从画右入镜，吉金基探过身。
+`06.09`　中景　让书从画右入镜，吉金基探过身。
 
-> 旁白　吉金基十三岁那年，村里来了一位传教士。
+[![纸上的故事](images/06-023.jpg)](https://dolomitiaugust.github.io/library/#exhalation/6/32)
+
+`06.10`　俯拍近景　白袖口探进来，莫斯比指着书里的一行。
+
+> 旁白　一张纸，怎么会讲故事？
+
+[![草丛里的足迹](images/06-026.jpg)](https://dolomitiaugust.github.io/library/#exhalation/6/33)
+
+`06.11`　联想镜头　顺着那一行，切到草间留下的豹爪印。
+
+> 旁白　读得懂脚印，也就知道这里发生过什么。
 
 [![纸张怎么能讲故事](images/06-034.jpg)](https://dolomitiaugust.github.io/library/#exhalation/6/4)
 
-`06.04`　俯拍　随莫斯比的手指扫过一页页纸。
+`06.12`　俯拍　随莫斯比的手指扫过一页页纸。
+
+[![想学](images/06-036.jpg)](https://dolomitiaugust.github.io/library/#exhalation/6/34)
+
+`06.13`　近景　翻页声停下来。吉金基轻轻点头。
+
+[![酒会](images/06-043.jpg)](https://dolomitiaugust.github.io/library/#exhalation/6/35)
+
+`06.14`　主观镜头　从迪尔德丽的位置看乔尔对众人说话。
+
+> 旁白　乔尔说，打从一开始他就知道那人有罪。
+
+[![没说过](images/06-047.jpg)](https://dolomitiaugust.github.io/library/#exhalation/6/36)
+
+`06.15`　近景　推近镜片，等乔尔把话说完。
 
 [![酒会里的咖啡馆](images/06-048.jpg)](https://dolomitiaugust.github.io/library/#exhalation/6/5)
 
-`06.05`　画中画　保留酒会上的乔尔，叠入咖啡馆旧影。
+`06.16`　画中画　保留酒会上的乔尔，叠入咖啡馆旧影。
+
+[![关掉窗口](images/06-049.jpg)](https://dolomitiaugust.github.io/library/#exhalation/6/37)
+
+`06.17`　拉远　旧影缩小，酒会也跟着淡下去。
+
+> 旁白　她有了证据。他们还在吵。
 
 [![纸上田垄](images/06-061.jpg)](https://dolomitiaugust.github.io/library/#exhalation/6/6)
 
-`06.06`　特写　从笔尖移向远处成排的庄稼。
+`06.18`　特写　从笔尖移向远处成排的庄稼。
 
 [![行与行之间](images/06-064.jpg)](https://dolomitiaugust.github.io/library/#exhalation/6/7)
 
-`06.07`　主观特写　拍清指尖停在两行字之间。
+`06.19`　主观特写　拍清指尖停在两行字之间。
+
+[![一行里面](images/06-065.jpg)](https://dolomitiaugust.github.io/library/#exhalation/6/38)
+
+`06.20`　匹配剪辑　换成莫斯比的手，指向同一行里的空隙。
+
+[![种甘薯](images/06-078.jpg)](https://dolomitiaugust.github.io/library/#exhalation/6/39)
+
+`06.21`　俯拍　从笔画切到田垄，甘薯种子隔得一样远。
+
+> 旁白　要是种甘薯也这么忽远忽近，父亲该说他了。
+
+[![留出一格](images/06-079.jpg)](https://dolomitiaugust.github.io/library/#exhalation/6/40)
+
+`06.22`　大特写　切回纸面，笔尖抬起，越过一小段空白。
+
+> 旁白　过了好多堂课，他才知道该在哪里停笔。
+
+[![十六岁](images/06-093.jpg)](https://dolomitiaugust.github.io/library/#exhalation/6/41)
+
+`06.23`　回忆　从桌上的杯子移到门边，妮可扭过头。
+
+> 旁白　那时，她妈妈已经离开两年了。
 
 [![记忆中的厨房](images/06-094.jpg)](https://dolomitiaugust.github.io/library/#exhalation/6/8)
 
-`06.08`　主观镜头　留住桌上的杯子，跟妮可到门边。
+`06.24`　主观镜头　留住桌上的杯子，跟妮可到门边。
 
 > 旁白　我记得，说那句话的人是妮可。
 
+[![门还开着](images/06-094b.jpg)](https://dolomitiaugust.github.io/library/#exhalation/6/42)
+
+`06.25`　固定全景　人出画了。等脚步声消失。
+
+[![过了一夜](images/06-096.jpg)](https://dolomitiaugust.github.io/library/#exhalation/6/43)
+
+`06.26`　固定中景　窗外暗下去，杯子还在原处。
+
+> 旁白　那一晚，我以为自己终于懂得了她的委屈。
+
+[![毕业那天](images/06-098.jpg)](https://dolomitiaugust.github.io/library/#exhalation/6/44)
+
+`06.27`　回忆特写　只看搭在父亲肩上的手和学士服的袖口。
+
+> 旁白　我一直觉得，这个拥抱是我努力换来的。
+
+[![追不上](images/06-101.jpg)](https://dolomitiaugust.github.io/library/#exhalation/6/45)
+
+`06.28`　中景　讲故事的人抬手，吉金基还在写上一句。
+
 [![第二份故事](images/06-103.jpg)](https://dolomitiaugust.github.io/library/#exhalation/6/9)
 
-`06.09`　特写　按键声停，画面留在打字机上。
+`06.29`　特写　按键声停，画面留在打字机上。
 
 [![记录之外的表情](images/06-104.jpg)](https://dolomitiaugust.github.io/library/#exhalation/6/10)
 
-`06.10`　低机位　从纸面抬起，跟科夸张开的双臂。
+`06.30`　低机位　从纸面抬起，跟科夸张开的双臂。
 
 > 旁白　每个字都在。科夸的声音却不见了。
 
 [![无形的笔](images/06-118.jpg)](https://dolomitiaugust.github.io/library/#exhalation/6/11)
 
-`06.11`　中景　跟着少年们空手写字，再抬头看笑脸。
+`06.31`　中景　跟着少年们空手写字，再抬头看笑脸。
+
+[![又是那个故事](images/06-119.jpg)](https://dolomitiaugust.github.io/library/#exhalation/6/46)
+
+`06.32`　固定中景　回到去年那个位置。科夸换了只手比画。
+
+> 旁白　吉金基摊开去年的记录，一边听，一边找。
+
+[![指给他看](images/06-121.jpg)](https://dolomitiaugust.github.io/library/#exhalation/6/47)
+
+`06.33`　主观近景　抬高纸页，手指停在其中一行。
+
+> 旁白　故事还是那个故事，几句话却换了说法。
+
+[![科夸笑了](images/06-126.jpg)](https://dolomitiaugust.github.io/library/#exhalation/6/48)
+
+`06.34`　反打　科夸瞪了他一眼，随即笑出声。
 
 [![芒果树根上的笔记本](images/06-130.jpg)](https://dolomitiaugust.github.io/library/#exhalation/6/12)
 
-`06.12`　侧面全景　从树根移到膝上的本子，笔尖停住。
+`06.35`　侧面全景　从树根移到膝上的本子，笔尖停住。
+
+[![再写一遍](images/06-131.jpg)](https://dolomitiaugust.github.io/library/#exhalation/6/49)
+
+`06.36`　俯拍特写　回到树下的笔记本，划掉几个词，另起一行。
+
+> 旁白　话还没说出口，他已经换了个想法。
+
+[![四支蜡烛](images/06-136.jpg)](https://dolomitiaugust.github.io/library/#exhalation/6/50)
+
+`06.37`　近景　等一下，记住跳动的烛火。
+
+> 旁白　我记得我四岁生日那天。
+
+[![相册里](images/06-136b.jpg)](https://dolomitiaugust.github.io/library/#exhalation/6/51)
+
+`06.38`　俯拍　火光熄灭。白边露出来，手指按住相纸。
+
+> 旁白　也许我记住的，只是这张照片。
 
 [![地毯上的午后](images/06-137.jpg)](https://dolomitiaugust.github.io/library/#exhalation/6/13)
 
-`06.13`　贴地近景　跟着玩具车，停在缝纫机轮旁。
+`06.39`　贴地近景　跟着玩具车，停在缝纫机轮旁。
 
 > 旁白　那个下午，连一张照片也没有留下。
 
+[![再推一小段](images/06-137b.jpg)](https://dolomitiaugust.github.io/library/#exhalation/6/52)
+
+`06.40`　低机位　贴近车轮，小手把车推过画面。
+
+[![写给他看](images/06-145.jpg)](https://dolomitiaugust.github.io/library/#exhalation/6/53)
+
+`06.41`　中景　官员点着纸页，等吉金基答话。
+
+> 旁白　二十岁那年，吉金基当上了书记员。
+
+[![我信你](images/06-151.jpg)](https://dolomitiaugust.github.io/library/#exhalation/6/54)
+
+`06.42`　双人近景　赛维直视吉金基。让两人之间空着。
+
+> 旁白　赛维相信，吉金基会如实记下他的话。
+
 [![露天法庭](images/06-153.jpg)](https://dolomitiaugust.github.io/library/#exhalation/6/14)
 
-`06.14`　全景　透过人群，推向桌前埋头记录的吉金基。
+`06.43`　全景　透过人群，推向桌前埋头记录的吉金基。
+
+[![决议册](images/06-153b.jpg)](https://dolomitiaugust.github.io/library/#exhalation/6/55)
+
+`06.44`　插入特写　沿桌面推近，笔尖走完一行。
+
+[![六与十一](images/06-158.jpg)](https://dolomitiaugust.github.io/library/#exhalation/6/56)
+
+`06.45`　示意镜头　把两排钱分开。指尖越过第一排。
+
+> 旁白　一方说是六镑，证人数过，是十一镑。
+
+[![两个词](images/06-163.jpg)](https://dolomitiaugust.github.io/library/#exhalation/6/57)
+
+`06.46`　过肩近景　吉金基把本子摊在莫斯比面前。
+
+> 旁白　证人说的得准确。该怎么做，才算对呢？
+
+[![散落的片段](images/06-169.jpg)](https://dolomitiaugust.github.io/library/#exhalation/6/58)
+
+`06.47`　示意镜头　将几段影像排开，时间线上留下空缺。
+
+> 旁白　我没有自己的日志，只好到别人的录像里找自己。
 
 [![曲线的陡坡](images/06-170.jpg)](https://dolomitiaugust.github.io/library/#exhalation/6/15)
 
-`06.15`　主观镜头　沿曲线移动，在陡升处停住。
+`06.48`　主观镜头　沿曲线移动，在陡升处停住。
+
+[![那顿午饭](images/06-172.jpg)](https://dolomitiaugust.github.io/library/#exhalation/6/59)
+
+`06.49`　主观镜头　左下角出现餐桌。这是杰里米的视角。
+
+[![默念](images/06-177.jpg)](https://dolomitiaugust.github.io/library/#exhalation/6/60)
+
+`06.50`　固定中景　保持机位，左下角的窗口还空着。
+
+> 旁白　我让它找出妮可冲我喊的那一次。
+
+[![同一间厨房](images/06-178.jpg)](https://dolomitiaugust.github.io/library/#exhalation/6/61)
+
+`06.51`　固定中景　窗口亮起。那只杯子换到了右边。
+
+> 旁白　摄像头戴在妮可身上。
+
+[![是我](images/06-180.jpg)](https://dolomitiaugust.github.io/library/#exhalation/6/62)
+
+`06.52`　大特写　切近那张正在说话的嘴。
+
+> 旁白　说那句话的人，是我。
 
 [![厨房的另一面](images/06-182.jpg)](https://dolomitiaugust.github.io/library/#exhalation/6/16)
 
-`06.16`　反打　从妮可的位置看父亲，杯子留在右侧。
+`06.53`　反打　从妮可的位置看父亲，杯子留在右侧。
 
 > 旁白　我倒回去，又听了一遍自己的声音。
 
+[![往前倒](images/06-183.jpg)](https://dolomitiaugust.github.io/library/#exhalation/6/63)
+
+`06.54`　中近景　进度点退回到争吵开始前后。
+
+> 旁白　连那些埋怨她的话，我也渐渐听熟了。
+
+[![调换位置](images/06-184.jpg)](https://dolomitiaugust.github.io/library/#exhalation/6/64)
+
+`06.55`　示意镜头　两种颜色互换位置，手停在下面那行。
+
+> 旁白　它建议把搜索词里的“我”和“妮可”对调。
+
+[![那个人](images/06-186.jpg)](https://dolomitiaugust.github.io/library/#exhalation/6/65)
+
+`06.56`　叠化　年轻时的脸还没淡去，今天的我已入画。
+
 [![毕业留影](images/06-189.jpg)](https://dolomitiaugust.github.io/library/#exhalation/6/17)
 
-`06.17`　插入镜头　让两帧毕业画面在桌上交叠。
+`06.57`　插入镜头　让两帧毕业画面在桌上交叠。
+
+[![再看她一眼](images/06-189b.jpg)](https://dolomitiaugust.github.io/library/#exhalation/6/66)
+
+`06.58`　近景　毕业典礼重放。这回仔细看妮可的脸。
+
+> 旁白　她那天看起来真的很高兴。可我知道原因吗？
+
+[![另发一条消息](images/06-190.jpg)](https://dolomitiaugust.github.io/library/#exhalation/6/67)
+
+`06.59`　俯拍　手指回到键盘上，打完两行。
+
+> 旁白　这一次，我想直接问她。
 
 [![首领们的长会](images/06-193.jpg)](https://dolomitiaugust.github.io/library/#exhalation/6/18)
 
-`06.18`　全景　穿过人群，停在长者伸出的手上。
+`06.60`　全景　穿过人群，停在长者伸出的手上。
+
+[![散会那晚](images/06-194.jpg)](https://dolomitiaugust.github.io/library/#exhalation/6/68)
+
+`06.61`　过肩中景　灯芯一跳，吉金基摊开手，叹了口气。
+
+[![赛维的说法](images/06-196.jpg)](https://dolomitiaugust.github.io/library/#exhalation/6/69)
+
+`06.62`　示意镜头　下方的黄点向右上方连到菱形。
+
+> 旁白　赛维说，尚加夫是科旺达的儿子。
+
+[![西边的说法](images/06-202.jpg)](https://dolomitiaugust.github.io/library/#exhalation/6/70)
+
+`06.63`　匹配剪辑　三个点留在原处，连线改向左边。
+
+> 旁白　西边的前辈说，他的父亲是杰基拉。
+
+[![他抬起头](images/06-212.jpg)](https://dolomitiaugust.github.io/library/#exhalation/6/71)
+
+`06.64`　近景　书还摊着，吉金基忽然抬起头。
+
+> 旁白　欧洲人刚来时，会不会记下了什么？
+
+[![赶集的车](images/06-216.jpg)](https://dolomitiaugust.github.io/library/#exhalation/6/72)
+
+`06.65`　想象远景　切到他心里那条路，车上堆满了货。
+
+[![门开了](images/06-219.jpg)](https://dolomitiaugust.github.io/library/#exhalation/6/73)
+
+`06.66`　主观近景　手还没放下，妮可已把门打开。
+
+[![不知怎么开口](images/06-220.jpg)](https://dolomitiaugust.github.io/library/#exhalation/6/74)
+
+`06.67`　过肩中景　从妮可肩后看过去。父亲低下头。
+
+[![当然记得](images/06-223.jpg)](https://dolomitiaugust.github.io/library/#exhalation/6/75)
+
+`06.68`　反打　她的手收回胸前，目光垂了下去。
 
 [![你记得是谁说的吗](images/06-224.jpg)](https://dolomitiaugust.github.io/library/#exhalation/6/19)
 
-`06.19`　过肩　越过父亲的肩，等妮可抬手。
+`06.69`　过肩　越过父亲的肩，等妮可抬手。
+
+[![直到今天](images/06-227.jpg)](https://dolomitiaugust.github.io/library/#exhalation/6/76)
+
+`06.70`　固定近景　妮可盯着父亲。这个镜头多留几秒。
+
+> 旁白　这么多年，爸爸一直记得是她说的。
+
+[![两件事](images/06-231.jpg)](https://dolomitiaugust.github.io/library/#exhalation/6/77)
+
+`06.71`　过肩近景　她把问题问完。镜头留在父亲这边。
+
+> 旁白　是后悔说了那句话，还是后悔记成了她说的？
+
+[![你接着说](images/06-242.jpg)](https://dolomitiaugust.github.io/library/#exhalation/6/78)
+
+`06.72`　手部特写　等她把手掌摊开，父亲才继续说。
+
+[![一口气](images/06-248.jpg)](https://dolomitiaugust.github.io/library/#exhalation/6/79)
+
+`06.73`　近景　她停了一会儿，闭上眼，深深吸气。
+
+> 旁白　妮可说，上大学以后，她开始看心理医生。
+
+[![那个拥抱](images/06-250.jpg)](https://dolomitiaugust.github.io/library/#exhalation/6/80)
+
+`06.74`　回闪　回到毕业典礼。这次看妮可的脸。
+
+> 旁白　那年，是心理医生帮她放下了对我的怨气。
+
+[![你受委屈了](images/06-254.jpg)](https://dolomitiaugust.github.io/library/#exhalation/6/81)
+
+`06.75`　近景　父亲垂下眼。说完这句就停。
 
 [![迟到的道歉](images/06-255.jpg)](https://dolomitiaugust.github.io/library/#exhalation/6/20)
 
-`06.20`　面部特写　妮可微微一笑，等笑意退去再切。
+`06.76`　面部特写　妮可微微一笑，等笑意退去再切。
+
+[![到这里吧](images/06-258.jpg)](https://dolomitiaugust.github.io/library/#exhalation/6/82)
+
+`06.77`　中近景　她抬手，手掌朝外。
+
+> 旁白　她不想为了让我安心，一遍遍重温那些事。
+
+[![眼泪](images/06-259.jpg)](https://dolomitiaugust.github.io/library/#exhalation/6/83)
+
+`06.78`　大特写　她合上眼。一滴泪滑落，停在脸颊上。
+
+[![还有一句](images/06-261.jpg)](https://dolomitiaugust.github.io/library/#exhalation/6/84)
+
+`06.79`　过肩中景　手已经搭上门把，父亲又转过头来。
 
 [![公寓里的问答](images/06-262.jpg)](https://dolomitiaugust.github.io/library/#exhalation/6/21)
 
-`06.21`　全景　父亲在门槛前停住，别切走。
+`06.80`　全景　父亲在门槛前停住，别切走。
 
 > 旁白　我走到门口才想起问她，我还能做点什么。
 
 [![评估报告](images/06-265.jpg)](https://dolomitiaugust.github.io/library/#exhalation/6/22)
 
-`06.22`　俯拍　跟随放大镜沿着家谱的分支下移。
+`06.81`　俯拍　跟随放大镜沿着家谱的分支下移。
+
+[![走完剩下的路](images/06-266.jpg)](https://dolomitiaugust.github.io/library/#exhalation/6/85)
+
+`06.82`　主观镜头　卡车驶远，手里还紧攥着那张家谱。
+
+> 旁白　他急着把这张纸给赛维看。
+
+[![田边的小羊](images/06-267.jpg)](https://dolomitiaugust.github.io/library/#exhalation/6/86)
+
+`06.83`　低机位　先让路旁的母山羊和小羊入画。
+
+> 旁白　赛维刚替乡亲们分好了小羊。
+
+[![摊开那张纸](images/06-271.jpg)](https://dolomitiaugust.github.io/library/#exhalation/6/87)
+
+`06.84`　双人中景　吉金基举起家谱，赛维低头看去。
+
+[![白纸黑字](images/06-275.jpg)](https://dolomitiaugust.github.io/library/#exhalation/6/88)
+
+`06.85`　插入特写　贴着指尖，停在家谱左侧的圆点。
 
 [![纸上没有的亲疏](images/06-286.jpg)](https://dolomitiaugust.github.io/library/#exhalation/6/23)
 
-`06.23`　双人近景　赛维轻拍他的胸口，让家谱垂下。
+`06.86`　双人近景　赛维轻拍他的胸口，让家谱垂下。
 
 > 旁白　纸上写着祖先的名字，没写谁跟谁更亲。
 
+[![话到嘴边](images/06-287.jpg)](https://dolomitiaugust.github.io/library/#exhalation/6/89)
+
+`06.87`　近景　赛维收回手。吉金基迟迟没开口。
+
+[![纸张上方](images/06-288.jpg)](https://dolomitiaugust.github.io/library/#exhalation/6/90)
+
+`06.88`　主观镜头　把焦点从谱系移向远处坐着的族人。
+
+> 旁白　记得准确是vough。怎样做才对，是mimi。
+
+[![放低的家谱](images/06-292.jpg)](https://dolomitiaugust.github.io/library/#exhalation/6/91)
+
+`06.89`　固定中景　回到两人的机位，纸退到画面下沿。
+
+> 旁白　他答应不再给别人看。
+
+[![回到小屋](images/06-294.jpg)](https://dolomitiaugust.github.io/library/#exhalation/6/92)
+
+`06.90`　固定全景　仍在从前写字的地方，这回他托着下巴。
+
 [![留下哪一本](images/06-295.jpg)](https://dolomitiaugust.github.io/library/#exhalation/6/24)
 
-`06.24`　俯拍　先看合上的决议册，再移向私人笔记。
+`06.91`　俯拍　先看合上的决议册，再移向私人笔记。
+
+[![做饭的火](images/06-295b.jpg)](https://dolomitiaugust.github.io/library/#exhalation/6/93)
+
+`06.92`　特写　决议册留在画外。手里只有私人的笔记。
+
+> 旁白　他打算用这些笔记生火。
+
+[![承认](images/06-303.jpg)](https://dolomitiaugust.github.io/library/#exhalation/6/94)
+
+`06.93`　静止近景　把播放位置留在画面右侧。父亲低下头。
+
+> 旁白　它帮我看清了自己错在哪里。
+
+[![她也试了](images/06-307.jpg)](https://dolomitiaugust.github.io/library/#exhalation/6/95)
+
+`06.94`　反打　妮可面前，熟悉的三个小点依次亮起。
+
+> 旁白　她也有记错的时候。这并不意味着她原谅了我。
+
+[![这段故事](images/06-309.jpg)](https://dolomitiaugust.github.io/library/#exhalation/6/96)
+
+`06.95`　俯拍　再看一眼纸上的分支。手指按住左边。
+
+> 旁白　氏族之争确有其事。很多细节，是我想象的。
+
+[![把两份都给你](images/06-310.jpg)](https://dolomitiaugust.github.io/library/#exhalation/6/97)
+
+`06.96`　并置　文章放在左边，右边是妮可眼里的厨房。
+
+> 旁白　征得妮可同意后，我公开了自己的生命日志。
 
 [![轮到你判断](images/06-311.jpg)](https://dolomitiaugust.github.io/library/#exhalation/6/25)
 
-`06.25`　主观镜头　文章留在左侧，右侧重放厨房录像。
+`06.97`　主观镜头　文章留在左侧，右侧重放厨房录像。
+
+> 旁白　如果我讲得不够诚实，请告诉我。
 
 [返回篇目](#呼吸--分镜图册)
 
