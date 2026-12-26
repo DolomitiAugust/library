@@ -1,6 +1,6 @@
 # 沙丘 · 老师也会流泪
 
-[从第十八镜开始](https://dolomitiaugust.github.io/library/dune/01-dune/#D018)　·　[看上一组](boards-04.md)　·　[四幅原画](gallery.md#batch-05)　·　[打印版](https://dolomitiaugust.github.io/library/dune/01-dune/boards-05.html)
+[从第十八镜开始](https://dolomitiaugust.github.io/library/dune/01-dune/#D018)　·　[看上一组](boards-04.md)　·　[下一组](boards-06.md)　·　[四幅原画](gallery.md#batch-05)　·　[打印版](https://dolomitiaugust.github.io/library/dune/01-dune/boards-05.html)
 
 [![第十八、十九镜。杰西卡闭上眼，梦里的女孩望着保罗。](boards/05-1.png)](boards/05-1.png)
 
