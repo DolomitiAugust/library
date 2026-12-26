@@ -40,16 +40,17 @@ jobs:
           PY
           udid=$(cat udid)
           echo "UDID=$udid" >> "$GITHUB_ENV"
+          defaults write com.apple.iphonesimulator ConnectHardwareKeyboard -bool false
           xcrun simctl boot "$udid"
           open -a "$DEVELOPER_DIR/Applications/Simulator.app" --args -CurrentDeviceUDID "$udid"
           xcrun simctl bootstatus "$udid" -b
-          url='https://dolomitiaugust.github.io/library/?qa=restore17'
+          url='https://dolomitiaugust.github.io/library/?qa=cuts01'
           curl -fsSL --retry 3 "$url" | grep -F 'shelf/reader.js'
           for tries in {1..80}; do
-            curl -fsSL "$url" | grep -F 'shelf/reader.js?v=4' && break
+            curl -fsSL "$url" | grep -F 'shelf/reader.js?v=5' && break
             sleep 5
           done
-          curl -fsSL "$url" | grep -F 'shelf/reader.js?v=4'
+          curl -fsSL "$url" | grep -F 'shelf/reader.js?v=5'
           xcrun simctl openurl "$udid" "$url" || true
       - name: Rotate, read and capture both orientations
         run: |
@@ -69,10 +70,10 @@ jobs:
                   app.activate()
                   func pause(_ s:Double=1.0) { Thread.sleep(forTimeInterval:s) }
                   func shot(_ name:String) {
-                      pause(0.55)
+                      pause(0.45)
                       let a = XCTAttachment(screenshot:XCUIScreen.main.screenshot())
                       a.name=name;a.lifetime = .keepAlways;add(a)
-                      if ["01-shelf","04-first","08-turn","16-scroll","23-dune"].contains(name) {
+                      if name.contains("kbd") || name.contains("missing") || name.contains("input") || ["01-start","04-pair","05-flip","08-index","09-wide","12-pair","16-index","17-step","24-rotate"].contains(name) {
                       let m = XCTAttachment(string:String(app.debugDescription.prefix(44000)))
                       m.name=name+"-tree";m.lifetime = .keepAlways;add(m)
                       }
@@ -109,23 +110,49 @@ jobs:
                       }
                       pause()
                   }
-                  openPage("?v=restore17")
-                  shot("01-shelf")
-                  turn(.landscapeLeft); shot("02-wide")
-                  turn(.portrait)
-                  if !tap("阅读呼吸"){openPage("?qa=restore17#exhalation/1")}
-                  pause(); shot("03-chapter")
-                  if !tap("放大 01.01"){openPage("?qa=restore17#exhalation/1");tap("放大 01.01")}
-                  shot("04-first");flip();shot("05-swipe");flip();flip();shot("06-third")
-                  turn(.landscapeLeft);shot("07-rotate")
-                  flip();shot("08-turn");flip(false);shot("09-back")
-                  tap("只看画面");shot("10-clean")
-                  turn(.landscapeRight);shot("11-wide-right")
-                  tap("显示笔记");tap("下一镜");shot("12-notes")
-                  turn(.portrait);shot("13-upright");tap("分镜");pause();shot("14-return")
-                  openPage("ted-chiang/exhalation/read/01.html?qa=restore17")
-                  shot("15-text");web.swipeUp();pause();shot("16-scroll")
-                  turn(.landscapeLeft);shot("17-reading");turn(.portrait);shot("18-return")
+                  @discardableResult func hit(_ label:String) ->Bool {
+                      let query=web.buttons.matching(NSPredicate(format:"label CONTAINS %@",label)).firstMatch
+                      if query.exists && query.isHittable {query.tap();pause(0.28);return true}
+                      let ok=tap(label)
+                      pause(0.3);return ok
+                  }
+                  func seek(_ num:String,_ result:String,_ prefix:String) {
+                      if !hit("查找本篇镜头"){shot(prefix+"-missing");return}
+                      shot(prefix+"-index")
+                      let field=web.descendants(matching:.any).matching(NSPredicate(format:"label CONTAINS %@","按镜号或标题")).firstMatch
+                      if field.exists && field.isHittable {
+                          field.tap();pause(0.45)
+                          field.typeText(num)
+                          shot(prefix+"-kbd")
+                          if !hit(result){app.keyboards.buttons["Search"].firstMatch.exists ? app.keyboards.buttons["Search"].firstMatch.tap() : field.typeText("\n")}
+                          pause(0.6);shot(prefix+"-jump")
+                      }else{print("MISS search input");shot(prefix+"-input")}
+                  }
+                  openPage("?qa=cuts01#exhalation/9/14")
+                  shot("01-start")
+                  flip();shot("02-next");flip(false);shot("03-prev")
+                  hit("对照");shot("04-pair")
+                  hit("切换看");shot("05-flip")
+                  hit("09.182");shot("06-switch")
+                  hit("阅读 09.182");shot("07-enter")
+                  seek("186","她们两个人","08")
+                  turn(.landscapeLeft);shot("09-wide")
+                  flip();shot("10-forward");flip(false);shot("11-back")
+                  hit("对照");shot("12-pair")
+                  hit("切换看");shot("13-one")
+                  hit("09.95");shot("14-switch")
+                  hit("阅读 09.95");shot("15-enter")
+                  seek("182","她一个人","16")
+                  hit("下一镜");shot("17-step")
+                  turn(.portrait);shot("18-portrait")
+                  hit("分镜");pause(0.65);shot("19-grid")
+                  openPage("?qa=cuts01#exhalation/6/8")
+                  hit("对照");shot("20-cup")
+                  turn(.landscapeRight);shot("21-rotate")
+                  hit("阅读 06.53");shot("22-cup")
+                  hit("查找本篇镜头");shot("23-index")
+                  turn(.portrait);shot("24-rotate")
+                  hit("关闭");shot("25-end")
               }
           }
           SWIFT
@@ -166,6 +193,9 @@ jobs:
           s.save_as('ShelfQA.xcodeproj',a.name,true)
           RUBY
           xcrun simctl io "$UDID" screenshot "$RUNNER_TEMP/shots/open.png" || true
+          xcrun simctl io "$UDID" recordVideo --codec=h264 "$RUNNER_TEMP/shots/session.mp4" > /tmp/screenlog 2>&1 &
+          REC=$!
+          trap 'kill -INT "$REC" || true; wait "$REC" || true' EXIT
           xcodebuild test -project ShelfQA.xcodeproj -scheme ShelfQA -destination "platform=iOS Simulator,id=$UDID" -parallel-testing-enabled NO -derivedDataPath "$RUNNER_TEMP/derived" -resultBundlePath qa.xcresult 2>&1 | tee log.txt || { tail -70 log.txt; exit 1; }
       - name: Export original screenshots
         if: ${{ !cancelled() }}
@@ -179,6 +209,6 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: ${{ !cancelled() }}
         with:
-          name: Safari-${{ matrix.size }}
+          name: Safari-cuts01
           path: ${{ runner.temp }}/shots
           retention-days: 7
