@@ -1,6 +1,6 @@
 # 沙丘 · 把门开在沙子里
 
-[从第一百三十八镜开始](https://dolomitiaugust.github.io/library/dune/01-dune/#D138)　·　[看上一组](boards-27.md)　·　[四幅原画](gallery.md#batch-29)　·　[打印版](https://dolomitiaugust.github.io/library/dune/01-dune/boards-29.html)
+[从第一百三十八镜开始](https://dolomitiaugust.github.io/library/dune/01-dune/#D138)　·　[看上一组](boards-27.md)　·　[下一章](boards-30.md)　·　[四幅原画](gallery.md#batch-29)　·　[打印版](https://dolomitiaugust.github.io/library/dune/01-dune/boards-29.html)
 
 <a name="batch-29"></a>
 
