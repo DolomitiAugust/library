@@ -4,10 +4,10 @@
 
 **第一部　[与罗摩相会](rama/01-rendezvous-with-rama/README.md)**　阿瑟·克拉克
 
-按原著顺序编排的水彩绘本。第一章《太空卫士》七幅已完成。
+第一章《太空卫士》已完成 6 场、18 镜。水彩原画配中文旁白和导演手记。
 
 - [阅读第一章《太空卫士》](rama/01-rendezvous-with-rama/gallery.md)
-- [第一章《太空卫士》七幅连续分镜](rama/01-rendezvous-with-rama/first-batch.md)
+- [六页导演分镜手稿 PDF](rama/01-rendezvous-with-rama/output/pdf/spaceguard-storyboard.pdf) · [旁白与场记](rama/01-rendezvous-with-rama/first-batch.md)
 - [全书分镜与制作进度](rama/01-rendezvous-with-rama/storyboard.md)（含后续情节）
 
 ## 沙丘系列
