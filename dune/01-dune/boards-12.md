@@ -1,6 +1,6 @@
 # 沙丘 · 不该存在的花园
 
-[从第五十五镜开始](https://dolomitiaugust.github.io/library/dune/01-dune/#D055)　·　[看上一组](boards-11.md)　·　[六幅原画](gallery.md#batch-12)　·　[打印版](https://dolomitiaugust.github.io/library/dune/01-dune/boards-12.html)
+[从第五十五镜开始](https://dolomitiaugust.github.io/library/dune/01-dune/#D055)　·　[看上一组](boards-11.md)　·　[下一组](boards-13.md)　·　[六幅原画](gallery.md#batch-12)　·　[打印版](https://dolomitiaugust.github.io/library/dune/01-dune/boards-12.html)
 
 [![第五十五、五十六镜。杰西卡沿着螺梯向上走，第一道门没有把手，第二道门有个转轮。](boards/12-1.png)](boards/12-1.png)
 
