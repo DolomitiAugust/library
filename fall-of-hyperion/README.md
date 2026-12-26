@@ -36,4 +36,12 @@
 
 [从窗帘打开读起](https://dolomitiaugust.github.io/library/fall-of-hyperion/#F061)　·　[八页手稿](chapter-04/Fall-of-Hyperion-04.pdf)　·　[二十四幅画](chapter-04/gallery.md)　·　[旁白与场记](chapter-04/continuity.md)　·　[绘制记录](chapter-04/art-direction.md)　·　[前四章原画与离线版](https://github.com/DolomitiAugust/library/releases/tag/fall-of-hyperion-04)
 
-四章共 84 镜，28 页手稿，试排 13 分 48 秒。点画面放大，用方向键或左右轻扫翻镜。「看手稿」可以按页翻阅。书签保存在当前浏览器。
+## [第五章　翡翠茔](chapter-05/README.md)
+
+[![两点红光](chapter-05/images/F103.webp)](https://dolomitiaugust.github.io/library/fall-of-hyperion/#F085)
+
+卡萨德的镜片里，整座翡翠茔都是冷的。只有两个小小的人影发着光，一个已经到了门口，另一个还差二十米。
+
+[从夜视镜读起](https://dolomitiaugust.github.io/library/fall-of-hyperion/#F085)　·　[八页手稿](chapter-05/Fall-of-Hyperion-05.pdf)　·　[二十四幅画](chapter-05/gallery.md)　·　[旁白与场记](chapter-05/continuity.md)　·　[绘制记录](chapter-05/art-direction.md)　·　[前五章原画与离线版](https://github.com/DolomitiAugust/library/releases/tag/fall-of-hyperion-05)
+
+五章共 108 镜，36 页手稿，试排 17 分 31 秒。点画面放大，用方向键或左右轻扫翻镜。「看手稿」可以按页翻阅。书签保存在当前浏览器。
