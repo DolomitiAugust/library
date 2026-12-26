@@ -1,7 +1,7 @@
 *{box-sizing:border-box}
 :root{--ink:#1e3240;--muted:#586972;--paper:#f8f6ef;--line:#cccac1;--red:#9e3824;--song:"Songti SC",STSong,"Noto Serif CJK SC",SimSun,serif;--kai:"Kaiti SC",STKaiti,KaiTi,var(--song);--pen:"STXingkai","华文行楷","Xingkai SC",var(--kai);--sans:"PingFang SC","Microsoft YaHei",sans-serif;color-scheme:light}
 body{margin:auto;background:var(--paper);color:var(--ink);font:1rem/1.6 var(--song);width:min(90%,1340px);-webkit-text-size-adjust:100%}
-h1,h2,h3,p,figure{margin:0;font-weight:400}a,button,select{color:inherit;cursor:pointer;text-decoration:none;border:0;background:none;font:inherit;padding:0}button,nav a,header a,footer a{display:inline-flex;align-items:center;justify-content:center;min-height:44px}
+h1,h2,h3,p,figure{margin:0;font-weight:400}a,button,select{color:inherit;cursor:pointer;text-decoration:none;border:0;background:none;font:inherit;padding:0}button:where(:not(.study *)),nav a,header a,footer a{display:inline-flex;align-items:center;justify-content:center;min-height:44px}
 button:disabled{opacity:.3;cursor:default}a:hover,button:enabled:hover{color:var(--red)}:focus-visible{outline:2px solid var(--red);outline-offset:4px}
 button,a{-webkit-tap-highlight-color:transparent}img{display:block;max-width:100%}svg{width:24px;height:24px;stroke:currentColor;stroke-width:1.55;stroke-linecap:round;stroke-linejoin:round;fill:none} [hidden]{display:none!important}
 header,nav,.shelf,.heading,.strip,.shot-title,.turn,footer,footer div,.bar,.bar>span,.bar label{display:flex;align-items:center;justify-content:space-between;gap:1.2rem}
