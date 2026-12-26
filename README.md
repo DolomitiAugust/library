@@ -32,6 +32,6 @@
 
 **[呼吸 · 分镜插画本](ted-chiang/exhalation/README.md)**　九篇小说　·　李克勤、耿辉、姚向辉、Ent 译
 
-[在线阅读](https://dolomitiaugust.github.io/library/#exhalation/1)　·　[109 页分镜手稿 PDF](ted-chiang/exhalation/Storyboard.pdf)　·　[下载插画本 EPUB](https://dolomitiaugust.github.io/library/ted-chiang/exhalation/Exhalation.zh-Hans.epub)
+[在线阅读](https://dolomitiaugust.github.io/library/#exhalation/1)　·　[126 页分镜手稿 PDF](ted-chiang/exhalation/Storyboard.pdf)　·　[下载插画本 EPUB](https://dolomitiaugust.github.io/library/ted-chiang/exhalation/Exhalation.zh-Hans.epub)
 
-九篇共 498 镜，222 段旁白收在[分镜与场记](ted-chiang/exhalation/storyboard.md)里。电子书保留小说全文、后记、注释与六幅资料图。
+九篇共 580 镜，272 段旁白收在[分镜与场记](ted-chiang/exhalation/storyboard.md)里。电子书保留小说全文、后记、注释与六幅资料图。

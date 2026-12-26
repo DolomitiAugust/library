@@ -2270,91 +2270,519 @@
 
 `08.01`　大远景　留住暮色中的一顶帐篷。
 
+[![芝加戈的晚上](images/08-002.jpg)](https://dolomitiaugust.github.io/library/#exhalation/8/19)
+
+`08.02`　中景　从帐篷切到旅馆。窗框把天际线隔成两半。
+
+> 旁白　主啊，今天早晨，我可没想到会这样高兴。
+
+[![找车](images/08-003.jpg)](https://dolomitiaugust.github.io/library/#exhalation/8/20)
+
+`08.03`　近景　回到早晨。行李刚搁下来，车已经到了。
+
+> 旁白　我一个人去过蒙古。芝加戈总还应付得来。
+
+[![心里惦记的事](images/08-004.jpg)](https://dolomitiaugust.github.io/library/#exhalation/8/21)
+
+`08.04`　插入　让那枚矛尖从詹森博士的来信里浮出来。
+
+[![她真的读过](images/08-005.jpg)](https://dolomitiaugust.github.io/library/#exhalation/8/22)
+
+`08.05`　特写　两只手同时指向书上的年轮。
+
+> 旁白　她提起书里的一处细节，我才知道她有多喜欢。
+
+[![满座](images/08-006.jpg)](https://dolomitiaugust.github.io/library/#exhalation/8/23)
+
+`08.06`　全景　从最后一排看过去。人头一直排到台前。
+
+> 旁白　我得谢谢那两具木乃伊。
+
+[![从外往里数](images/08-007.jpg)](https://dolomitiaugust.github.io/library/#exhalation/8/24)
+
+`08.07`　近景　指示棒从树皮移向一串挤在一起的年轮。
+
+[![旱年](images/08-007b.jpg)](https://dolomitiaugust.github.io/library/#exhalation/8/25)
+
+`08.08`　特写　放大一小段。棒尖停在几道窄纹旁。
+
+> 旁白　那几年，雨下得很少。
+
+[![同一场雨](images/08-008.jpg)](https://dolomitiaugust.github.io/library/#exhalation/8/26)
+
+`08.09`　俯拍　上方木样靠近树心的一段，对齐下方的外缘。
+
+> 旁白　一棵还小，另一棵已经老了。它们淋过同一场雨。
+
+[![屋顶](images/08-009.jpg)](https://dolomitiaugust.github.io/library/#exhalation/8/27)
+
+`08.10`　仰拍　沿梁上的木纹平移。屋架两侧没入暗处。
+
+> 旁白　特里尔大教堂的屋顶，木料比地基晚砍了五十年。
+
+[![缺一截](images/08-010.jpg)](https://dolomitiaugust.github.io/library/#exhalation/8/28)
+
+`08.11`　俯拍　上下两截够不着。一块木样斜着进来。
+
+[![接上了](images/08-010b.jpg)](https://dolomitiaugust.github.io/library/#exhalation/8/29)
+
+`08.12`　俯拍　转平木样。左端接上面，右端接下面。
+
+> 旁白　这么接下去，我能看见八千年前的天气。
+
+[![同一天](images/08-011.jpg)](https://dolomitiaugust.github.io/library/#exhalation/8/30)
+
+`08.13`　插入　并排摆出两个截面。两处空白一大一小。
+
+> 旁白　主啊，八千九百一十二年前，您造的树就有这么粗。
+
 [![年轮停下的地方](images/08-012.jpg)](https://dolomitiaugust.github.io/library/#exhalation/8/2)
 
-`08.02`　特写　指示棒伸进画，停在没有年轮的地方。
+`08.14`　特写　指示棒伸进画，停在没有年轮的地方。
 
 > 旁白　我们能一圈圈数回去。再往里，年份就断了。
 
+[![假如再往里画](images/08-013.jpg)](https://dolomitiaugust.github.io/library/#exhalation/8/31)
+
+`08.15`　想象　给空白添几圈淡纹。这只是讲台上的假设。
+
+> 旁白　那几圈该算哪几年的夏天呢？
+
+[![看不见岸](images/08-015.jpg)](https://dolomitiaugust.github.io/library/#exhalation/8/32)
+
+`08.16`　远景　切到演讲中的小船。海面占了大半画幅。
+
+[![锚](images/08-016.jpg)](https://dolomitiaugust.github.io/library/#exhalation/8/33)
+
+`08.17`　水下　沿绳索沉下去，看见锚钩住了海底。
+
+> 旁白　那晚我告诉他们，我知道锚落在什么地方。
+
+[![掌声](images/08-017.jpg)](https://dolomitiaugust.github.io/library/#exhalation/8/34)
+
+`08.18`　中景　掌声响起。她低下头，年轮留在身后。
+
+[![早饭](images/08-021.jpg)](https://dolomitiaugust.github.io/library/#exhalation/8/35)
+
+`08.19`　俯拍　三个人围坐。杯子碰了一下碟沿。
+
+> 旁白　表妹从不问我打算几时结婚。
+
+[![大堂一角](images/08-024.jpg)](https://dolomitiaugust.github.io/library/#exhalation/8/36)
+
+`08.20`　俯拍　换到长盒。罗斯玛丽捏住细布一角。
+
 [![鹿骨与晨餐](images/08-025.jpg)](https://dolomitiaugust.github.io/library/#exhalation/8/3)
 
-`08.03`　俯拍　顺着骨头走一遍，停在本该有骺线的地方。
+`08.21`　俯拍　顺着骨头走一遍，停在本该有骺线的地方。
+
+[![不见骺线](images/08-025b.jpg)](https://dolomitiaugust.github.io/library/#exhalation/8/37)
+
+`08.22`　特写　顺着指尖，贴近股骨的末端。
+
+> 旁白　主啊，您造这头鹿时，它就已经长足了。
+
+[![一排小孔](images/08-029.jpg)](https://dolomitiaugust.github.io/library/#exhalation/8/38)
+
+`08.23`　特写　从表妹的话切到鲍鱼壳。沿着小孔移动。
+
+> 旁白　看不见纹路，她就没买。
 
 [![壳上的年轮](images/08-030.jpg)](https://dolomitiaugust.github.io/library/#exhalation/8/4)
 
-`08.04`　俯拍　先看左边的光滑壳心，再移到右边的孔列。
+`08.24`　俯拍　先看左边的光滑壳心，再移到右边的孔列。
+
+[![车窗](images/08-031.jpg)](https://dolomitiaugust.github.io/library/#exhalation/8/39)
+
+`08.25`　中景　巴士减速，教堂从窗框另一边滑进来。
+
+> 旁白　我只知道一个地方出过本初鲍鱼壳。
+
+[![临时改主意](images/08-032.jpg)](https://dolomitiaugust.github.io/library/#exhalation/8/40)
+
+`08.26`　近景　队伍缓缓挪动。我也买了张票。
+
+[![阿塔卡玛](images/08-033.jpg)](https://dolomitiaugust.github.io/library/#exhalation/8/41)
+
+`08.27`　插入　接着那位母亲的话，沿着蹄印往远处走。
+
+> 旁白　沙漠里，骡子走过五十年，蹄印还在。
+
+[![隔着玻璃](images/08-035.jpg)](https://dolomitiaugust.github.io/library/#exhalation/8/42)
+
+`08.28`　中景　从两只展柜中的一只看进去，先见侧脸。
+
+[![腹部](images/08-036.jpg)](https://dolomitiaugust.github.io/library/#exhalation/8/43)
+
+`08.29`　特写　掠过芦苇垫。停在手臂上方那片皮肤。
 
 [![没有脐的先人](images/08-037.jpg)](https://dolomitiaugust.github.io/library/#exhalation/8/5)
 
-`08.05`　主观镜头　视线穿过玻璃，并排扫过两具遗体。
+`08.30`　主观镜头　视线穿过玻璃，并排扫过两具遗体。
 
 > 旁白　骨头得拿在手里研究。肚脐有没有，谁都看得出来。
 
+[![倒影](images/08-038.jpg)](https://dolomitiaugust.github.io/library/#exhalation/8/44)
+
+`08.31`　近景　玻璃上浮出我的侧脸。隔着玻璃再看一眼。
+
+> 旁白　我也想让人人都看见。可它们经得起几次搬运？
+
+[![礼品店](images/08-039.jpg)](https://dolomitiaugust.github.io/library/#exhalation/8/45)
+
+`08.32`　俯拍　在两枚蛤壳之间，认出那排小孔。
+
 [![礼品柜里的线索](images/08-043.jpg)](https://dolomitiaugust.github.io/library/#exhalation/8/6)
 
-`08.06`　过肩　焦点从壳面转到下面的产地卡。
+`08.33`　过肩　焦点从壳面转到下面的产地卡。
 
 > 旁白　圣罗莎岛只挖过一次。贝壳怎么会在这儿？
 
+[![捐赠簿](images/08-046.jpg)](https://dolomitiaugust.github.io/library/#exhalation/8/46)
+
+`08.34`　俯拍　达尔的手指沿账目向下，在一行停住。
+
+> 旁白　马丁·奥斯本。只留了旧金山的邮政信箱。
+
+[![暂停售卖](images/08-047.jpg)](https://dolomitiaugust.github.io/library/#exhalation/8/47)
+
+`08.35`　近景　达尔答应等我的信，伸手撤下小卡片。
+
+[![彩色胶带](images/08-048.jpg)](https://dolomitiaugust.github.io/library/#exhalation/8/48)
+
+`08.36`　俯拍　三色胶带封好纸盒。记住它们交叠的位置。
+
+> 旁白　主啊，我冒用了达尔的名字。
+
+[![酒店门外](images/08-056.jpg)](https://dolomitiaugust.github.io/library/#exhalation/8/49)
+
+`08.37`　过肩　募捐箱递过来。我越过箱子看向画板。
+
+[![动工以前](images/08-057.jpg)](https://dolomitiaugust.github.io/library/#exhalation/8/50)
+
+`08.38`　插入　切入一张老照片。记住峡谷里那轮太阳。
+
+> 旁白　主，露出地面的花岗岩，总让我觉得离您近些。
+
 [![山里的大教堂](images/08-058.jpg)](https://dolomitiaugust.github.io/library/#exhalation/8/7)
 
-`08.07`　主观镜头　保留画框的边，让人看出这是效果图。
+`08.39`　主观镜头　保留画框的边，让人看出这是效果图。
 
-> 旁白　趁山还没挖空，我想亲眼看看那块花岗岩。
+> 旁白　要是一百年前来，我就能看见那座完整的山了。
+
+[![邮局对面](images/08-061.jpg)](https://dolomitiaugust.github.io/library/#exhalation/8/51)
+
+`08.40`　全景　公共汽车挡住视线。长凳上的人没动。
+
+> 旁白　找骨头我在行，找一个活人可难倒我了。
+
+[![又一小时](images/08-061b.jpg)](https://dolomitiaugust.github.io/library/#exhalation/8/52)
+
+`08.41`　全景　同一机位。车开走，站牌的影子长了。
 
 [![彩胶带包裹](images/08-062.jpg)](https://dolomitiaugust.github.io/library/#exhalation/8/8)
 
-`08.08`　长焦　从长椅后面等，彩色胶带一入画就跟过去。
+`08.42`　长焦　从长椅后面等，彩色胶带一入画就跟过去。
+
+[![马丁·奥斯本](images/08-063.jpg)](https://dolomitiaugust.github.io/library/#exhalation/8/53)
+
+`08.43`　中景　包裹搁在路边。女孩转过身来，迟迟没答。
+
+> 旁白　我预备好一肚子责问，见了她却不知怎么开口。
+
+[![没有化石](images/08-065.jpg)](https://dolomitiaugust.github.io/library/#exhalation/8/54)
+
+`08.44`　特写　一松手，彩色胶带跟着盒子翻进筒里。
+
+[![没展出的那些](images/08-070.jpg)](https://dolomitiaugust.github.io/library/#exhalation/8/55)
+
+`08.45`　插入　顺着她的话切进库房。抽屉拉开一半。
+
+> 旁白　有些藏品，确实可能永远轮不到展出。
+
+[![随身带着](images/08-072.jpg)](https://dolomitiaugust.github.io/library/#exhalation/8/56)
+
+`08.46`　特写　切回街边。皮夹里露出半枚蛤壳。
 
 [![女孩的理由](images/08-073.jpg)](https://dolomitiaugust.github.io/library/#exhalation/8/9)
 
-`08.09`　过肩　女孩取出蛤壳，停在两人中间。
+`08.47`　过肩　女孩取出蛤壳，停在两人中间。
+
+[![说到父亲](images/08-075.jpg)](https://dolomitiaugust.github.io/library/#exhalation/8/57)
+
+`08.48`　近景　威廉敏娜垂下眼睛，话说了一半。
+
+[![第一道纹](images/08-078.jpg)](https://dolomitiaugust.github.io/library/#exhalation/8/58)
+
+`08.49`　特写　她把蛤壳递进我掌心，拇指搭上壳纹。
+
+> 旁白　她说，手里摸得着的证据，怎么会有错？
+
+[![再往里](images/08-078b.jpg)](https://dolomitiaugust.github.io/library/#exhalation/8/59)
+
+`08.50`　特写　拇指从最里一道纹滑向光滑的壳心。
+
+[![轮到她问我](images/08-081.jpg)](https://dolomitiaugust.github.io/library/#exhalation/8/60)
+
+`08.51`　双人近景　她反问我。画面下方又露出那截胶带。
+
+> 旁白　她问我，发那封假邮件时，我又是怎么想的？
+
+[![夜祷](images/08-086.jpg)](https://dolomitiaugust.github.io/library/#exhalation/8/61)
+
+`08.52`　中景　切到窗边。我把手合起来，低下头。
+
+> 旁白　主，请帮我明白她为什么这么做。
+
+[![去奥克兰](images/08-090.jpg)](https://dolomitiaugust.github.io/library/#exhalation/8/62)
+
+`08.53`　远景　渡轮驶向奥克兰。隔着栏杆看对岸的屋顶。
+
+[![楼梯上](images/08-091.jpg)](https://dolomitiaugust.github.io/library/#exhalation/8/63)
+
+`08.54`　全景　穿过敞开的门，找到站在楼梯上的威廉敏娜。
 
 [![书房里的承认](images/08-092.jpg)](https://dolomitiaugust.github.io/library/#exhalation/8/10)
 
-`08.10`　双人中景　父亲转头，女儿迎着他的目光。
+`08.55`　双人中景　父亲转头，女儿迎着他的目光。
+
+[![涨红的脸](images/08-095.jpg)](https://dolomitiaugust.github.io/library/#exhalation/8/64)
+
+`08.56`　特写　父亲让女儿回房。镜片下的脸颊红了。
+
+[![门框](images/08-097.jpg)](https://dolomitiaugust.github.io/library/#exhalation/8/65)
+
+`08.57`　中景　父亲在前景不动。等女孩走到门口。
 
 [![不让藏品再离开](images/08-098.jpg)](https://dolomitiaugust.github.io/library/#exhalation/8/11)
 
-`08.11`　反打　女孩离开。把空位留在父亲身旁。
+`08.58`　反打　女孩离开。把空位留在父亲身旁。
+
+[![我没走](images/08-101.jpg)](https://dolomitiaugust.github.io/library/#exhalation/8/66)
+
+`08.59`　过肩　我还在桌前。他隔着眼镜盯着我。
+
+> 旁白　换成是他，肯听了这几句话就回去吗？
+
+[![递过来](images/08-103.jpg)](https://dolomitiaugust.github.io/library/#exhalation/8/67)
+
+`08.60`　俯拍　一份手稿从桌子那头推过来。两只手入画。
+
+> 旁白　他正在替《自然哲学》审一篇论文。
+
+[![以太风](images/08-104.jpg)](https://dolomitiaugust.github.io/library/#exhalation/8/68)
+
+`08.61`　示意远景　几道细线从太阳两边掠过，方向始终不变。
+
+> 旁白　要是以太没动，动的是太阳呢？
+
+[![靠近](images/08-107.jpg)](https://dolomitiaugust.github.io/library/#exhalation/8/69)
+
+`08.62`　示意特写　上排作参照。下排的暗线偏向蓝端。
+
+> 旁白　照这样算，波江座58正朝我们飞来。
+
+[![远离](images/08-107b.jpg)](https://dolomitiaugust.github.io/library/#exhalation/8/70)
+
+`08.63`　示意特写　机位不动。再测一次，暗线偏向红端。
+
+[![一天一圈](images/08-109.jpg)](https://dolomitiaugust.github.io/library/#exhalation/8/71)
+
+`08.64`　示意远景　顺着星光画出一圈轨道。先让圆心空着。
+
+> 旁白　别的天文台也看到了。正好二十四小时。
+
+[![劳森的猜想](images/08-112.jpg)](https://dolomitiaugust.github.io/library/#exhalation/8/72)
+
+`08.65`　示意远景　恒星移到右上方。中心添一颗小小的行星。
+
+> 旁白　劳森猜，那颗看不见的行星也有白天和黑夜。
 
 [![一个静止的点](images/08-113.jpg)](https://dolomitiaugust.github.io/library/#exhalation/8/12)
 
-`08.12`　示意特写　固定行星的位置，让恒星沿轨道走。
+`08.66`　示意特写　固定行星的位置，让恒星沿轨道走。
 
 > 旁白　如果劳森没算错，那颗静止的行星离我们很远。
 
+[![翻到这里](images/08-114.jpg)](https://dolomitiaugust.github.io/library/#exhalation/8/73)
+
+`08.67`　俯拍　回到桌上那份手稿。他指给我看其中一段。
+
+> 旁白　我问他，地球上的人又是怎么来的？
+
+[![纸页上方](images/08-116.jpg)](https://dolomitiaugust.github.io/library/#exhalation/8/74)
+
+`08.68`　主观镜头　视线从纸页移开。他朝我略一点头。
+
+[![说到这里](images/08-119.jpg)](https://dolomitiaugust.github.io/library/#exhalation/8/75)
+
+`08.69`　特写　他闭上眼。最后一个问题几乎说不出声。
+
+[![轻轻一碰](images/08-121.jpg)](https://dolomitiaugust.github.io/library/#exhalation/8/76)
+
+`08.70`　手部特写　夫人的手从右边伸过来，碰到他的拇指。
+
+[![马丁](images/08-122.jpg)](https://dolomitiaugust.github.io/library/#exhalation/8/77)
+
+`08.71`　回忆特写　切回礼品店。推近贝壳下面那张卡片。
+
+> 旁白　马丁。她捐化石时，用了哥哥的名字。
+
 [![太阳深处的回响](images/08-128.jpg)](https://dolomitiaugust.github.io/library/#exhalation/8/13)
 
-`08.13`　叠化　把太阳轮廓叠到上一镜的轨道上。
+`08.72`　叠化　把太阳轮廓叠到上一镜的轨道上。
+
+[![指纹](images/08-129.jpg)](https://dolomitiaugust.github.io/library/#exhalation/8/78)
+
+`08.73`　叠化　一圈圈波纹显现。指尖慢慢靠近太阳。
+
+> 旁白　他们曾在这些波动里认出您的手迹。
 
 [![麦卡洛的迟疑](images/08-130.jpg)](https://dolomitiaugust.github.io/library/#exhalation/8/14)
 
-`08.14`　手部特写　谈话停顿时，切到两人握着的手。
+`08.74`　手部特写　谈话停顿时，切到两人握着的手。
+
+[![听得见吗](images/08-134.jpg)](https://dolomitiaugust.github.io/library/#exhalation/8/79)
+
+`08.75`　背面中景　回到水岸。窗外只留一颗星。
+
+> 旁白　主啊，我以前从没想过，您也许从来都没听见。
+
+[![写给罗斯玛丽](images/08-136.jpg)](https://dolomitiaugust.github.io/library/#exhalation/8/80)
+
+`08.76`　俯拍　纸上刚起了个头，笔尖离开纸面。
+
+[![暂时离开](images/08-137.jpg)](https://dolomitiaugust.github.io/library/#exhalation/8/81)
+
+`08.77`　远景　回到亚利松那。行李箱又扣上了。
+
+> 旁白　罗斯玛丽，我得离开发掘现场一阵子。
+
+[![土里](images/08-138.jpg)](https://dolomitiaugust.github.io/library/#exhalation/8/82)
+
+`08.78`　特写　刷去薄土，石刃和一小截木杆露了出来。
+
+> 旁白　几天前，我忽然想，挖出它来又怎么样呢？
+
+[![锤柄](images/08-138b.jpg)](https://dolomitiaugust.github.io/library/#exhalation/8/83)
+
+`08.79`　俯拍　手指停在锤柄边。锤头和石刃间留一道缝。
+
+> 旁白　我竟然怕自己会砸下去。
+
+[![撤手](images/08-138c.jpg)](https://dolomitiaugust.github.io/library/#exhalation/8/84)
+
+`08.80`　俯拍　手退出画面。锤子和矛尖都留在原处。
 
 [![暂住木屋](images/08-139.jpg)](https://dolomitiaugust.github.io/library/#exhalation/8/15)
 
-`08.15`　背面中景　把发掘现场留在画外，只看她落笔。
+`08.81`　背面中景　把发掘现场留在画外，只看她落笔。
 
-> 旁白　我怕自己会一锤砸碎文物。得离开一阵子了。
+> 旁白　我租了间木屋，离发掘现场一个钟头。
+
+[![从地下到天上](images/08-142.jpg)](https://dolomitiaugust.github.io/library/#exhalation/8/85)
+
+`08.82`　仰拍　从信纸切到想象中的夜空。帐篷压在下沿。
+
+> 旁白　我凭什么只信脚下的证据，却不信头顶的？
+
+[![给我回信吧](images/08-144.jpg)](https://dolomitiaugust.github.io/library/#exhalation/8/86)
+
+`08.83`　特写　回到信的末尾，笔尖落在最后几行。
+
+> 旁白　你要是也觉得不安，随时可以写信给我。
+
+[![多萝西娅](images/08-146.jpg)](https://dolomitiaugust.github.io/library/#exhalation/8/87)
+
+`08.84`　俯拍　信封合拢，指尖沿斜边抹过去。
+
+[![两个月](images/08-148.jpg)](https://dolomitiaugust.github.io/library/#exhalation/8/88)
+
+`08.85`　中景　同一扇窗前，纸已收走。她低下头。
+
+> 旁白　主啊，隔了两个月，我又开口了。
 
 [![木杆的年岁](images/08-149.jpg)](https://dolomitiaugust.github.io/library/#exhalation/8/16)
 
-`08.16`　局部特写　焦点从石刃退到残存的木杆。
+`08.86`　局部特写　焦点从石刃退到残存的木杆。
 
 > 旁白　还剩一截木杆。也许能读出它的年份。
 
+[![石片和矛](images/08-150.jpg)](https://dolomitiaugust.github.io/library/#exhalation/8/89)
+
+`08.87`　插入　将一块石片放在制好的矛尖旁边。
+
+> 旁白　刚来到世上，他们就知道怎样打猎吗？
+
+[![第一口气](images/08-151.jpg)](https://dolomitiaugust.github.io/library/#exhalation/8/90)
+
+`08.88`　大远景　想象一个已经长大的人，站在陌生的山脊上。
+
+> 旁白　一睁眼就这么大了。往回想，却一天也想不起来。
+
+[![又做了一件事](images/08-152.jpg)](https://dolomitiaugust.github.io/library/#exhalation/8/91)
+
+`08.89`　插入　把想象中那只手，留在岩壁上。
+
+> 旁白　可有了吃的，住的，人为什么还想画画？
+
+[![往回推](images/08-154.jpg)](https://dolomitiaugust.github.io/library/#exhalation/8/92)
+
+`08.90`　特写　顺着绑绳退到木杆末端，露出细密的纹路。
+
+[![指腹记得](images/08-155.jpg)](https://dolomitiaugust.github.io/library/#exhalation/8/93)
+
+`08.91`　特写　回到威廉敏娜的蛤壳。指尖碰着那条分界。
+
+> 旁白　她让我摸过的地方，我还记得。
+
+[![到此为止](images/08-155b.jpg)](https://dolomitiaugust.github.io/library/#exhalation/8/94)
+
+`08.92`　特写　手不动，蛤壳换成树木。年轮断在指尖。
+
+> 旁白　再往前，没有上一个年头了。
+
+[![伸出手](images/08-156.jpg)](https://dolomitiaugust.github.io/library/#exhalation/8/95)
+
+`08.93`　近景　石片放在地上。一只手伸过来，还没碰到它。
+
+[![碰到了](images/08-157.jpg)](https://dolomitiaugust.github.io/library/#exhalation/8/96)
+
+`08.94`　近景　机位不变。手指落在石片的棱上。
+
+> 旁白　也许有些事，就从伸手的这一刻开始。
+
 [![最早的选择](images/08-158.jpg)](https://dolomitiaugust.github.io/library/#exhalation/8/17)
 
-`08.17`　想象远景　剪影举起石片。停一拍，再切回今天。
+`08.95`　想象远景　剪影举起石片。借那只手切回今天。
 
 > 旁白　最初的人，拿起它时可曾犹豫过？
 
+[![换成我的手](images/08-159.jpg)](https://dolomitiaugust.github.io/library/#exhalation/8/97)
+
+`08.96`　特写　石片不动。从剪影切到我的袖口和手。
+
+[![我想知道](images/08-160.jpg)](https://dolomitiaugust.github.io/library/#exhalation/8/98)
+
+`08.97`　中景　回到木屋。桌上摊着年轮图，旁边是刷子。
+
+> 旁白　每回弄明白一件事，我都高兴。那份高兴是我的。
+
+[![收拾行李](images/08-162.jpg)](https://dolomitiaugust.github.io/library/#exhalation/8/99)
+
+`08.98`　近景　手伸向刷子。旁边还是那只旅行箱。
+
+> 旁白　主啊，我要回去了。
+
 [![重返的决定](images/08-163.jpg)](https://dolomitiaugust.github.io/library/#exhalation/8/18)
 
-`08.18`　俯拍　让笔记里的圆心接回开场的年轮。
+`08.99`　俯拍　让笔记里的圆心接回开场的年轮。
 
-> 旁白　我要回去弄清楚，它们是怎样形成的。
+> 旁白　这回，是我自己想去的。
+
+[![阿门](images/08-164.jpg)](https://dolomitiaugust.github.io/library/#exhalation/8/100)
+
+`08.100`　远景　切回第一镜的帐篷。山脊亮了。
 
 [返回篇目](#呼吸--分镜图册)
 
