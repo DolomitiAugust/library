@@ -44,13 +44,13 @@ jobs:
           xcrun simctl boot "$udid"
           open -a "$DEVELOPER_DIR/Applications/Simulator.app" --args -CurrentDeviceUDID "$udid"
           xcrun simctl bootstatus "$udid" -b
-          url='https://dolomitiaugust.github.io/library/?qa=cuts04'
+          url='https://dolomitiaugust.github.io/library/?qa=cuts05'
           curl -fsSL --retry 3 "$url" | grep -F 'shelf/reader.js'
           for tries in {1..100}; do
-            curl -fsSL "$url" | grep -F 'shelf/reader.js?v=7' && break
+            curl -fsSL "https://dolomitiaugust.github.io/library/shelf/reader.js?qa=cuts05" | grep -F '镜号键' && break
             sleep 5
           done
-          curl -fsSL "$url" | grep -F 'shelf/reader.js?v=7'
+          curl -fsSL "https://dolomitiaugust.github.io/library/shelf/reader.js?qa=cuts05" | grep -F '镜号键'
           xcrun simctl openurl "$udid" "$url#exhalation/9/14" || true
       - name: Rotate, read and capture both orientations
         run: |
@@ -142,7 +142,7 @@ jobs:
                   }
                   for attempt in 1...3 {
                       if atShot("09.95") {break}
-                      openPage("?qa=cuts04-retry\(attempt)#exhalation/9/14")
+                      openPage("?qa=cuts05-retry\(attempt)#exhalation/9/14")
                   }
                   check("09.95")
                   shot("01-start")
@@ -152,7 +152,7 @@ jobs:
                   hit("09.182");shot("06-switch")
                   hit("阅读 09.182");shot("07-enter");check("09.182")
                   seek("186","她们两个人","08");check("09.186")
-                  openPage("?qa=widecuts04#exhalation/9/187")
+                  openPage("?qa=widecuts05#exhalation/9/187")
                   turn(.landscapeLeft);shot("09-wide")
                   flip();shot("10-forward");check("09.187");flip(false);shot("11-back");check("09.186")
                   hit("对照");shot("12-pair")
@@ -225,6 +225,6 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: ${{ !cancelled() }}
         with:
-          name: Safari-cuts04
+          name: Safari-cuts05
           path: ${{ runner.temp }}/shots
           retention-days: 7
