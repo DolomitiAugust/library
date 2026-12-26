@@ -6,12 +6,13 @@
 
 **第一部　[与罗摩相会](rama/01-rendezvous-with-rama/README.md)**　阿瑟·克拉克
 
-《太空卫士》《入侵者》《罗摩和悉多》共 69 镜，配中文旁白和导演手记。
+《太空卫士》《入侵者》《罗摩和悉多》《会合》共 99 镜，配中文旁白和导演手记。
 
-- [在线翻页](https://dolomitiaugust.github.io/library/rama/01-rendezvous-with-rama/) · [从第三章开始](https://dolomitiaugust.github.io/library/rama/01-rendezvous-with-rama/#03-01)
+- [在线翻页](https://dolomitiaugust.github.io/library/rama/01-rendezvous-with-rama/) · [从第四章开始](https://dolomitiaugust.github.io/library/rama/01-rendezvous-with-rama/#04-01)
 - [第一章《太空卫士》](rama/01-rendezvous-with-rama/gallery.md) · [六页导演手稿](rama/01-rendezvous-with-rama/output/pdf/spaceguard-storyboard.pdf)
 - [第二章《入侵者》](rama/01-rendezvous-with-rama/chapter-02.md) · [九页导演手稿](rama/01-rendezvous-with-rama/output/pdf/intruder-storyboard.pdf) · [旁白与场记](rama/01-rendezvous-with-rama/chapter-02-script.md)
 - [第三章《罗摩和悉多》](rama/01-rendezvous-with-rama/chapter-03.md) · [八页导演手稿](rama/01-rendezvous-with-rama/output/pdf/rama-sita-storyboard.pdf) · [旁白与场记](rama/01-rendezvous-with-rama/chapter-03-script.md)
+- [第四章《会合》](rama/01-rendezvous-with-rama/chapter-04.md) · [十页导演手稿](rama/01-rendezvous-with-rama/output/pdf/encounter-storyboard.pdf) · [旁白与场记](rama/01-rendezvous-with-rama/chapter-04-script.md)
 - [全书分镜与制作进度](rama/01-rendezvous-with-rama/storyboard.md)（含后续情节）
 
 ## 沙丘系列

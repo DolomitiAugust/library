@@ -185,3 +185,5 @@
 ---
 
 [第二章　入侵者](chapter-02.md)　·　[回到目录](README.md)
+
+[接着读第四章《会合》](chapter-04.md)　·　[在线翻页](https://dolomitiaugust.github.io/library/rama/01-rendezvous-with-rama/#04-01)
