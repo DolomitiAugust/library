@@ -28,4 +28,12 @@
 
 [从营火读起](https://dolomitiaugust.github.io/library/fall-of-hyperion/#F037)　·　[八页手稿](chapter-03/Fall-of-Hyperion-03.pdf)　·　[二十四幅画](chapter-03/gallery.md)　·　[旁白与场记](chapter-03/continuity.md)　·　[绘制记录](chapter-03/art-direction.md)　·　[前三章原画与离线版](https://github.com/DolomitiAugust/library/releases/tag/fall-of-hyperion-03)
 
-三章共 60 镜，20 页手稿，试排 9 分 43 秒。点画面放大，用方向键或左右轻扫翻镜。「看手稿」可以按页翻阅。书签保存在当前浏览器。
+## [第四章　地图上的空白](chapter-04/README.md)
+
+[![笼头山脉以北的一点红光](chapter-04/images/F075.webp)](https://dolomitiaugust.github.io/library/fall-of-hyperion/#F061)
+
+简报散了，赛文还坐在高凳上。地图换了十几种画法，他昨夜去过的地方，一种也没画进去。
+
+[从窗帘打开读起](https://dolomitiaugust.github.io/library/fall-of-hyperion/#F061)　·　[八页手稿](chapter-04/Fall-of-Hyperion-04.pdf)　·　[二十四幅画](chapter-04/gallery.md)　·　[旁白与场记](chapter-04/continuity.md)　·　[绘制记录](chapter-04/art-direction.md)　·　[前四章原画与离线版](https://github.com/DolomitiAugust/library/releases/tag/fall-of-hyperion-04)
+
+四章共 84 镜，28 页手稿，试排 13 分 48 秒。点画面放大，用方向键或左右轻扫翻镜。「看手稿」可以按页翻阅。书签保存在当前浏览器。

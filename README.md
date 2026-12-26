@@ -12,7 +12,7 @@
 
 **[海伯利安的陨落](fall-of-hyperion/README.md)**　丹·西蒙斯
 
-已收录前三章，共 60 镜，20 页手稿。[第一章《鹿苑的晚宴》](https://dolomitiaugust.github.io/library/fall-of-hyperion/#F001)　·　[第二章《宫廷画家》](https://dolomitiaugust.github.io/library/fall-of-hyperion/#F019)　·　[第三章《风沙里的脚印》](https://dolomitiaugust.github.io/library/fall-of-hyperion/#F037)
+已收录前四章，共 84 镜，28 页手稿。[第一章《鹿苑的晚宴》](https://dolomitiaugust.github.io/library/fall-of-hyperion/#F001)　·　[第二章《宫廷画家》](https://dolomitiaugust.github.io/library/fall-of-hyperion/#F019)　·　[第三章《风沙里的脚印》](https://dolomitiaugust.github.io/library/fall-of-hyperion/#F037)　·　[第四章《地图上的空白》](https://dolomitiaugust.github.io/library/fall-of-hyperion/#F061)
 
 [在线翻阅](https://dolomitiaugust.github.io/library/fall-of-hyperion/)　·　[手稿 PDF](fall-of-hyperion/chapter-01/Fall-of-Hyperion-01.pdf)　·　[场记](fall-of-hyperion/chapter-01/continuity.md)　·　[原稿与离线版](https://github.com/DolomitiAugust/library/releases/tag/fall-of-hyperion-01)
 
