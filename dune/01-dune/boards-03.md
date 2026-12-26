@@ -1,6 +1,6 @@
 # 沙丘 · 戈姆刺
 
-[在线翻阅](https://dolomitiaugust.github.io/library/dune/01-dune/#D009)　·　[看上一组](boards-02.md)　·　[十二幅原画](gallery.md)
+[在线翻阅](https://dolomitiaugust.github.io/library/dune/01-dune/#D009)　·　[看上一组](boards-02.md)　·　[下一组](boards-04.md)　·　[全部原画](gallery.md)
 
 [![第九、十镜。右手伸进盒子，左手攥成拳头。](boards/03-1.png)](boards/03-1.png)
 
