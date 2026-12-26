@@ -1,6 +1,6 @@
 # 沙丘 · 长桌上的沙漠
 
-[从第六十五镜开始](https://dolomitiaugust.github.io/library/dune/01-dune/#D065)　·　[看上一组](boards-13.md)　·　[七幅原画](gallery.md#batch-14)　·　[打印版](https://dolomitiaugust.github.io/library/dune/01-dune/boards-14.html)
+[从第六十五镜开始](https://dolomitiaugust.github.io/library/dune/01-dune/#D065)　·　[看上一组](boards-13.md)　·　[下一组](boards-15.md)　·　[七幅原画](gallery.md#batch-14)　·　[打印版](https://dolomitiaugust.github.io/library/dune/01-dune/boards-14.html)
 
 [![第六十五、六十六镜。雷托在长桌旁踱步。人坐齐了，最后一杯咖啡刚刚放下。](boards/14-1.png)](boards/14-1.png)
 
