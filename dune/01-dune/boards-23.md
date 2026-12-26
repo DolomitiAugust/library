@@ -1,6 +1,6 @@
 # 沙丘 · 夜班结束以前
 
-[从第一百零八镜开始](https://dolomitiaugust.github.io/library/dune/01-dune/#D108)　·　[看上一组](boards-22.md)　·　[五幅原画](gallery.md#batch-23)　·　[打印版](https://dolomitiaugust.github.io/library/dune/01-dune/boards-23.html)
+[从第一百零八镜开始](https://dolomitiaugust.github.io/library/dune/01-dune/#D108)　·　[看上一组](boards-22.md)　·　[下一章](boards-24.md)　·　[五幅原画](gallery.md#batch-23)　·　[打印版](https://dolomitiaugust.github.io/library/dune/01-dune/boards-23.html)
 
 <a name="batch-23"></a>
 

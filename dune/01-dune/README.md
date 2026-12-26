@@ -4,7 +4,7 @@
 
 [![画页预览，门边的两道身影和被沿的三针黄线](images/D002.png)](gallery.md)
 
-**[在线翻阅](https://dolomitiaugust.github.io/library/dune/01-dune/)**　·　[从《夜班结束以前》开始](https://dolomitiaugust.github.io/library/dune/01-dune/#D108)　·　[人物与画风](art-direction.md)　·　[开篇十二幅](first-batch.md)
+**[在线翻阅](https://dolomitiaugust.github.io/library/dune/01-dune/)**　·　[从《被带往夜色深处》开始](https://dolomitiaugust.github.io/library/dune/01-dune/#D113)　·　[人物与画风](art-direction.md)　·　[开篇十二幅](first-batch.md)
 
 以弗兰克·赫伯特《沙丘六部曲》中潘振华译的第一本《沙丘》为底本。三卷共 48 个叙事单元，按题记划分。这里的编号和小标题为插画编排所加。
 
@@ -44,7 +44,9 @@
 
 [第二十三组《夜班结束以前》](gallery.md#batch-23)从雷托手里的一张纸条开始。晚宴过去两天了。他总算下定决心，要把瞒着杰西卡的事说清楚。走到岔路口，他听见有人在哭。
 
-正文共 320 幅，另有本册扉页 1 幅、卷首 3 幅、卷末图鉴 12 幅。共计划 336 幅，前二十三组 D001–D112 已绘，余下 224 幅待绘。
+[第二十四组《被带往夜色深处》](gallery.md#batch-24)里，杰西卡睁开眼，过了好一会儿才看清门底的一线白光。等她终于找到保罗，两张脸挨得那么近，她却没法开口叫他。
+
+正文共 320 幅，另有本册扉页 1 幅、卷首 3 幅、卷末图鉴 12 幅。共计划 336 幅，前二十四组 D001–D119 已绘，余下 217 幅待绘。
 
 **全书索引**　[65 批分镜与卷内定位](storyboard.md) · [连续性手册](continuity.md) · [16 幅扉页与图鉴](extras.md)　以下链接涉及完整情节。
 
@@ -54,7 +56,7 @@
 | [卷二　穆阿迪布](vol-02.md) | 23–37 | D138–D238 | 29–49 | 101 |
 | [卷三　先知](vol-03.md) | 38–48 | D239–D320 | 50–65 | 82 |
 
-[阅读页](index.html) 和同级 images 目录保存在一起即可离线翻页、搜索场景、按批次查看或导出清单。在 GitHub 可直接看[一百一十二幅画](gallery.md)，以及[《卡拉丹的清晨》](boards-02.md)、[《戈姆刺》](boards-03.md)、[《桌上的星球》](boards-04.md)、[《老师也会流泪》](boards-05.md)、[《训练室里的乐声》](boards-06.md)、[《掌心里的书》](boards-07.md)、[《父亲的雨天》](boards-08.md)、[《拆箱的第一天》](boards-09.md)、[《二十棵枣椰树》](boards-10.md)、[《不能动的房间》](boards-11.md)、[《不该存在的花园》](boards-12.md)、[《控制塔下》](boards-13.md)、[《长桌上的沙漠》](boards-14.md)、[《清晨的收露人》](boards-15.md)、[《早餐前的秘密》](boards-16.md)、[《第一次看见沙虫》](boards-17.md)、[《一杯水的晚宴》](boards-20.md)、[《一把有椅套的椅子》](boards-22.md)与[《夜班结束以前》](boards-23.md)的分镜手稿。
+[阅读页](index.html) 和同级 images 目录保存在一起即可离线翻页、搜索场景、按批次查看或导出清单。在 GitHub 可直接看[一百一十九幅画](gallery.md)，以及[《卡拉丹的清晨》](boards-02.md)、[《戈姆刺》](boards-03.md)、[《桌上的星球》](boards-04.md)、[《老师也会流泪》](boards-05.md)、[《训练室里的乐声》](boards-06.md)、[《掌心里的书》](boards-07.md)、[《父亲的雨天》](boards-08.md)、[《拆箱的第一天》](boards-09.md)、[《二十棵枣椰树》](boards-10.md)、[《不能动的房间》](boards-11.md)、[《不该存在的花园》](boards-12.md)、[《控制塔下》](boards-13.md)、[《长桌上的沙漠》](boards-14.md)、[《清晨的收露人》](boards-15.md)、[《早餐前的秘密》](boards-16.md)、[《第一次看见沙虫》](boards-17.md)、[《一杯水的晚宴》](boards-20.md)、[《一把有椅套的椅子》](boards-22.md)、[《夜班结束以前》](boards-23.md)与[《被带往夜色深处》](boards-24.md)的分镜手稿。
 
 ## 绘本的画法
 
