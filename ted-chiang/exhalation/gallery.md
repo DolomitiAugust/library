@@ -1,4 +1,4 @@
-[← 呼吸](README.md)　·　[在线阅读](https://dolomitiaugust.github.io/library/#exhalation/1)　·　[分镜手稿 PDF](Storyboard.pdf)　·　[下载 EPUB](https://dolomitiaugust.github.io/library/ted-chiang/exhalation/Exhalation.zh-Hans.epub)
+[← 呼吸](README.md)　·　[看分镜](https://dolomitiaugust.github.io/library/#exhalation/1)　·　[读正文](https://dolomitiaugust.github.io/library/ted-chiang/exhalation/read/01.html)　·　[分镜手稿 PDF](Storyboard.pdf)　·　[下载 EPUB](https://dolomitiaugust.github.io/library/ted-chiang/exhalation/Exhalation.zh-Hans.epub)
 
 # 呼吸 · 分镜图册
 
@@ -20,107 +20,229 @@
 
 `01.02`　主观近景　贴着柜面推近，风过，铜鸟张口。
 
+[![黑得像夜色](images/01-018.jpg)](https://dolomitiaugust.github.io/library/#exhalation/1/25)
+
+`01.03`　大特写　一线反光沿着金属环的弧面移过。
+
+[![右边的袖子](images/01-020.jpg)](https://dolomitiaugust.github.io/library/#exhalation/1/26)
+
+`01.04`　固定近景　右臂伸进环口，左边仍旧空着。
+
+[![空着的几秒](images/01-022.jpg)](https://dolomitiaugust.github.io/library/#exhalation/1/27)
+
+`01.05`　固定近景　手臂抽回。机位不动，等三秒。
+
+[![从左边伸出的手](images/01-023.jpg)](https://dolomitiaugust.github.io/library/#exhalation/1/28)
+
+`01.06`　固定近景　同一道金边从左侧探出，手指张开。
+
+> 旁白　他已经退开了。那只手却刚到。
+
 [![秒门与戒指](images/01-027.jpg)](https://dolomitiaugust.github.io/library/#exhalation/1/3)
 
-`01.03`　特写　先看环口，再看那枚戒指。
+`01.07`　特写　从环口移到那枚戒指。
+
+[![两枚一样的戒指](images/01-028.jpg)](https://dolomitiaugust.github.io/library/#exhalation/1/29)
+
+`01.08`　主观近景　从他掌心的戒指移到我手上那枚。
 
 > 旁白　我认得它。可我的戒指还戴在手上。
 
 [![一枚戒指的先后](images/01-030.jpg)](https://dolomitiaugust.github.io/library/#exhalation/1/4)
 
-`01.04`　手部特写　紧跟两只手，戒指一点点滑过指节。
+`01.09`　手部特写　紧跟两只手，戒指一点点滑过指节。
+
+[![空了的手指](images/01-031.jpg)](https://dolomitiaugust.github.io/library/#exhalation/1/30)
+
+`01.10`　手部特写　手停在光里，指上只剩一道浅痕。
+
+[![物归原主](images/01-033.jpg)](https://dolomitiaugust.github.io/library/#exhalation/1/31)
+
+`01.11`　匹配剪辑　沿用上一镜的构图，戒面回到原处。
 
 [![二十年的门槛](images/01-045.jpg)](https://dolomitiaugust.github.io/library/#exhalation/1/5)
 
-`01.05`　低机位　沿着地毯推向门洞，停在花纹错开的地方。
+`01.12`　低机位　沿着地毯推向门洞，停在花纹错开的地方。
 
 > 旁白　这一回，门两侧隔着整整二十年。
 
+[![门口的脚步](images/01-060.jpg)](https://dolomitiaugust.github.io/library/#exhalation/1/32)
+
+`01.13`　中景　哈桑正要走，身后有人叫住他。
+
 [![等你许久了](images/01-063.jpg)](https://dolomitiaugust.github.io/library/#exhalation/1/6)
 
-`01.06`　双人中景　喷泉居中，老哈桑先招呼，年轻人抬手。
+`01.14`　双人中景　喷泉居中，老哈桑先招呼，年轻人抬手。
+
+[![两个人的童年](images/01-064.jpg)](https://dolomitiaugust.github.io/library/#exhalation/1/33)
+
+`01.15`　过肩近景　越过年轻人的肩，老人仰头笑开。
+
+> 旁白　那些恶作剧，他自己早就忘了。
 
 [![绳匠的手艺](images/01-069.jpg)](https://dolomitiaugust.github.io/library/#exhalation/1/7)
 
-`01.07`　细节特写　顺着绳股绕过结头，切到绳匠的手。
+`01.16`　细节特写　顺着绳股绕过结头，切到绳匠的手。
 
 [![撕破的袖肘](images/01-073.jpg)](https://dolomitiaugust.github.io/library/#exhalation/1/8)
 
-`01.08`　跟拍　哈桑摸向腰间，跟住人缝里那截破袖子。
+`01.17`　跟拍　哈桑摸向腰间，跟住人缝里那截破袖子。
+
+[![果车下面](images/01-074.jpg)](https://dolomitiaugust.github.io/library/#exhalation/1/34)
+
+`01.18`　低机位　贴地绕过木轮，找到那截破袖口。
+
+[![归还钱袋](images/01-074b.jpg)](https://dolomitiaugust.github.io/library/#exhalation/1/35)
+
+`01.19`　手部近景　男孩落了泪，哈桑摊开手掌。
+
+[![话到嘴边](images/01-077.jpg)](https://dolomitiaugust.github.io/library/#exhalation/1/36)
+
+`01.20`　特写　哈桑刚想反驳，张了张嘴又停下。
+
+> 旁白　追他的时候，我不知道能不能追上。
+
+[![轻轻摇头](images/01-079.jpg)](https://dolomitiaugust.github.io/library/#exhalation/1/37)
+
+`01.21`　双人中景　年轻人垂眼摇头，老人等他答完。
 
 [![雷击树下](images/01-083.jpg)](https://dolomitiaugust.github.io/library/#exhalation/1/9)
 
-`01.09`　中远景　从烧焦的树干摇到打开的箱子。
+`01.22`　中远景　从烧焦的树干摇到打开的箱子。
+
+[![旧钥匙](images/01-110.jpg)](https://dolomitiaugust.github.io/library/#exhalation/1/38)
+
+`01.23`　特写　钥匙轻转，门缝里透进一线光。
+
+> 旁白　二十年了，钥匙还合用。
+
+[![满箱第纳尔](images/01-111.jpg)](https://dolomitiaugust.github.io/library/#exhalation/1/39)
+
+`01.24`　俯拍　箱盖掀到尽头，金光映满画面。
 
 [![扛过年门](images/01-113.jpg)](https://dolomitiaugust.github.io/library/#exhalation/1/10)
 
-`01.10`　侧面全景　切到另一只箱子，跟织工迈出年门。
+`01.25`　侧面全景　跟住他肩上的木箱，一起穿过年门。
 
-> 旁白　织工阿吉布偷的，是他自己往后攒的钱。
+> 旁白　那些钱，原来是他往后二十年攒下的。
+
+[![敞开的门](images/01-117.jpg)](https://dolomitiaugust.github.io/library/#exhalation/1/40)
+
+`01.26`　远景　从空桌移向门口，阿吉布停住。
 
 [![赎金](images/01-128.jpg)](https://dolomitiaugust.github.io/library/#exhalation/1/11)
 
-`01.11`　过肩　越过来人的肩，阿吉布递出钱袋。
+`01.27`　过肩　越过来人的肩，阿吉布递出钱袋。
+
+[![归来](images/01-129.jpg)](https://dolomitiaugust.github.io/library/#exhalation/1/41)
+
+`01.28`　近景　两人相拥，等塔希娜低下头。
 
 [![一枚一枚攒回来](images/01-141.jpg)](https://dolomitiaugust.github.io/library/#exhalation/1/12)
 
-`01.12`　双人中景　等夫妻俩对上目光，金币再落进箱里。
+`01.29`　双人中景　等夫妻俩对上目光，金币再落进箱里。
+
+[![又过了二十年](images/01-143.jpg)](https://dolomitiaugust.github.io/library/#exhalation/1/42)
+
+`01.30`　固定中景　阿吉布抬眼，越过箱子望向门缝。
+
+> 旁白　他知道那把钥匙还在谁的手里。
 
 [![帘后的拉妮娅](images/01-155.jpg)](https://dolomitiaugust.github.io/library/#exhalation/1/13)
 
-`01.13`　窥视镜头　从帘后的眼睛，转到对坐的两个哈桑。
+`01.31`　窥视镜头　从帘后的眼睛，转到对坐的两个哈桑。
 
 > 旁白　有件事，连绳匠自己都不知道。
 
 [![十颗宝石](images/01-158.jpg)](https://dolomitiaugust.github.io/library/#exhalation/1/14)
 
-`01.14`　特写　顺金链从一端数过去，停在第十颗宝石。
+`01.32`　特写　顺金链从一端数过去，停在第十颗宝石。
+
+[![听见了](images/01-165.jpg)](https://dolomitiaugust.github.io/library/#exhalation/1/43)
+
+`01.33`　大特写　两人走远，拉妮娅的目光定住。
+
+[![第二条项链](images/01-168.jpg)](https://dolomitiaugust.github.io/library/#exhalation/1/44)
+
+`01.34`　俯拍　沿着第一道弧线，跟出第二条项链。
 
 [![三条项链](images/01-178.jpg)](https://dolomitiaugust.github.io/library/#exhalation/1/15)
 
-`01.15`　正面中景　从三条项链抬起，落到面纱后弯起的眼睛。
+`01.35`　正面中景　从三条项链抬起，落到面纱后弯起的眼睛。
 
 [![才造好一周的门](images/01-199.jpg)](https://dolomitiaugust.github.io/library/#exhalation/1/16)
 
-`01.16`　主观特写　手掌停在半空，焦点移向它后面的火苗。
+`01.36`　主观特写　手掌停在半空，焦点移向它后面的火苗。
 
 > 旁白　我想回到二十年前，可这扇门才造好七天。
 
 [![戒印](images/01-210.jpg)](https://dolomitiaugust.github.io/library/#exhalation/1/17)
 
-`01.17`　俯拍　戒面离开蜡滴，留下印记。
+`01.37`　俯拍　戒面离开蜡滴，留下印记。
 
 [![出门的早晨](images/01-216.jpg)](https://dolomitiaugust.github.io/library/#exhalation/1/18)
 
-`01.18`　双人近景　年轻的福瓦德转身离开，留住门边的身影。
+`01.38`　双人近景　年轻的福瓦德转身离开，留住门边的身影。
 
 > 旁白　出门时我还在生她的气。那是我最后一次见到纳吉娅。
 
+[![父亲的封印](images/01-223.jpg)](https://dolomitiaugust.github.io/library/#exhalation/1/45)
+
+`01.39`　近景　儿子读信，拆下的火漆留在桌角。
+
+[![一脚之隔](images/01-224.jpg)](https://dolomitiaugust.github.io/library/#exhalation/1/46)
+
+`01.40`　侧面全景　跟着脚步过门，头巾向后扬起。
+
+> 旁白　背上还暖着，迎面却吹来凉风。
+
 [![二十年前的巴沙拉特](images/01-226.jpg)](https://dolomitiaugust.github.io/library/#exhalation/1/19)
 
-`01.19`　反打　越过蓝头巾，看巴沙拉特伸手迎客。
+`01.41`　反打　越过蓝头巾，看巴沙拉特伸手迎客。
 
 [![擦肩而过](images/01-240.jpg)](https://dolomitiaugust.github.io/library/#exhalation/1/20)
 
-`01.20`　回望　福瓦德闻声停步，身后红面纱闪进铺子。
+`01.42`　回望　福瓦德闻声停步，身后红面纱闪进铺子。
 
 [![独赴沙暴](images/01-244.jpg)](https://dolomitiaugust.github.io/library/#exhalation/1/21)
 
-`01.21`　大远景　逆着沙尘横移，让驼背上的人渐渐变小。
+`01.43`　大远景　逆着沙尘横移，让驼背上的人渐渐变小。
 
 [![坍塌的墙](images/01-247.jpg)](https://dolomitiaugust.github.io/library/#exhalation/1/22)
 
-`01.22`　背面远景　跟到瓦砾前。人停下，镜头也停下。
+`01.44`　背面远景　跟到瓦砾前。人停下，镜头也停下。
 
-[![迟来的口信](images/01-261.jpg)](https://dolomitiaugust.github.io/library/#exhalation/1/23)
+[![老宅门前](images/01-248.jpg)](https://dolomitiaugust.github.io/library/#exhalation/1/47)
 
-`01.23`　双人近景　麦姆娜说完，福瓦德垂下头。留一拍。
+`01.45`　远景　他望着旧门，女孩从右边走近。
 
-> 旁白　那句话等了我二十年，终于有人把它带到。
+[![她照料过纳吉娅](images/01-253.jpg)](https://dolomitiaugust.github.io/library/#exhalation/1/48)
+
+`01.46`　过肩近景　听见她照料过妻子，他才回头。
+
+[![答应过的事](images/01-256.jpg)](https://dolomitiaugust.github.io/library/#exhalation/1/49)
+
+`01.47`　反打　麦姆娜把手放在胸前，轻声转述。
+
+> 旁白　她临走还惦记我，说这一生很幸福。
+
+[![脸颊上的泪](images/01-257.jpg)](https://dolomitiaugust.github.io/library/#exhalation/1/50)
+
+`01.48`　大特写　垂下眼帘，跟住滑过脸颊的泪。
+
+[![互道平安](images/01-260.jpg)](https://dolomitiaugust.github.io/library/#exhalation/1/23)
+
+`01.49`　双人近景　两人道别，福瓦德低下头。
+
+[![街上只剩他](images/01-261.jpg)](https://dolomitiaugust.github.io/library/#exhalation/1/51)
+
+`01.50`　大远景　静候他走远，影子落在身后。
+
+> 旁白　走了好几个钟头，我还听得见她的声音。
 
 [![讲述追上了此刻](images/01-265.jpg)](https://dolomitiaugust.github.io/library/#exhalation/1/24)
 
-`01.24`　大全景　从低垂的蓝头巾拉开，停在殿门内。
+`01.51`　大全景　从低垂的蓝头巾拉开，停在殿门内。
 
 [返回篇目](#呼吸--分镜图册)
 
