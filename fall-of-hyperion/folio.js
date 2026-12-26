@@ -45,15 +45,41 @@ const t=(sel,value)=>$(sel).textContent=value
 const fmt=sec=>pad(Math.floor(sec/60))+':'+pad(Math.floor(sec%60))+((sec%1)?':'+pad(Math.round((sec%1)*24)):'')
 const remember=id=>{last=id;try{localStorage.setItem(key,id)}catch{}}
 try{last=localStorage.getItem(key)||''}catch{}
-for (const [i,c] of books.entries()){
+let chosen=books.length-1
+const tag=c=>'fall-of-hyperion-'+c.path.slice(8)
+const archive=c=>release+'download/'+tag(c)+'/'+c.pdf.replace('.pdf','.zip')
+for(const [i,c] of books.entries()){
+ vol.add(new Option(label(c),String(i)))
+ const a=document.createElement('a')
+ a.href='#'+c.path
+ a.innerHTML='<small>'+c.label+'</small><strong>'+c.title+'</strong>'
+ $('#chapters').append(a)
+}
+function contents(){
+ const mark=frames.find(s=>s.id===last)
+ const selected=books.findIndex(c=>c.path===location.hash.slice(1))
+ chosen=selected!==-1?selected:mark&&mark.j===mark.c.shots.length-1&&books[mark.k+1]?mark.k+1:mark?.k??books.length-1
+ const c=books[chosen],start='#'+c.shots[0].id,resume=mark?.k===chosen&&mark.j<c.shots.length-1
+ all('#chapters a').forEach((a,i)=>i===chosen?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'))
+ $('#parts').replaceChildren()
  c.scenes.forEach((scene,n)=>{
-  const f=frames.find(x=>x.k===i&&x.n===n)
+  const f=frames.find(x=>x.k===chosen&&x.n===n)
   const a=document.createElement('a')
   a.href='#'+f.id;a.className='part'
   a.innerHTML='<span>'+pad(n+1)+'</span><div><strong>'+scene.title+'</strong><small>'+scene.place+'</small></div><em>'+fmt(f.time)+'</em>'
   $('#parts').append(a)
  })
- vol.add(new Option(label(c),String(i)))
+ const cover=$('.frontispiece')
+ cover.href=start;cover.setAttribute('aria-label','从'+c.label+'读起')
+ cover.querySelector('img').src=c.path+'/images/'+c.cover+'.webp'
+ cover.querySelector('img').alt=c.desc
+ t('#teaser',c.teaser)
+ $('#resume').href=resume?'#'+last:start
+ t('#resume',resume?'接着读　'+pad(mark.j+1)+' · '+mark.title:'从'+c.label+'读起')
+ $('#pdf').href=c.path+'/'+c.pdf;t('#pdf',c.label+' PDF')
+ $('#continuity').href=repo+c.path+'/continuity.md'
+ $('#archive').href=release+'tag/'+tag(c);t('#archive','原稿与离线版')
+ $('#downloads').href=$('#archive').href
 }
 function render(){
  const idx=frames.findIndex(f=>f.id===location.hash.slice(1).toUpperCase())
@@ -66,22 +92,20 @@ function render(){
   if(light.open)light.close()
   if(gallery.open)gallery.close()
   document.title='海伯利安的陨落 · 导演分镜手稿'
-  const resume=frames.find(s=>s.id===last)
-  if(resume){$('#resume').href='#'+last; t('#resume','接着读　'+pad(resume.j+1)+' · '+resume.title)}
-  $('#pdf').href='chapter-01/Fall-of-Hyperion-01.pdf';$('#archive').href=release+'tag/fall-of-hyperion-01';t('#archive','原稿与离线版');return
+  contents();return
  }
  const s=frames[idx],c=s.c
  document.title=s.title+' · 海伯利安的陨落 · '+c.label
  t('#chapter',label(c)+'　／　'+pad(s.n+1)+'　'+s.scene.title)
  t('#time',fmt(s.time)+' – '+fmt(s.time+s.sec))
  picture($('#art'),s.art,s.alt||s.title);remember(s.id)
- t('.scene-text p',s.alt);$('.scene-text').hidden=!s.voice;t('.location',s.scene.place);t('#no',pad(s.j+1));t('#title',s.title)
+ t('.scene-text p',s.alt);$('.scene-text').hidden=!s.voice;t('.location',s.scene.place);t('#no',pad(idx+1));t('#title',s.title)
  t('.camera',s.camera+'　·　'+(s.sec<1?Math.round(s.sec*24)+' 格':s.sec+' 秒'))
  t('.speaker',s.voice?(s.speaker||'旁白'):'画面');t('.dialogue',s.voice||s.alt)
  t('.audio b',s.sound);$('.audio').hidden=!s.sound;t('.pencil',s.note);t('.memo p',s.scene.note)
- $('footer #pdf').href=c.path+'/'+c.pdf+'#page='+(s.n+1)
+ t('#pdf','本章 PDF');$('footer #pdf').href=c.path+'/'+c.pdf+'#page='+(s.n+1)
  $('#continuity').href=repo+c.path+'/continuity.md'
- $('#archive').href=release+'download/fall-of-hyperion-01/Fall-of-Hyperion-01.zip';t('#archive','下载本章原稿')
+ $('#archive').href=archive(c);t('#archive','下载本章原稿')
  $('.plate .counter').textContent=pad(s.j+1)+' / '+c.shots.length
  for(const [dir,cl] of [[-1,'.prev'],[1,'.next']]){
   const b=$('.plate '+cl),f=frames[idx+dir]
@@ -103,7 +127,7 @@ function turn(dir){
  if(!light.open&&dir<0&&current===0){location.href='../hyperion/#E018';return}
  if(sheet&&light.open){
   let k=current-s.j%3+3*dir
-  if(!frames[k]||frames[k].c!==s.c)return
+  if(!frames[k])return
   move(k)
  }else move(current+dir)
 }
@@ -117,7 +141,8 @@ function drawLight(){
  $('#full').href=f;t('#light .counter',pad(n+1)+' / '+count)
  for(const [dir,cl] of [[-1,'.prev'],[1,'.next']]){
   const b=$('#light '+cl);b.textContent=(dir>0?'下一':'上一')+(sheet?'页':'镜')
-  b.disabled=sheet?(n+dir<0||n+dir>=count):!frames[current+dir]
+  if(sheet&&(n+dir<0||n+dir>=count)&&frames[current-s.j%3+dir*3])b.textContent=dir<0?'上一章':'下一章'
+  b.disabled=sheet?!frames[current-s.j%3+dir*3]:!frames[current+dir]
  }
 }
 function showLight(board){sheet=board;drawLight();light.showModal()}
@@ -132,7 +157,7 @@ function tiles(){
    const a=document.createElement('a'),img=new Image()
    a.href='#'+s.id;if(frames[current]?.id===s.id)a.setAttribute('aria-current','true')
    img.loading='lazy';img.alt=s.title;img.src=c.path+'/images/'+s.id+'.webp'
-   a.append(img,document.createTextNode(s.id.slice(-2)+'　'+s.title))
+   a.append(img,document.createTextNode(pad(Number(s.id.slice(1)))+'　'+s.title))
    a.onclick=e=>{if(e.metaKey||e.ctrlKey||e.shiftKey)return;e.preventDefault();gallery.close()
     if(current<0)location.hash=s.id;else move(frames.findIndex(x=>x.id===s.id))
    };row.append(a)
@@ -141,7 +166,7 @@ function tiles(){
  });gallery.scrollTop=0
 }
 function grid(){
- vol.value=String(Math.max(0,frames[current]?.k||0));tiles();gallery.showModal()
+ vol.value=String(Math.max(0,frames[current]?.k??chosen));tiles();gallery.showModal()
  $('#tiles [aria-current]')?.scrollIntoView({block:'center'})
 }
 vol.onchange=tiles;$('#grid').onclick=grid;$('#chapter').onclick=grid
@@ -177,11 +202,11 @@ window.addEventListener('hashchange',()=>{render();window.scrollTo(0,0)})
 window.addEventListener('pageshow',e=>{if(e.persisted&&current<0){try{last=localStorage.getItem(key)}catch{}render()}})
 render()
 const findFrames=frames.map(s=>({
- code:s.id,file:s.art,title:s.title,chapter:s.c.path,keywords:[s.scene.title,s.c.title,s.speaker,s.alt,s.voice,s.note,s.scene.place].join(' '),ratio:1.5
+ code:s.id,localNo:s.j+1,file:s.art,title:s.title,chapter:s.c.path,keywords:[s.scene.title,s.c.title,s.speaker,s.alt,s.voice,s.note,s.scene.place].join(' '),ratio:1.5
 }))
 if(!window.ShotStudy||!window.ShotPairs)all('[data-cut-mode]').forEach(b=>b.hidden=true)
 else all('[data-cut-mode]').forEach(b=>b.onclick=()=>{
- const start=frames[current]?.id||last||frames[0].id
+ const start=frames[current]?.id||books[chosen].shots.find(s=>s.id===last)?.id||books[chosen].shots[0].id
  ShotStudy.launch('fall',findFrames,start,code=>{
   if(current<0)location.hash=code
   else{sheet=false;move(frames.findIndex(s=>s.id===code))}

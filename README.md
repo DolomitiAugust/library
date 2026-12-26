@@ -12,7 +12,7 @@
 
 **[海伯利安的陨落](fall-of-hyperion/README.md)**　丹·西蒙斯
 
-第一章《鹿苑的晚宴》共 18 镜，6 页手稿。上一册山脊的最后一道亮光，落在赛文手里的请帖上。
+已收录前两章，共 36 镜，12 页手稿。[第一章《鹿苑的晚宴》](https://dolomitiaugust.github.io/library/fall-of-hyperion/#F001)　·　[第二章《宫廷画家》](https://dolomitiaugust.github.io/library/fall-of-hyperion/#F019)
 
 [在线翻阅](https://dolomitiaugust.github.io/library/fall-of-hyperion/)　·　[手稿 PDF](fall-of-hyperion/chapter-01/Fall-of-Hyperion-01.pdf)　·　[场记](fall-of-hyperion/chapter-01/continuity.md)　·　[原稿与离线版](https://github.com/DolomitiAugust/library/releases/tag/fall-of-hyperion-01)
 

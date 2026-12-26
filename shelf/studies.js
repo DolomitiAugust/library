@@ -7,7 +7,7 @@ const normalize=s=>String(s).normalize('NFKC').trim().toLowerCase().replace(/\s+
 function matches(s,q,chapter){
  if(!q||normalize(s.title)===q)return true
  const code=normalize(s.code)
- if(/^\d+$/.test(q))return (!chapter||s.chapter===chapter)&&Number(code.match(/\d+$/)?.[0])===Number(q)
+ if(/^\d+$/.test(q))return (!chapter||s.chapter===chapter)&&(s.localNo??Number(code.match(/\d+$/)?.[0]))===Number(q)
  if(code===q)return true
  const parts=q.match(/^(\d{1,2})[.\-/](\d{1,3})$/)
  if(parts)return code===pad(+parts[1])+'.'+pad(+parts[2])
