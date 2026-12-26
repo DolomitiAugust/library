@@ -1,6 +1,6 @@
 # 沙丘 · 一杯水的晚宴
 
-[从第九十一镜开始](https://dolomitiaugust.github.io/library/dune/01-dune/#D091)　·　[看上一组](boards-17.md)　·　[十幅原画](gallery.md#batch-20)　·　[打印版](https://dolomitiaugust.github.io/library/dune/01-dune/boards-20.html)
+[从第九十一镜开始](https://dolomitiaugust.github.io/library/dune/01-dune/#D091)　·　[看上一组](boards-17.md)　·　[下一章](boards-22.md)　·　[十幅原画](gallery.md#batch-20)　·　[打印版](https://dolomitiaugust.github.io/library/dune/01-dune/boards-20.html)
 
 <a name="batch-20"></a>
 
