@@ -6,6 +6,8 @@
 
 [看分镜](https://dolomitiaugust.github.io/library/#exhalation/1)　·　[读正文](https://dolomitiaugust.github.io/library/ted-chiang/exhalation/read/01.html)　·　[分镜手稿 PDF](Storyboard.pdf)　·　[下载 EPUB](https://dolomitiaugust.github.io/library/ted-chiang/exhalation/Exhalation.zh-Hans.epub)
 
+点篇名旁的「镜头对照」，可以并排看两三幅画，也可以点「切换看」，让画面停在同一位置，按镜号来回切换。九篇共选了 14 组。逐镜阅读时，点底部的数字，可以按本篇镜号或标题查找。
+
 [巴沙拉特伸手入环](https://dolomitiaugust.github.io/library/#exhalation/1/26)，手臂抽回，环口空了几秒。再翻一镜，看那只手从哪一边出来。第一篇《商人和炼金术士之门》现有 51 镜。
 
 同名篇《呼吸》共 58 镜。翻到[断开软管](https://dolomitiaugust.github.io/library/#exhalation/2/36)，再看[气流改道](https://dolomitiaugust.github.io/library/#exhalation/2/42)。这两处都可以来回翻，对照同一机位下的细微变化。
@@ -22,7 +24,7 @@
 
 《脐》共 100 镜。先看[威廉敏娜递来的蛤壳](https://dolomitiaugust.github.io/library/#exhalation/8/58)，再翻到[木屋里的回想](https://dolomitiaugust.github.io/library/#exhalation/8/93)。往后翻一镜，看看指尖停在哪儿。
 
-《焦虑是自由引起的眩晕》共 194 镜。看过[丹娜记得的那一晚](https://dolomitiaugust.github.io/library/#exhalation/9/14)，再看平板上的[第一段录像](https://dolomitiaugust.github.io/library/#exhalation/9/182)和[第二段录像](https://dolomitiaugust.github.io/library/#exhalation/9/186)。门口站的还是那位老师。
+《焦虑是自由引起的眩晕》共 194 镜。看过[丹娜记得的那一晚](https://dolomitiaugust.github.io/library/#exhalation/9/14)，再看平板上[第一段录像里的回忆](https://dolomitiaugust.github.io/library/#exhalation/9/183)和[第二段录像里的回忆](https://dolomitiaugust.github.io/library/#exhalation/9/187)。门口站的还是那位老师。
 
 [![《商人和炼金术士之门》开场五镜](preview.jpg)](https://dolomitiaugust.github.io/library/#exhalation/1)
 
@@ -40,6 +42,8 @@
 
 [逐篇翻图](gallery.md)　·　[镜头调度与旁白](storyboard.md)（含剧透）
 
-手稿共 162 页，745 镜中有 366 段按情节另写的旁白。电子书将画面插在对应段落之后，九篇小说、后记、注释及原有六幅资料图均保留。文字采用嵌入式楷体，显示效果取决于阅读器设置。
+手稿共 162 页，745 镜中有 366 段按情节另写的旁白。点画面可打开对应的在线分镜，点「对照」旁的页码可在手稿内跳转。
+
+电子书将画面插在对应段落之后，九篇小说、后记、注释及原有六幅资料图均保留。文字采用嵌入式楷体，显示效果取决于阅读器设置。
 
 离线阅读时，下载本目录，保留图片文件夹和网页的相对位置，打开 `index.html`。点图可逐镜翻看，支持方向键与左右滑动。
