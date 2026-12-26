@@ -44,14 +44,14 @@ jobs:
           xcrun simctl boot "$udid"
           open -a "$DEVELOPER_DIR/Applications/Simulator.app" --args -CurrentDeviceUDID "$udid"
           xcrun simctl bootstatus "$udid" -b
-          url='https://dolomitiaugust.github.io/library/?qa=cuts05'
+          url='https://dolomitiaugust.github.io/library/?qa=others01'
           curl -fsSL --retry 3 "$url" | grep -F 'shelf/reader.js'
           for tries in {1..100}; do
-            curl -fsSL "https://dolomitiaugust.github.io/library/shelf/reader.js?qa=cuts05" | grep -F '镜号键' && break
+            curl -fsSL "https://dolomitiaugust.github.io/library/shelf/studies.js?qa=others01" | grep -F '镜号键' && break
             sleep 5
           done
-          curl -fsSL "https://dolomitiaugust.github.io/library/shelf/reader.js?qa=cuts05" | grep -F '镜号键'
-          xcrun simctl openurl "$udid" "$url#exhalation/9/14" || true
+          curl -fsSL "https://dolomitiaugust.github.io/library/shelf/studies.js?qa=others01" | grep -F '镜号键'
+          xcrun simctl openurl "$udid" "$url" || true
       - name: Rotate, read and capture both orientations
         run: |
           set -euo pipefail
@@ -73,7 +73,7 @@ jobs:
                       pause(0.45)
                       let a = XCTAttachment(screenshot:XCUIScreen.main.screenshot())
                       a.name=name;a.lifetime = .keepAlways;add(a)
-                      if name.contains("kbd") || name.hasPrefix("16") || name.contains("missing") || name.contains("input") || ["01-start","04-pair","05-flip","08-index","09-wide","12-pair","16-index","17-step","24-rotate"].contains(name) {
+                      if name.contains("kbd") || name.hasPrefix("16") || name.contains("missing") || name.contains("input") || name.hasSuffix("-wide") || name.hasSuffix("-rotate") {
                       let m = XCTAttachment(string:String(app.debugDescription.prefix(44000)))
                       m.name=name+"-tree";m.lifetime = .keepAlways;add(m)
                       }
@@ -116,59 +116,43 @@ jobs:
                       let ok=tap(label)
                       pause(0.3);return ok
                   }
-                  func seek(_ num:String,_ result:String,_ prefix:String) {
-                      if !hit("查找本篇镜头"){shot(prefix+"-missing");return}
-                      shot(prefix+"-index")
-                      let field=web.descendants(matching:.any).matching(NSPredicate(format:"label CONTAINS %@","按镜号或标题")).firstMatch
-                      let box = field.exists && field.isHittable ? field : web.searchFields.firstMatch
-                      if box.exists && box.isHittable {
-                          box.tap();pause(0.5)
-                          if prefix=="16" {shot("16a-input")}
-                          box.typeText(num)
-                          shot(prefix+"-kbd")
-                          if !hit(result) {
-                              if app.keyboards.buttons["Search"].firstMatch.exists {app.keyboards.buttons["Search"].firstMatch.tap()}
-                              else if box.exists {box.typeText("\n")}
-                          }
-                          pause(0.6);shot(prefix+"-jump")
-                      }else{print("MISS search input");shot(prefix+"-input")}
+                  func exercise(_ name:String,_ url:String,_ second:String,_ fourth:String) {
+                      if d.orientation != .portrait { turn(.portrait) }
+                      openPage(url)
+                      let start=web.buttons.matching(NSPredicate(format:"label CONTAINS %@","镜头对照")).firstMatch
+                      if !start.waitForExistence(timeout:6) { openPage(url) }
+                      shot(name+"-start")
+                      guard hit("镜头对照") else {shot(name+"-missing");XCTFail("missing comparison: "+name);return}
+                      shot(name+"-pair")
+                      XCTAssertTrue(hit("切换看"))
+                      XCTAssertTrue(hit(second))
+                      shot(name+"-single")
+                      XCTAssertTrue(hit("阅读 "+second))
+                      turn(.landscapeLeft)
+                      shot(name+"-wide")
+                      guard hit("找镜头") else {shot(name+"-missing-index");XCTFail("missing finder: "+name);return}
+                      shot(name+"-index")
+                      XCTAssertTrue(hit("镜号键 4"))
+                      shot(name+"-filtered")
+                      XCTAssertTrue(hit(fourth))
+                      shot(name+"-jump")
+                      XCTAssertTrue(hit("镜头对照"))
+                      shot(name+"-side")
+                      XCTAssertTrue(hit("找镜头"))
+                      turn(.portrait)
+                      shot(name+"-rotate")
+                      let field=web.searchFields.firstMatch
+                      if field.exists && field.isHittable {
+                          field.tap();pause(0.4)
+                          field.typeText("2");pause(0.3)
+                          shot(name+"-kbd")
+                          field.typeText("\n");pause(0.5)
+                          shot(name+"-read")
+                      }else{shot(name+"-missing-input");XCTFail("missing field: "+name)}
                   }
-                  func atShot(_ code:String) -> Bool {
-                      let x=web.staticTexts.matching(NSPredicate(format:"label == %@",code)).firstMatch
-                      return x.waitForExistence(timeout:4) && x.isHittable
-                  }
-                  func check(_ code:String) {
-                      XCTAssertTrue(atShot(code), "Expected visible shot \(code)")
-                  }
-                  for attempt in 1...3 {
-                      if atShot("09.95") {break}
-                      openPage("?qa=cuts05-retry\(attempt)#exhalation/9/14")
-                  }
-                  check("09.95")
-                  shot("01-start")
-                  flip();shot("02-next");check("09.96");flip(false);shot("03-prev");check("09.95")
-                  hit("对照");shot("04-pair")
-                  hit("切换看");shot("05-flip")
-                  hit("09.182");shot("06-switch")
-                  hit("阅读 09.182");shot("07-enter");check("09.182")
-                  seek("186","她们两个人","08");check("09.186")
-                  openPage("?qa=widecuts05#exhalation/9/187")
-                  turn(.landscapeLeft);shot("09-wide")
-                  flip();shot("10-forward");check("09.187");flip(false);shot("11-back");check("09.186")
-                  hit("对照");shot("12-pair")
-                  hit("切换看");shot("13-one")
-                  hit("09.95");shot("14-switch")
-                  hit("阅读 09.95");shot("15-enter");check("09.95")
-                  seek("182","她一个人","16");check("09.182")
-                  hit("查找本篇镜头");shot("16b-pad")
-                  hit("镜号键 1");hit("镜号键 8");hit("镜号键 5")
-                  hit("删除末位");hit("镜号键 6");shot("16c-filtered")
-                  hit("她们两个人");shot("16d-new");check("09.186")
-                  hit("下一镜");shot("17-step")
-                  turn(.portrait);shot("18-portrait");check("09.187")
-                  hit("查找本篇镜头");shot("19-find")
-                  turn(.landscapeRight);shot("20-find")
-                  hit("关闭");shot("21-close");check("09.187")
+                  exercise("01","dune/01-dune/?qa=others01#D002","D003","D004")
+                  exercise("02","rama/01-rendezvous-with-rama/?qa=others01#01-01","01.02","01.04")
+                  exercise("03","hyperion/?qa=others01#H002","H003","H004")
               }
           }
           SWIFT
@@ -209,9 +193,6 @@ jobs:
           s.save_as('ShelfQA.xcodeproj',a.name,true)
           RUBY
           xcrun simctl io "$UDID" screenshot "$RUNNER_TEMP/shots/open.png" || true
-          xcrun simctl io "$UDID" recordVideo --codec=h264 "$RUNNER_TEMP/shots/session.mp4" > /tmp/screenlog 2>&1 &
-          REC=$!
-          trap 'kill -INT "$REC" || true; wait "$REC" || true' EXIT
           xcodebuild test -project ShelfQA.xcodeproj -scheme ShelfQA -destination "platform=iOS Simulator,id=$UDID" -parallel-testing-enabled NO -derivedDataPath "$RUNNER_TEMP/derived" -resultBundlePath qa.xcresult 2>&1 | tee log.txt || { tail -70 log.txt; exit 1; }
       - name: Export original screenshots
         if: ${{ !cancelled() }}
@@ -225,6 +206,6 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: ${{ !cancelled() }}
         with:
-          name: Safari-cuts05
+          name: Safari-others01
           path: ${{ runner.temp }}/shots
           retention-days: 7
