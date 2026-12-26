@@ -62,3 +62,19 @@ figcaption{line-height:1.7;font-family:var(--kai);font-size:18px;overflow-wrap:a
  .top .actions button,.pager a{min-width:44px}
  .focus img{align-self:center}
 }
+
+/* Short iPhone landscape viewports, including Safari with its tab strip open. */
+@media screen and (orientation:landscape) and (max-height:500px) {
+ #app.home{padding-bottom:env(safe-area-inset-bottom);width:90%}
+ .home .top{min-height:44px}.home .brand{font-size:19px}
+ .home .shelf{width:min(100%,calc((100dvh - 88px - env(safe-area-inset-bottom))*2.34));margin:10px auto 0;gap:5%;grid-template-columns:repeat(3,minmax(0,1fr))}
+ .home .volume{display:block;border:none;padding:0}
+ .home .cover{width:100%}
+ .home .meta{font-size:12px;margin-top:7px;letter-spacing:0}
+ .home .meta b:before{display:none}
+ .home .meta svg{width:14px}
+}
+@media screen and (orientation:landscape) and (max-height:350px) {
+ .home .meta{display:none}
+ .home .shelf{width:min(100%,calc((100dvh - 65px - env(safe-area-inset-bottom))*2.34))}
+}

@@ -115,8 +115,29 @@ function render(){
   chapter(b,i)
   if(old&&old.close===url(b,i)){
    const f=document.getElementById('shot'+old.seq)
-   if(returnTo===url(b,i))window.scrollTo(0,saveY)
-   if(f){const box=f.getBoundingClientRect();if(box.top<0||box.bottom>innerHeight||returnTo!==url(b,i))f.scrollIntoView({block:'center'});f.querySelector('button').focus({preventScroll:true})}
+   if(f){
+    // Safari can restore the grid's *old* scroll offset after hashchange.
+    // Keep the last viewed frame visible after the history traversal settles.
+    let cancelled=false
+    const stop=()=>{cancelled=true}
+    const align=()=>{
+     if(cancelled||!f.isConnected)return
+     const rect=f.getBoundingClientRect()
+     if(rect.top < -1 || rect.bottom > innerHeight+1)
+      window.scrollBy(0,rect.top+(rect.height-innerHeight)/2)
+    }
+    if(returnTo===url(b,i))window.scrollTo(0,saveY)
+    f.querySelector('button').focus({preventScroll:true})
+    align()
+    addEventListener('touchstart',stop,{once:true,passive:true})
+    addEventListener('wheel',stop,{once:true,passive:true})
+    requestAnimationFrame(()=>requestAnimationFrame(align))
+    setTimeout(()=>{
+     align()
+     removeEventListener('touchstart',stop)
+     removeEventListener('wheel',stop)
+    },320)
+   }
   }else window.scrollTo(0,0)
  }
  last=url(b,i)
