@@ -40,6 +40,24 @@
 #caption small{display:block;color:#876343;font:14px var(--script);letter-spacing:.15em;margin-bottom:3px}
 #dots img{object-fit:contain}
 @media(max-width:500px){#album{min-height:90svh}.readerbar h1{font-size:22px;letter-spacing:.02em}.readerbar{gap:7px}.tools{gap:12px}.pagefoot{min-height:108px}.pagefoot p{line-height:1.65}}
+@media screen and (max-height:500px) and (orientation:landscape){
+ #album,#album.wide{--size:100%;min-height:100dvh;padding-bottom:0}
+ #album:has(#dots[hidden]):has(#shotnote[hidden]){
+   display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:auto minmax(0,1fr) auto;height:100dvh
+ }
+ #album .readerbar,#album .pagefoot{min-height:44px;gap:12px;align-items:center;padding:0}
+ #album .readerbar h1{font-size:19px}
+ #album .tools,#album .readerbar h1{gap:12px}
+ #album .pagefoot p{font-size:15px;line-height:1.35}
+ #album .pagefoot small{display:inline;margin-right:8px}
+ #album .bookpic{min-height:0}
+ #album #plate{width:100%;height:100%;max-height:calc(100dvh - 88px);aspect-ratio:auto;background:transparent;object-fit:contain}
+}
+@media screen and (pointer:coarse){
+ html{-webkit-text-size-adjust:100%}
+ #album button,#backShelf{min-height:44px;min-width:44px}
+ #backShelf{display:inline-flex;align-items:center;justify-content:center;margin-left:-10px}
+}
 </style><main class="wrap" id="top">
 <svg width="0" height="0" style="position:absolute"><defs>
 <g id="camera" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><path d="M-10 -6 L6 -6.8 6 6.5 -10 6Z M6 -2 L14 -7 14 6 6 2M-7 -9a3.6 3.6 0 1 1 6.8 -.4a3.6 3.6 0 1 1 -6.8 .4M0 -10a3.3 3.3 0 1 1 6.6 .4a3.3 3.3 0 1 1 -6.6 -.4"/></g>
@@ -4312,7 +4330,7 @@ $('enlarged').onclick=$('closepic').onclick=()=>$('zoomed').close();
 document.addEventListener('keydown',e=>{if(/INPUT|SELECT|TEXTAREA/.test(e.target.tagName)||e.altKey||e.ctrlKey||e.metaKey||e.shiftKey)return;
  if(!$('zoomed').open&&($('album').getBoundingClientRect().bottom<0||$('album').getBoundingClientRect().top>innerHeight))return;
  if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();flip(current+(e.key==='ArrowLeft'?-1:1))}});
-for(let el of [$('plate'),$('enlarged')]){let x,y;el.addEventListener('touchstart',e=>{if(e.touches.length!==1){x=undefined;return}x=e.touches[0].clientX;y=e.touches[0].clientY},{passive:true});el.addEventListener('touchend',e=>{if(x===undefined)return;let a=e.changedTouches[0].clientX-x,b=e.changedTouches[0].clientY-y;if(Math.abs(a)>42&&Math.abs(a)>Math.abs(b)*1.5&&(!window.visualViewport||visualViewport.scale<1.08))flip(current+(a<0?1:-1));x=undefined},{passive:true})}
+for(let el of [$('plate'),$('enlarged')]){let x,y;el.addEventListener('touchstart',e=>{if(e.touches.length!==1||e.touches[0].clientX<22||e.touches[0].clientX>innerWidth-22){x=undefined;return}x=e.touches[0].clientX;y=e.touches[0].clientY},{passive:true});el.addEventListener('touchend',e=>{if(x===undefined)return;let a=e.changedTouches[0].clientX-x,b=e.changedTouches[0].clientY-y;if(Math.abs(a)>42&&Math.abs(a)>Math.abs(b)*1.5&&(!window.visualViewport||visualViewport.scale<1.08))flip(current+(a<0?1:-1));x=undefined},{passive:true})}
 const first=plates.findIndex((_,i)=>'#'+plateId(i)===location.hash.toUpperCase());
 const initial=location.hash;
 flip(first<0?0:first);

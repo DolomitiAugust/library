@@ -1,6 +1,6 @@
 *{box-sizing:border-box}
 :root{color-scheme:light;--paper:#f8f6ef;--ink:#24312f;--muted:#606962;--pencil:#964b33;--edge:#dcd9cc;--serif:'Songti SC',STSong,'Noto Serif CJK SC','SimSun',serif;--kai:'Kaiti SC',STKaiti,KaiTi,var(--serif)}
-body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif;background:var(--paper);color:var(--ink);margin:0;-webkit-font-smoothing:antialiased}
+body{-webkit-text-size-adjust:100%;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif;background:var(--paper);color:var(--ink);margin:0;-webkit-font-smoothing:antialiased}
 a{color:inherit;text-decoration:none}button,select{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}button,a,select{-webkit-tap-highlight-color:transparent;touch-action:manipulation}button:disabled{opacity:.25;cursor:default}a:focus-visible,button:focus-visible,select:focus-visible{outline:2px solid #a95334;outline-offset:5px}
 h1,h2,p,figure{margin:0}img{display:block;width:100%;height:auto}svg{display:block;flex-shrink:0}#app{width:min(1100px,88%);margin:auto;padding:0 0 45px}#app.home{width:min(1032px,87%)}
 .top{min-height:92px;display:flex;align-items:center;justify-content:space-between;gap:20px;border-bottom:1px solid var(--edge);font-size:14px}
@@ -28,7 +28,7 @@ figcaption{line-height:1.7;font-family:var(--kai);font-size:18px;overflow-wrap:a
 .footnote{font:15px/1.7 var(--kai);color:var(--muted)}
 #app.single{width:min(1100px,92%);padding-bottom:0}
 .single .top{min-height:65px}.single .nav{margin:0;padding:0}
-.screen{display:grid;grid-template-rows:auto minmax(0,1fr) auto;min-height:345px;height:100vh;height:100dvh}
+.screen{display:grid;grid-template-rows:auto minmax(0,1fr) auto;min-height:0;height:100vh;height:100dvh}
 .focus{margin:auto;width:100%;min-height:0;height:100%;display:flex;flex-direction:column;justify-content:center;gap:9px;padding:18px 0;touch-action:pan-y pinch-zoom}
 .focus img{flex:1 1 auto;height:0;min-height:0;object-fit:contain;max-height:min(65vh,60vw);background:none}.focus figcaption{max-width:850px;width:100%;align-self:center}
 .pager{justify-content:space-between;gap:15px;min-height:68px;border-top:1px solid var(--edge);padding-bottom:env(safe-area-inset-bottom)}
@@ -43,7 +43,7 @@ figcaption{line-height:1.7;font-family:var(--kai);font-size:18px;overflow-wrap:a
  .single .top .booktitle{max-width:36vw;text-overflow:ellipsis;overflow:hidden;white-space:nowrap}.focus{padding:10px 0}.focus img{max-height:min(55dvh,74vw)}
  .pager{min-height:59px}.info{margin:10px 0 3px}figcaption{font-size:17px}.downloads{margin:24px 0}.footnote{font-size:14px}
 }
-@media(orientation:landscape) and (max-height:550px){.single .top,.pager{min-height:43px}.focus{display:grid;grid-template-columns:1.9fr 1fr;gap:20px;align-items:center;overflow:auto;padding:6px 0}.focus img{height:100%;max-height:calc(100dvh - 110px)}.focus figcaption{font-size:15px}.focus .info{margin:3px 0}.clean .focus{display:flex}.clean .focus figcaption{display:none}.screen{min-height:270px}}
+@media(orientation:landscape) and (max-height:550px){.single .top,.pager{min-height:44px}.focus{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(0,1fr);grid-template-rows:minmax(0,1fr);gap:16px;align-items:center;padding:5px 0}.focus img{height:100%;max-height:100%;min-width:0;object-fit:contain}.focus figcaption{font-size:15px;line-height:1.5;min-height:0;max-height:100%;overflow-y:auto;overscroll-behavior:contain}.focus .info{margin:3px 0}.clean .focus{display:flex;flex-direction:row}.clean .focus figcaption{display:none}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 .top .actions{min-width:0}.top .actions button,.top>.link,.top>.brand{flex:none;white-space:nowrap}.switch{min-width:0}.switch select{min-width:0;text-overflow:ellipsis;white-space:nowrap}
 @media(max-width:660px){.switch select{font-size:14px;max-width:calc(90vw - 162px)}.top .actions{gap:10px}.top>.brand{font-size:18px}.single .top .booktitle{flex:1;text-align:center}}
@@ -54,3 +54,11 @@ figcaption{line-height:1.7;font-family:var(--kai);font-size:18px;overflow-wrap:a
 .reading:hover{text-decoration:underline;text-underline-offset:4px}
 @media(max-width:660px){.reading-meta{justify-content:space-between;width:100%}.essay{padding-bottom:12px}}
 @media(orientation:portrait){.focus img{height:auto;flex:0 1 auto}.focus{gap:13px}}
+/* Keep controls clear of the sensor housing in either orientation. */
+@media (orientation:landscape) and (max-height:550px) {
+ #app,#app.home,#app.single{max-width:calc(100% - 2 * max(env(safe-area-inset-left),env(safe-area-inset-right)) - 16px)}
+ .screen .pager{padding-bottom:env(safe-area-inset-bottom)}
+ .focus .notes{padding-right:3px}
+ .top .actions button,.pager a{min-width:44px}
+ .focus img{align-self:center}
+}

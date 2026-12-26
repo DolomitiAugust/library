@@ -35,32 +35,74 @@ function chapter(b,i){
  document.getElementById('pick').onchange=e=>location.hash=url(b,+e.target.value)
  document.getElementById('up').onclick=()=>window.scrollTo(0,0)
 }
+// Keep just the open frame and its neighbours decoded for immediate swipes.
+const pictures = new Map()
+function picture(s) {
+ if (!pictures.has(s.file)) {
+  const image = new Image()
+  image.alt = s.title
+  image.src = s.file
+  pictures.set(s.file,image)
+ }
+ return pictures.get(s.file)
+}
 function focusShot(b,s){
  const idx=b.shots.indexOf(s)
  const route=t=>t?url(b,t.i,t.seq):''
  const prev=route(b.shots[idx-1]), next=route(b.shots[idx+1])
- current={prev,next,close:url(b,s.i),seq:s.seq}
+ const state={prev,next,close:url(b,s.i),seq:s.seq}
+ current=state
  app.className='single'+(clean?' clean':'')
- app.innerHTML='<article class="screen"><header class="top">'+button(current.close,left+'分镜','class="link"')+'<span class="booktitle">'+esc(b.names[s.i-1])+'</span><div class="actions">'+toggle()+'</div></header>'+
- '<figure class="focus"><img src="'+s.file+'" alt="'+esc(s.title)+'">'+notes(s)+'</figure>'+
- '<nav class="pager">'+button(prev,left+'上一镜')+'<span>'+(idx+1)+' / '+b.shots.length+'</span>'+button(next,'下一镜'+right)+'</nav></article>'
- if(next){const pic=new Image();pic.src=b.shots[idx+1].file}
- let x,y
- const focus=app.querySelector('.focus')
- focus.ontouchstart=e=>{const a=e.touches[0];x=e.touches.length===1?a.clientX:null;y=a.clientY}
- focus.ontouchend=e=>{
-  if(x==null || e.touches.length || (window.visualViewport&&visualViewport.scale>1.05))return
-  const dx=e.changedTouches[0].clientX-x,dy=e.changedTouches[0].clientY-y
-  if(Math.abs(dx)>Math.max(48,1.5*Math.abs(dy)))advance(dx>0?prev:next)
+ let focus=app.querySelector('.focus')
+ if(!focus){
+  app.innerHTML='<article class="screen"><header class="top">'+button(state.close,left+'分镜','class="link"')+'<span class="booktitle"></span><div class="actions">'+toggle()+'</div></header><figure class="focus"></figure><nav class="pager"></nav></article>'
+  focus=app.querySelector('.focus')
+  let x=null,y
+  focus.ontouchstart=e=>{
+   const a=e.touches[0]
+   x=e.touches.length===1 && a.clientX>22 && a.clientX<innerWidth-22 ? a.clientX : null
+   y=a.clientY
+  }
+  focus.ontouchcancel=()=>{x=null}
+  focus.ontouchend=e=>{
+   if(x==null || e.touches.length || (window.visualViewport && visualViewport.scale>1.05))return
+   const dx=e.changedTouches[0].clientX-x,dy=e.changedTouches[0].clientY-y
+   x=null
+   if(Math.abs(dx)>Math.max(42,1.5*Math.abs(dy)))advance(dx>0?current.prev:current.next)
+  }
  }
+ const neighbours=b.shots.slice(Math.max(0,idx-1),idx+2)
+ for(const file of pictures.keys()) if(!neighbours.some(a=>a.file===file))pictures.delete(file)
+ const img=picture(s)
+ const show=()=>{
+  if(current!==state)return
+  app.querySelector('.booktitle').textContent=b.names[s.i-1]
+  focus.replaceChildren(img)
+  focus.insertAdjacentHTML('beforeend',notes(s))
+  if(!navigator.connection?.saveData) for(const a of neighbours)picture(a)
+ }
+ app.querySelector('.top .link').href=state.close
+ app.querySelector('.pager').innerHTML=button(prev,left+'上一镜')+'<span>'+(idx+1)+' / '+b.shots.length+'</span>'+button(next,'下一镜'+right)
+ if(!focus.firstChild || (img.complete && img.naturalWidth))show()
+ else img.decode().then(show,show)
 }
-function advance(h){if(h) location.hash=h}
+function advance(h){
+ if(!h)return
+ if(!current){history.pushState({fromGrid:true},'',h);render();return}
+ // A reading session takes one history entry even after many turns.
+ if(h===current.close && h===returnTo && history.state?.fromGrid){
+  history.back()
+  return
+ }
+ history.replaceState(h===current.close?null:history.state,'',h)
+ render()
+}
 function render(){
  let [id,sect,num]=location.hash.slice(1).split('/')
  const b=library.find(t=>t.id===id)||(solo?library[0]:null)
  const old=current
  current=null
- if(!b){shelf();window.scrollTo(0,0);last='';return}
+ if(!b){pictures.clear();shelf();window.scrollTo(0,0);last='';return}
  const i=b.names[+sect-1]?+sect:1
  const s=b.shots.find(a=>a.i===i&&a.seq===+num)
  document.title=b.names[i-1]+' · '+b.title
@@ -69,6 +111,7 @@ function render(){
   focusShot(b,s)
   window.scrollTo(0,0)
  }else{
+  pictures.clear()
   chapter(b,i)
   if(old&&old.close===url(b,i)){
    const f=document.getElementById('shot'+old.seq)
@@ -80,7 +123,13 @@ function render(){
  const t=document.getElementById('toggle')
  t.onclick=()=>{clean=!clean;app.classList.toggle('clean',clean);t.textContent=clean?'显示笔记':'只看画面';t.setAttribute('aria-pressed',String(clean))}
 }
-app.addEventListener('click',e=>{const a=e.target.closest('[data-go]');if(a)advance(a.dataset.go)})
+app.addEventListener('click',e=>{
+ if(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return
+ const a=e.target.closest('[data-go]')
+ if(a)advance(a.dataset.go)
+ const nav=e.target.closest('.screen a')
+ if(nav){e.preventDefault();advance(nav.hash)}
+})
 window.addEventListener('keydown',e=>{
  if(!current||e.altKey||e.ctrlKey||e.metaKey)return
  const key={ArrowLeft:current.prev,ArrowRight:current.next,Escape:current.close}[e.key]

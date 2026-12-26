@@ -1,5 +1,5 @@
 *{box-sizing:border-box}
-:root{background:#f8f6ef;color:#23302f;font-family:system-ui,-apple-system,'Microsoft YaHei',sans-serif}
+:root{-webkit-text-size-adjust:100%;background:#f8f6ef;color:#23302f;font-family:system-ui,-apple-system,'Microsoft YaHei',sans-serif}
 body{width:min(660px,88%);margin:0 auto 56px}
 a{color:#884431;text-decoration:none}
 nav{display:flex;align-items:center;justify-content:space-between;font-size:15px;gap:6px;border-bottom:1px solid #dcd9cc;min-height:70px}
