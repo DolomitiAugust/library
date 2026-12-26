@@ -434,67 +434,115 @@
 | 镜号 | 手稿 | 景别 | 调度 | 旁白 |
 |:--|--:|:--|:--|:--|
 | [07.01](https://dolomitiaugust.github.io/library/#exhalation/7/1) | 88 | 大远景 | 谷地静下来，天线朝上。 | 人类想听见另一个物种的声音。 |
-| [07.02](https://dolomitiaugust.github.io/library/#exhalation/7/2) | 88 | 过肩 | 焦点从天线回到近处张开的喙。 | 可我们就在他们耳边。 |
-| [07.03](https://dolomitiaugust.github.io/library/#exhalation/7/3) | 88 | 空镜 | 羽毛飘过画面，先听声，再切到下一只鸟。 |  |
-| [07.04](https://dolomitiaugust.github.io/library/#exhalation/7/4) | 88 | 侧拍 | 手里举三角形，桌上留着圆球。 |  |
-| [07.05](https://dolomitiaugust.github.io/library/#exhalation/7/5) | 89 | 全景 | 把空处留在两只呼唤的鸟之间。 | 同伴叫我的时候，会学我平日的叫声。 |
-| [07.06](https://dolomitiaugust.github.io/library/#exhalation/7/6) | 89 | 近景 | 让喙张开，发声后留出一拍。 | 跟你们一样，我开口前也得先吸一口气。 |
-| [07.07](https://dolomitiaugust.github.io/library/#exhalation/7/7) | 89 | 远景 | 回到开场的山谷，等天光退尽。 | 那一点杂音，从宇宙诞生时响到了今天。 |
-| [07.08](https://dolomitiaugust.github.io/library/#exhalation/7/8) | 89 | 固定全景 | 回到同一根枝头。这次右边留空。 |  |
+| [07.02](https://dolomitiaugust.github.io/library/#exhalation/7/9) | 88 | 仰拍 | 沿两根斜索推近。接收器那点橙光，停在画面正中。 |  |
+| [07.03](https://dolomitiaugust.github.io/library/#exhalation/7/2) | 88 | 过肩 | 焦点从天线回到近处张开的喙。 | 可我们就在他们耳边。 |
+| [07.04](https://dolomitiaugust.github.io/library/#exhalation/7/10) | 88 | 中景 | 拉开。喙合上了，远处的天线仍朝着天。 | 你们在找的，得离多远才算数呢？ |
+| [07.05](https://dolomitiaugust.github.io/library/#exhalation/7/11) | 89 | 大远景 | 沿天线的朝向切入星空。星群斜着横过画面。 | 这么多星星，这么长的时间。别的声音呢？ |
+| [07.06](https://dolomitiaugust.github.io/library/#exhalation/7/12) | 89 | 仰拍 | 从枝叶间看一颗星。叶尖向中间收拢。 | 也许有谁怕被发现。 |
+| [07.07](https://dolomitiaugust.github.io/library/#exhalation/7/13) | 89 | 近景 | 切到叶子的另一边。一只眼睛还看着天。 | 这我倒是懂的。 |
+| [07.08](https://dolomitiaugust.github.io/library/#exhalation/7/14) | 89 | 特写 | 头往下一缩，叶子挡住了喙。 |  |
+| [07.09](https://dolomitiaugust.github.io/library/#exhalation/7/15) | 90 | 远景 | 回到那颗星。几圈微光向外推开，等一拍。 |  |
+| [07.10](https://dolomitiaugust.github.io/library/#exhalation/7/16) | 90 | 空镜 | 微光散尽。从画面下沿慢慢带进一线树冠。 | 也许有些声音，来不及传到远处就断了。 |
+| [07.11](https://dolomitiaugust.github.io/library/#exhalation/7/17) | 90 | 全景 | 切到白天。上面一根细枝，下面四只鸟在应答。 | 从前，整片林子都听得见我们。 |
+| [07.12](https://dolomitiaugust.github.io/library/#exhalation/7/18) | 90 | 全景 | 机位不变。太阳还在枝杈之间，左边剩下一只鸟。 |  |
+| [07.13](https://dolomitiaugust.github.io/library/#exhalation/7/3) | 90 | 空镜 | 羽毛飘过画面，先听声，再切到下一只鸟。 |  |
+| [07.14](https://dolomitiaugust.github.io/library/#exhalation/7/19) | 91 | 近景 | 从红尾羽向上摇，停在灰鹦鹉偏过来的眼睛上。 | 亚历克斯很有名。在人类当中。 |
+| [07.15](https://dolomitiaugust.github.io/library/#exhalation/7/4) | 91 | 侧拍 | 手里举三角形，桌上留着圆球。 |  |
+| [07.16](https://dolomitiaugust.github.io/library/#exhalation/7/20) | 91 | 中景 | 机位不动。三角片落到桌上，红圆片来到指尖上方。 |  |
+| [07.17](https://dolomitiaugust.github.io/library/#exhalation/7/21) | 91 | 特写 | 推近。亚历克斯盯住红圆片，张开喙。 | 它知道自己说的词是什么意思。 |
+| [07.18](https://dolomitiaugust.github.io/library/#exhalation/7/22) | 92 | 中景 | 拉开一点。手放回桌沿，亚历克斯抬眼看向画外。 |  |
+| [07.19](https://dolomitiaugust.github.io/library/#exhalation/7/23) | 92 | 远景 | 暮光斜过墙面。亚历克斯仍望着右边。 |  |
+| [07.20](https://dolomitiaugust.github.io/library/#exhalation/7/24) | 92 | 特写 | 亚历克斯向佩珀堡道别。等它说完再切。 |  |
+| [07.21](https://dolomitiaugust.github.io/library/#exhalation/7/25) | 92 | 远景 | 回到先前的机位。天光换了方向，栖杠上空了。 | 人类一直盼着听到的，不就是这样的回答吗？ |
+| [07.22](https://dolomitiaugust.github.io/library/#exhalation/7/26) | 93 | 特写 | 喙边扬起三道弧线，两短一长。 | 你不必看见我。只听我的联系音，就知道是我。 |
+| [07.23](https://dolomitiaugust.github.io/library/#exhalation/7/27) | 93 | 远景 | 接上那三道弧线，向下带出整座天线。 | 一九七四年，人类也从这里发出了自己的联系音。 |
+| [07.24](https://dolomitiaugust.github.io/library/#exhalation/7/5) | 93 | 全景 | 把空处留在两只呼唤的鸟之间。 |  |
+| [07.25](https://dolomitiaugust.github.io/library/#exhalation/7/28) | 93 | 近景 | 推近。左边的鸟开口，右边的鸟偏过头。 | 想让你回头，我就学你的叫声。 |
+| [07.26](https://dolomitiaugust.github.io/library/#exhalation/7/29) | 93 | 近景 | 机位不动。左边的喙合上，同一串弧线从右边传来。 |  |
+| [07.27](https://dolomitiaugust.github.io/library/#exhalation/7/30) | 94 | 大远景 | 天线退到山谷深处。让夜空多停一会儿。 | 假如有一天，那段广播传回来，你们就知道有谁在叫你们。 |
+| [07.28](https://dolomitiaugust.github.io/library/#exhalation/7/31) | 94 | 中景 | 从人的嘴唇移向栖杠。鹦鹉合着喙，偏头听。 |  |
+| [07.29](https://dolomitiaugust.github.io/library/#exhalation/7/32) | 94 | 近景 | 推近。人停下来，鹦鹉把声音学给他。 | 你们也会这样学说话。 |
+| [07.30](https://dolomitiaugust.github.io/library/#exhalation/7/33) | 94 | 全景 | 弧线从喙边移到天线，顺着碟面弯下去。 | 你们给这只耳朵也装上了一张嘴。 |
+| [07.31](https://dolomitiaugust.github.io/library/#exhalation/7/34) | 95 | 中景 | 人伸出一根手指。鸟爪收紧，尾羽垂下来。 | 我们在一起过了几千年。 |
+| [07.32](https://dolomitiaugust.github.io/library/#exhalation/7/35) | 95 | 近景 | 人把脸凑近。鹦鹉也偏过头，仔细端详。 | 说实话，以前我也觉得人不怎么聪明。 |
+| [07.33](https://dolomitiaugust.github.io/library/#exhalation/7/36) | 95 | 特写 | 推到人的眼睛。把瞳孔里的一点光留在正中。 |  |
+| [07.34](https://dolomitiaugust.github.io/library/#exhalation/7/37) | 95 | 特写 | 切到我的眼睛。那一点光不动。 | 这么近，咱们还得看上好一会儿。 |
+| [07.35](https://dolomitiaugust.github.io/library/#exhalation/7/38) | 95 | 大远景 | 眼里的亮点变成远星。其他的星星慢慢显出来。 | 要是隔着一百光年呢？ |
+| [07.36](https://dolomitiaugust.github.io/library/#exhalation/7/39) | 96 | 插入 | 一根羽毛横过来。先动的是羽梗。 | 说心愿和吸气，英语里都能用aspiration。 |
+| [07.37](https://dolomitiaugust.github.io/library/#exhalation/7/6) | 96 | 近景 | 让喙张开，发声后留出一拍。 | 跟你们一样，我开口前也得先吸一口气。 |
+| [07.38](https://dolomitiaugust.github.io/library/#exhalation/7/40) | 96 | 近景 | 换到人的嘴边。羽毛又往前飘了一小段。 | 我一开口，你就知道我在。 |
+| [07.39](https://dolomitiaugust.github.io/library/#exhalation/7/41) | 96 | 特写 | 嘴唇慢慢收圆。气流的末端也跟着卷起。 | 你试过把一个音含在嘴里，慢慢变个样吗？ |
+| [07.40](https://dolomitiaugust.github.io/library/#exhalation/7/42) | 97 | 俯拍 | 把嘴边的弧线接成一圈圈轨道。 | 毕达哥拉斯的门徒从元音里听见了天体的音乐。 |
+| [07.41](https://dolomitiaugust.github.io/library/#exhalation/7/43) | 97 | 中景 | 高窗透进光。两个人闭上眼睛，各自开口。 | 有人相信，自己说的是天使的话。 |
+| [07.42](https://dolomitiaugust.github.io/library/#exhalation/7/44) | 97 | 特写 | 从两张侧脸切到合起的手。停在腕间的珠子上。 |  |
+| [07.43](https://dolomitiaugust.github.io/library/#exhalation/7/45) | 97 | 近景 | 让鹦鹉仰起头，弧线从喙边扬起来。 | 你们为什么把声音写进神话，我懂。 |
+| [07.44](https://dolomitiaugust.github.io/library/#exhalation/7/46) | 98 | 空镜 | 弧线合成一个圆。圆心不动，最外一圈越过画框。 | 印度神话里，宇宙从一声唵开始。 |
+| [07.45](https://dolomitiaugust.github.io/library/#exhalation/7/47) | 98 | 大远景 | 镜头落下。让碟面对准两颗星之间的暗处。 |  |
+| [07.46](https://dolomitiaugust.github.io/library/#exhalation/7/48) | 98 | 空镜 | 极细的线穿过星空。留一点几乎听不见的杂音。 | 天文学家叫它宇宙微波背景。 |
+| [07.47](https://dolomitiaugust.github.io/library/#exhalation/7/7) | 98 | 远景 | 回到开场的山谷，等天光退尽。 | 那一点杂音，从宇宙诞生时响到了今天。 |
+| [07.48](https://dolomitiaugust.github.io/library/#exhalation/7/49) | 98 | 仰拍 | 回到开头的斜索。天色暗了，橙色的点还亮着。 |  |
+| [07.49](https://dolomitiaugust.github.io/library/#exhalation/7/50) | 99 | 中景 | 大鸟先开口，小鸟朝它凑近。 | 我们也有神话。你们听懂了，大概会喜欢。 |
+| [07.50](https://dolomitiaugust.github.io/library/#exhalation/7/51) | 99 | 中景 | 大鸟停下。小鸟学着把刚才的声音送回去。 |  |
+| [07.51](https://dolomitiaugust.github.io/library/#exhalation/7/52) | 99 | 空镜 | 把两只鸟留在画外。羽毛轻轻掠过树枝。 | 有一天，谁还会讲这些故事，又讲给谁听呢？ |
+| [07.52](https://dolomitiaugust.github.io/library/#exhalation/7/53) | 99 | 远景 | 人从枝下走过。鸟望着他，他朝前看。 | 我想，你们只是没留意。 |
+| [07.53](https://dolomitiaugust.github.io/library/#exhalation/7/54) | 100 | 全景 | 顺着人走的方向，越过树叶，再看一次天线。 | 能造出这么大一只耳朵，你们真了不起。 |
+| [07.54](https://dolomitiaugust.github.io/library/#exhalation/7/8) | 100 | 固定全景 | 回到同一根枝头。这次右边留空。 | 我还有一句话，想请它捎给你们。 |
+| [07.55](https://dolomitiaugust.github.io/library/#exhalation/7/55) | 100 | 近景 | 推近。月亮在右边，喙还合着。停一拍。 |  |
+| [07.56](https://dolomitiaugust.github.io/library/#exhalation/7/56) | 100 | 近景 | 喙张开。“你保重，我爱你。” |  |
 
 ## 08　脐
 
 | 镜号 | 手稿 | 景别 | 调度 | 旁白 |
 |:--|--:|:--|:--|:--|
-| [08.01](https://dolomitiaugust.github.io/library/#exhalation/8/1) | 90 | 大远景 | 留住暮色中的一顶帐篷。 |  |
-| [08.02](https://dolomitiaugust.github.io/library/#exhalation/8/2) | 90 | 特写 | 指示棒伸进画，停在没有年轮的地方。 | 我们能一圈圈数回去。再往里，年份就断了。 |
-| [08.03](https://dolomitiaugust.github.io/library/#exhalation/8/3) | 90 | 俯拍 | 顺着骨头走一遍，停在本该有骺线的地方。 |  |
-| [08.04](https://dolomitiaugust.github.io/library/#exhalation/8/4) | 90 | 俯拍 | 先看左边的光滑壳心，再移到右边的孔列。 |  |
-| [08.05](https://dolomitiaugust.github.io/library/#exhalation/8/5) | 90 | 主观镜头 | 视线穿过玻璃，并排扫过两具遗体。 | 骨头得拿在手里研究。肚脐有没有，谁都看得出来。 |
-| [08.06](https://dolomitiaugust.github.io/library/#exhalation/8/6) | 90 | 过肩 | 焦点从壳面转到下面的产地卡。 | 圣罗莎岛只挖过一次。贝壳怎么会在这儿？ |
-| [08.07](https://dolomitiaugust.github.io/library/#exhalation/8/7) | 91 | 主观镜头 | 保留画框的边，让人看出这是效果图。 | 趁山还没挖空，我想亲眼看看那块花岗岩。 |
-| [08.08](https://dolomitiaugust.github.io/library/#exhalation/8/8) | 91 | 长焦 | 从长椅后面等，彩色胶带一入画就跟过去。 |  |
-| [08.09](https://dolomitiaugust.github.io/library/#exhalation/8/9) | 91 | 过肩 | 女孩取出蛤壳，停在两人中间。 |  |
-| [08.10](https://dolomitiaugust.github.io/library/#exhalation/8/10) | 91 | 双人中景 | 父亲转头，女儿迎着他的目光。 |  |
-| [08.11](https://dolomitiaugust.github.io/library/#exhalation/8/11) | 91 | 反打 | 女孩离开。把空位留在父亲身旁。 |  |
-| [08.12](https://dolomitiaugust.github.io/library/#exhalation/8/12) | 91 | 示意特写 | 固定行星的位置，让恒星沿轨道走。 | 如果劳森没算错，那颗静止的行星离我们很远。 |
-| [08.13](https://dolomitiaugust.github.io/library/#exhalation/8/13) | 92 | 叠化 | 把太阳轮廓叠到上一镜的轨道上。 |  |
-| [08.14](https://dolomitiaugust.github.io/library/#exhalation/8/14) | 92 | 手部特写 | 谈话停顿时，切到两人握着的手。 |  |
-| [08.15](https://dolomitiaugust.github.io/library/#exhalation/8/15) | 92 | 背面中景 | 把发掘现场留在画外，只看她落笔。 | 我怕自己会一锤砸碎文物。得离开一阵子了。 |
-| [08.16](https://dolomitiaugust.github.io/library/#exhalation/8/16) | 92 | 局部特写 | 焦点从石刃退到残存的木杆。 | 还剩一截木杆。也许能读出它的年份。 |
-| [08.17](https://dolomitiaugust.github.io/library/#exhalation/8/17) | 92 | 想象远景 | 剪影举起石片。停一拍，再切回今天。 | 最初的人，拿起它时可曾犹豫过？ |
-| [08.18](https://dolomitiaugust.github.io/library/#exhalation/8/18) | 92 | 俯拍 | 让笔记里的圆心接回开场的年轮。 | 我要回去弄清楚，它们是怎样形成的。 |
+| [08.01](https://dolomitiaugust.github.io/library/#exhalation/8/1) | 101 | 大远景 | 留住暮色中的一顶帐篷。 |  |
+| [08.02](https://dolomitiaugust.github.io/library/#exhalation/8/2) | 101 | 特写 | 指示棒伸进画，停在没有年轮的地方。 | 我们能一圈圈数回去。再往里，年份就断了。 |
+| [08.03](https://dolomitiaugust.github.io/library/#exhalation/8/3) | 101 | 俯拍 | 顺着骨头走一遍，停在本该有骺线的地方。 |  |
+| [08.04](https://dolomitiaugust.github.io/library/#exhalation/8/4) | 101 | 俯拍 | 先看左边的光滑壳心，再移到右边的孔列。 |  |
+| [08.05](https://dolomitiaugust.github.io/library/#exhalation/8/5) | 101 | 主观镜头 | 视线穿过玻璃，并排扫过两具遗体。 | 骨头得拿在手里研究。肚脐有没有，谁都看得出来。 |
+| [08.06](https://dolomitiaugust.github.io/library/#exhalation/8/6) | 101 | 过肩 | 焦点从壳面转到下面的产地卡。 | 圣罗莎岛只挖过一次。贝壳怎么会在这儿？ |
+| [08.07](https://dolomitiaugust.github.io/library/#exhalation/8/7) | 102 | 主观镜头 | 保留画框的边，让人看出这是效果图。 | 趁山还没挖空，我想亲眼看看那块花岗岩。 |
+| [08.08](https://dolomitiaugust.github.io/library/#exhalation/8/8) | 102 | 长焦 | 从长椅后面等，彩色胶带一入画就跟过去。 |  |
+| [08.09](https://dolomitiaugust.github.io/library/#exhalation/8/9) | 102 | 过肩 | 女孩取出蛤壳，停在两人中间。 |  |
+| [08.10](https://dolomitiaugust.github.io/library/#exhalation/8/10) | 102 | 双人中景 | 父亲转头，女儿迎着他的目光。 |  |
+| [08.11](https://dolomitiaugust.github.io/library/#exhalation/8/11) | 102 | 反打 | 女孩离开。把空位留在父亲身旁。 |  |
+| [08.12](https://dolomitiaugust.github.io/library/#exhalation/8/12) | 102 | 示意特写 | 固定行星的位置，让恒星沿轨道走。 | 如果劳森没算错，那颗静止的行星离我们很远。 |
+| [08.13](https://dolomitiaugust.github.io/library/#exhalation/8/13) | 103 | 叠化 | 把太阳轮廓叠到上一镜的轨道上。 |  |
+| [08.14](https://dolomitiaugust.github.io/library/#exhalation/8/14) | 103 | 手部特写 | 谈话停顿时，切到两人握着的手。 |  |
+| [08.15](https://dolomitiaugust.github.io/library/#exhalation/8/15) | 103 | 背面中景 | 把发掘现场留在画外，只看她落笔。 | 我怕自己会一锤砸碎文物。得离开一阵子了。 |
+| [08.16](https://dolomitiaugust.github.io/library/#exhalation/8/16) | 103 | 局部特写 | 焦点从石刃退到残存的木杆。 | 还剩一截木杆。也许能读出它的年份。 |
+| [08.17](https://dolomitiaugust.github.io/library/#exhalation/8/17) | 103 | 想象远景 | 剪影举起石片。停一拍，再切回今天。 | 最初的人，拿起它时可曾犹豫过？ |
+| [08.18](https://dolomitiaugust.github.io/library/#exhalation/8/18) | 103 | 俯拍 | 让笔记里的圆心接回开场的年轮。 | 我要回去弄清楚，它们是怎样形成的。 |
 
 ## 09　焦虑是自由引起的眩晕
 
 | 镜号 | 手稿 | 景别 | 调度 | 旁白 |
 |:--|--:|:--|:--|:--|
-| [09.01](https://dolomitiaugust.github.io/library/#exhalation/9/1) | 93 | 远景 | 沿橱窗向右移，让两块屏幕同时入画。 |  |
-| [09.02](https://dolomitiaugust.github.io/library/#exhalation/9/2) | 93 | 过肩 | 先对焦钟面，再移向奈特的手机。 |  |
-| [09.03](https://dolomitiaugust.github.io/library/#exhalation/9/3) | 93 | 过肩 | 越过奈特的肩头，推近屏幕上的项链。 |  |
-| [09.04](https://dolomitiaugust.github.io/library/#exhalation/9/4) | 93 | 物件特写 | 箱盖抬起，等其中一盏灯亮。 | 同一只箱子，那一边却亮了另一种颜色。 |
-| [09.05](https://dolomitiaugust.github.io/library/#exhalation/9/5) | 93 | 双人全景 | 空椅留在两人之间，等特蕾莎抬头。 |  |
-| [09.06](https://dolomitiaugust.github.io/library/#exhalation/9/6) | 94 | 中景 | 沿着两只杯子移到相邻的座位。 |  |
-| [09.07](https://dolomitiaugust.github.io/library/#exhalation/9/7) | 94 | 双人近景 | 莱尔看向奈特，叠入一对耳环。 |  |
-| [09.08](https://dolomitiaugust.github.io/library/#exhalation/9/8) | 94 | 顶拍 | 顺着球路，看两条轨迹渐渐分开。 |  |
-| [09.09](https://dolomitiaugust.github.io/library/#exhalation/9/9) | 94 | 远景 | 沿停车线移向车轮，豪尔赫留在远处。 | 四个星期前，停车场里只有豪尔赫一个人。 |
-| [09.10](https://dolomitiaugust.github.io/library/#exhalation/9/10) | 94 | 侧面中景 | 从枕边的脸移向屏幕里的脸。 |  |
-| [09.11](https://dolomitiaugust.github.io/library/#exhalation/9/11) | 95 | 手部特写 | 纸巾越来越碎，咖啡杯留在旁边。 |  |
-| [09.12](https://dolomitiaugust.github.io/library/#exhalation/9/12) | 95 | 低机位 | 纸团掠过桌面，跟到废纸篓边。 |  |
-| [09.13](https://dolomitiaugust.github.io/library/#exhalation/9/13) | 95 | 侧面中景 | 钥匙停在锁里，焦点转到走廊尽头。 |  |
-| [09.14](https://dolomitiaugust.github.io/library/#exhalation/9/14) | 95 | 低机位 | 从两排药片抬起，停在文妮莎脸上。 | 十五年前，丹娜本有时间把那句话收回去。 |
-| [09.15](https://dolomitiaugust.github.io/library/#exhalation/9/15) | 95 | 插入镜头 | 横移，先拍威士忌，再拍蔓越莓汽水。 |  |
-| [09.16](https://dolomitiaugust.github.io/library/#exhalation/9/16) | 96 | 纵深构图 | 让莱尔提着蓝箱子走近，奈特留在前景。 | 忙了几个月，到手的箱子这么普通。 |
-| [09.17](https://dolomitiaugust.github.io/library/#exhalation/9/17) | 96 | 俯拍 | 指尖点住头版，右边留一块空桌面。 |  |
-| [09.18](https://dolomitiaugust.github.io/library/#exhalation/9/18) | 96 | 过肩 | 从厄尔森身后拍两人同时举手。 |  |
-| [09.19](https://dolomitiaugust.github.io/library/#exhalation/9/19) | 96 | 近景 | 门铃轻晃，奈特回头。枪声留在画外。 |  |
-| [09.20](https://dolomitiaugust.github.io/library/#exhalation/9/20) | 96 | 俯拍 | 从纸上移到屏幕，比较头版上的两张脸。 | 同一场车祸，那份报纸上死的是另一个人。 |
-| [09.21](https://dolomitiaugust.github.io/library/#exhalation/9/21) | 97 | 双人近景 | 画框位置对齐，两边的奥内尔穿着相同。 |  |
-| [09.22](https://dolomitiaugust.github.io/library/#exhalation/9/22) | 97 | 低角度 | 沿扶手仰拍，奈特提着棱镜停在半途。 |  |
-| [09.23](https://dolomitiaugust.github.io/library/#exhalation/9/23) | 97 | 全景 | 奈特说完，听众都静了下来。 |  |
-| [09.24](https://dolomitiaugust.github.io/library/#exhalation/9/24) | 97 | 双人近景 | 从屏幕移到斯科特和奥内尔握着的手。 |  |
-| [09.25](https://dolomitiaugust.github.io/library/#exhalation/9/25) | 97 | 大特写 | 俯拍两部手机，手指悬停，先别切。 | 只差最后一步。奈特迟迟没有按下去。 |
-| [09.26](https://dolomitiaugust.github.io/library/#exhalation/9/26) | 98 | 反打 | 越过豪尔赫的肩，等丹娜露出微笑。 |  |
-| [09.27](https://dolomitiaugust.github.io/library/#exhalation/9/27) | 98 | 中景 | 奈特转身，把画面让给开口的新人。 | 搬家以后，奈特去了一场戒毒互助会。 |
-| [09.28](https://dolomitiaugust.github.io/library/#exhalation/9/28) | 98 | 俯拍 | 沿纸箱折边缓缓移向那张便笺。 |  |
-| [09.29](https://dolomitiaugust.github.io/library/#exhalation/9/29) | 98 | 近景 | 平板里外各留一张脸，纸箱仍在桌上。 | 这些棱镜启动至今，都恰好十五年。 |
+| [09.01](https://dolomitiaugust.github.io/library/#exhalation/9/1) | 104 | 远景 | 沿橱窗向右移，让两块屏幕同时入画。 |  |
+| [09.02](https://dolomitiaugust.github.io/library/#exhalation/9/2) | 104 | 过肩 | 先对焦钟面，再移向奈特的手机。 |  |
+| [09.03](https://dolomitiaugust.github.io/library/#exhalation/9/3) | 104 | 过肩 | 越过奈特的肩头，推近屏幕上的项链。 |  |
+| [09.04](https://dolomitiaugust.github.io/library/#exhalation/9/4) | 104 | 物件特写 | 箱盖抬起，等其中一盏灯亮。 | 同一只箱子，那一边却亮了另一种颜色。 |
+| [09.05](https://dolomitiaugust.github.io/library/#exhalation/9/5) | 104 | 双人全景 | 空椅留在两人之间，等特蕾莎抬头。 |  |
+| [09.06](https://dolomitiaugust.github.io/library/#exhalation/9/6) | 105 | 中景 | 沿着两只杯子移到相邻的座位。 |  |
+| [09.07](https://dolomitiaugust.github.io/library/#exhalation/9/7) | 105 | 双人近景 | 莱尔看向奈特，叠入一对耳环。 |  |
+| [09.08](https://dolomitiaugust.github.io/library/#exhalation/9/8) | 105 | 顶拍 | 顺着球路，看两条轨迹渐渐分开。 |  |
+| [09.09](https://dolomitiaugust.github.io/library/#exhalation/9/9) | 105 | 远景 | 沿停车线移向车轮，豪尔赫留在远处。 | 四个星期前，停车场里只有豪尔赫一个人。 |
+| [09.10](https://dolomitiaugust.github.io/library/#exhalation/9/10) | 105 | 侧面中景 | 从枕边的脸移向屏幕里的脸。 |  |
+| [09.11](https://dolomitiaugust.github.io/library/#exhalation/9/11) | 106 | 手部特写 | 纸巾越来越碎，咖啡杯留在旁边。 |  |
+| [09.12](https://dolomitiaugust.github.io/library/#exhalation/9/12) | 106 | 低机位 | 纸团掠过桌面，跟到废纸篓边。 |  |
+| [09.13](https://dolomitiaugust.github.io/library/#exhalation/9/13) | 106 | 侧面中景 | 钥匙停在锁里，焦点转到走廊尽头。 |  |
+| [09.14](https://dolomitiaugust.github.io/library/#exhalation/9/14) | 106 | 低机位 | 从两排药片抬起，停在文妮莎脸上。 | 十五年前，丹娜本有时间把那句话收回去。 |
+| [09.15](https://dolomitiaugust.github.io/library/#exhalation/9/15) | 106 | 插入镜头 | 横移，先拍威士忌，再拍蔓越莓汽水。 |  |
+| [09.16](https://dolomitiaugust.github.io/library/#exhalation/9/16) | 107 | 纵深构图 | 让莱尔提着蓝箱子走近，奈特留在前景。 | 忙了几个月，到手的箱子这么普通。 |
+| [09.17](https://dolomitiaugust.github.io/library/#exhalation/9/17) | 107 | 俯拍 | 指尖点住头版，右边留一块空桌面。 |  |
+| [09.18](https://dolomitiaugust.github.io/library/#exhalation/9/18) | 107 | 过肩 | 从厄尔森身后拍两人同时举手。 |  |
+| [09.19](https://dolomitiaugust.github.io/library/#exhalation/9/19) | 107 | 近景 | 门铃轻晃，奈特回头。枪声留在画外。 |  |
+| [09.20](https://dolomitiaugust.github.io/library/#exhalation/9/20) | 107 | 俯拍 | 从纸上移到屏幕，比较头版上的两张脸。 | 同一场车祸，那份报纸上死的是另一个人。 |
+| [09.21](https://dolomitiaugust.github.io/library/#exhalation/9/21) | 108 | 双人近景 | 画框位置对齐，两边的奥内尔穿着相同。 |  |
+| [09.22](https://dolomitiaugust.github.io/library/#exhalation/9/22) | 108 | 低角度 | 沿扶手仰拍，奈特提着棱镜停在半途。 |  |
+| [09.23](https://dolomitiaugust.github.io/library/#exhalation/9/23) | 108 | 全景 | 奈特说完，听众都静了下来。 |  |
+| [09.24](https://dolomitiaugust.github.io/library/#exhalation/9/24) | 108 | 双人近景 | 从屏幕移到斯科特和奥内尔握着的手。 |  |
+| [09.25](https://dolomitiaugust.github.io/library/#exhalation/9/25) | 108 | 大特写 | 俯拍两部手机，手指悬停，先别切。 | 只差最后一步。奈特迟迟没有按下去。 |
+| [09.26](https://dolomitiaugust.github.io/library/#exhalation/9/26) | 109 | 反打 | 越过豪尔赫的肩，等丹娜露出微笑。 |  |
+| [09.27](https://dolomitiaugust.github.io/library/#exhalation/9/27) | 109 | 中景 | 奈特转身，把画面让给开口的新人。 | 搬家以后，奈特去了一场戒毒互助会。 |
+| [09.28](https://dolomitiaugust.github.io/library/#exhalation/9/28) | 109 | 俯拍 | 沿纸箱折边缓缓移向那张便笺。 |  |
+| [09.29](https://dolomitiaugust.github.io/library/#exhalation/9/29) | 109 | 近景 | 平板里外各留一张脸，纸箱仍在桌上。 | 这些棱镜启动至今，都恰好十五年。 |

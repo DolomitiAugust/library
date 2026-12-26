@@ -1970,41 +1970,295 @@
 
 > 旁白　人类想听见另一个物种的声音。
 
+[![朝上](images/07-002.jpg)](https://dolomitiaugust.github.io/library/#exhalation/7/9)
+
+`07.02`　仰拍　沿两根斜索推近。接收器那点橙光，停在画面正中。
+
 [![耳边的声音](images/07-003.jpg)](https://dolomitiaugust.github.io/library/#exhalation/7/2)
 
-`07.02`　过肩　焦点从天线回到近处张开的喙。
+`07.03`　过肩　焦点从天线回到近处张开的喙。
 
 > 旁白　可我们就在他们耳边。
 
+[![换个方向](images/07-004.jpg)](https://dolomitiaugust.github.io/library/#exhalation/7/10)
+
+`07.04`　中景　拉开。喙合上了，远处的天线仍朝着天。
+
+> 旁白　你们在找的，得离多远才算数呢？
+
+[![整座星系](images/07-006.jpg)](https://dolomitiaugust.github.io/library/#exhalation/7/11)
+
+`07.05`　大远景　沿天线的朝向切入星空。星群斜着横过画面。
+
+> 旁白　这么多星星，这么长的时间。别的声音呢？
+
+[![藏身处](images/07-007.jpg)](https://dolomitiaugust.github.io/library/#exhalation/7/12)
+
+`07.06`　仰拍　从枝叶间看一颗星。叶尖向中间收拢。
+
+> 旁白　也许有谁怕被发现。
+
+[![叶片背后](images/07-008.jpg)](https://dolomitiaugust.github.io/library/#exhalation/7/13)
+
+`07.07`　近景　切到叶子的另一边。一只眼睛还看着天。
+
+> 旁白　这我倒是懂的。
+
+[![再低一点](images/07-009.jpg)](https://dolomitiaugust.github.io/library/#exhalation/7/14)
+
+`07.08`　特写　头往下一缩，叶子挡住了喙。
+
+[![大寂静](images/07-011.jpg)](https://dolomitiaugust.github.io/library/#exhalation/7/15)
+
+`07.09`　远景　回到那颗星。几圈微光向外推开，等一拍。
+
+[![树梢](images/07-012.jpg)](https://dolomitiaugust.github.io/library/#exhalation/7/16)
+
+`07.10`　空镜　微光散尽。从画面下沿慢慢带进一线树冠。
+
+> 旁白　也许有些声音，来不及传到远处就断了。
+
+[![从前的里奥阿巴霍](images/07-013a.jpg)](https://dolomitiaugust.github.io/library/#exhalation/7/17)
+
+`07.11`　全景　切到白天。上面一根细枝，下面四只鸟在应答。
+
+> 旁白　从前，整片林子都听得见我们。
+
+[![如今](images/07-013b.jpg)](https://dolomitiaugust.github.io/library/#exhalation/7/18)
+
+`07.12`　全景　机位不变。太阳还在枝杈之间，左边剩下一只鸟。
+
 [![雨林的余音](images/07-013.jpg)](https://dolomitiaugust.github.io/library/#exhalation/7/3)
 
-`07.03`　空镜　羽毛飘过画面，先听声，再切到下一只鸟。
+`07.13`　空镜　羽毛飘过画面，先听声，再切到下一只鸟。
+
+[![灰羽红尾](images/07-015.jpg)](https://dolomitiaugust.github.io/library/#exhalation/7/19)
+
+`07.14`　近景　从红尾羽向上摇，停在灰鹦鹉偏过来的眼睛上。
+
+> 旁白　亚历克斯很有名。在人类当中。
 
 [![亚历克斯](images/07-016.jpg)](https://dolomitiaugust.github.io/library/#exhalation/7/4)
 
-`07.04`　侧拍　手里举三角形，桌上留着圆球。
+`07.15`　侧拍　手里举三角形，桌上留着圆球。
+
+[![换一件](images/07-016b.jpg)](https://dolomitiaugust.github.io/library/#exhalation/7/20)
+
+`07.16`　中景　机位不动。三角片落到桌上，红圆片来到指尖上方。
+
+[![认得](images/07-017.jpg)](https://dolomitiaugust.github.io/library/#exhalation/7/21)
+
+`07.17`　特写　推近。亚历克斯盯住红圆片，张开喙。
+
+> 旁白　它知道自己说的词是什么意思。
+
+[![轮到她听](images/07-018.jpg)](https://dolomitiaugust.github.io/library/#exhalation/7/22)
+
+`07.18`　中景　拉开一点。手放回桌沿，亚历克斯抬眼看向画外。
+
+[![前一晚](images/07-019.jpg)](https://dolomitiaugust.github.io/library/#exhalation/7/23)
+
+`07.19`　远景　暮光斜过墙面。亚历克斯仍望着右边。
+
+[![道别](images/07-019b.jpg)](https://dolomitiaugust.github.io/library/#exhalation/7/24)
+
+`07.20`　特写　亚历克斯向佩珀堡道别。等它说完再切。
+
+[![空下来的位置](images/07-020.jpg)](https://dolomitiaugust.github.io/library/#exhalation/7/25)
+
+`07.21`　远景　回到先前的机位。天光换了方向，栖杠上空了。
+
+> 旁白　人类一直盼着听到的，不就是这样的回答吗？
+
+[![我的名字](images/07-022.jpg)](https://dolomitiaugust.github.io/library/#exhalation/7/26)
+
+`07.22`　特写　喙边扬起三道弧线，两短一长。
+
+> 旁白　你不必看见我。只听我的联系音，就知道是我。
+
+[![朝星空喊一声](images/07-023.jpg)](https://dolomitiaugust.github.io/library/#exhalation/7/27)
+
+`07.23`　远景　接上那三道弧线，向下带出整座天线。
+
+> 旁白　一九七四年，人类也从这里发出了自己的联系音。
 
 [![叫出名字](images/07-024.jpg)](https://dolomitiaugust.github.io/library/#exhalation/7/5)
 
-`07.05`　全景　把空处留在两只呼唤的鸟之间。
+`07.24`　全景　把空处留在两只呼唤的鸟之间。
 
-> 旁白　同伴叫我的时候，会学我平日的叫声。
+[![叫你呢](images/07-024b.jpg)](https://dolomitiaugust.github.io/library/#exhalation/7/28)
+
+`07.25`　近景　推近。左边的鸟开口，右边的鸟偏过头。
+
+> 旁白　想让你回头，我就学你的叫声。
+
+[![又响了一遍](images/07-024c.jpg)](https://dolomitiaugust.github.io/library/#exhalation/7/29)
+
+`07.26`　近景　机位不动。左边的喙合上，同一串弧线从右边传来。
+
+[![假如有一天](images/07-025.jpg)](https://dolomitiaugust.github.io/library/#exhalation/7/30)
+
+`07.27`　大远景　天线退到山谷深处。让夜空多停一会儿。
+
+> 旁白　假如有一天，那段广播传回来，你们就知道有谁在叫你们。
+
+[![听一遍](images/07-027.jpg)](https://dolomitiaugust.github.io/library/#exhalation/7/31)
+
+`07.28`　中景　从人的嘴唇移向栖杠。鹦鹉合着喙，偏头听。
+
+[![换我说](images/07-028.jpg)](https://dolomitiaugust.github.io/library/#exhalation/7/32)
+
+`07.29`　近景　推近。人停下来，鹦鹉把声音学给他。
+
+> 旁白　你们也会这样学说话。
+
+[![一只耳朵，一张嘴](images/07-029.jpg)](https://dolomitiaugust.github.io/library/#exhalation/7/33)
+
+`07.30`　全景　弧线从喙边移到天线，顺着碟面弯下去。
+
+> 旁白　你们给这只耳朵也装上了一张嘴。
+
+[![落在指尖](images/07-031.jpg)](https://dolomitiaugust.github.io/library/#exhalation/7/34)
+
+`07.31`　中景　人伸出一根手指。鸟爪收紧，尾羽垂下来。
+
+> 旁白　我们在一起过了几千年。
+
+[![打量](images/07-032.jpg)](https://dolomitiaugust.github.io/library/#exhalation/7/35)
+
+`07.32`　近景　人把脸凑近。鹦鹉也偏过头，仔细端详。
+
+> 旁白　说实话，以前我也觉得人不怎么聪明。
+
+[![你看我](images/07-033.jpg)](https://dolomitiaugust.github.io/library/#exhalation/7/36)
+
+`07.33`　特写　推到人的眼睛。把瞳孔里的一点光留在正中。
+
+[![我看你](images/07-033b.jpg)](https://dolomitiaugust.github.io/library/#exhalation/7/37)
+
+`07.34`　特写　切到我的眼睛。那一点光不动。
+
+> 旁白　这么近，咱们还得看上好一会儿。
+
+[![一百光年](images/07-033c.jpg)](https://dolomitiaugust.github.io/library/#exhalation/7/38)
+
+`07.35`　大远景　眼里的亮点变成远星。其他的星星慢慢显出来。
+
+> 旁白　要是隔着一百光年呢？
+
+[![气流](images/07-035.jpg)](https://dolomitiaugust.github.io/library/#exhalation/7/39)
+
+`07.36`　插入　一根羽毛横过来。先动的是羽梗。
+
+> 旁白　说心愿和吸气，英语里都能用aspiration。
 
 [![一口气的形状](images/07-036.jpg)](https://dolomitiaugust.github.io/library/#exhalation/7/6)
 
-`07.06`　近景　让喙张开，发声后留出一拍。
+`07.37`　近景　让喙张开，发声后留出一拍。
 
 > 旁白　跟你们一样，我开口前也得先吸一口气。
 
+[![往前一点](images/07-037.jpg)](https://dolomitiaugust.github.io/library/#exhalation/7/40)
+
+`07.38`　近景　换到人的嘴边。羽毛又往前飘了一小段。
+
+> 旁白　我一开口，你就知道我在。
+
+[![捏出一个音](images/07-039.jpg)](https://dolomitiaugust.github.io/library/#exhalation/7/41)
+
+`07.39`　特写　嘴唇慢慢收圆。气流的末端也跟着卷起。
+
+> 旁白　你试过把一个音含在嘴里，慢慢变个样吗？
+
+[![元音](images/07-040.jpg)](https://dolomitiaugust.github.io/library/#exhalation/7/42)
+
+`07.40`　俯拍　把嘴边的弧线接成一圈圈轨道。
+
+> 旁白　毕达哥拉斯的门徒从元音里听见了天体的音乐。
+
+[![窗前](images/07-041.jpg)](https://dolomitiaugust.github.io/library/#exhalation/7/43)
+
+`07.41`　中景　高窗透进光。两个人闭上眼睛，各自开口。
+
+> 旁白　有人相信，自己说的是天使的话。
+
+[![一遍又一遍](images/07-042.jpg)](https://dolomitiaugust.github.io/library/#exhalation/7/44)
+
+`07.42`　特写　从两张侧脸切到合起的手。停在腕间的珠子上。
+
+[![我也懂](images/07-043.jpg)](https://dolomitiaugust.github.io/library/#exhalation/7/45)
+
+`07.43`　近景　让鹦鹉仰起头，弧线从喙边扬起来。
+
+> 旁白　你们为什么把声音写进神话，我懂。
+
+[![第一个音节](images/07-045.jpg)](https://dolomitiaugust.github.io/library/#exhalation/7/46)
+
+`07.44`　空镜　弧线合成一个圆。圆心不动，最外一圈越过画框。
+
+> 旁白　印度神话里，宇宙从一声唵开始。
+
+[![星与星之间](images/07-046.jpg)](https://dolomitiaugust.github.io/library/#exhalation/7/47)
+
+`07.45`　大远景　镜头落下。让碟面对准两颗星之间的暗处。
+
+[![底噪](images/07-047.jpg)](https://dolomitiaugust.github.io/library/#exhalation/7/48)
+
+`07.46`　空镜　极细的线穿过星空。留一点几乎听不见的杂音。
+
+> 旁白　天文学家叫它宇宙微波背景。
+
 [![创世的余音](images/07-048.jpg)](https://dolomitiaugust.github.io/library/#exhalation/7/7)
 
-`07.07`　远景　回到开场的山谷，等天光退尽。
+`07.47`　远景　回到开场的山谷，等天光退尽。
 
 > 旁白　那一点杂音，从宇宙诞生时响到了今天。
 
+[![只剩这一声](images/07-049.jpg)](https://dolomitiaugust.github.io/library/#exhalation/7/49)
+
+`07.48`　仰拍　回到开头的斜索。天色暗了，橙色的点还亮着。
+
+[![我们的故事](images/07-051.jpg)](https://dolomitiaugust.github.io/library/#exhalation/7/50)
+
+`07.49`　中景　大鸟先开口，小鸟朝它凑近。
+
+> 旁白　我们也有神话。你们听懂了，大概会喜欢。
+
+[![接下去](images/07-052.jpg)](https://dolomitiaugust.github.io/library/#exhalation/7/51)
+
+`07.50`　中景　大鸟停下。小鸟学着把刚才的声音送回去。
+
+[![谁来讲](images/07-053.jpg)](https://dolomitiaugust.github.io/library/#exhalation/7/52)
+
+`07.51`　空镜　把两只鸟留在画外。羽毛轻轻掠过树枝。
+
+> 旁白　有一天，谁还会讲这些故事，又讲给谁听呢？
+
+[![经过树下](images/07-055.jpg)](https://dolomitiaugust.github.io/library/#exhalation/7/53)
+
+`07.52`　远景　人从枝下走过。鸟望着他，他朝前看。
+
+> 旁白　我想，你们只是没留意。
+
+[![抬头看](images/07-056.jpg)](https://dolomitiaugust.github.io/library/#exhalation/7/54)
+
+`07.53`　全景　顺着人走的方向，越过树叶，再看一次天线。
+
+> 旁白　能造出这么大一只耳朵，你们真了不起。
+
 [![最后的问候](images/07-057.jpg)](https://dolomitiaugust.github.io/library/#exhalation/7/8)
 
-`07.08`　固定全景　回到同一根枝头。这次右边留空。
+`07.54`　固定全景　回到同一根枝头。这次右边留空。
+
+> 旁白　我还有一句话，想请它捎给你们。
+
+[![开口之前](images/07-058.jpg)](https://dolomitiaugust.github.io/library/#exhalation/7/55)
+
+`07.55`　近景　推近。月亮在右边，喙还合着。停一拍。
+
+[![给你们](images/07-059.jpg)](https://dolomitiaugust.github.io/library/#exhalation/7/56)
+
+`07.56`　近景　喙张开。“你保重，我爱你。”
 
 [返回篇目](#呼吸--分镜图册)
 

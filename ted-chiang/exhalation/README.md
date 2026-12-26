@@ -18,6 +18,8 @@
 
 《双面真相》共 97 镜。看完[父亲记忆里的厨房](https://dolomitiaugust.github.io/library/#exhalation/6/8)，再看[妮可眼里的厨房](https://dolomitiaugust.github.io/library/#exhalation/6/16)。同一只杯子出现在了画面的另一边。
 
+《大寂静》共 56 镜。从[人的眼睛](https://dolomitiaugust.github.io/library/#exhalation/7/36)往后翻两镜，看看瞳孔里的那一点光最后落在了哪里。
+
 [![《商人和炼金术士之门》开场五镜](preview.jpg)](https://dolomitiaugust.github.io/library/#exhalation/1)
 
 | 九篇小说 | 分镜 | 手稿起页 |
@@ -28,12 +30,12 @@
 | [软件体的生命周期](https://dolomitiaugust.github.io/library/#exhalation/4) | 111 | 30 |
 | [达西的新型自动机器保姆](https://dolomitiaugust.github.io/library/#exhalation/5) | 50 | 55 |
 | [双面真相](https://dolomitiaugust.github.io/library/#exhalation/6) | 97 | 67 |
-| [大寂静](https://dolomitiaugust.github.io/library/#exhalation/7) | 8 | 88 |
-| [脐](https://dolomitiaugust.github.io/library/#exhalation/8) | 18 | 90 |
-| [焦虑是自由引起的眩晕](https://dolomitiaugust.github.io/library/#exhalation/9) | 29 | 93 |
+| [大寂静](https://dolomitiaugust.github.io/library/#exhalation/7) | 56 | 88 |
+| [脐](https://dolomitiaugust.github.io/library/#exhalation/8) | 18 | 101 |
+| [焦虑是自由引起的眩晕](https://dolomitiaugust.github.io/library/#exhalation/9) | 29 | 104 |
 
 [逐篇翻图](gallery.md)　·　[镜头调度与旁白](storyboard.md)（含剧透）
 
-手稿共 98 页，450 镜中有 191 段按情节另写的旁白。电子书将画面插在对应段落之后，九篇小说、后记、注释及原有六幅资料图均保留。文字采用嵌入式楷体，显示效果取决于阅读器设置。
+手稿共 109 页，498 镜中有 222 段按情节另写的旁白。电子书将画面插在对应段落之后，九篇小说、后记、注释及原有六幅资料图均保留。文字采用嵌入式楷体，显示效果取决于阅读器设置。
 
 离线阅读时，下载本目录，保留图片文件夹和网页的相对位置，打开 `index.html`。点图可逐镜翻看，支持方向键与左右滑动。
