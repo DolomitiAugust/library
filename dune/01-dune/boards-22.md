@@ -1,6 +1,6 @@
 # 沙丘 · 一把有椅套的椅子
 
-[从第一百零一镜开始](https://dolomitiaugust.github.io/library/dune/01-dune/#D101)　·　[看上一组](boards-20.md)　·　[七幅原画](gallery.md#batch-22)　·　[打印版](https://dolomitiaugust.github.io/library/dune/01-dune/boards-22.html)
+[从第一百零一镜开始](https://dolomitiaugust.github.io/library/dune/01-dune/#D101)　·　[看上一组](boards-20.md)　·　[下一章](boards-23.md)　·　[七幅原画](gallery.md#batch-22)　·　[打印版](https://dolomitiaugust.github.io/library/dune/01-dune/boards-22.html)
 
 <a name="batch-22"></a>
 
