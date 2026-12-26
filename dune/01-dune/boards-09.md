@@ -1,6 +1,6 @@
 # 沙丘 · 拆箱的第一天
 
-[从第三十八镜开始](https://dolomitiaugust.github.io/library/dune/01-dune/#D038)　·　[看上一组](boards-08.md)　·　[七幅原画](gallery.md#batch-09)　·　[打印版](https://dolomitiaugust.github.io/library/dune/01-dune/boards-09.html)
+[从第三十八镜开始](https://dolomitiaugust.github.io/library/dune/01-dune/#D038)　·　[看上一组](boards-08.md)　·　[下一组](boards-10.md)　·　[七幅原画](gallery.md#batch-09)　·　[打印版](https://dolomitiaugust.github.io/library/dune/01-dune/boards-09.html)
 
 [![第三十八、三十九镜。大堂里，杰西卡先拆出了两件东西。](boards/09-1.png)](boards/09-1.png)
 
