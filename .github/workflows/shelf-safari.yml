@@ -32,7 +32,7 @@ jobs:
           python3 - <<'PY' | tee "$RUNNER_TEMP/shots/device.txt"
           import os,json
           d=json.load(open('devices.json'))['devices']
-          choices=['iPhone 16','iPhone 17','iPhone 16 Pro','iPhone 15'] if os.environ['SIZE']=='standard' else ['iPhone SE (3rd generation)','iPhone 13 mini','iPhone 16e','iPhone 17 Pro Max']
+          choices=['iPhone 17','iPhone 16','iPhone 16 Pro','iPhone 15'] if os.environ['SIZE']=='standard' else ['iPhone SE (3rd generation)','iPhone 13 mini','iPhone 16e','iPhone 17 Pro Max']
           items=[(0 if k.endswith('iOS-26-2') else 1,choices.index(a['name']) if a['name'] in choices else 20,k,a['name'],a['udid']) for k,ds in d.items() if 'iOS-26-' in k for a in ds if a['name'].startswith('iPhone')]
           _,_,runtime,name,udid=min(items)
           print(name,runtime,udid)
@@ -43,13 +43,13 @@ jobs:
           xcrun simctl boot "$udid"
           open -a "$DEVELOPER_DIR/Applications/Simulator.app" --args -CurrentDeviceUDID "$udid"
           xcrun simctl bootstatus "$udid" -b
-          url='https://dolomitiaugust.github.io/library/?qa=fixedc860830'
+          url='https://dolomitiaugust.github.io/library/?qa=restore17'
           curl -fsSL --retry 3 "$url" | grep -F 'shelf/reader.js'
-          for tries in {1..25}; do
-            curl -fsSL "$url" | grep -F 'shelf/reader.js?v=3' && break
+          for tries in {1..80}; do
+            curl -fsSL "$url" | grep -F 'shelf/reader.js?v=4' && break
             sleep 5
           done
-          curl -fsSL "$url" | grep -F 'shelf/reader.js?v=3'
+          curl -fsSL "$url" | grep -F 'shelf/reader.js?v=4'
           xcrun simctl openurl "$udid" "$url" || true
       - name: Rotate, read and capture both orientations
         run: |
@@ -109,28 +109,23 @@ jobs:
                       }
                       pause()
                   }
+                  openPage("?v=restore17")
                   shot("01-shelf")
                   turn(.landscapeLeft); shot("02-wide")
                   turn(.portrait)
-                  if !tap("阅读呼吸"){openPage("?qa=fixedc860830#exhalation/1")}
+                  if !tap("阅读呼吸"){openPage("?qa=restore17#exhalation/1")}
                   pause(); shot("03-chapter")
-                  if !tap("放大 01.01"){openPage("?qa=fixedc860830#exhalation/1/1")}
+                  if !tap("放大 01.01"){openPage("?qa=restore17#exhalation/1");tap("放大 01.01")}
                   shot("04-first");flip();shot("05-swipe");flip();flip();shot("06-third")
                   turn(.landscapeLeft);shot("07-rotate")
                   flip();shot("08-turn");flip(false);shot("09-back")
                   tap("只看画面");shot("10-clean")
                   turn(.landscapeRight);shot("11-wide-right")
                   tap("显示笔记");tap("下一镜");shot("12-notes")
-                  turn(.portrait);shot("13-upright");tap("分镜");shot("14-return")
-                  openPage("ted-chiang/exhalation/read/01.html?qa=fixedc860830")
-                  shot("15-text");drag(0.55,0.72,0.55,0.32);pause();shot("16-scroll")
+                  turn(.portrait);shot("13-upright");tap("分镜");pause();shot("14-return")
+                  openPage("ted-chiang/exhalation/read/01.html?qa=restore17")
+                  shot("15-text");web.swipeUp();pause();shot("16-scroll")
                   turn(.landscapeLeft);shot("17-reading");turn(.portrait);shot("18-return")
-                  openPage("?qa=fixedc860830#rama/1/1")
-                  shot("19-rama");flip();shot("20-rama-next");turn(.landscapeLeft);shot("21-rama-wide")
-                  flip();shot("22-rama-wide-next")
-                  openPage("dune/01-dune/?qa=fixedc860830")
-                  shot("23-dune");tap("下一幅");shot("24-dune-next")
-                  turn(.portrait);shot("25-dune-up");flip();shot("26-dune-turn")
               }
           }
           SWIFT
@@ -171,9 +166,6 @@ jobs:
           s.save_as('ShelfQA.xcodeproj',a.name,true)
           RUBY
           xcrun simctl io "$UDID" screenshot "$RUNNER_TEMP/shots/open.png" || true
-          xcrun simctl io "$UDID" recordVideo --codec=h264 "$RUNNER_TEMP/shots/session.mov" > /tmp/mov.log 2>&1 &
-          pid=$!
-          trap 'kill -INT "$pid" || true; sleep 3; kill -TERM "$pid" || true' EXIT
           xcodebuild test -project ShelfQA.xcodeproj -scheme ShelfQA -destination "platform=iOS Simulator,id=$UDID" -parallel-testing-enabled NO -derivedDataPath "$RUNNER_TEMP/derived" -resultBundlePath qa.xcresult 2>&1 | tee log.txt || { tail -70 log.txt; exit 1; }
       - name: Export original screenshots
         if: ${{ !cancelled() }}
