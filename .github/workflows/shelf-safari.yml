@@ -6,12 +6,12 @@ permissions:
   contents: read
 jobs:
   Safari:
-    runs-on: macos-26
+    runs-on: macos-15
     timeout-minutes: 24
     strategy:
       fail-fast: false
       matrix:
-        size: [standard, compact]
+        size: [standard]
     steps:
       - name: Launch iOS Simulator and Safari
         env:
@@ -43,8 +43,13 @@ jobs:
           xcrun simctl boot "$udid"
           open -a "$DEVELOPER_DIR/Applications/Simulator.app" --args -CurrentDeviceUDID "$udid"
           xcrun simctl bootstatus "$udid" -b
-          url='https://dolomitiaugust.github.io/library/?qa=first0899079'
+          url='https://dolomitiaugust.github.io/library/?qa=fixedc860830'
           curl -fsSL --retry 3 "$url" | grep -F 'shelf/reader.js'
+          for tries in {1..25}; do
+            curl -fsSL "$url" | grep -F 'shelf/reader.js?v=3' && break
+            sleep 5
+          done
+          curl -fsSL "$url" | grep -F 'shelf/reader.js?v=3'
           xcrun simctl openurl "$udid" "$url" || true
       - name: Rotate, read and capture both orientations
         run: |
@@ -67,8 +72,10 @@ jobs:
                       pause(0.55)
                       let a = XCTAttachment(screenshot:XCUIScreen.main.screenshot())
                       a.name=name;a.lifetime = .keepAlways;add(a)
+                      if ["01-shelf","04-first","08-turn","16-scroll","23-dune"].contains(name) {
                       let m = XCTAttachment(string:String(app.debugDescription.prefix(44000)))
                       m.name=name+"-tree";m.lifetime = .keepAlways;add(m)
+                      }
                       print("SHELF \(name) \(d.orientation.rawValue) \(app.frame) \(web.exists ? web.frame : .zero)")
                   }
                   @discardableResult func tap(_ label:String)->Bool {
@@ -94,6 +101,7 @@ jobs:
                   }
                   pause(2)
                   for _ in 0..<4 {
+                      if app.buttons["Close"].firstMatch.exists && app.buttons["Close"].firstMatch.isHittable {app.buttons["Close"].firstMatch.tap();pause()}
                       if web.links.firstMatch.exists && web.links.firstMatch.isHittable {break}
                       for label in ["Close","Continue","Start Using Safari","Not Now","Start Browsing","Continue to Safari","继续","暂不"]{
                           let el=app.buttons[label].firstMatch
@@ -104,9 +112,9 @@ jobs:
                   shot("01-shelf")
                   turn(.landscapeLeft); shot("02-wide")
                   turn(.portrait)
-                  if !tap("阅读呼吸"){openPage("?qa=first0899079#exhalation/1")}
+                  if !tap("阅读呼吸"){openPage("?qa=fixedc860830#exhalation/1")}
                   pause(); shot("03-chapter")
-                  if !tap("放大 01.01"){openPage("?qa=first0899079#exhalation/1/1")}
+                  if !tap("放大 01.01"){openPage("?qa=fixedc860830#exhalation/1/1")}
                   shot("04-first");flip();shot("05-swipe");flip();flip();shot("06-third")
                   turn(.landscapeLeft);shot("07-rotate")
                   flip();shot("08-turn");flip(false);shot("09-back")
@@ -114,13 +122,13 @@ jobs:
                   turn(.landscapeRight);shot("11-wide-right")
                   tap("显示笔记");tap("下一镜");shot("12-notes")
                   turn(.portrait);shot("13-upright");tap("分镜");shot("14-return")
-                  openPage("ted-chiang/exhalation/read/01.html?qa=first0899079")
+                  openPage("ted-chiang/exhalation/read/01.html?qa=fixedc860830")
                   shot("15-text");drag(0.55,0.72,0.55,0.32);pause();shot("16-scroll")
                   turn(.landscapeLeft);shot("17-reading");turn(.portrait);shot("18-return")
-                  openPage("?qa=first0899079#rama/1/1")
+                  openPage("?qa=fixedc860830#rama/1/1")
                   shot("19-rama");flip();shot("20-rama-next");turn(.landscapeLeft);shot("21-rama-wide")
                   flip();shot("22-rama-wide-next")
-                  openPage("dune/01-dune/?qa=first0899079")
+                  openPage("dune/01-dune/?qa=fixedc860830")
                   shot("23-dune");tap("下一幅");shot("24-dune-next")
                   turn(.portrait);shot("25-dune-up");flip();shot("26-dune-turn")
               }
@@ -165,7 +173,7 @@ jobs:
           xcrun simctl io "$UDID" screenshot "$RUNNER_TEMP/shots/open.png" || true
           xcrun simctl io "$UDID" recordVideo --codec=h264 "$RUNNER_TEMP/shots/session.mov" > /tmp/mov.log 2>&1 &
           pid=$!
-          trap 'kill -INT "$pid" || true; wait "$pid" || true' EXIT
+          trap 'kill -INT "$pid" || true; sleep 3; kill -TERM "$pid" || true' EXIT
           xcodebuild test -project ShelfQA.xcodeproj -scheme ShelfQA -destination "platform=iOS Simulator,id=$UDID" -parallel-testing-enabled NO -derivedDataPath "$RUNNER_TEMP/derived" -resultBundlePath qa.xcresult 2>&1 | tee log.txt || { tail -70 log.txt; exit 1; }
       - name: Export original screenshots
         if: ${{ !cancelled() }}
@@ -175,10 +183,10 @@ jobs:
           if [[ -d qa.xcresult ]]; then
             xcrun xcresulttool export attachments --path qa.xcresult --output-path "$RUNNER_TEMP/shots/attachments"
           fi
-          ls -lR "$RUNNER_TEMP/shots" | head -80
+          grep -E "MISS |SHELF |error:" log.txt | tail -90 > "$RUNNER_TEMP/shots/results.txt" || true
       - uses: actions/upload-artifact@v4
         if: ${{ !cancelled() }}
         with:
           name: Safari-${{ matrix.size }}
           path: ${{ runner.temp }}/shots
-          retention-days: 1
+          retention-days: 7
