@@ -1,6 +1,6 @@
 # 沙丘 · 第一次看见沙虫
 
-[从第八十镜开始](https://dolomitiaugust.github.io/library/dune/01-dune/#D080)　·　[看上一组](boards-16.md)　·　[十一幅原画](gallery.md#batch-17)　·　[打印版](https://dolomitiaugust.github.io/library/dune/01-dune/boards-17.html)
+[从第八十镜开始](https://dolomitiaugust.github.io/library/dune/01-dune/#D080)　·　[看上一组](boards-16.md)　·　[下一章](boards-20.md)　·　[十一幅原画](gallery.md#batch-17)　·　[打印版](https://dolomitiaugust.github.io/library/dune/01-dune/boards-17.html)
 
 <a name="batch-17"></a>
 
