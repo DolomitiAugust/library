@@ -207,3 +207,5 @@
 ---
 
 [第六章　委员会](chapter-06.md)　·　[回到目录](README.md)
+
+[接着读第八章《穿过中轴区》](chapter-08.md)　·　[在线翻页](https://dolomitiaugust.github.io/library/rama/01-rendezvous-with-rama/#08-01)
