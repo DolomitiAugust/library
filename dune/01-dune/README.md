@@ -4,7 +4,7 @@
 
 [![画页预览，门边的两道身影和被沿的三针黄线](images/D002.png)](gallery.md)
 
-**[在线翻阅](https://dolomitiaugust.github.io/library/dune/01-dune/)**　·　[从《二十棵枣椰树》开始](https://dolomitiaugust.github.io/library/dune/01-dune/#D045)　·　[人物与画风](art-direction.md)　·　[开篇十二幅](first-batch.md)
+**[在线翻阅](https://dolomitiaugust.github.io/library/dune/01-dune/)**　·　[从《不能动的房间》开始](https://dolomitiaugust.github.io/library/dune/01-dune/#D050)　·　[人物与画风](art-direction.md)　·　[开篇十二幅](first-batch.md)
 
 以弗兰克·赫伯特《沙丘六部曲》中潘振华译的第一本《沙丘》为底本。三卷共 48 个叙事单元，按题记划分。这里的编号和小标题为插画编排所加。
 
@@ -24,7 +24,9 @@
 
 [第十组《二十棵枣椰树》](gallery.md#batch-10)从南翼的一扇窗往外看。路上的人经过网栏，个个仰起了脸。还没到结枣的时候，他们在看什么？
 
-正文共 320 幅，另有本册扉页 1 幅、卷首 3 幅、卷末图鉴 12 幅。共计划 336 幅，前十组 D001–D049 已绘，余下 287 幅待绘。
+[第十一组《不能动的房间》](gallery.md#batch-11)又回到帆布床边。等母亲的脚步声走远，保罗就溜下了床。他想看看书架后面藏了什么，先响起来的却是身后的床头板。
+
+正文共 320 幅，另有本册扉页 1 幅、卷首 3 幅、卷末图鉴 12 幅。共计划 336 幅，前十一组 D001–D054 已绘，余下 282 幅待绘。
 
 **全书索引**　[65 批分镜与卷内定位](storyboard.md) · [连续性手册](continuity.md) · [16 幅扉页与图鉴](extras.md)　以下链接涉及完整情节。
 
@@ -34,7 +36,7 @@
 | [卷二　穆阿迪布](vol-02.md) | 23–37 | D138–D238 | 29–49 | 101 |
 | [卷三　先知](vol-03.md) | 38–48 | D239–D320 | 50–65 | 82 |
 
-[阅读页](index.html) 和同级 images 目录保存在一起即可离线翻页、搜索场景、按批次查看或导出清单。在 GitHub 可直接看[四十九幅画](gallery.md)，以及[《卡拉丹的清晨》](boards-02.md)、[《戈姆刺》](boards-03.md)、[《桌上的星球》](boards-04.md)、[《老师也会流泪》](boards-05.md)、[《训练室里的乐声》](boards-06.md)、[《掌心里的书》](boards-07.md)、[《父亲的雨天》](boards-08.md)、[《拆箱的第一天》](boards-09.md)与[《二十棵枣椰树》](boards-10.md)的分镜手稿。
+[阅读页](index.html) 和同级 images 目录保存在一起即可离线翻页、搜索场景、按批次查看或导出清单。在 GitHub 可直接看[五十四幅画](gallery.md)，以及[《卡拉丹的清晨》](boards-02.md)、[《戈姆刺》](boards-03.md)、[《桌上的星球》](boards-04.md)、[《老师也会流泪》](boards-05.md)、[《训练室里的乐声》](boards-06.md)、[《掌心里的书》](boards-07.md)、[《父亲的雨天》](boards-08.md)、[《拆箱的第一天》](boards-09.md)、[《二十棵枣椰树》](boards-10.md)与[《不能动的房间》](boards-11.md)的分镜手稿。
 
 ## 绘本的画法
 

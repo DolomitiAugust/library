@@ -1,6 +1,6 @@
 # 沙丘 · 二十棵枣椰树
 
-[从第四十五镜开始](https://dolomitiaugust.github.io/library/dune/01-dune/#D045)　·　[看上一组](boards-09.md)　·　[五幅原画](gallery.md#batch-10)　·　[打印版](https://dolomitiaugust.github.io/library/dune/01-dune/boards-10.html)
+[从第四十五镜开始](https://dolomitiaugust.github.io/library/dune/01-dune/#D045)　·　[看上一组](boards-09.md)　·　[下一组](boards-11.md)　·　[五幅原画](gallery.md#batch-10)　·　[打印版](https://dolomitiaugust.github.io/library/dune/01-dune/boards-10.html)
 
 [![第四十五、四十六镜。杰西卡望向窗边的岳医生，跟着他的目光看见路上的人。](boards/10-1.png)](boards/10-1.png)
 
