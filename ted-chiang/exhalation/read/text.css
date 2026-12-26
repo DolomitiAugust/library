@@ -1,0 +1,27 @@
+*{box-sizing:border-box}
+:root{background:#f8f6ef;color:#23302f;font-family:system-ui,-apple-system,'Microsoft YaHei',sans-serif}
+body{width:min(660px,88%);margin:0 auto 56px}
+a{color:#884431;text-decoration:none}
+nav{display:flex;align-items:center;justify-content:space-between;font-size:15px;gap:6px;border-bottom:1px solid #dcd9cc;min-height:70px}
+nav a,summary{cursor:pointer;padding:14px 0}
+nav.lower{border-top:1px solid #dcd9cc;border-bottom:0;margin-top:46px}
+nav a{white-space:nowrap}
+summary{list-style:none;color:#5a615b}summary::-webkit-details-marker{display:none}
+details{position:relative}
+details div{margin:0;position:absolute;top:100%;right:0;width:min(290px,85vw);background:#fffdf6;padding:10px 18px;box-shadow:0 4px 20px #49452f22}
+details a{padding:10px 0;display:block}
+details a[aria-current]{color:#23302f;font-weight:600}
+main{font:21px/1.92 'Kaiti SC',STKaiti,KaiTi,'Songti SC','Noto Serif CJK SC',serif;overflow-wrap:anywhere}
+p,blockquote{margin:.6em 0;line-break:strict;text-align:justify;text-indent:2em}
+.heading{font:600 1.6em/1.5 'Songti SC',SimSun,serif;letter-spacing:.05em;margin:1.5em auto 1em}
+.author{text-align:center;text-indent:0;color:#61675e;font-size:.85em;margin:-.65em 0 1.8em}
+.calibre_ {text-align:center;text-indent:0}
+.calibre_3{margin:1.35em .4em 1.35em 1.4em;font-size:.97em}
+.calibre_4{text-align:right;text-indent:0}
+.bold{font-weight:600}.italic{font-style:italic}
+sup{font-size:.75em;line-height:0}small{font-size:1em}
+img{width:100%;height:auto;margin:1.45em auto;display:block}
+.plate img{aspect-ratio:2}
+:target{scroll-margin-top:68px;background:#e8dbbe73}
+.plate a{display:block;cursor:zoom-in}
+@media(max-width:650px){main{font-size:19px;line-height:1.84}nav{min-height:60px;font-size:14px}.heading{font-size:1.43em}.author{font-size:.8em}}

@@ -4,7 +4,7 @@
 
 特德·姜　著　｜　李克勤、耿辉、姚向辉、Ent　译
 
-[在线阅读](https://dolomitiaugust.github.io/library/#exhalation/1)　·　[分镜手稿 PDF](Storyboard.pdf)　·　[下载 EPUB](https://dolomitiaugust.github.io/library/ted-chiang/exhalation/Exhalation.zh-Hans.epub)
+[看分镜](https://dolomitiaugust.github.io/library/#exhalation/1)　·　[读正文](https://dolomitiaugust.github.io/library/ted-chiang/exhalation/read/01.html)　·　[分镜手稿 PDF](Storyboard.pdf)　·　[下载 EPUB](https://dolomitiaugust.github.io/library/ted-chiang/exhalation/Exhalation.zh-Hans.epub)
 
 从餐桌这头看向那头，再换个位置，关于争吵的记忆也跟着翻了面。读到《双面真相》，可以把两次厨房里的对话放在一起看。
 

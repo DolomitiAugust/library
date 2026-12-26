@@ -23,11 +23,12 @@ function shelf(){
 function chapter(b,i){
  const rs=b.shots.filter(s=>s.i===i)
  app.className=clean?'clean':''
+ const edition=b.id==='exhalation'?'<a class="reading" href="ted-chiang/exhalation/read/'+String(i).padStart(2,'0')+'.html">读正文 '+right+'</a>':'<span class="footnote">'+b.author+'</span>'
  const choice='<label class="switch"><span>目录</span><select aria-label="选择篇目" id="pick">'+b.names.map((n,k)=>'<option value="'+(k+1)+'" '+(k+1===i?'selected':'')+'>'+('0'+(k+1)).slice(-2)+'　'+esc(n)+'</option>').join('')+'</select>'+mark('M5 9l7 7 7-7')+'</label>'
  const back=solo?'<span class="brand">'+b.title+'</span>':button('#home',left+'书架','class="link"')
  const links=b.links.map(t=>'<a href="'+t[1]+'" '+(t[1].endsWith('.epub')?'download':'')+'>'+t[0]+'</a>').join('')
  app.innerHTML='<header class="top">'+back+'<div class="actions">'+choice+toggle()+'</div></header>'+
- '<section class="essay"><h1>'+esc(b.names[i-1])+'</h1><span class="footnote">'+b.title+'　/　'+b.author+'</span></section>'+
+ '<section class="essay"><h1>'+esc(b.names[i-1])+'</h1><span class="reading-meta"><span class="footnote">'+b.title+'</span>'+edition+'</span></section>'+
  '<section class="grid">'+rs.map((s,n)=>'<figure class="frame" id="shot'+s.seq+'"><button type="button" aria-label="放大 '+s.code+' '+esc(s.title)+'" data-go="'+url(b,i,s.seq)+'"><img src="'+s.file+'" alt="'+esc(s.title)+'" style="--ratio:'+s.ratio+'" '+(n<2?'':'loading="lazy"')+'></button>'+notes(s)+'</figure>').join('')+'</section>'+
  '<nav class="nav">'+(i>1?button(url(b,i-1),left+'上一'+b.unit):'<span></span>')+'<button id="up">回到顶部</button>'+(i<b.names.length?button(url(b,i+1),'下一'+b.unit+right):button(solo?url(b):'#home',(solo?'回到开篇':'回到书架')+right))+'</nav>'+
  '<div class="downloads">'+links+'</div><p class="footnote">旁白按小说情节另写。</p>'
