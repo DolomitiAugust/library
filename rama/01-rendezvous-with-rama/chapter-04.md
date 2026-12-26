@@ -229,3 +229,5 @@
 ---
 
 [第三章　罗摩和悉多](chapter-03.md)　·　[回到目录](README.md)
+
+[接着读第五章《首次出舱》](chapter-05.md)　·　[在线翻页](https://dolomitiaugust.github.io/library/rama/01-rendezvous-with-rama/#05-01)
