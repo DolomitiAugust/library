@@ -85,7 +85,20 @@ main>header nav span{display:block;position:absolute;width:1px;height:1px;overfl
 @media(max-width:530px) and (orientation:landscape){main>header h1{font-size:1rem}}
 @media(max-width:420px) and (orientation:landscape){main>header h1{display:none}}
 @media(max-width:319px) and (orientation:portrait){main>header h1{font-size:1rem}#directory,#notes{font-size:.9rem}}
+
+main>footer{gap:clamp(8px,3vw,42px)}
+main>footer button{min-width:0;white-space:nowrap}
+main>footer [data-cut-mode]{color:var(--rust);min-width:40px}
+@media(max-width:480px){
+ main>footer{justify-content:space-between;gap:2px;font-size:15px}
+ main>footer #count{letter-spacing:0;font-size:15px}
+ main>footer #count .stroke{padding:0 .38em}
+}
+@media(max-width:350px){main>footer{font-size:14px}}
 </style>
+<link rel="stylesheet" href="../../shelf/studies.css?v=1">
+<script src="../../shelf/shot-pairs.js?v=1"></script>
+<script src="../../shelf/studies.js?v=1"></script>
 </head>
 <body>
 <main>
@@ -101,7 +114,9 @@ main>header nav span{display:block;position:absolute;width:1px;height:1px;overfl
  </figure>
  <footer>
   <button id="previous">上一幅</button>
+  <button type="button" data-cut-mode="pair" aria-haspopup="dialog" aria-label="镜头对照">对照</button>
   <button id="count" aria-label="打开本章分镜目录" title="打开分镜目录" aria-haspopup="dialog"></button>
+  <button type="button" data-cut-mode="find" aria-haspopup="dialog" aria-label="找镜头">查找</button>
   <button id="next">下一幅</button>
  </footer>
 </main>
@@ -247,7 +262,7 @@ for (let el of [notes,finder,contents]){
  el.addEventListener('click',e=>{if(e.target!==el)return;let r=el.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)el.close()});
 }
 window.addEventListener('keydown',e=>{
- if(contents.open||finder.open||notes.open||e.ctrlKey||e.shiftKey||e.altKey||e.metaKey)return;
+ if(window.ShotStudy?.active||contents.open||finder.open||notes.open||e.ctrlKey||e.shiftKey||e.altKey||e.metaKey)return;
  if(e.key==='ArrowLeft'||e.key==='PageUp')step(-1);
  else if(e.key==='ArrowRight'||e.key==='PageDown')step(1);
  else if(e.key==='Home')show(c,0);
@@ -265,6 +280,18 @@ frame.addEventListener('pointerup',e=>{
  if(Math.abs(dx)>34&&Math.abs(dx)>Math.abs(dy)*1.4)step(dx<0?1:-1);
  else if(Math.hypot(dx,dy)<9){let b=frame.getBoundingClientRect();step(e.clientX<b.left+b.width/2?-1:1)}
 });
+const ramaShots=chapters.flatMap((list,ch)=>list.map(p=>({
+ code:pad(ch+1)+'.'+p.no,chapter:pad(ch+1),file:source(p),title:p.title,
+ original:'images/ch'+pad(ch+1)+'/'+p.file,keywords:p.scene+' '+titles[ch],
+ ratio:ch<7?1.5:2
+})))
+if(!window.ShotStudy||!window.ShotPairs)document.querySelectorAll('[data-cut-mode]').forEach(b=>b.hidden=true)
+else document.querySelectorAll('[data-cut-mode]').forEach(btn=>btn.onclick=()=>{
+ ShotStudy.launch('rama',ramaShots,pad(c+1)+'.'+chapters[c][i].no,code=>{
+  const [chapter,shot]=code.split('.').map(Number)
+  show(chapter-1,shot-1)
+ },btn.dataset.cutMode==='find')
+})
 window.addEventListener('hashchange',bookmark);bookmark();
 document.fonts.ready.then(revealChapter);
 </script>

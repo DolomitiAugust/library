@@ -58,12 +58,34 @@
  #album button,#backShelf{min-height:44px;min-width:44px}
  #backShelf{display:inline-flex;align-items:center;justify-content:center;margin-left:-10px}
 }
-</style><main class="wrap" id="top">
+
+#album .tools{gap:clamp(10px,1.6vw,20px);flex:none;white-space:nowrap}
+#album .tools [data-cut-mode]{min-height:42px}
+#album .readerbar{gap:10px}
+#album .readerbar h1{min-width:0;white-space:nowrap}
+#album .readerbar h1 span{min-width:0;overflow:hidden;text-overflow:ellipsis}
+@media(max-width:550px),(max-height:480px) and (orientation:landscape){
+ #album .readerbar h1 span{display:none}
+ #album .tools{gap:10px;font-size:14px}
+ #album #pageno{font-size:14px;letter-spacing:0}
+}
+@media(max-width:360px),(max-height:315px) and (orientation:landscape){
+ #album .tools{gap:6px;font-size:13px}
+ #album .readerbar{gap:4px}
+ #album .readerbar h1{font-size:19px;letter-spacing:0;gap:4px}
+ #album #pageno{font-size:13px}
+ #album{--size:max(min(100%,300px),min(100%,calc((100svh - 100px)*1.5)))}
+}
+</style>
+<link rel="stylesheet" href="../../shelf/studies.css?v=1">
+<script src="../../shelf/shot-pairs.js?v=1"></script>
+<script src="../../shelf/studies.js?v=1"></script>
+<main class="wrap" id="top">
 <svg width="0" height="0" style="position:absolute"><defs>
 <g id="camera" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><path d="M-10 -6 L6 -6.8 6 6.5 -10 6Z M6 -2 L14 -7 14 6 6 2M-7 -9a3.6 3.6 0 1 1 6.8 -.4a3.6 3.6 0 1 1 -6.8 .4M0 -10a3.3 3.3 0 1 1 6.6 .4a3.3 3.3 0 1 1 -6.6 -.4"/></g>
 <g id="face" fill="#eee8d9" stroke="currentColor" stroke-width="1.2"><path d="M-11 -1 Q-12 -8 -1 -7 Q10 -8 11 -1 Q9 4 -2 4 Q-10 4 -11 -1Z"/><path d="M4 0 Q3 6 -2 5 Q-8 3 -6 -2 Q-5 -6 0 -5 Q5 -5 4 0L7 1 4 2"/></g>
 <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1,1 L9,5 1,9" fill="none" stroke="#963e2c" stroke-width="1.5"/></marker></defs></svg><section id="album" aria-label="沙丘开篇画页">
-<div class="readerbar"><h1><a href="../../#home" id="backShelf" title="返回书架" aria-label="返回书架">‹</a>沙丘<span id="group"></span></h1><div class="tools"><button id="noteToggle" aria-pressed="false" aria-controls="shotnote">分镜批注</button><button id="pageno" aria-expanded="false" aria-controls="dots" aria-label="选择画页"></button></div></div>
+<div class="readerbar"><h1><a href="../../#home" id="backShelf" title="返回书架" aria-label="返回书架">‹</a>沙丘<span id="group"></span></h1><div class="tools"><button type="button" data-cut-mode="pair" aria-haspopup="dialog" aria-label="镜头对照">对照</button><button type="button" data-cut-mode="find" aria-haspopup="dialog" aria-label="找镜头">查找</button><button id="noteToggle" aria-pressed="false" aria-controls="shotnote">分镜批注</button><button id="pageno" aria-expanded="false" aria-controls="dots" aria-label="选择画页"></button></div></div>
 <div id="dots" role="group" aria-label="选图" hidden></div>
 <div class="bookpic"><img id="plate" alt="" tabindex="0" role="button" title="放大插画"></div>
 <div class="pagefoot"><button id="prev" aria-label="上一幅">←</button><p id="caption" aria-live="polite"></p><button id="next" aria-label="下一幅">→</button></div>
@@ -4767,10 +4789,23 @@ function enlarge(i){
 }
 $('plate').onclick=()=>{enlarge(current);$('zoomed').showModal()};
 $('enlarged').onclick=$('closepic').onclick=()=>$('zoomed').close();
-document.addEventListener('keydown',e=>{if(/INPUT|SELECT|TEXTAREA/.test(e.target.tagName)||e.altKey||e.ctrlKey||e.metaKey||e.shiftKey)return;
+document.addEventListener('keydown',e=>{if(window.ShotStudy?.active||/INPUT|SELECT|TEXTAREA/.test(e.target.tagName)||e.altKey||e.ctrlKey||e.metaKey||e.shiftKey)return;
  if(!$('zoomed').open&&($('album').getBoundingClientRect().bottom<0||$('album').getBoundingClientRect().top>innerHeight))return;
  if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();flip(current+(e.key==='ArrowLeft'?-1:1))}});
 for(let el of [$('plate'),$('enlarged')]){let x,y;el.addEventListener('touchstart',e=>{if(e.touches.length!==1||e.touches[0].clientX<22||e.touches[0].clientX>innerWidth-22){x=undefined;return}x=e.touches[0].clientX;y=e.touches[0].clientY},{passive:true});el.addEventListener('touchend',e=>{if(x===undefined)return;let a=e.changedTouches[0].clientX-x,b=e.changedTouches[0].clientY-y;if(Math.abs(a)>42&&Math.abs(a)>Math.abs(b)*1.5&&(!window.visualViewport||visualViewport.scale<1.08))flip(current+(a<0?1:-1));x=undefined},{passive:true})}
+const duneShots=plates.map(([voice,alt],i)=>{
+ const code=plateId(i)
+ return {code,file:display[i],original:ids[i],ratio:i<4?1.5:2.39,
+  title:window.ShotPairs?.duneTitles?.[code]||boardIndex[i]?.brief?.[0]||voice,
+  keywords:[galleryTitle[Number(boardIndex[i].b)-1],voice,alt].join(' ')}
+})
+if(!window.ShotStudy||!window.ShotPairs)document.querySelectorAll('[data-cut-mode]').forEach(b=>b.hidden=true)
+else document.querySelectorAll('[data-cut-mode]').forEach(b=>b.onclick=()=>{
+ ShotStudy.launch('dune',duneShots,plateId(current),code=>{
+  if(!$('dots').hidden)$('pageno').click()
+  flip(Number(code.slice(1))-1)
+ },b.dataset.cutMode==='find')
+})
 const first=plates.findIndex((_,i)=>'#'+plateId(i)===location.hash.toUpperCase());
 const initial=location.hash;
 flip(first<0?0:first);

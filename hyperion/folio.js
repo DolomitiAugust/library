@@ -118,7 +118,7 @@ for(const d of [gallery,light]){
 }
 light.onclose=()=>{sheet=false}
 document.addEventListener('keydown',e=>{
- if(e.metaKey||e.ctrlKey||e.altKey||gallery.open||current<0||e.defaultPrevented)return
+ if(window.ShotStudy?.active||e.metaKey||e.ctrlKey||e.altKey||gallery.open||current<0||e.defaultPrevented)return
  if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();turn(e.key==='ArrowRight'?1:-1)}
  if(!light.open && e.key==='Escape')location.hash='contents'
 })
@@ -138,3 +138,14 @@ for(const area of [$('#open'),$('#stage')]){
 window.addEventListener('hashchange',()=>{render();window.scrollTo(0,0)})
 window.addEventListener('pageshow',e=>{if(e.persisted&&current<0){try{last=localStorage.getItem(key)}catch{}render()}})
 render()
+const findFrames=frames.map(s=>({
+ code:s.id,file:s.art,title:s.title,chapter:s.c.path,keywords:s.scene.title+' '+s.c.title,ratio:1.5
+}))
+if(!window.ShotStudy||!window.ShotPairs)all('[data-cut-mode]').forEach(b=>b.hidden=true)
+else all('[data-cut-mode]').forEach(b=>b.onclick=()=>{
+ const start=frames[current]?.id||last||frames[0].id
+ ShotStudy.launch('hyperion',findFrames,start,code=>{
+  if(current<0)location.hash=code
+  else{sheet=false;move(frames.findIndex(s=>s.id===code))}
+ },b.dataset.cutMode==='find')
+})
