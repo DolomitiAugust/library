@@ -1,6 +1,6 @@
 # 沙丘 · 控制塔下
 
-[从第六十一镜开始](https://dolomitiaugust.github.io/library/dune/01-dune/#D061)　·　[看上一组](boards-12.md)　·　[四幅原画](gallery.md#batch-13)　·　[打印版](https://dolomitiaugust.github.io/library/dune/01-dune/boards-13.html)
+[从第六十一镜开始](https://dolomitiaugust.github.io/library/dune/01-dune/#D061)　·　[看上一组](boards-12.md)　·　[下一组](boards-14.md)　·　[四幅原画](gallery.md#batch-13)　·　[打印版](https://dolomitiaugust.github.io/library/dune/01-dune/boards-13.html)
 
 [![第六十一、六十二镜。雷托倚着护栏看车灯。等哥尼提着琴走过来，他已经站得笔直。](boards/13-1.png)](boards/13-1.png)
 
