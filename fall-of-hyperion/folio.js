@@ -69,11 +69,12 @@ function contents(){
   a.innerHTML='<span>'+pad(n+1)+'</span><div><strong>'+scene.title+'</strong><small>'+scene.place+'</small></div><em>'+fmt(f.time)+'</em>'
   $('#parts').append(a)
  })
+ t('#duration',c.scenes.length+' 页　·　'+c.shots.length+' 镜　·　'+fmt(c.shots.reduce((n,s)=>n+s.sec,0)))
  const cover=$('.frontispiece')
  cover.href=start;cover.setAttribute('aria-label','从'+c.label+'读起')
  cover.querySelector('img').src=c.path+'/images/'+c.cover+'.webp'
  cover.querySelector('img').alt=c.desc
- t('#teaser',c.teaser)
+ $('#teaser').replaceChildren(...c.teaser.match(/[^。]+。?/g).map(line=>{const el=document.createElement('span');el.textContent=line;return el}))
  $('#resume').href=resume?'#'+last:start
  t('#resume',resume?'接着读　'+pad(mark.j+1)+' · '+mark.title:'从'+c.label+'读起')
  $('#pdf').href=c.path+'/'+c.pdf;t('#pdf',c.label+' PDF')
@@ -105,7 +106,7 @@ function render(){
  t('.audio b',s.sound);$('.audio').hidden=!s.sound;t('.pencil',s.note);t('.memo p',s.scene.note)
  t('#pdf','本章 PDF');$('footer #pdf').href=c.path+'/'+c.pdf+'#page='+(s.n+1)
  $('#continuity').href=repo+c.path+'/continuity.md'
- $('#archive').href=archive(c);t('#archive','下载本章原稿')
+ $('#archive').href=archive(c);t('#archive','下载原稿与离线版')
  $('.plate .counter').textContent=pad(s.j+1)+' / '+c.shots.length
  for(const [dir,cl] of [[-1,'.prev'],[1,'.next']]){
   const b=$('.plate '+cl),f=frames[idx+dir]

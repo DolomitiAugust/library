@@ -20,4 +20,12 @@
 
 [走进书房](https://dolomitiaugust.github.io/library/fall-of-hyperion/#F019)　·　[六页手稿](chapter-02/Fall-of-Hyperion-02.pdf)　·　[十八幅画](chapter-02/gallery.md)　·　[旁白与场记](chapter-02/continuity.md)　·　[绘制记录](chapter-02/art-direction.md)　·　[前两章原画与离线版](https://github.com/DolomitiAugust/library/releases/tag/fall-of-hyperion-02)
 
-两章共 36 镜，12 页手稿，试排 5 分 53 秒。点画面放大，用方向键或左右轻扫翻镜。「看手稿」可以按页翻阅。书签保存在当前浏览器。
+## [第三章　风沙里的脚印](chapter-03/README.md)
+
+[![拉米亚走入沙暴](chapter-03/images/F060.webp)](https://dolomitiaugust.github.io/library/fall-of-hyperion/#F037)
+
+风一直在响，帐篷里的另一个声音却停了。拉米亚伸手一摸，旁边的铺盖是空的。
+
+[从营火读起](https://dolomitiaugust.github.io/library/fall-of-hyperion/#F037)　·　[八页手稿](chapter-03/Fall-of-Hyperion-03.pdf)　·　[二十四幅画](chapter-03/gallery.md)　·　[旁白与场记](chapter-03/continuity.md)　·　[绘制记录](chapter-03/art-direction.md)　·　[前三章原画与离线版](https://github.com/DolomitiAugust/library/releases/tag/fall-of-hyperion-03)
+
+三章共 60 镜，20 页手稿，试排 9 分 43 秒。点画面放大，用方向键或左右轻扫翻镜。「看手稿」可以按页翻阅。书签保存在当前浏览器。

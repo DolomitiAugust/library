@@ -117,7 +117,7 @@ html:has(dialog[open]){overflow:hidden}dialog{color:var(--ink);background:var(--
 @media(max-width:750px){.title h1{font-size:clamp(30px,7.6vw,55px)}.title span{font-size:clamp(11px,2.8vw,15px);letter-spacing:.21em}.title p{font-size:clamp(14px,3.2vw,17px)}.part{min-height:72px;grid-template-columns:2.2rem 1fr auto}.heading h2{font-size:1.35rem}.heading i{margin-right:.55em;font-size:1rem}.heading span{font-size:.9rem}.intro{margin-bottom:1.1rem}.intro p{margin-bottom:.2em}.part em{font-size:.96rem}.part strong{font-size:1.32rem}#reader .strip button{font-size:1rem}#previous{font-size:1rem}}
 @media(max-width:450px){.heading span{font-size:.88rem}.title h1{font-size:8vw}#previous{font-size:.95rem}#resume{font-size:1.05rem;margin-right:1em}}
 @media(max-width:359px){.heading{display:flex}.heading span{display:block;margin-top:.5rem}.part small{letter-spacing:0}.title span{font-size:10.5px}}
-/* Chapter tabs share the same six scene positions on the facing page. */
+/* Chapter tabs and scene list. */
 .intro p{text-wrap:balance}
 #chapters{display:flex;align-items:stretch;gap:clamp(19px,2.5vw,44px);flex:1}
 #chapters a{display:grid;gap:.24rem;color:var(--muted);position:relative;white-space:nowrap}
@@ -141,4 +141,27 @@ html:has(dialog[open]){overflow:hidden}dialog{color:var(--ink);background:var(--
  #chapters{gap:.7rem}
  #chapters a strong{font-size:16px}
  #contents .heading .collection-actions{font-size:14px;gap:.4rem}
+}
+
+#teaser span{display:inline-block;max-width:100%}
+#contents .heading{display:block}
+#chapters{display:flex;gap:.7rem;justify-content:space-between}
+#chapters a{min-width:0}
+#chapters a strong{font-size:clamp(17px,1.55vw,25px);letter-spacing:.02em}
+.chapters .part{min-height:clamp(60px,7.8vh,85px)}
+.chapter-foot{display:flex;align-items:center;justify-content:space-between;min-height:55px;font:1rem var(--kai);gap:5px}
+#duration{color:var(--muted);font-size:.96rem;white-space:nowrap}
+#contents .chapter-foot .collection-actions{display:flex;gap:1.15rem;font:1rem var(--kai);color:var(--red)}
+@media(min-width:751px) and (max-width:990px),(max-width:430px){
+ #chapters{gap:.33rem}
+ #chapters a strong{font-size:clamp(16px,4.75vw,18px);letter-spacing:0}
+ #chapters small{font-size:14px}
+ #duration{font-size:.86rem}
+ #contents .chapter-foot .collection-actions{gap:.7rem}
+ .chapters .part{min-height:64px}
+}
+@media(max-width:360px){
+ #chapters a strong{font-size:4.7vw}
+ #duration{font-size:13px}
+ #contents .chapter-foot .collection-actions{gap:.55rem;font-size:15px}
 }
