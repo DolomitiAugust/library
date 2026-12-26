@@ -1,6 +1,6 @@
 # 沙丘 · 公爵想起的风筝
 
-[从第一百二十三镜开始](https://dolomitiaugust.github.io/library/dune/01-dune/#D123)　·　[看上一组](boards-25.md)　·　[七幅原画](gallery.md#batch-26)　·　[打印版](https://dolomitiaugust.github.io/library/dune/01-dune/boards-26.html)
+[从第一百二十三镜开始](https://dolomitiaugust.github.io/library/dune/01-dune/#D123)　·　[看上一组](boards-25.md)　·　[下一章](boards-27.md)　·　[七幅原画](gallery.md#batch-26)　·　[打印版](https://dolomitiaugust.github.io/library/dune/01-dune/boards-26.html)
 
 <a name="batch-26"></a>
 
