@@ -1,0 +1,485 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f8f3e6">
+  <title>罗摩和悉多 · 分镜手稿 · 与罗摩相会</title>
+  <style>
+    :root {
+      --paper: #f8f3e6;
+      --ink: #21333e;
+      --accent: #993e2e;
+      --muted: #5f6056;
+      --rule: #bcb39e;
+      --kai: KaiTi, STKaiti, "Kaiti SC", Kai, "楷体", "Noto Serif CJK SC", SimSun, serif;
+      --pen: STXingkai, "华文行楷", Xingkai, var(--kai);
+      --edge: clamp(12px, 2.2vmin, 28px);
+    }
+    * { box-sizing: border-box; }
+    [hidden] { display: none !important; }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: "Songti SC", STSong, SimSun, serif;
+    }
+    h1, h2, h3, p { margin: 0; font-weight: 400; }
+    a { color: inherit; text-decoration: none; }
+    a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+    .figures { font: 16px/1.25 Georgia, "Times New Roman", serif; font-variant-numeric: tabular-nums; }
+    .fine { color: var(--muted); font: 15px/1.65 var(--kai); }
+    .action {
+      display: inline-flex;
+      gap: .6em;
+      align-items: center;
+      min-height: 42px;
+      color: var(--accent);
+      font: 18px/1.2 var(--kai);
+    }
+    .action::after { content: "→"; font-family: Georgia, serif; }
+    .action:hover, .jump a:hover { text-decoration: underline; text-underline-offset: .25em; }
+    #board {
+      max-width: 1480px;
+      margin: auto;
+      padding: clamp(18px, 3.6vw, 52px) max(4vw, env(safe-area-inset-right), 16px)
+               max(22px, env(safe-area-inset-bottom)) max(4vw, env(safe-area-inset-left), 16px);
+    }
+    .mast, .row, .scene-head, .shot-heading, footer, .reader-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .book { letter-spacing: .1em; }
+    .mast h1 {
+      display: flex;
+      align-items: center;
+      gap: .42em;
+      margin: .08em 0 .18em;
+      font: clamp(40px, 5vw, 64px)/1.15 var(--pen);
+      letter-spacing: .04em;
+      white-space: nowrap;
+    }
+    .stamp {
+      display: inline-block;
+      padding: .22em .18em .18em .27em;
+      color: var(--accent);
+      border: 1.5px solid;
+      border-radius: 3px 2px 4px 2px;
+      transform: rotate(-4deg);
+      font: clamp(15px, 1.55vw, 20px)/1.12 var(--kai);
+      letter-spacing: .1em;
+    }
+    .summary { text-align: right; }
+    .summary .action { font-size: 20px; }
+    .row { border-bottom: 1.5px solid var(--ink); padding-bottom: 8px; }
+    .jump { display: flex; align-items: center; gap: 2px; }
+    .jump a {
+      display: grid;
+      place-items: center;
+      width: clamp(39px, 3.1vw, 47px);
+      height: 40px;
+      color: var(--accent);
+    }
+    .scene { padding: clamp(24px, 2.5vw, 36px) 0 clamp(32px, 3vw, 48px); }
+    .scene + .scene { border-top: 1px solid var(--rule); }
+    .scene-head { margin-bottom: 18px; }
+    .scene-head h2 { font: clamp(25px, 2.4vw, 32px)/1.25 var(--kai); }
+    .scene-no { font-size: 18px; color: var(--accent); margin-right: .9em; white-space: nowrap; }
+    .where { text-align: right; font-size: 16px; }
+    .scene-length { white-space: nowrap; margin-left: 1em; }
+    .shots {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      column-gap: clamp(18px, 2vw, 34px);
+    }
+    .shot { min-width: 0; scroll-margin: 16px; }
+    .open { display: block; }
+    .shot-heading { margin-bottom: 9px; gap: 8px; align-items: baseline; }
+    .shot-heading h3 { flex: 1; font: clamp(17px, 1.5vw, 21px)/1.4 var(--kai); }
+    .cut { color: var(--accent); font-size: 18px; font-style: italic; }
+    .seconds { color: var(--muted); font-size: 15px; white-space: nowrap; }
+    .frame {
+      display: block;
+      width: 100%;
+      aspect-ratio: 3 / 2;
+      object-fit: contain;
+      background: #eae4d5;
+      outline: 1px solid #7c70574d;
+      outline-offset: -1px;
+    }
+    .open:hover .frame, .shot:target .frame { outline: 2px solid var(--accent); outline-offset: 2px; }
+    .voice {
+      padding: .65em 0;
+      font: clamp(18px, 1.45vw, 21px)/1.55 var(--kai);
+      text-wrap: pretty;
+    }
+    .margins { border-top: 1px dashed var(--rule); padding-top: .55em; }
+    .direction { color: var(--accent); font: clamp(19px, 1.6vw, 23px)/1.38 var(--pen); }
+    .lens { margin-right: .72em; font: 16px/1.5 var(--kai); }
+    .sound { margin-top: .24em; font-size: 16px; }
+    .sound::before { content: "声"; margin-right: .6em; color: var(--accent); }
+    footer { border-top: 1px solid var(--ink); padding-top: 8px; }
+    @supports (grid-template-rows: subgrid) {
+      .shot { display: grid; grid-row: span 3; grid-template-rows: subgrid; }
+      .open { align-self: end; }
+    }
+    @media (min-width: 1120px) {
+      .shots { grid-template-columns: var(--columns); }
+      .frame { aspect-ratio: var(--ratio); }
+    }
+    @media (max-width: 840px) {
+      .row { flex-wrap: wrap; gap: 4px; }
+      .jump { width: 100%; justify-content: space-between; }
+      .jump a { min-width: 0; flex: 1; height: 44px; }
+      .where { max-width: 48%; }
+    }
+    @media screen and (max-width: 740px) {
+      .shots { display: block; }
+      .shot { display: block; }
+      .shot + .shot { margin-top: 30px; }
+      .shot-heading h3 { font-size: 20px; }
+      .frame { aspect-ratio: var(--ratio); max-height: 72svh; }
+      .voice:empty { padding: .36em 0; }
+      .scene-head { display: block; }
+      .where { max-width: none; text-align: left; margin-top: 4px; }
+      .direction { font-size: 21px; }
+      footer { display: block; }
+    }
+    @media screen and (max-width: 540px) {
+      .mast { align-items: flex-start; gap: 4px; }
+      .mast h1 { gap: .24em; font-size: clamp(28px, 8.6vw, 46px); letter-spacing: 0; margin-bottom: .34em; }
+      .stamp { font-size: 14px; }
+      .summary .action { white-space: nowrap; font-size: 17px; gap: .2em; }
+      .summary .fine { font-size: 14px; text-wrap: balance; }
+      .book { font-size: 14px; }
+    }
+    @media screen and (max-width: 359px) {
+      .mast h1 { font-size: 27px; }
+      .stamp { font-size: 12px; }
+      .row .fine { font-size: 14px; }
+      .row .fine span { display: block; }
+    }
+    #reader {
+      height: 100vh;
+      height: 100dvh;
+      padding: max(var(--edge), env(safe-area-inset-top)) max(var(--edge), env(safe-area-inset-right))
+               max(var(--edge), env(safe-area-inset-bottom)) max(var(--edge), env(safe-area-inset-left));
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      gap: clamp(8px, 1.4vh, 18px);
+    }
+    .reader-head { width: min(100%, 1280px); flex: none; }
+    .reader-head .action { font-size: 16px; }
+    #return::after { display: none; }
+    #return::before { content: "←"; font-family: Georgia, serif; }
+    #original::after { content: "↗"; }
+    #art {
+      width: 100%;
+      min-height: 0;
+      object-fit: contain;
+      touch-action: pan-y pinch-zoom;
+      user-select: none;
+      -webkit-user-select: none;
+    }
+    #pager {
+      display: grid;
+      grid-template-columns: 48px minmax(0, 1fr) 48px;
+      align-items: center;
+      width: min(100%, 45rem);
+      flex: none;
+      text-align: center;
+    }
+    #caption { font: clamp(19px, 2.6vmin, 24px)/1.35 var(--kai); letter-spacing: .06em; }
+    #story {
+      grid-column: 1 / -1;
+      margin: .44em 0 0;
+      font: clamp(17px, 2.3vmin, 21px)/1.55 var(--kai);
+      text-wrap: balance;
+    }
+    #story:empty { display: none; }
+    #folio {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      margin-top: 4px;
+      font-size: 14px;
+      color: var(--accent);
+    }
+    #folio::before { content: ""; order: 1; width: 32px; height: 1px; background: var(--rule); }
+    #total { order: 2; }
+    button {
+      display: grid;
+      place-items: center;
+      height: 48px;
+      padding: 0;
+      border: none;
+      border-radius: 50%;
+      background: transparent;
+      color: inherit;
+      cursor: pointer;
+      touch-action: manipulation;
+    }
+    button:disabled { opacity: .22; cursor: default; }
+    button:not(:disabled):hover { background: #ede6d7; }
+    button::before {
+      content: "";
+      width: 12px;
+      height: 12px;
+      border-top: 1.5px solid;
+      border-right: 1.5px solid;
+      transform: rotate(45deg);
+    }
+    #prev::before { transform: rotate(-135deg); }
+    @media (max-width: 600px), (max-height: 480px) {
+      #scene-label { display: none; }
+    }
+    @media (max-height: 480px) {
+      :root { --edge: 6px; }
+      #reader { gap: 2px; }
+      .reader-head .action { min-height: 30px; }
+      #caption, #folio { display: inline-flex; vertical-align: middle; }
+      #folio { margin: 0 0 0 12px; }
+      #story { margin: 0; font-size: 15px; line-height: 1.4; }
+    }
+  </style>
+</head>
+<body>
+  <main id="board">
+    <header id="top">
+      <div class="mast">
+        <div>
+          <p class="book fine">与罗摩相会　第三章</p>
+          <h1>罗摩和悉多<span class="stamp">分镜<br>手稿</span></h1>
+        </div>
+        <div class="summary">
+          <a class="action" href="#01">单幅阅读</a>
+          <p class="fine" id="timing"></p>
+        </div>
+      </div>
+      <div class="row">
+        <p class="fine">中文旁白据原著改写，<span>机位与声音为导演构想。</span></p>
+        <nav aria-label="按场次跳转" class="jump figures"></nav>
+      </div>
+    </header>
+    <div id="scenes"></div>
+    <footer>
+      <p class="fine">原著　阿瑟·克拉克《与罗摩相会》　中文旁白据原著改写，机位与声音为导演构想。</p>
+      <a href="#top" class="action">回到开头</a>　<a class="action" href="../../index.html#03-01">三章翻页版</a>
+    </footer>
+  </main>
+  <template id="scene-template">
+    <section class="scene">
+      <div class="scene-head">
+        <h2><span class="scene-no"></span><span class="scene-title"></span></h2>
+        <p class="fine where"><span class="location"></span><span class="scene-length"></span></p>
+      </div>
+      <div class="shots"></div>
+    </section>
+  </template>
+  <template id="shot-template">
+    <article class="shot">
+      <a class="open">
+        <div class="shot-heading">
+          <span class="cut figures"></span>
+          <h3></h3>
+          <span class="seconds figures"></span>
+        </div>
+        <img class="frame" loading="lazy" decoding="async">
+      </a>
+      <p class="voice" aria-label="旁白"></p>
+      <div class="margins">
+        <p class="direction"><span class="lens"></span><span class="note"></span></p>
+        <p class="sound fine" aria-label="声音"></p>
+      </div>
+    </article>
+  </template>
+  <main id="reader" aria-label="与罗摩相会，第三章 罗摩和悉多" hidden>
+    <div class="reader-head">
+      <a class="action" id="return" href="#top">分镜总览</a>
+      <span id="scene-label" class="fine"></span>
+      <a class="action" id="original" target="_blank" rel="noopener">原图</a>
+    </div>
+    <img id="art" alt="" draggable="false">
+    <nav id="pager" aria-label="插画翻页" aria-live="polite">
+      <button id="prev" aria-label="上一幅" disabled></button>
+      <div aria-atomic="true">
+        <h1 id="caption"></h1>
+        <div id="folio" class="figures"><span id="current"></span><span id="total"></span></div>
+      </div>
+      <button id="next" aria-label="下一幅"></button>
+      <p id="story"></p>
+    </nav>
+  </main>
+  <script>
+    const plates = [
+      {"file":"03-01.png","title":"要不要追","caption":"再过几个月，罗摩就走远了。值不值得追？委员们吵开了。","alt":"太空咨询委员会里，长桌两旁的人争着发言，白发主席举起一根手指。","scene":"改不改航线","location":"太空咨询委员会　·　紧急会议","shot":"全景 · 缓摇","note":"顺着一圈视线，找到会议主席。","sound":"几个人抢着说话","duration":8,"id":"01","par":"1–3","no":"01","sn":"01","start":"00:00","end":"00:08"},
+      {"file":"03-02.png","title":"太小了","caption":"戴维森主席有个脾气。比星系小的东西，他都瞧不上。","alt":"戴维森主席抬起下巴，白眉毛竖着，身后挂着一幅旋涡星系图。","scene":"改不改航线","location":"太空咨询委员会　·　紧急会议","shot":"近景 · 固定","note":"把星系放在他身后。停一拍，听他反对。","sound":"椅背吱呀一声","duration":8,"id":"02","par":"2","no":"02","sn":"01","start":"00:08","end":"00:16"},
+      {"file":"03-03.png","title":"原定的远方","caption":"火星有台探测器，本要飞到海王星以外。花一大笔钱改装，就能迎上罗摩。","alt":"遥远的海王星浮在蓝黑的太空里，远方还有一大片空旷的星空。","scene":"改不改航线","location":"太空咨询委员会　·　紧急会议","shot":"远景 · 设想","note":"给蓝色行星留一圈黑。下镜换成月面。","sound":"人声渐远","duration":9,"id":"03","par":"3–4","no":"03","sn":"01","start":"00:16","end":"00:25"},
+      {"file":"03-04.png","title":"主席的算盘","caption":"教授想拿这笔钱在月球造台干涉仪，检验宇宙大爆炸理论。","alt":"摊开的蓝皮本上，几架望远镜隔着月球的环形山连在一起，远处悬着地球。","scene":"差一票","location":"会议室　·　表决前后","shot":"全景 · 设想","note":"让观众跟着他的设想，先到月球看一眼。","sound":"主席的声音格外响亮","duration":9,"id":"04","par":"5","no":"04","sn":"02","start":"00:25","end":"00:34"},
+      {"file":"03-05.png","title":"三道目光","caption":"三位委员本来也嫌追罗摩费钱。可一听“大爆炸”，他们就不干了。","alt":"长桌同侧的三位委员相互递了个眼色，铅笔都搁在纸上。","scene":"差一票","location":"会议室　·　表决前后","shot":"中景 · 反打","note":"三人支持稳恒态理论。只让他们交换眼色。","sound":"短短一阵沉默","duration":10,"id":"05","par":"6","no":"05","sn":"02","start":"00:34","end":"00:44"},
+      {"file":"03-06.png","title":"只差一票","caption":"主席的提案没通过。只差一票！","alt":"一只手把折起的选票投进墨绿色票箱，桌边摆着一本蓝皮本和一支黄铅笔。","scene":"差一票","location":"会议室　·　表决前后","shot":"特写 · 切入","note":"等纸片滑进去，再报结果。马上切到火星。","sound":"会场响起低语","duration":6,"id":"06","par":"7","no":"06","sn":"02","start":"00:44","end":"00:50"},
+      {"file":"03-07.png","title":"新的名字","caption":"三个月后，改装好的探测器有了新名字，叫悉多。","alt":"巨大的火星挂在火卫一的山脊上方，悉多的白色机身下围着一圈蓝镜头。","scene":"悉多启程","location":"火卫一　·　三个月后","shot":"远景 · 低机位","note":"先认清悉多的模样，再看远处的火星。","sound":"静默","duration":7,"id":"07","par":"8","no":"07","sn":"03","start":"00:50","end":"00:57"},
+      {"file":"03-08.png","title":"离开火卫一","caption":"悉多从火卫一起飞了。那是离火星最近的一颗卫星。","alt":"悉多向右上方升起，空架子留在火卫一上，几粒碎石也飘了起来。","scene":"悉多启程","location":"火卫一　·　三个月后","shot":"全景 · 仰跟","note":"让地面往下退，目光跟住悉多。","sound":"无声","duration":7,"id":"08","par":"8","no":"08","sn":"03","start":"00:57","end":"01:04"},
+      {"file":"03-09.png","title":"七个星期","caption":"飞上七个星期，也只能跟罗摩擦肩而过。","alt":"七个星期的旅途里，悉多在大片靛蓝色星空中显得很小。","scene":"悉多启程","location":"火卫一　·　三个月后","shot":"大远景 · 固定","note":"悉多越小，这一程就越长。","sound":"静默","duration":9,"id":"09","par":"4、8","no":"09","sn":"03","start":"01:04","end":"01:13"},
+      {"file":"03-10.png","title":"亮了","caption":"离相遇还有五分钟。悉多开始全功率运转。","alt":"机身上的指示灯亮起来，镜头玻璃映着一点暖光。","scene":"还剩五分钟","location":"飞行七周后　·　接近罗摩","shot":"特写 · 推近","note":"在亮起来的那一刻，切到舱外。","sound":"轻轻一声电流响","duration":7,"id":"10","par":"8","no":"10","sn":"04","start":"01:13","end":"01:20"},
+      {"file":"03-11.png","title":"一齐松开","caption":"就在这一刻，一组装着摄像机的小舱脱离了悉多。","alt":"一圈带红边的摄像机分离舱离开悉多，露出机身上的固定点。","scene":"还剩五分钟","location":"飞行七周后　·　接近罗摩","shot":"全景 · 拉开","note":"先看舱体间那道缝，再看它们分开。","sound":"机内一串轻响","duration":6,"id":"11","par":"8","no":"11","sn":"04","start":"01:20","end":"01:26"},
+      {"file":"03-12.png","title":"各看一面","caption":"它们各走一条路，好从不同角度拍下罗摩。","alt":"一只分离舱从近处飞过，另外几只已经各自飞远。","scene":"还剩五分钟","location":"飞行七周后　·　接近罗摩","shot":"近景 · 跟拍","note":"贴着其中一只镜头，切到它送回的画面。","sound":"静默","duration":7,"id":"12","par":"8","no":"12","sn":"04","start":"01:26","end":"01:33"},
+      {"file":"03-13.png","title":"一万公里外","caption":"第一张照片从一万公里外传来。你找到那个小圆柱了吗？","alt":"厨房的墨绿色电视机里，深蓝画面中央浮着一小截浅灰圆柱。","scene":"停下来的早餐","location":"地球　·　首批画面传回","shot":"近景 · 固定","note":"先别推近。等孩子自己发现它。","sound":"电视的低嗡声","duration":7,"id":"13","par":"9","no":"13","sn":"05","start":"01:33","end":"01:40"},
+      {"file":"03-14.png","title":"十亿块屏幕","caption":"十亿块电视屏幕亮着。人们手头的事，全停了。","alt":"窗边开着红花，祖母拿着吐司，女孩双臂搭在桌上，两个人一动不动地望向画外。","scene":"停下来的早餐","location":"地球　·　首批画面传回","shot":"近景 · 反打","note":"看一眼没送到嘴边的早饭，再看眼睛。","sound":"餐具声忽然停了","duration":6,"id":"14","par":"9","no":"14","sn":"05","start":"01:40","end":"01:46"},
+      {"file":"03-15.png","title":"越看越不对","caption":"才长到原来的两倍大，大家就看明白了。哪有这么规整的石头呢？","alt":"还是那台电视机，浅灰圆柱已经长大，两边直得像用尺子画出来的。","scene":"停下来的早餐","location":"地球　·　首批画面传回","shot":"近景 · 切回","note":"让电视边框留在原位，只让圆柱变大。","sound":"保留那一点低嗡声","duration":8,"id":"15","par":"9","no":"15","sn":"05","start":"01:46","end":"01:54"},
+      {"file":"03-16.png","title":"像个大锅炉","caption":"看着像家里的热水锅炉吧？这只锅炉可有五十公里长。","alt":"浅灰圆柱在深蓝太空中斜向右上方，平整的端面和两条笔直的长边清晰可见。","scene":"五十公里长的锅炉","location":"分离舱视角　·　逐渐接近","shot":"全景 · 直切","note":"拿掉电视边框。两条长边，直得出奇。","sound":"无声","duration":9,"id":"16","par":"10","no":"16","sn":"06","start":"01:54","end":"02:03"},
+      {"file":"03-17.png","title":"正中央","caption":"两头平平的，直径二十公里。只有一头的正中有些小突起。","alt":"几乎正对镜头的圆形端面中央，只有几个小小的突起投下短影。","scene":"五十公里长的锅炉","location":"分离舱视角　·　逐渐接近","shot":"近景 · 转向","note":"端面的边缘掠过去，视线落在正中。","sound":"静默","duration":8,"id":"17","par":"10","no":"17","sn":"06","start":"02:03","end":"02:11"},
+      {"file":"03-18.png","title":"腰间的印记","caption":"腰上有块印子，一公里宽。是污迹，还是涂料？","alt":"镜头贴近浅灰外壁，一块边缘散开的灰褐色印子斜在画面中央。","scene":"五十公里长的锅炉","location":"分离舱视角　·　逐渐接近","shot":"特写 · 跟转","note":"只画明暗变化。外壁平整，没有伤口。","sound":"无声","duration":8,"id":"18","par":"11–12","no":"18","sn":"06","start":"02:11","end":"02:19"},
+      {"file":"03-19.png","title":"纸带上的波纹","caption":"印子随外壁飞快地转。斯坦顿测到的忽明忽暗，原来是它！","alt":"穿砖红毛衣的手指向照片里的印记，下面摊着上章那条波浪形测光纸带。","scene":"忽明忽暗的缘故","location":"飞掠前后　·　各路摄影画面","shot":"俯拍 · 插入","note":"沿用上一章的纸带，让人一眼认出那道波。","sound":"纸边擦过桌面","duration":9,"id":"19","par":"12","no":"19","sn":"07","start":"02:19","end":"02:28"},
+      {"file":"03-20.png","title":"擦身而过","caption":"","alt":"一只红边分离舱掠过罗摩，巨大的浅灰外壁斜贯画面。","scene":"忽明忽暗的缘故","location":"飞掠前后　·　各路摄影画面","shot":"大远景 · 闪切","note":"只给一秒。让纸带的边接上罗摩的轮廓。","sound":"完全无声","duration":1,"id":"20","par":"4、13","no":"20","sn":"07","start":"02:28","end":"02:29"},
+      {"file":"03-21.png","title":"再看一遍","caption":"相对速度每小时二十万公里。能凑近看的时间还不到一秒。换个角度呢？也一样。","alt":"一只手翻过几张照片，从各面拍下的罗摩依旧平整。","scene":"忽明忽暗的缘故","location":"飞掠前后　·　各路摄影画面","shot":"俯拍 · 缓移","note":"一张接一张移过去。别再找第二块印子。","sound":"相纸轻轻翻动","duration":10,"id":"21","par":"4、13","no":"21","sn":"07","start":"02:29","end":"02:39"},
+      {"file":"03-22.png","title":"偏了那么一点","caption":"罗摩的引力让小舱偏了点儿。量一量，就能算出罗摩有多重。","alt":"灯下的蓝皮本上，红线经过圆柱上方后与灰色虚线稍稍错开。","scene":"看不见的分量","location":"轨迹分析　·　地球","shot":"特写 · 图解","note":"沿虚线看过去，红线偏向了罗摩。","sound":"铅笔轻轻划过纸面","duration":10,"id":"22","par":"13","no":"22","sn":"08","start":"02:39","end":"02:49"},
+      {"file":"03-23.png","title":"空出来的地方","caption":"实心的圆柱该重得多呀！罗摩里面是空的。","alt":"红台灯下，蓝皮本上画着一圈细细的剖面线，圆圈里面留出大片空白。","scene":"看不见的分量","location":"轨迹分析　·　地球","shot":"特写 · 俯拍","note":"让笔尖停在圆周上。里面，一笔也不添。","sound":"笔尖停住","duration":8,"id":"23","par":"14","no":"23","sn":"08","start":"02:49","end":"02:57"},
+      {"file":"03-24.png","title":"来客","caption":"人类等了这么久，又一直有点害怕。第一位天外来客，到了。","alt":"小女孩回头望向祖母，祖母也低下头看她，两人都没说话。","scene":"看不见的分量","location":"轨迹分析　·　地球","shot":"近景 · 停留","note":"回到那顿早饭。旁白说完，再多停两秒。","sound":"屋里的声音慢慢回来","duration":10,"id":"24","par":"15","no":"24","sn":"08","start":"02:57","end":"03:07"}
+    ];
+    const byId = id => document.getElementById(id);
+    const number = n => String(n).padStart(2, '0');
+    const code = p => p.file.slice(3, -4);
+    const ratios = {"03-01.png":1.5,"03-02.png":1.5,"03-03.png":1.5,"03-04.png":1.5,"03-05.png":1.5,"03-06.png":1.5,"03-07.png":1.5,"03-08.png":1.5,"03-09.png":2.0,"03-10.png":1.5,"03-11.png":1.5,"03-12.png":1.5,"03-13.png":1.5,"03-14.png":1.5,"03-15.png":1.5,"03-16.png":1.5,"03-17.png":1.5,"03-18.png":1.5,"03-19.png":1.5,"03-20.png":1.5,"03-21.png":1.5,"03-22.png":1.5,"03-23.png":1.5,"03-24.png":1.5};
+    const ratio = plate => ratios[plate.file];
+    const lengthOf = shots => shots.reduce((sum, p) => sum + p.duration, 0);
+    const size = 3;
+    const board = byId('board');
+    const reader = byId('reader');
+    const art = byId('art');
+    const prev = byId('prev');
+    const next = byId('next');
+    const back = byId('return');
+    const overviewTitle = document.title;
+    let page = 0;
+
+    function makeShot(plate, i) {
+      const card = byId('shot-template').content.firstElementChild.cloneNode(true);
+      card.id = 'shot-' + code(plate);
+      card.querySelector('.open').href = '#' + code(plate);
+      card.querySelector('.cut').textContent = number(i + 1);
+      card.querySelector('h3').textContent = plate.title;
+      card.querySelector('.seconds').textContent = plate.duration + '″';
+      const frame = card.querySelector('.frame');
+      frame.style.setProperty('--ratio', ratio(plate));
+      if (plate.sn === '01') {
+        frame.loading = 'eager';
+        frame.decoding = 'sync';
+      }
+      frame.src = plate.file;
+      frame.alt = plate.alt || plate.title;
+      for (const field of ['note', 'sound']) card.querySelector('.' + field).textContent = plate[field];
+      card.querySelector('.voice').textContent = plate.caption;
+      card.querySelector('.lens').textContent = plate.shot;
+      return card;
+    }
+
+    function makeBoard() {
+      const time = lengthOf(plates);
+      const count = Math.ceil(plates.length / size);
+      byId('timing').textContent = count + ' 场 · ' + plates.length + ' 镜　' +
+        Math.floor(time / 60) + '′' + number(time % 60) + '″';
+      for (let start = 0; start < plates.length; start += size) {
+        const group = plates.slice(start, start + size);
+        const no = number(start / size + 1);
+        const scene = byId('scene-template').content.firstElementChild.cloneNode(true);
+        scene.id = 'scene-' + no;
+        scene.querySelector('.scene-no').textContent = '第 ' + no + ' 场';
+        scene.querySelector('.scene-title').textContent = group[0].scene;
+        scene.querySelector('.location').textContent = group[0].location;
+        scene.querySelector('.scene-length').textContent = lengthOf(group) + ' 秒';
+        const shots = scene.querySelector('.shots');
+        shots.style.setProperty('--columns', group.map(p => ratio(p) + 'fr').join(' '));
+        group.forEach((plate, i) => shots.append(makeShot(plate, start + i)));
+        byId('scenes').append(scene);
+        const link = document.createElement('a');
+        link.href = '#' + scene.id;
+        link.textContent = no;
+        link.title = group[0].scene;
+        link.setAttribute('aria-label', '第 ' + no + ' 场，' + group[0].scene);
+        board.querySelector('.jump').append(link);
+      }
+    }
+
+    function show(i, updateHash = true) {
+      if (i < 0 || i >= plates.length) return;
+      page = i;
+      const plate = plates[i];
+      board.hidden = true;
+      reader.hidden = false;
+      art.src = plate.file;
+      art.alt = plate.alt || plate.title;
+      byId('caption').textContent = plate.title;
+      byId('story').textContent = plate.caption;
+      byId('scene-label').textContent = '第 ' + number(Math.floor(i / size) + 1) + ' 场　' + plate.scene;
+      byId('original').href = plate.file;
+      back.href = '#shot-' + code(plate);
+      document.title = plate.title + ' · 罗摩和悉多 · 与罗摩相会';
+      byId('current').textContent = number(i + 1);
+      prev.disabled = i === 0;
+      next.disabled = i === plates.length - 1;
+      if (updateHash) history.replaceState(null, '', '#' + code(plate));
+    }
+
+    function openBookmark() {
+      const hash = location.hash.slice(1);
+      const index = plates.findIndex(plate => code(plate) === hash);
+      if (index >= 0) {
+        show(index, false);
+        window.scrollTo(0, 0);
+        return;
+      }
+      reader.hidden = true;
+      board.hidden = false;
+      document.title = overviewTitle;
+      if (hash.startsWith('shot-') || hash.startsWith('scene-')) {
+        const target = byId(hash);
+        if (target) target.scrollIntoView({ block: hash.startsWith('shot-') ? 'center' : 'start' });
+      }
+    }
+    window.addEventListener('hashchange', openBookmark);
+    byId('total').textContent = number(plates.length);
+    prev.onclick = () => show(page - 1);
+    next.onclick = () => show(page + 1);
+    document.addEventListener('keydown', e => {
+      if (reader.hidden || e.altKey || e.ctrlKey || e.metaKey || e.shiftKey) return;
+      switch (e.key) {
+        case 'ArrowLeft': case 'PageUp': show(page - 1); break;
+        case 'ArrowRight': case 'PageDown': show(page + 1); break;
+        case 'Home': show(0); break;
+        case 'End': show(plates.length - 1); break;
+        case 'Escape': back.click(); break;
+        default: return;
+      }
+      e.preventDefault();
+    });
+
+    let start = null;
+    art.addEventListener('pointerdown', e => {
+      if (!e.isPrimary || e.button !== 0) { start = null; return; }
+      art.setPointerCapture(e.pointerId);
+      start = { id: e.pointerId, x: e.clientX, y: e.clientY };
+    });
+    art.addEventListener('pointercancel', () => { start = null; });
+    art.addEventListener('pointerup', e => {
+      if (!start || start.id !== e.pointerId) return;
+      const dx = e.clientX - start.x;
+      const dy = e.clientY - start.y;
+      start = null;
+      if (Math.abs(dx) > 36 && Math.abs(dx) > 1.5 * Math.abs(dy)) {
+        show(page + (dx < 0 ? 1 : -1));
+      } else if (Math.hypot(dx, dy) < 8) {
+        const box = art.getBoundingClientRect();
+        show(page + (e.clientX < box.left + box.width / 2 ? -1 : 1));
+      }
+    });
+    makeBoard();
+    openBookmark();
+  </script>
+</body>
+</html>

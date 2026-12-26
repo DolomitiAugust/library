@@ -2,18 +2,19 @@
 
 阿瑟·克拉克　·　罗摩系列第一部　·　46 章
 
-**[在线阅读《入侵者》](https://dolomitiaugust.github.io/library/rama/01-rendezvous-with-rama/#02-01)**　·　[从第一章开始](https://dolomitiaugust.github.io/library/rama/01-rendezvous-with-rama/#01-01)　·　[全部章节分镜](storyboard.md)（含剧透）
+**[在线阅读《罗摩和悉多》](https://dolomitiaugust.github.io/library/rama/01-rendezvous-with-rama/#03-01)**　·　[从第一章开始](https://dolomitiaugust.github.io/library/rama/01-rendezvous-with-rama/#01-01)　·　[全部章节分镜](storyboard.md)（含剧透）
 
-[![火星的雷达朝向锈红色天空](../../shelf/rama/02-01.webp)](https://dolomitiaugust.github.io/library/rama/01-rendezvous-with-rama/#02-01)
+[![悉多离开火卫一](../../shelf/rama/03-08.webp)](https://dolomitiaugust.github.io/library/rama/01-rendezvous-with-rama/#03-01)
 
 | 章节 | 分镜 | 手稿 PDF | 制作记录 |
 |---|---|---|---|
 | [第一章　太空卫士](gallery.md) | 6 场 18 镜 | [6 页](output/pdf/spaceguard-storyboard.pdf) | [旁白与场记](first-batch.md) · [画风与道具](chapter-01-art.md) |
 | [第二章　入侵者](chapter-02.md) | 9 场 27 镜 | [9 页](output/pdf/intruder-storyboard.pdf) | [旁白与场记](chapter-02-script.md) · [画风与道具](chapter-02-art.md) |
+| [第三章　罗摩和悉多](chapter-03.md) | 8 场 24 镜 | [8 页](output/pdf/rama-sita-storyboard.pdf) | [旁白与场记](chapter-03-script.md) · [画风与道具](chapter-03-art.md) |
 
 阅读时点画面两侧或用左右键翻页，手机可滑动。点页码选镜头，点“导演手记”查看取景、音效和整章手稿。旁白据小说改写，声效以文字标注。
 
-**已完成 45 幅**。第二章从最初的 6 个场面扩为 27 镜。全书暂按 35 批、236 幅正文插画和 1 幅封面规划。下一批从第 3 章《罗摩和悉多》开始。
+**已完成 69 幅**。全书暂按 35 批、254 幅正文插画和 1 幅封面规划。下一批从第 4 章《会合》开始。
 
 ## 画面怎么讲故事
 
@@ -26,7 +27,7 @@
 
 | 章节 | 读图线索 | 正文幅数 |
 |---|---|---:|
-| 1–5 | 天空里的陌生来客 | 61 |
+| 1–5 | 天空里的陌生来客 | 79 |
 | 6–10 | 第一道门后 | 22 |
 | 11–15 | 阶梯、平原和海岸 | 21 |
 | 16–20 | 罗摩的清晨 | 19 |
@@ -35,7 +36,7 @@
 | 31–36 | 营救与新发现 | 26 |
 | 37–41 | 迫近的危机 | 17 |
 | 42–46 | 最后一次探访 | 22 |
-| **合计** | **46 章** | **236** |
+| **合计** | **46 章** | **254** |
 
 选图时给需要“等待”的段落留空间。比如第 5 章，手轮陷在墙里、被拉出来、转不动、换方向、门缝亮起，这组动作必须能按顺序认出来。遇到会议场景，只画能帮助理解新发现的物件或人物反应。
 

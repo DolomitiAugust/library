@@ -207,3 +207,5 @@
 ---
 
 [第一章　太空卫士](gallery.md)　·　[回到目录](README.md)
+
+[接着读第三章《罗摩和悉多》](chapter-03.md)　·　[在线翻页](https://dolomitiaugust.github.io/library/rama/01-rendezvous-with-rama/#03-01)
