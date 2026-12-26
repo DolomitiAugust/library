@@ -1,6 +1,6 @@
 # 沙丘 · 桌上的星球
 
-[从第十三镜开始](https://dolomitiaugust.github.io/library/dune/01-dune/#D013)　·　[看上一组](boards-03.md)　·　[五幅原画](gallery.md#batch-04)　·　[打印版](https://dolomitiaugust.github.io/library/dune/01-dune/boards-04.html)
+[从第十三镜开始](https://dolomitiaugust.github.io/library/dune/01-dune/#D013)　·　[看上一组](boards-03.md)　·　[下一组](boards-05.md)　·　[五幅原画](gallery.md#batch-04)　·　[打印版](https://dolomitiaugust.github.io/library/dune/01-dune/boards-04.html)
 
 [![第十三、十四镜。指尖按住沙漠。](boards/04-1.png)](boards/04-1.png)
 
