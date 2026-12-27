@@ -361,3 +361,5 @@
 ---
 
 [第十四章　风暴警告](chapter-14.md)　·　[画风与参考图](chapter-15-art.md)　·　[回到目录](README.md)
+
+[接着读第十六章《凯阿拉凯夸湾》](chapter-16.md)　·　[在线翻页](https://dolomitiaugust.github.io/library/rama/01-rendezvous-with-rama/#16-01)
