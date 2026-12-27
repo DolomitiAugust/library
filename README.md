@@ -8,4 +8,6 @@
 
 [第十六章《凯阿拉凯夸湾》原画](rama/01-rendezvous-with-rama/images/ch16/)　·　[在线翻页](https://dolomitiaugust.github.io/library/rama/01-rendezvous-with-rama/#16-01)　·　[导演分镜手稿](https://dolomitiaugust.github.io/library/rama/01-rendezvous-with-rama/output/pdf/bay-storyboard.pdf)
 
+[第十七章《春天》原画](rama/01-rendezvous-with-rama/images/ch17/)　·　[在线翻页](https://dolomitiaugust.github.io/library/rama/01-rendezvous-with-rama/#17-01)　·　[导演分镜手稿](https://dolomitiaugust.github.io/library/rama/01-rendezvous-with-rama/output/pdf/spring-storyboard.pdf)
+
 本分支保存按章节和镜号排列的无损 PNG。网页、导演分镜手稿、旁白、场记与绘图记录均在 main 分支。前十二章原图仍在 main 的各章图册内。
