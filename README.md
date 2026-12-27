@@ -4,4 +4,6 @@
 
 [第十四章《风暴警告》原画](rama/01-rendezvous-with-rama/images/ch14/)　·　[在线翻页](https://dolomitiaugust.github.io/library/rama/01-rendezvous-with-rama/#14-01)　·　[导演分镜手稿](https://dolomitiaugust.github.io/library/rama/01-rendezvous-with-rama/output/pdf/storm-storyboard.pdf)
 
+[第十五章《海边》原画](rama/01-rendezvous-with-rama/images/ch15/)　·　[在线翻页](https://dolomitiaugust.github.io/library/rama/01-rendezvous-with-rama/#15-01)　·　[导演分镜手稿](https://dolomitiaugust.github.io/library/rama/01-rendezvous-with-rama/output/pdf/shore-storyboard.pdf)
+
 本分支保存按章节和镜号排列的无损 PNG。网页、导演分镜手稿、旁白、场记与绘图记录均在 main 分支。前十二章原图仍在 main 的各章图册内。
