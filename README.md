@@ -10,4 +10,6 @@
 
 [第十七章《春天》原画](rama/01-rendezvous-with-rama/images/ch17/)　·　[在线翻页](https://dolomitiaugust.github.io/library/rama/01-rendezvous-with-rama/#17-01)　·　[导演分镜手稿](https://dolomitiaugust.github.io/library/rama/01-rendezvous-with-rama/output/pdf/spring-storyboard.pdf)
 
+[第十八章《黎明》原画](rama/01-rendezvous-with-rama/images/ch18/)　·　[在线翻页](https://dolomitiaugust.github.io/library/rama/01-rendezvous-with-rama/#18-01)　·　[导演分镜手稿](https://dolomitiaugust.github.io/library/rama/01-rendezvous-with-rama/output/pdf/dawn-storyboard.pdf)
+
 本分支保存按章节和镜号排列的无损 PNG。网页、导演分镜手稿、旁白、场记与绘图记录均在 main 分支。前十二章原图仍在 main 的各章图册内。
