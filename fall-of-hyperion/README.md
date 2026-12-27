@@ -108,4 +108,12 @@
 
 [从山谷读起](https://dolomitiaugust.github.io/library/fall-of-hyperion/#F301)　·　[十页手稿](chapter-13/Fall-of-Hyperion-13.pdf)　·　[三十幅画](chapter-13/gallery.md)　·　[旁白与场记](chapter-13/continuity.md)　·　[绘制记录](chapter-13/art-direction.md)　·　[前十三章原画与离线版](https://github.com/DolomitiAugust/library/releases/tag/fall-of-hyperion-13)
 
-十三章共 330 镜，110 页手稿，试排 56 分 15 秒。点章名直接读，点右侧箭头选择场次。翻镜用方向键或左右轻扫。点画面放大，点「手稿」按页翻阅。查找、镜头对照和下载在右上角的「···」里。书签保存在当前浏览器。
+## [第十四章　树梢](chapter-14/README.md)
+
+[![巨杉上的木楼梯](chapter-14/images/F331.webp)](https://dolomitiaugust.github.io/library/fall-of-hyperion/#F331)
+
+雷诺兹举着一只沙拉盘，谈起了战争的艺术。等赛文问到旧地，整张长桌都安静了。只有阿尔贝都顾问还在微笑。
+
+[从树影读起](https://dolomitiaugust.github.io/library/fall-of-hyperion/#F331)　·　[十二页手稿](chapter-14/Fall-of-Hyperion-14.pdf)　·　[三十六幅画](chapter-14/gallery.md)　·　[旁白与场记](chapter-14/continuity.md)　·　[绘制记录](chapter-14/art-direction.md)　·　[前十四章原画与离线版](https://github.com/DolomitiAugust/library/releases/tag/fall-of-hyperion-14)
+
+十四章共 366 镜，122 页手稿，试排 63 分 14 秒。点章名直接读，点右侧箭头选择场次。翻镜用方向键或左右轻扫。点画面放大，点「手稿」按页翻阅。查找、镜头对照和下载在右上角的「···」里。书签保存在当前浏览器。
