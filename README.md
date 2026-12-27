@@ -14,4 +14,6 @@
 
 [第十九章《水星警告》原画](rama/01-rendezvous-with-rama/images/ch19/)　·　[在线翻页](https://dolomitiaugust.github.io/library/rama/01-rendezvous-with-rama/#19-01)　·　[导演分镜手稿](https://dolomitiaugust.github.io/library/rama/01-rendezvous-with-rama/output/pdf/mercury-storyboard.pdf)
 
+[第二十章《启示录》原画](rama/01-rendezvous-with-rama/images/ch20/)　·　[在线翻页](https://dolomitiaugust.github.io/library/rama/01-rendezvous-with-rama/#20-01)　·　[导演分镜手稿](https://dolomitiaugust.github.io/library/rama/01-rendezvous-with-rama/output/pdf/revelation-storyboard.pdf)
+
 本分支保存按章节和镜号排列的无损 PNG。网页、导演分镜手稿、旁白、场记与绘图记录均在 main 分支。前十二章原图仍在 main 的各章图册内。
