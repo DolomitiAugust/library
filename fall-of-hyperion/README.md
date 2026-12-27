@@ -116,4 +116,12 @@
 
 [从树影读起](https://dolomitiaugust.github.io/library/fall-of-hyperion/#F331)　·　[十二页手稿](chapter-14/Fall-of-Hyperion-14.pdf)　·　[三十六幅画](chapter-14/gallery.md)　·　[旁白与场记](chapter-14/continuity.md)　·　[绘制记录](chapter-14/art-direction.md)　·　[前十四章原画与离线版](https://github.com/DolomitiAugust/library/releases/tag/fall-of-hyperion-14)
 
-十四章共 366 镜，122 页手稿，试排 63 分 14 秒。点章名直接读，点右侧箭头选择场次。翻镜用方向键或左右轻扫。点画面放大，点「手稿」按页翻阅。查找、镜头对照和下载在右上角的「···」里。书签保存在当前浏览器。
+## [第十五章　好梦](chapter-15/README.md)
+
+[![火星日出](chapter-15/images/F368.webp)](https://dolomitiaugust.github.io/library/fall-of-hyperion/#F367)
+
+赴宴时还是夜里，跨过一道门，火星上的太阳刚升起来。到凌晨四点，悦石终于有空听赛文讲一讲昨天的事。
+
+[从晚宴读起](https://dolomitiaugust.github.io/library/fall-of-hyperion/#F367)　·　[十二页手稿](chapter-15/Fall-of-Hyperion-15.pdf)　·　[三十六幅画](chapter-15/gallery.md)　·　[旁白与场记](chapter-15/continuity.md)　·　[绘制记录](chapter-15/art-direction.md)　·　[前十五章原画与离线版](https://github.com/DolomitiAugust/library/releases/tag/fall-of-hyperion-15)
+
+十五章共 402 镜，134 页手稿，试排 70 分 35 秒。点章名直接读，点右侧箭头选择场次。翻镜用方向键或左右轻扫。点画面放大，点「手稿」按页翻阅。查找、镜头对照和下载在右上角的「···」里。书签保存在当前浏览器。
