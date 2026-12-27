@@ -92,4 +92,12 @@
 
 [从梦醒读起](https://dolomitiaugust.github.io/library/fall-of-hyperion/#F247)　·　[十二页手稿](chapter-11/Fall-of-Hyperion-11.pdf)　·　[三十六幅画](chapter-11/gallery.md)　·　[旁白与场记](chapter-11/continuity.md)　·　[绘制记录](chapter-11/art-direction.md)　·　[前十一章原画与离线版](https://github.com/DolomitiAugust/library/releases/tag/fall-of-hyperion-11)
 
-十一章共 282 镜，94 页手稿，试排 48 分 02 秒。点章名直接读，点右侧箭头选择场次。翻镜用方向键或左右轻扫。点画面放大，点「手稿」按页翻阅。查找、镜头对照和下载在右上角的「···」里。书签保存在当前浏览器。
+## [第十二章　没有起身的人](chapter-12/README.md)
+
+[![亨特从栏杆边看下去](chapter-12/images/F294.webp)](https://dolomitiaugust.github.io/library/fall-of-hyperion/#F283)
+
+掌声从高高的天花板上折回来。赛文差点以为所有人都站了起来。亨特正俯在栏杆上，一个一个地数。
+
+[从画廊读起](https://dolomitiaugust.github.io/library/fall-of-hyperion/#F283)　·　[六页手稿](chapter-12/Fall-of-Hyperion-12.pdf)　·　[十八幅画](chapter-12/gallery.md)　·　[旁白与场记](chapter-12/continuity.md)　·　[绘制记录](chapter-12/art-direction.md)　·　[前十二章原画与离线版](https://github.com/DolomitiAugust/library/releases/tag/fall-of-hyperion-12)
+
+十二章共 300 镜，100 页手稿，试排 51 分 12 秒。点章名直接读，点右侧箭头选择场次。翻镜用方向键或左右轻扫。点画面放大，点「手稿」按页翻阅。查找、镜头对照和下载在右上角的「···」里。书签保存在当前浏览器。
