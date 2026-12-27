@@ -156,4 +156,12 @@
 
 [从谷口读起](https://dolomitiaugust.github.io/library/fall-of-hyperion/#F514)　·　[十二页手稿](chapter-19/Fall-of-Hyperion-19.pdf)　·　[三十六幅画](chapter-19/gallery.md)　·　[旁白与场记](chapter-19/continuity.md)　·　[绘制记录](chapter-19/art-direction.md)　·　[前十九章原画与离线版](https://github.com/DolomitiAugust/library/releases/tag/fall-of-hyperion-19)
 
-十九章共 549 镜，183 页手稿，试排 100 分 47 秒。点章名直接读，点右侧箭头选择场次。翻镜用方向键或左右轻扫。点画面放大，点「手稿」按页翻阅。查找、镜头对照和下载在右上角的「···」里。书签保存在当前浏览器。
+## [第二十章　日出后十五分钟](chapter-20/README.md)
+
+[![最后的午饭](chapter-20/images/F550.webp)](https://dolomitiaugust.github.io/library/fall-of-hyperion/#F550)
+
+领事每隔一个钟头就爬上岩石，朝诗人之城那边望。日头落下去了，还是没见到拉米亚和塞利纳斯。等他最后一次走下石阶，索尔忽然站了起来，指着相反的方向。
+
+[从石阶读起](https://dolomitiaugust.github.io/library/fall-of-hyperion/#F550)　·　[十五页手稿](chapter-20/Fall-of-Hyperion-20.pdf)　·　[四十五幅画](chapter-20/gallery.md)　·　[旁白与场记](chapter-20/continuity.md)　·　[绘制记录](chapter-20/art-direction.md)　·　[前二十章原画与离线版](https://github.com/DolomitiAugust/library/releases/tag/fall-of-hyperion-20)
+
+二十章共 594 镜，198 页手稿，试排 109 分 52 秒。点章名直接读，点右侧箭头选择场次。翻镜用方向键或左右轻扫。点画面放大，点「手稿」按页翻阅。查找、镜头对照和下载在右上角的「···」里。书签保存在当前浏览器。
