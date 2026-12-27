@@ -124,4 +124,12 @@
 
 [从晚宴读起](https://dolomitiaugust.github.io/library/fall-of-hyperion/#F367)　·　[十二页手稿](chapter-15/Fall-of-Hyperion-15.pdf)　·　[三十六幅画](chapter-15/gallery.md)　·　[旁白与场记](chapter-15/continuity.md)　·　[绘制记录](chapter-15/art-direction.md)　·　[前十五章原画与离线版](https://github.com/DolomitiAugust/library/releases/tag/fall-of-hyperion-15)
 
-十五章共 402 镜，134 页手稿，试排 70 分 35 秒。点章名直接读，点右侧箭头选择场次。翻镜用方向键或左右轻扫。点画面放大，点「手稿」按页翻阅。查找、镜头对照和下载在右上角的「···」里。书签保存在当前浏览器。
+## [第十六章　第五份早餐](chapter-16/README.md)
+
+[![拉米亚的梦](chapter-16/images/F403.webp)](https://dolomitiaugust.github.io/library/fall-of-hyperion/#F403)
+
+昨夜进门的四个人，今早把最后一块面包撕成了五份。吃完这顿饭，他们还得沿着山谷去找卡萨德。
+
+[从梦里读起](https://dolomitiaugust.github.io/library/fall-of-hyperion/#F403)　·　[十二页手稿](chapter-16/Fall-of-Hyperion-16.pdf)　·　[三十六幅画](chapter-16/gallery.md)　·　[旁白与场记](chapter-16/continuity.md)　·　[绘制记录](chapter-16/art-direction.md)　·　[前十六章原画与离线版](https://github.com/DolomitiAugust/library/releases/tag/fall-of-hyperion-16)
+
+十六章共 438 镜，146 页手稿，试排 77 分 50 秒。点章名直接读，点右侧箭头选择场次。翻镜用方向键或左右轻扫。点画面放大，点「手稿」按页翻阅。查找、镜头对照和下载在右上角的「···」里。书签保存在当前浏览器。
