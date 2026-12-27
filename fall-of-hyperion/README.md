@@ -76,4 +76,12 @@
 
 [从银壶读起](https://dolomitiaugust.github.io/library/fall-of-hyperion/#F196)　·　[十一页手稿](chapter-09/Fall-of-Hyperion-09.pdf)　·　[三十三幅画](chapter-09/gallery.md)　·　[旁白与场记](chapter-09/continuity.md)　·　[绘制记录](chapter-09/art-direction.md)　·　[前九章原画与离线版](https://github.com/DolomitiAugust/library/releases/tag/fall-of-hyperion-09)
 
-九章共 228 镜，76 页手稿，试排 38 分 24 秒。点章名直接读，点右侧箭头选择场次。翻镜用方向键或左右轻扫。点画面放大，点「手稿」按页翻阅。查找、镜头对照和下载在右上角的「···」里。书签保存在当前浏览器。
+## [第十章　还有四天](chapter-10/README.md)
+
+[![门槛前的索尔](chapter-10/images/F231.webp)](https://dolomitiaugust.github.io/library/fall-of-hyperion/#F229)
+
+索尔抱着瑞秋，在门前停了停。二十六年前，她也曾站在这儿。他试着想起女儿长大后的样子。
+
+[从雪坡读起](https://dolomitiaugust.github.io/library/fall-of-hyperion/#F229)　·　[六页手稿](chapter-10/Fall-of-Hyperion-10.pdf)　·　[十八幅画](chapter-10/gallery.md)　·　[旁白与场记](chapter-10/continuity.md)　·　[绘制记录](chapter-10/art-direction.md)　·　[前十章原画与离线版](https://github.com/DolomitiAugust/library/releases/tag/fall-of-hyperion-10)
+
+十章共 246 镜，82 页手稿，试排 41 分 27 秒。点章名直接读，点右侧箭头选择场次。翻镜用方向键或左右轻扫。点画面放大，点「手稿」按页翻阅。查找、镜头对照和下载在右上角的「···」里。书签保存在当前浏览器。
