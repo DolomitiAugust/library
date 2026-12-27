@@ -317,3 +317,5 @@
 ---
 
 [第十章　深入黑暗](chapter-10.md)　·　[画风与参考图](chapter-11-art.md)　·　[回到目录](README.md)
+
+[接着读第十二章《众神的阶梯》](chapter-12.md)　·　[在线翻页](https://dolomitiaugust.github.io/library/rama/01-rendezvous-with-rama/#12-01)

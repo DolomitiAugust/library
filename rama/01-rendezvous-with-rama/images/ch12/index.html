@@ -1,0 +1,597 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f8f3e6">
+  <title>众神的阶梯 · 分镜手稿 · 与罗摩相会</title>
+  <style>
+    :root {
+      --paper: #f8f3e6;
+      --ink: #21333e;
+      --accent: #993e2e;
+      --muted: #5f6056;
+      --rule: #bcb39e;
+      --kai: KaiTi, STKaiti, "Kaiti SC", Kai, "楷体", "Noto Serif CJK SC", SimSun, serif;
+      --pen: STXingkai, "华文行楷", Xingkai, var(--kai);
+      --edge: clamp(12px, 2.2vmin, 28px);
+    }
+    * { box-sizing: border-box; }
+    [hidden] { display: none !important; }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: "Songti SC", STSong, SimSun, serif;
+    }
+    h1, h2, h3, p { margin: 0; font-weight: 400; }
+    a { color: inherit; text-decoration: none; }
+    a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+    .figures { font: 16px/1.25 Georgia, "Times New Roman", serif; font-variant-numeric: tabular-nums; }
+    .fine { color: var(--muted); font: 15px/1.65 var(--kai); }
+    .action {
+      display: inline-flex;
+      gap: .6em;
+      align-items: center;
+      min-height: 42px;
+      color: var(--accent);
+      font: 18px/1.2 var(--kai);
+    }
+    .action::after { content: "→"; font-family: Georgia, serif; }
+    .action:hover, .jump a:hover { text-decoration: underline; text-underline-offset: .25em; }
+    #board {
+      max-width: 1480px;
+      margin: auto;
+      padding: clamp(18px, 3.6vw, 52px) max(4vw, env(safe-area-inset-right), 16px)
+               max(22px, env(safe-area-inset-bottom)) max(4vw, env(safe-area-inset-left), 16px);
+    }
+    .mast, .row, .scene-head, .shot-heading, footer, .reader-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .book { letter-spacing: .1em; }
+    .mast h1 {
+      display: flex;
+      align-items: center;
+      gap: .42em;
+      margin: .08em 0 .18em;
+      font: clamp(40px, 5vw, 64px)/1.15 var(--pen);
+      letter-spacing: .04em;
+      white-space: nowrap;
+    }
+    .stamp {
+      display: inline-block;
+      padding: .22em .18em .18em .27em;
+      color: var(--accent);
+      border: 1.5px solid;
+      border-radius: 3px 2px 4px 2px;
+      transform: rotate(-4deg);
+      font: clamp(15px, 1.55vw, 20px)/1.12 var(--kai);
+      letter-spacing: .1em;
+    }
+    .summary { text-align: right; }
+    .summary .action { font-size: 20px; }
+    .row { border-bottom: 1.5px solid var(--ink); padding-bottom: 8px; }
+    .jump { display: flex; align-items: center; gap: 2px; }
+    .jump a {
+      display: grid;
+      place-items: center;
+      width: clamp(39px, 3.1vw, 47px);
+      height: 40px;
+      color: var(--accent);
+    }
+    .scene { padding: clamp(24px, 2.5vw, 36px) 0 clamp(32px, 3vw, 48px); }
+    .scene + .scene { border-top: 1px solid var(--rule); }
+    .scene-head { margin-bottom: 18px; }
+    .scene-head h2 { font: clamp(25px, 2.4vw, 32px)/1.25 var(--kai); }
+    .scene-no { font-size: 18px; color: var(--accent); margin-right: .9em; white-space: nowrap; }
+    .where { text-align: right; font-size: 16px; }
+    .scene-length { white-space: nowrap; margin-left: 1em; }
+    .shots {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      column-gap: clamp(18px, 2vw, 34px);
+    }
+    .shot { min-width: 0; scroll-margin: 16px; }
+    .open { display: block; }
+    .shot-heading { margin-bottom: 9px; gap: 8px; align-items: baseline; }
+    .shot-heading h3 { flex: 1; font: clamp(17px, 1.5vw, 21px)/1.4 var(--kai); }
+    .cut { color: var(--accent); font-size: 18px; font-style: italic; }
+    .seconds { color: var(--muted); font-size: 15px; white-space: nowrap; }
+    .frame {
+      display: block;
+      width: 100%;
+      aspect-ratio: 3 / 2;
+      object-fit: contain;
+      background: #eae4d5;
+      outline: 1px solid #7c70574d;
+      outline-offset: -1px;
+    }
+    .open:hover .frame, .shot:target .frame { outline: 2px solid var(--accent); outline-offset: 2px; }
+    .voice {
+      padding: .65em 0;
+      font: clamp(18px, 1.45vw, 21px)/1.55 var(--kai);
+      text-wrap: pretty;
+    }
+    .margins { border-top: 1px dashed var(--rule); padding-top: .55em; }
+    .direction { color: var(--accent); font: clamp(19px, 1.6vw, 23px)/1.38 var(--pen); }
+    .lens { margin-right: .72em; font: 16px/1.5 var(--kai); }
+    .sound { margin-top: .24em; font-size: 16px; }
+    .sound::before { content: "声"; margin-right: .6em; color: var(--accent); }
+    footer .action { white-space: nowrap; }
+    footer { border-top: 1px solid var(--ink); padding-top: 8px; }
+    @supports (grid-template-rows: subgrid) {
+      .shot { display: grid; grid-row: span 3; grid-template-rows: subgrid; }
+      .open { align-self: end; }
+    }
+    @media (min-width: 1120px) {
+      .shots { grid-template-columns: var(--columns); }
+      .frame { aspect-ratio: var(--ratio); }
+    }
+    @media (max-width: 840px) {
+      .row { flex-wrap: wrap; gap: 4px; }
+      .jump { width: 100%; justify-content: space-between; }
+      .jump a { min-width: 0; flex: 1; height: 44px; }
+      .where { max-width: 48%; }
+    }
+    @media screen and (max-width: 740px) {
+      .shots { display: block; }
+      .shot { display: block; }
+      .shot + .shot { margin-top: 30px; }
+      .shot-heading h3 { font-size: 20px; }
+      .frame { aspect-ratio: var(--ratio); max-height: 72svh; }
+      .voice:empty { padding: .36em 0; }
+      .scene-head { display: block; }
+      .where { max-width: none; text-align: left; margin-top: 4px; }
+      .direction { font-size: 21px; }
+      footer { display: block; }
+    }
+    @media screen and (max-width: 540px) {
+      .mast { align-items: flex-start; gap: 4px; }
+      .mast h1 { gap: .24em; font-size: clamp(28px, 8.6vw, 46px); letter-spacing: 0; margin-bottom: .34em; }
+      .stamp { font-size: 14px; }
+      .summary .action { white-space: nowrap; font-size: 17px; gap: .2em; }
+      .summary .fine { font-size: 14px; text-wrap: balance; }
+      .book { font-size: 14px; }
+    }
+    @media screen and (max-width: 359px) {
+      .mast h1 { font-size: min(27px,8.4vw); }
+      .stamp { font-size: 12px; }
+      .row .fine { font-size: 14px; }
+      .row .fine span { display: block; }
+    }
+    #reader {
+      height: 100vh;
+      height: 100dvh;
+      padding: max(var(--edge), env(safe-area-inset-top)) max(var(--edge), env(safe-area-inset-right))
+               max(var(--edge), env(safe-area-inset-bottom)) max(var(--edge), env(safe-area-inset-left));
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      gap: clamp(8px, 1.4vh, 18px);
+    }
+    .reader-head { width: min(100%, 1280px); flex: none; }
+    .reader-head .action { font-size: 16px; }
+    #return::after { display: none; }
+    #return::before { content: "←"; font-family: Georgia, serif; }
+    #original::after { content: "↗"; }
+    #art {
+      width: 100%;
+      min-height: 0;
+      object-fit: contain;
+      touch-action: pan-y pinch-zoom;
+      user-select: none;
+      -webkit-user-select: none;
+    }
+    #pager {
+      display: grid;
+      grid-template-columns: 48px minmax(0, 1fr) 48px;
+      align-items: center;
+      width: min(100%, 45rem);
+      flex: none;
+      text-align: center;
+    }
+    #caption { font: clamp(19px, 2.6vmin, 24px)/1.35 var(--kai); letter-spacing: .06em; }
+    #story {
+      grid-column: 1 / -1;
+      margin: .44em 0 0;
+      font: clamp(17px, 2.3vmin, 21px)/1.55 var(--kai);
+      text-wrap: balance;
+    }
+    #story:empty { display: none; }
+    #folio {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      margin-top: 4px;
+      font-size: 14px;
+      color: var(--accent);
+    }
+    #folio::before { content: ""; order: 1; width: 32px; height: 1px; background: var(--rule); }
+    #total { order: 2; }
+    button {
+      display: grid;
+      place-items: center;
+      height: 48px;
+      padding: 0;
+      border: none;
+      border-radius: 50%;
+      background: transparent;
+      color: inherit;
+      cursor: pointer;
+      touch-action: manipulation;
+    }
+    button:disabled { opacity: .22; cursor: default; }
+    button:not(:disabled):hover { background: #ede6d7; }
+    button::before {
+      content: "";
+      width: 12px;
+      height: 12px;
+      border-top: 1.5px solid;
+      border-right: 1.5px solid;
+      transform: rotate(45deg);
+    }
+    #prev::before { transform: rotate(-135deg); }
+    @media (max-width: 600px), (max-height: 480px) {
+      #scene-label { display: none; }
+    }
+    @media (max-height: 480px) {
+      :root { --edge: 6px; }
+      #reader { gap: 2px; }
+      .reader-head .action { min-height: 30px; }
+      #caption, #folio { display: inline-flex; vertical-align: middle; }
+      #folio { margin: 0 0 0 12px; }
+      #story { margin: 0; font-size: 15px; line-height: 1.4; }
+    }
+    #timing { white-space: nowrap; }
+    #timing span { margin-left: 1em; }
+    @media screen and (max-width: 540px) {
+      #timing span { display: block; margin-left: 0; }
+    }
+    /* scene grid */
+    @media screen and (max-width: 1140px) {
+      .row { flex-wrap: wrap; gap: 4px; }
+      .jump { width: 100%; justify-content: space-between; }
+      .jump a { flex: 1; min-width: 0; height: 44px; }
+    }
+    @media screen and (max-width: 718px) {
+      .jump { display: grid; grid-template-columns: repeat(5,minmax(0,1fr)); gap: 0; }
+      .jump a { width: 100%; }
+    }
+    .voice, #story { line-break: strict; }
+    .extras{display:flex;gap:8px 24px;align-items:center;flex-wrap:wrap;padding:.9rem 0 0}
+    .extras a,.fieldnotes a{color:#984431;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.23em}
+    .extras a{padding:4px 0;white-space:nowrap}
+    .direction,.fieldnotes p{text-wrap:balance}
+    @media(max-width:560px){.lens{display:block;margin:0 0 4px}.direction{text-wrap:pretty;font-size:19px}}
+    .fieldnotes{margin-top:1.15rem;font:17px/1.85 var(--kai);max-width:48em}
+    .fieldnotes summary{cursor:pointer;width:max-content;max-width:100%;color:#984431;padding:6px 0;letter-spacing:.05em}
+    .fieldnotes summary span{padding-left:.75em;color:var(--muted);letter-spacing:.025em;font:14px Georgia,serif}
+    .fieldnotes p{margin:.2rem 0 .55rem;text-wrap:pretty}
+    .fieldnotes a{display:inline-block;padding:.35em 0;font-size:.94em}
+    .fieldnotes .cue{color:#984431}
+    @media(max-width:560px){.extras{gap:.3rem 1.2rem}.fieldnotes{font-size:16px}}
+    @media print{.fieldnotes,.extras{display:none}}
+    @media screen and (max-width:359px) { .row .fine span { display:block!important; } }
+    .scene-head h2,.shot-heading h3,#caption,.fieldnotes p { line-break: strict; text-wrap: pretty; }
+    .reader-head .action { white-space: nowrap; }
+    .scene-title { text-wrap: balance; }
+    @media screen and (max-width: 640px) {
+      .mast { display: block; }
+      .mast h1 { font-size: min(9.2vw, 46px); letter-spacing: 0; gap: .26em; margin: .19em 0 .08em; }
+      .summary { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+      .summary .action { font-size: 17px; gap: .3em; }
+      #timing span { display: inline; margin-left: .65em; }
+      .row .fine span { display: inline; white-space: nowrap; }
+      .row .fine { text-wrap: balance; }
+      .extras { justify-content: space-between; gap: .3rem .5rem; }
+    }
+    @media screen and (max-width: 319px) {
+      #timing span { display: block; }
+      .extras { display: grid; grid-template-columns: repeat(2,1fr); }
+    }
+    @media screen and (max-width: 380px) {
+      .scene-head h2 { font-size: 23px; }
+      .scene-no { margin-right: .56em; }
+    }
+  </style>
+</head>
+<body>
+  <main id="board">
+    <header id="top">
+      <div class="mast">
+        <div>
+          <p class="book fine">与罗摩相会　第十二章</p>
+          <h1>众神的阶梯<span class="stamp">分镜<br>手稿</span></h1>
+        </div>
+        <div class="summary">
+          <a class="action" href="#01">单幅阅读</a>
+          <p class="fine" id="timing"></p>
+        </div>
+      </div>
+      <div class="row">
+        <p class="fine">中文旁白据原著改写，<span>机位与声音为导演构想。</span></p>
+        <nav aria-label="按场次跳转" class="jump figures"></nav>
+      </div>
+    </header>
+    <nav aria-label="章节资料" class="extras fine">
+      <a href="../../#12-01">翻页阅读</a>
+      <a href="../../output/pdf/stair-storyboard.pdf" target="_blank" rel="noopener">手稿 PDF</a>
+      <a href="https://github.com/DolomitiAugust/library/blob/main/rama/01-rendezvous-with-rama/chapter-12-art.md" target="_blank" rel="noopener">绘图手记</a>
+      <a href="../../../../#rama/123">书架</a>
+    </nav>
+    <div id="scenes"></div>
+    <footer>
+      <p class="fine">原著　阿瑟·克拉克《与罗摩相会》　中文旁白据原著改写，机位与声音为导演构想。</p>
+      <a href="#top" class="action">回到开头</a>　<a class="action" href="../../index.html#12-01">十二章翻页版</a>
+    </footer>
+  </main>
+  <template id="scene-template">
+    <section class="scene">
+      <div class="scene-head">
+        <h2><span class="scene-no"></span><span class="scene-title"></span></h2>
+        <p class="fine where"><span class="location"></span><span class="scene-length"></span></p>
+      </div>
+      <div class="shots"></div>
+    </section>
+  </template>
+  <template id="shot-template">
+    <article class="shot">
+      <a class="open">
+        <div class="shot-heading">
+          <span class="cut figures"></span>
+          <h3></h3>
+          <span class="seconds figures"></span>
+        </div>
+        <img class="frame" loading="lazy" decoding="async">
+      </a>
+      <p class="voice" aria-label="旁白"></p>
+      <div class="margins">
+        <p class="direction"><span class="lens"></span><span class="note"></span></p>
+        <p class="sound fine" aria-label="声音"></p>
+      </div>
+    </article>
+  </template>
+  <main id="reader" aria-label="与罗摩相会，第十二章 众神的阶梯" hidden>
+    <div class="reader-head">
+      <a class="action" id="return" href="#top">分镜总览</a>
+      <span id="scene-label" class="fine"></span>
+      <a class="action" id="original" target="_blank" rel="noopener">原图</a>
+    </div>
+    <img id="art" alt="" draggable="false">
+    <nav id="pager" aria-label="插画翻页" aria-live="polite">
+      <button id="prev" aria-label="上一幅" disabled></button>
+      <div aria-atomic="true">
+        <h1 id="caption"></h1>
+        <div id="folio" class="figures"><span id="current"></span><span id="total"></span></div>
+      </div>
+      <button id="next" aria-label="下一幅"></button>
+      <p id="story"></p>
+    </nav>
+  </main>
+  <script>
+    const plates = [
+      {"file":"12-01.png","title":"亮着呢","caption":"咦，探照灯明明亮着。灯前面怎么还是一片黑？","alt":"中轴区的探照灯亮着，圆圆的灯面一片金黄。灯前的黑暗里不见一丝光柱。","scene":"灯光去哪儿了","location":"罗摩 · 中轴区与扶梯","shot":"特写 · 侧拍","note":"把灯放在左边，右边空着","sound":"开关轻响","duration":6,"id":"01","par":"1","no":"01","sn":"01","start":"00:00","end":"00:06"},
+      {"file":"12-02.png","title":"三公里以外","caption":"这里的空气太清，连光柱也看不见。可在三公里外的台阶上，亮起了一块椭圆的光斑。","alt":"深蓝的巨型扶梯弯向远方，椭圆的亮斑里有三个人。","scene":"灯光去哪儿了","location":"罗摩 · 中轴区与扶梯","shot":"极远景 · 俯瞰","note":"等眼睛自己找到那片亮处","sound":"静一拍","duration":8,"id":"02","par":"1","no":"02","sn":"01","start":"00:06","end":"00:14"},
+      {"file":"12-03.png","title":"影子跑在前面","caption":"上百米宽的光斑慢慢往下挪。三个人小得像蚂蚁，影子却跑到了老远的前头。","alt":"从上方看，三个队员投下的长影随着一级级台阶接连弯折。","scene":"灯光去哪儿了","location":"罗摩 · 中轴区与扶梯","shot":"远景 · 顶拍","note":"让影子一级一级折下去","sound":"三个人的脚步","duration":8,"id":"03","par":"1","no":"03","sn":"01","start":"00:14","end":"00:22"},
+      {"file":"12-04.png","title":"沿着弯走","caption":"第一层平台上，趁大伙儿歇脚，诺顿船长沿着那道窄窄的弧线，走出去几百米。","alt":"第一层平台像一条窄细的弧线。诺顿独自走在一端，两名同伴等在扶梯边。","scene":"摘下头盔","location":"第一层与第二层平台","shot":"大远景 · 侧看","note":"把三个人之间的距离拉开","sound":"独自走远的脚步","duration":8,"id":"04","par":"2","no":"04","sn":"02","start":"00:22","end":"00:30"},
+      {"file":"12-05.png","title":"又滑下去啦","caption":"等诺顿回来，三个人又跨上扶手，顺着它往下一层滑去。","alt":"三个人跨坐在扶手上向右下方滑去，戴绿袖带的船长在最前头。","scene":"摘下头盔","location":"第一层与第二层平台","shot":"全景 · 低机位","note":"沿用上一趟滑下去的方向","sound":"手套擦过扶手","duration":6,"id":"05","par":"2","no":"05","sn":"02","start":"00:30","end":"00:36"},
+      {"file":"12-06.png","title":"三顶空头盔","caption":"第二层到了。诺顿、乔，还有新队友波瑞斯，卸下供氧设备，深深吸了一口气。","alt":"诺顿、乔和波瑞斯并排坐着，深绿、蓝、橙三件保温服下方是三顶卸下的头盔。","scene":"摘下头盔","location":"第一层与第二层平台","shot":"三人中景 · 平视","note":"先认人，再看脚边的头盔","sound":"卸下搭扣的轻响","duration":8,"id":"06","par":"2","no":"06","sn":"02","start":"00:36","end":"00:44"},
+      {"file":"12-07.png","title":"不用数了","caption":"吸气，呼气。再吸一口。多痛快呀，谁也不用惦记氧气还剩多少了。","alt":"诺顿闭着眼睛仰起脸，手指碰到下巴，嘴边有一点白气。","scene":"脚下有了分量","location":"第二层至第五层平台","shot":"特写 · 侧拍","note":"眼睛闭一会儿，让他好好呼吸","sound":"一口长长的气","duration":6,"id":"07","par":"2","no":"07","sn":"03","start":"00:44","end":"00:50"},
+      {"file":"12-08.png","title":"沉下去的靴底","caption":"第五层平台到了。靴子沉了。罗摩转个不停，这里的重力已有平原上的一半。","alt":"一只系着金色鞋带的深蓝靴子踏实了，鞋跟下压着一道影子。","scene":"脚下有了分量","location":"第二层至第五层平台","shot":"特写 · 低机位","note":"看鞋底和地面贴紧的地方","sound":"靴底落地","duration":8,"id":"08","par":"3","no":"08","sn":"03","start":"00:50","end":"00:58"},
+      {"file":"12-09.png","title":"忍不住回头","caption":"往下走倒还轻松。怕就怕回头这一看。天哪，这些台阶还得一级一级爬回去！","alt":"从平台回望，层层蓝灰色台阶和细长的扶手消失在高处的黑暗里。","scene":"脚下有了分量","location":"第二层至第五层平台","shot":"主观 · 仰视","note":"顺着扶手一直望进黑暗里","sound":"吸了口凉气","duration":7,"id":"09","par":"3","no":"09","sn":"03","start":"00:58","end":"01:05"},
+      {"file":"12-10.png","title":"把坡度倒过来","caption":"起初，往前一米，就得往下五米。现在呢，往前走上五米，才往下一米。","alt":"蓝皮本上的阶梯剖面先陡直，随后越走越缓，红铅笔放在低处。","scene":"太阳下的石阶","location":"扶梯末段 · 地球往事","shot":"插图 · 正俯","note":"从陡的一头读到缓的一头","sound":"铅笔沙沙","duration":7,"id":"10","par":"4","no":"10","sn":"04","start":"01:05","end":"01:12"},
+      {"file":"12-11.png","title":"记得那座神庙","caption":"诺顿想起地球上一座古老的阿兹特克神庙。他也曾这样站在石阶下，久久不想开口。","alt":"阳光落在阿兹特克神庙的旧石阶上，石边磨得坑坑洼洼，缝里长出了草。","scene":"太阳下的石阶","location":"扶梯末段 · 地球往事","shot":"远景 · 回忆","note":"换成日光，保留台阶的方向","sound":"很远的一声鸟鸣","duration":8,"id":"11","par":"4","no":"11","sn":"04","start":"01:12","end":"01:20"},
+      {"file":"12-12.png","title":"大上一百倍","caption":"敬畏，好奇，还有一点儿难过。到了罗摩，这些感受一下子放大了一百倍。","alt":"绿、蓝、橙三个小小的身影并肩站在一片窄光里，身后密密的横线铺满画面。","scene":"太阳下的石阶","location":"扶梯末段 · 地球往事","shot":"极远景 · 正拍","note":"先看整道扶梯，再找三个人","sound":"鸟声断开","duration":8,"id":"12","par":"4","no":"12","sn":"04","start":"01:20","end":"01:28"},
+      {"file":"12-13.png","title":"连道划痕也没有","caption":"论年纪，连地球上的大金字塔也比不过罗摩。可摸摸这一级，竟像昨天才做好的。","alt":"诺顿伸出指尖，摸到台阶光滑完好的边沿。","scene":"谁走过这里","location":"罗摩 · 巨型扶梯","shot":"大特写 · 掠视","note":"让指尖去找磨损的地方","sound":"指腹轻擦","duration":8,"id":"13","par":"5","no":"13","sn":"05","start":"01:28","end":"01:36"},
+      {"file":"12-14.png","title":"一共有三道","caption":"头顶的黑暗里，还藏着两道一模一样的扶梯。三道扶梯像三根树枝，在中轴相接。","alt":"圆盘上的三道阶梯呈叉形相接，红铅笔搁在一旁。","scene":"谁走过这里","location":"罗摩 · 巨型扶梯","shot":"插图 · 俯拍","note":"从一条走到中心，再分开","sound":"笔尖点纸","duration":8,"id":"14","par":"6","no":"14","sn":"05","start":"01:36","end":"01:44"},
+      {"file":"12-15.png","title":"哪里想错了","caption":"也许只在建造罗摩时用过？也许留着应急？诺顿想了又想，总觉得有哪儿不对劲。","alt":"诺顿夹着蓝皮本蹲下，皱着眉打量台阶的边缘。","scene":"谁走过这里","location":"罗摩 · 巨型扶梯","shot":"近景 · 侧拍","note":"让船长自己把猜想收回来","sound":"沉吟一声","duration":8,"id":"15","par":"6","no":"15","sn":"05","start":"01:44","end":"01:52"},
+      {"file":"12-16.png","title":"两级，两级","caption":"还剩一公里。诺顿带头，一步跨两级。接下来要用腿的地方可多着呢。","alt":"诺顿迈开大步，靴子越过了中间一级。","scene":"少了一级","location":"扶梯尽头 · 平原边缘","shot":"近景 · 跟拍","note":"把两次跨步读成一个节拍","sound":"两声轻快的脚步","duration":7,"id":"16","par":"7","no":"16","sn":"06","start":"01:52","end":"01:59"},
+      {"file":"12-17.png","title":"下一脚","caption":"两级，又两级。再往下一脚……咦？脚底下平了。","alt":"一只靴子还在末级，另一只已经踏上平地。","scene":"少了一级","location":"扶梯尽头 · 平原边缘","shot":"特写 · 贴地","note":"落地后先别抬头","sound":"脚步停住","duration":5,"id":"17","par":"7","no":"17","sn":"06","start":"01:59","end":"02:04"},
+      {"file":"12-18.png","title":"平原","caption":"大扶梯走完了。灯光暗了下来。灰色的平原只伸出去几百米，就没入了黑暗。","alt":"三位队员背对读者站在光圈里，平坦的灰色地面渐渐融入蓝黑的远处。","scene":"少了一级","location":"扶梯尽头 · 平原边缘","shot":"大远景 · 背拍","note":"把灰色留在脚下那一小片","sound":"静两秒","duration":8,"id":"18","par":"7","no":"18","sn":"06","start":"02:04","end":"02:12"},
+      {"file":"12-19.png","title":"灯还在","caption":"诺顿抬起头。头顶八公里外的那一点亮光，就是他们出发的地方。","alt":"船长仰头看向左上方，黑暗里只亮着一粒小小的光点。","scene":"八公里外的手","location":"平原与中轴区","shot":"近景 · 仰拍","note":"从银发尖上找到一点亮","sound":"低低的呼吸","duration":6,"id":"19","par":"8","no":"19","sn":"07","start":"02:12","end":"02:18"},
+      {"file":"12-20.png","title":"看得见我吗","caption":"他忍不住朝那儿使劲挥了挥手。卡尔一定看得见！","alt":"从很高的地方往下望，银发船长正抬头挥手。","scene":"八公里外的手","location":"平原与中轴区","shot":"远景 · 垂直俯拍","note":"让观众站到望远镜这一边","sound":"袖子窸窣","duration":5,"id":"20","par":"8","no":"20","sn":"07","start":"02:18","end":"02:23"},
+      {"file":"12-21.png","title":"镜筒那一端","caption":"果然，梅瑟少校正守在中轴区，眼睛贴着望远镜呢。","alt":"梅瑟把眼睛贴近望远镜，指尖搭在调焦轮上。长长的镜筒斜指向下方。","scene":"八公里外的手","location":"平原与中轴区","shot":"近景 · 侧拍","note":"镜筒朝下，接住刚才的视线","sound":"调焦轮轻转","duration":6,"id":"21","par":"8–10","no":"21","sn":"07","start":"02:23","end":"02:29"},
+      {"file":"12-22.png","title":"就这几句","caption":"“三个人都平安。一切照计划进行。”梅瑟答道，“收到。我们在上头看着呢。”","alt":"穿深绿保温服的船长坐在地上举起话筒，两个同伴在远处等候。","scene":"再说几句吧","location":"无线电两端 · 船长的比喻","shot":"中近景 · 平视","note":"把这第一份报告说得平平常常","sound":"无线电轻响","duration":7,"id":"22","par":"9–10","no":"22","sn":"08","start":"02:29","end":"02:36"},
+      {"file":"12-23.png","title":"副船长插话","caption":"奋进号上的副船长可急了。“头儿，记者们催了整整一星期。你就不能再多说两句？”","alt":"奋进号的话筒旁亮起一盏红灯，信号表的指针偏向右边。","scene":"再说几句吧","location":"无线电两端 · 船长的比喻","shot":"特写 · 插入","note":"红灯亮起，换个着急的声音","sound":"短暂停顿后接通","duration":8,"id":"23","par":"11","no":"23","sn":"08","start":"02:36","end":"02:44"},
+      {"file":"12-24.png","title":"一盏追光灯","caption":"诺顿笑了。“好吧。想象一座大得不得了的剧场，黑着灯，只有一盏追光灯照着我们仨。”","alt":"两边露出一角暗红帷幕，一小片灯光正好照着三名队员。","scene":"再说几句吧","location":"无线电两端 · 船长的比喻","shot":"极远景 · 想象","note":"让帷幕从两边悄悄露出来","sound":"轻笑一声","duration":8,"id":"24","par":"12","no":"24","sn":"08","start":"02:44","end":"02:52"},
+      {"file":"12-25.png","title":"目光能走多远","caption":"“往上，能看见几百级台阶。脚下呢，平得看不出一点弧度。”“那是什么感觉？”","alt":"三人抬头望去，左边的阶梯没入漆黑的空中，脚下的地面向右平平地延伸。","scene":"没有回声","location":"罗摩 · 扶梯脚下","shot":"远景 · 平视","note":"帷幕撤掉，还是同一块地面","sound":"无线电换人","duration":8,"id":"25","par":"12–13","no":"25","sn":"09","start":"02:52","end":"03:00"},
+      {"file":"12-26.png","title":"拉到下巴底下","caption":"“冷。连零度都不到。幸好，咱们穿了保温服。”","alt":"灰色胡须下，手指拈着铜拉链，将深绿保温服的绒领往上拉。","scene":"没有回声","location":"罗摩 · 扶梯脚下","shot":"大特写 · 侧拍","note":"拉链声到下巴这儿就停","sound":"拉链一响","duration":5,"id":"26","par":"14","no":"26","sn":"09","start":"03:00","end":"03:05"},
+      {"file":"12-27.png","title":"再等一等","caption":"“还有，静。你说完一句话，等着它从哪儿传回来。等啊等……连一点回声也没有。”","alt":"船长把手放在耳边，两个伙伴挨着他，眼前只有平地和无边的黑暗。","scene":"没有回声","location":"罗摩 · 扶梯脚下","shot":"全景 · 侧拍","note":"说完真等两秒，别添回声","sound":"末尾静默两秒","duration":8,"id":"27","par":"14","no":"27","sn":"09","start":"03:05","end":"03:13"},
+      {"file":"12-28.png","title":"轮到乔了","caption":"“乔，你呢？”“咱们脚下是另一个世界，吸进肺里的，是它自己的空气。人类这还是头一回！”","alt":"乔举起手里的话筒，呼出的一缕白气飘在唇边。","scene":"另一个世界的空气","location":"平原 · 乔的联想","shot":"近景 · 侧拍","note":"让乔先痛痛快快吸一口气","sound":"吸气后笑着说","duration":8,"id":"28","par":"15–17","no":"28","sn":"10","start":"03:13","end":"03:21"},
+      {"file":"12-29.png","title":"船里的一小块家","caption":"“咱们造一艘飞船，就把地球缩小了搬进去。罗摩会不会也像建造者的家乡？”","alt":"圆舷窗旁，铜灯照着一盆绿萝。藤梢的一片嫩叶快碰到小地球仪了。","scene":"另一个世界的空气","location":"平原 · 乔的联想","shot":"近景 · 联想","note":"让叶子挨着小地球","sound":"船舱通风声","duration":8,"id":"29","par":"17","no":"29","sn":"10","start":"03:21","end":"03:29"},
+      {"file":"12-30.png","title":"只有两个例子","caption":"“难道宇宙里所有的聪明生灵，都得靠氧气活着？嗯，光凭这两个例子，还说不准。”","alt":"蓝皮本一边画着一颗小地球，另一边画着圆柱形的罗摩。","scene":"另一个世界的空气","location":"平原 · 乔的联想","shot":"插图 · 俯拍","note":"把大片没画过的纸留出来","sound":"轻顿一下","duration":8,"id":"30","par":"17","no":"30","sn":"10","start":"03:29","end":"03:37"},
+      {"file":"12-31.png","title":"比我们高多少","caption":"“光看这些台阶，我猜罗摩人跟咱们挺像。个头嘛，兴许比咱们高出一半。”","alt":"乔站在纸面上一条比他高的红线旁边仰头望，线的另一侧留白。","scene":"空着的那一边","location":"平原 · 乔和波瑞斯","shot":"插图 · 平视","note":"身高只用一条线来猜","sound":"乔拖长尾音","duration":7,"id":"31","par":"17","no":"31","sn":"11","start":"03:37","end":"03:44"},
+      {"file":"12-32.png","title":"你说呢","caption":"“波瑞斯，你说呢？”诺顿听了直犯嘀咕。乔这是故意逗他开口吗？","alt":"乔笑着把手里的通话器递向穿铁锈橙保温服的波瑞斯。","scene":"空着的那一边","location":"平原 · 乔和波瑞斯","shot":"双人中景 · 平视","note":"乔问完了，别急着替他回答","sound":"等上一拍","duration":6,"id":"32","par":"17–18","no":"32","sn":"11","start":"03:44","end":"03:50"},
+      {"file":"12-33.png","title":"慢半拍的回答","caption":"通信官波瑞斯·罗德里格没作声。船上人人都喜欢他，可谁也猜不透他在想什么。","alt":"波瑞斯坐着低下头，两只手搭在膝盖上。","scene":"空着的那一边","location":"平原 · 乔和波瑞斯","shot":"中景 · 侧拍","note":"先把话留在嘴边","sound":"很轻的呼吸","duration":8,"id":"33","par":"19","no":"33","sn":"11","start":"03:50","end":"03:58"},
+      {"file":"12-34.png","title":"耳机里的声音","caption":"在船上，波瑞斯守着电台，话不多，办事却最叫人放心。他身强力壮，手艺也好。","alt":"通信舱内的波瑞斯戴着耳机，一只手搭在电台的旋钮上。","scene":"为什么选他","location":"奋进号往事 · 平原","shot":"中景 · 回忆","note":"跟着手指找到小小的旋钮","sound":"微弱的电流声","duration":7,"id":"34","par":"19–22","no":"34","sn":"12","start":"03:58","end":"04:05"},
+      {"file":"12-35.png","title":"星星那一头","caption":"波瑞斯信奉第五太空基督教派。他和教友们相信，耶稣是一位来自太空的访客。","alt":"波瑞斯坐在舷窗边，望着窗外夜空中一颗明亮的星。","scene":"为什么选他","location":"奋进号往事 · 平原","shot":"中景 · 背拍","note":"只看他凝望星空，不画访客","sound":"舱内低鸣","duration":9,"id":"35","par":"20–21","no":"35","sn":"12","start":"04:05","end":"04:14"},
+      {"file":"12-36.png","title":"船长也在等","caption":"诺顿心想，自己挑中波瑞斯，多少也有点好奇吧？见了罗摩，他的信仰会更坚定，还是会动摇？","alt":"越过波瑞斯的肩膀，可以看见诺顿坐在地上，抬眼看向他。","scene":"为什么选他","location":"奋进号往事 · 平原","shot":"近景 · 过肩","note":"问话的人也有个问题要回答","sound":"回到平原的静默","duration":9,"id":"36","par":"22–23","no":"36","sn":"12","start":"04:14","end":"04:23"},
+      {"file":"12-37.png","title":"不妨再等等","caption":"“罗摩人得呼吸氧气。也许，他们真跟我们挺像。”波瑞斯慢慢地说，“再看看吧。”","alt":"波瑞斯举着电台回答，另一只手微微张开。","scene":"先去看看","location":"罗摩 · 平原边缘","shot":"中近景 · 反打","note":"让他从容接住话头","sound":"无线电轻响","duration":7,"id":"37","par":"23–24","no":"37","sn":"13","start":"04:23","end":"04:30"},
+      {"file":"12-38.png","title":"一张画像也好","caption":"“城里没准有画像、雕像，能让咱们瞧瞧他们的样子。当然，得先有罗摩人住在城里。”","alt":"纸上一只空画框倚着一座空台座，周围是晕开的蓝色。","scene":"先去看看","location":"罗摩 · 平原边缘","shot":"插图 · 想象","note":"画框和底座，全都先空着","sound":"最后一句轻一点","duration":8,"id":"38","par":"24","no":"38","sn":"13","start":"04:30","end":"04:38"},
+      {"file":"12-39.png","title":"最近的城镇","caption":"乔来了精神。“最近的城镇才八公里！”他们给那里取了个地球上的名字，叫巴黎。","alt":"纸上的一串点从台阶底部延伸到红点，红铅笔的笔尖正指着它。","scene":"先去看看","location":"罗摩 · 平原边缘","shot":"插图 · 正俯","note":"笔尖到红点就停住","sound":"笔尖轻点","duration":8,"id":"39","par":"25–27","no":"39","sn":"13","start":"04:38","end":"04:46"},
+      {"file":"12-40.png","title":"另一个八公里","caption":"去是八公里，回来也是八公里。回到这儿，还得从第一级开始，爬到那盏小灯跟前去。","alt":"诺顿站在一片光里，转身望向逐级没入黑暗的大扶梯。","scene":"还得走回来","location":"扶梯脚下 · 罗摩外景","shot":"远景 · 背拍","note":"不急着算完，回头看一眼","sound":"背带轻响","duration":8,"id":"40","par":"26–27","no":"40","sn":"14","start":"04:46","end":"04:54"},
+      {"file":"12-41.png","title":"一天的口粮","caption":"吃的、喝的，够用一整天。上面也有人照应。诺顿担心的是，回来时大家还有力气吗？","alt":"保温背包敞在灰色平原上，蓝水壶和三份纸包食物都扣在带子里。","scene":"还得走回来","location":"扶梯脚下 · 罗摩外景","shot":"特写 · 俯拍","note":"看清包里有些什么","sound":"纸包窸窣","duration":8,"id":"41","par":"27","no":"41","sn":"14","start":"04:54","end":"05:02"},
+      {"file":"12-42.png","title":"太阳可不等人","caption":"罗摩正飞向太阳。奋进号得在它到达近日点前离开。哪怕只来得及拍张照，也值得去！","alt":"左上方的太阳照亮了罗摩的一侧，圆柱的另一面隐在阴影里。","scene":"还得走回来","location":"扶梯脚下 · 罗摩外景","shot":"大远景 · 外景","note":"切到外太空，给太阳一角","sound":"静一拍","duration":10,"id":"42","par":"28","no":"42","sn":"14","start":"05:02","end":"05:12"},
+      {"file":"12-43.png","title":"还得问一个人","caption":"“劳拉，你看呢？”奋进号上，劳拉医生一直在看船长身上传回来的心跳信号。","alt":"医务室里，劳拉盯着监护屏。三行浅绿色的心电曲线平稳起伏。","scene":"蒙马特，我们来啦","location":"奋进号与平原","shot":"中景 · 切回船内","note":"让灯光落在劳拉的银发上","sound":"仪器轻响","duration":8,"id":"43","par":"29–30","no":"43","sn":"15","start":"05:12","end":"05:20"},
+      {"file":"12-44.png","title":"半小时以后","caption":"“先歇半个钟头，吃下五百卡路里的能量块。然后，你们就可以出发了。”","alt":"半块露出纸包的能量棒放在帆布包上，旁边是一只铜表，后面露出蓝色水壶。","scene":"蒙马特，我们来啦","location":"奋进号与平原","shot":"特写 · 俯拍","note":"先看表，再看打开的纸包","sound":"纸包拆开","duration":7,"id":"44","par":"31","no":"44","sn":"15","start":"05:20","end":"05:27"},
+      {"file":"12-45.png","title":"乔的巴黎","caption":"“谢谢大夫！我早就想去巴黎逛逛了。”乔乐坏了。“蒙马特，我们来啦！”","alt":"坐在台阶下的乔一手拿着能量块，一手拿着通话器，仰头大笑。","scene":"蒙马特，我们来啦","location":"奋进号与平原","shot":"近景 · 定镜","note":"最后的笑容留在扶梯脚下","sound":"一声畅快的笑","duration":7,"id":"45","par":"32","no":"45","sn":"15","start":"05:27","end":"05:34"}
+    ];
+    const byId = id => document.getElementById(id);
+    const number = n => String(n).padStart(2, '0');
+    const code = p => p.file.slice(3, -4);
+    const ratios = {"12-01.png":2.0,"12-02.png":2.0,"12-03.png":2.0,"12-04.png":2.0,"12-05.png":3.0,"12-06.png":2.0,"12-07.png":1.5,"12-08.png":1.5,"12-09.png":1.5,"12-10.png":1.5,"12-11.png":1.5,"12-12.png":2.0,"12-13.png":1.5,"12-14.png":1.5,"12-15.png":1.5,"12-16.png":2.0,"12-17.png":1.5,"12-18.png":2.0,"12-19.png":1.5,"12-20.png":1.5,"12-21.png":2.0,"12-22.png":1.5,"12-23.png":1.5,"12-24.png":2.0,"12-25.png":2.0,"12-26.png":1.5,"12-27.png":2.0,"12-28.png":1.5,"12-29.png":1.5,"12-30.png":1.5,"12-31.png":1.5,"12-32.png":2.0,"12-33.png":1.5,"12-34.png":1.5,"12-35.png":2.0,"12-36.png":1.5,"12-37.png":1.5,"12-38.png":1.5,"12-39.png":1.5,"12-40.png":2.0,"12-41.png":1.5,"12-42.png":2.0,"12-43.png":2.0,"12-44.png":1.5,"12-45.png":2.0};
+    const sceneNotes = [["先看亮着的灯，再找光落到哪儿。中间那一大段，留黑。","上一章纸上画过一次探照灯，这回让它真的亮起来。灯离光斑有三公里，脚下离弯曲的平原还有五公里。让人跟着那片光走，别在空中画一道光柱。"],["从三个小点慢慢靠近。等头盔放到脚边，再认一认人。","诺顿在第一层平台独自走了一小段，回来才和同伴继续滑下去。上一章留着一个没填的空格，到第二层平台，三个人并排坐好，读者终于可以看看第三位队员。"],["从一口轻得看不见的空气，切到一只沉下来的靴子。","在第五层平台，罗摩自转带来的重力约有平原上的一半。下去时脚步仍轻快，回望的那一刻才觉得累。船长上来时可没法把扶手倒过来滑。"],["借一页草图放缓坡度。让地球的阳光只停留一幅。","画在纸上的坡度从五比一变成一比五。诺顿想起阿兹特克神庙的旧石阶。让两个台阶接在一起，石阶上的日光忽然灭掉，人才又回到罗摩。"],["先找一道划痕，再找一个解释。两样都没找到。","诺顿觉得这里比地球上最老的建筑还古老得多，却连一点磨损都看不见。他把三条路想成施工用的通道，又怀疑是应急设施。这两个猜想都没得到证实。"],["两级，又两级。脚比眼睛先发现台阶没有了。","最后一公里，诺顿有意多用用腿，为接下来的路做准备。画面一直贴着靴子，等脚不再往下落，才抬起头。先别给平原加任何能辨认方向的东西。"],["船长仰头，镜头掉个头，从梅瑟那边往下看。","八公里是从平原到自转轴的距离。用诺顿眼里的一点灯光，换梅瑟眼里的一个人。小说让诺顿确信上面有人看着，望远镜这一端由分镜补出。"],["停顿过后换一个声音。等船长说出舞台，再让幕布出现。","船长只报了平安，梅瑟听懂了。可奋进号上的副船长还得给记者一个交代。舞台来自诺顿的比喻，帷幕只露一次，翻过去就回到扶梯下。"],["先看见冷，再听见静。最后一幅留足等回声的时间。","光只够照亮脚下这一小片。更远的平原怎样弯上去，这会儿看不真切。用一声贴身的拉链响试试周围的空间，响过以后，什么也没再传回来。"],["一口气牵出一盆绿叶。再把两个世界摆在纸上。","乔把人类飞船想成小地球。于是镜头回到船长室，熟悉的绿叶挨着地球仪。纸面上只有地球和罗摩，凭这两个例子还没法说宇宙里的生命都需要氧气。"],["红线边留块空白。乔看着波瑞斯，等他接话。","红线画的是乔的估计。他猜建造者可能比人类高出一半。这页草图只比较大致高度，长相仍然空着。把话筒递出去，听听波瑞斯愿意说到哪一步。"],["无线电把人带回船上。等画面回来，轮到诺顿问自己。","从乔递出的电台接到船上的值班室。波瑞斯信奉第五教派，平时从不劝人加入。舷窗边的背影是留给他的片刻安静。回到原地，问号落在诺顿身上。"],["一只空画框，一座空底座。红铅笔只点出方向。","波瑞斯说的是可能找到的线索。他甚至没把那些地方认定为有人住的城镇。画像和雕像都停在设想里，地图上也只留一粒红点。"],["乔算的是去程，船长还得算上回程。还有谁在赶时间？","这回八公里说的是到巴黎的单程路程。来回十六公里后，队员还要再爬扶梯。眼前有食物和水，头顶有支援，可罗摩正飞向近日点，那是它离太阳最近的地方。"],["医生说完，先低头看那块吃的。让乔的笑声收尾。","劳拉在飞船上看传回的身体数据。上一章她定训练量，这一次大家又等她点头。蒙马特是地球上巴黎的地名，乔顺口拿来开个玩笑。他们还坐在扶梯脚下。"]];
+    const ratio = plate => ratios[plate.file];
+    const lengthOf = shots => shots.reduce((sum, p) => sum + p.duration, 0);
+    const size = 3;
+    const board = byId('board');
+    const reader = byId('reader');
+    const art = byId('art');
+    const prev = byId('prev');
+    const next = byId('next');
+    const back = byId('return');
+    const overviewTitle = document.title;
+    let page = 0;
+
+    function setVoice(node, text) {
+      const parts = text.split(/(说完一句话|一点回声|等啊等……|椭圆的|卸下|大金字塔|深深吸了|探照灯|没入|一口气|跨两级|第一回|一整天|半个钟头|近日点|建造者|地球上|吸进|阿兹特克神庙|说不准|舱室|体征|副船长|收到了|一切|照计划|黑着灯|剧场|波瑞斯·罗德里格|罗德里格上尉|罗德里格|波瑞斯|乔·卡尔弗特上尉|乔·卡尔弗特|卡尔弗特上尉|蒙马特高地|蒙马特|通信官|通讯官|梅瑟少校|梅瑟|劳拉·厄恩斯特|劳拉医生|劳拉|体征传感器|体征|传感器|巴黎|探照灯|追光灯|椭圆形|光斑|光柱|光圈|光源|长影|影子|中轴区|中轴线|自转轴|第一层平台|第二层平台|第三层平台|第四层平台|第五层平台|罗摩人|阿兹特克人|阿兹特克|众神的阶梯|金字塔|第五教派|太空服|保温服|头盔|呼吸器|呼吸|氧气瓶|氧气|供氧设备|供氧|大扶梯|扶梯|阶梯|台阶|一步两级|半个小时|半小时|一个半小时|一小时半|五百卡路里|三十分钟|八公里|(?:第)?[一二三四五六七八九零两十百千万〇0-9]+(?:多|来|个)?(?:卡路里|公里|千米|米|分钟|小时|钟头|级|盏|层)|能量块|卡路里|小时|五百|最近的城镇|城镇|航海长|低下头|手指头|举起|胡萝卜片|胡萝卜|十五个钟头|风吹草动|笨笨的手|小家伙|咱们|船壳|无痛地|红边|老朋友|月球奥运会|劳拉·厄恩斯特|劳拉医生|劳拉|厄恩斯特|拉维·麦克安德鲁斯|麦克安德鲁斯中士|麦克安德鲁斯|拉维中士|拉维|超级黑猩猩公司|超级黑猩猩|黑猩猩|笨笨|小黑|小黄|小金|小棕|四只|长尾巴|小帮手|帮手|尾巴|猴子|医务官|登山员|体检表|体检|体力|负重锻炼|体能训练|锻炼|四分之三|零点六|标准重力|人造重力|一天两次|每次|一次|两次|十分钟|六小时|六个小时|半小时|一个小时|十五分钟|二十分钟|减速伞|雪橇|探照灯|工匠组|黑暗里|扶梯|第三个人|第三名|第三位|比尔|名单|第一名|第一位|船员|晚饭前|晚饭|笑起来|驾驶台|生活区|驯养员|红线|禁区|两只手|手语|手势|几百个|二点七五|两点七五|2[.]75|氧气瓶|救生艇|弃船|舱门|舱壳|诺顿真想亲自带队|可万一出了大事|奋进号开走|他挑中了二副梅瑟|万一|一直|出发|亲自|航海长|迷老电影|照应|分量|声跟着一声|往右推|差不多|排水沟|缆索铁路|科里奥利力|罗摩人|抓住|两盏头灯|一小团光|长长的|小男孩|看不见|二副|检查|大家|灯光|台阶是给人往上爬的|落在|吸一口|小腿|横档|很少|维拉德·迈伦|乔·卡尔弗特|卡尔弗特上尉|卡尔弗特|卡尔·梅瑟|梅瑟少校|迈伦中士|迈伦|第一层平台|第二层平台|第一座平台|第二座平台|第一处平台|第二处平台|三道梯子|梯磴|梯级|扶手|头灯|头盔|台阶|扶梯|平台|牵引绳|安全绳|保险绳|探险队|领队|重力|失重|氧气|气压|空气|深入黑暗|回程|来路|翻身|挥手|气闸|一条缝|一道缝|金属味|驾驶员|录音机|三角形|游泳池|停了下来|停下来|滑下去|滑下来|爬上去|爬回来|回头|回去|回来|一口气|呼吸|肩膀|两只手|头朝前|三十分之一|二十分之一|十分之一|八分之一|两秒多钟|三十多米|一百多米|一百多公斤|(?:第)?[一二三四五六七八九零两十百千〇0-9]+(?:多|来)?(?:公里|千米|公斤|毫巴|米|度|级|分钟|小时|秒钟|秒|盏|人|道|岁)|佩雷拉博士|布斯大使|齐奥尔科夫斯基|伯纳尔|戴维森教授|普莱斯博士|太空方舟|人造重力|旋转木马|一百二十度|百分之九十|两三万级|四千平方公里|二十万年前|二十万年|一百万年|一千年|一万年|十万年|几十万年|五十公里|十六公里|一公里|十公里|三公里|几公里|五十倍|五万人|几代人|几个星期|阿尔法|贝塔|伽马|北半球|南半球|中央平原|柱面海|旧曼哈顿|纽约|北京|罗马|伦敦|莫斯科|东京|巴黎|太阳系|近日点|银河系|变星|微生物|生态系统|自给自足|循环利用|自转轴|自动导航|空心圆柱|航行|星际|扶梯|尖刺|埃及王陵|考古学家|银色的小鱼|碗底|脚底|王陵|回光|黑暗|正对面|倒立|浪花|圆筒|头顶|星星|整片大地|挥手|拇指|刚才|转念一想|四周|亮着|纸一样|交织成网|俄刻阿诺斯|同卫五号|同卫5号|穿过中轴区|几百万烛光|一百多米|五分钟|四千年|一百万倍|照明弹|手电筒|保险绳|中轴区|中轴线|自转轴|圆筒形|空心圆筒|离心力|太空站|几十公里|十公里|几公里|两分钟|一百下|一百倍|两百米|一两百米|瑟尔玛·普莱斯博士|路易斯·桑德斯爵士|丹尼斯·所罗门斯|罗伯特·麦凯爵士|卡尔·梅瑟少校|卡莱尔·佩雷拉|威廉·钱·诺顿|瑟尔玛·普莱斯|路易斯·桑德斯|1[.]5秒|一百一十五岁|二十四个小时|太阳系勘探局|康拉德·泰勒|星际通信公司|杰瑞·科考夫|潘多拉主义者|潘多拉的魔盒|罗伯特·麦凯|霍华德·卡特|‘奋进’号|“奋进”号|一百一十五|一百八十度|三十个小时|二十世纪初|二十五分钟|二十四小时|卡尔·梅瑟|喷气推进器|太空勘探局|戴维森教授|普莱斯博士|普莱斯教授|桑德斯爵士|结婚纪念日|罗伯特爵士|罗摩委员会|路易斯爵士|遥控摄像机|180度|500米|一点五秒|三十小时|两个妻子|两个小时|两封家书|二十世纪|五个小时|全息影像|半个世纪|印加古国|图坦卡蒙|地球大使|布斯博士|布里斯班|幕府日本|应急开关|所罗门斯|手动开关|整整一圈|星通公司|梅瑟少校|气闸舱组|水星大使|洛威尔港|火星大使|特洛伊城|生命维持|立体影像|第一扇门|第一道门|第二扇门|第二道门|考古学家|联合行星|诺顿船长|遥控相机|遮阳面罩|麦凯爵士|一厘米|一整圈|一秒半|三十岁|五小时|五百米|休斯敦|佩雷拉|副船长|卡罗琳|印加人|吴哥窟|圆柱体|圆柱形|土卫六|地中海|地震仪|备用舱|太空服|太阳系|委员会|平行槽|戴维森|推进器|摄像机|施里曼|无线电|普莱斯|木卫三|桑德斯|气闸舱|海卫一|潘多拉|牵引绳|特洛伊|皮萨罗|科学署|科考夫|穿梭机|第一道|第三道|第二道|米尔娜|罗伯特|考古学|路易斯|十米|半圈|半米|卡尔|卡特|地球|埃及|墓室|壁龛|布斯|录像|手轮|月球|杰瑞|梅瑟|气闸|水星|法老|泰勒|火星|王陵|碉堡|穆奥|窄槽|罗摩|舵轮|诺顿|轮辋|轮辐|辐条|镜头|麦凯)/);
+      node.replaceChildren(...parts.map((part, j) => {
+        if (j % 2 === 0) return part;
+        const span = document.createElement('span');
+        span.style.whiteSpace = 'nowrap';
+        span.textContent = part;
+        return span;
+      }));
+    }
+
+    function makeShot(plate, i) {
+      const card = byId('shot-template').content.firstElementChild.cloneNode(true);
+      card.id = 'shot-' + code(plate);
+      card.querySelector('.open').href = '#' + code(plate);
+      card.querySelector('.cut').textContent = number(i + 1);
+      card.querySelector('h3').textContent = plate.title;
+      card.querySelector('.seconds').textContent = plate.duration + '″';
+      const frame = card.querySelector('.frame');
+      frame.style.setProperty('--ratio', ratio(plate));
+      if (plate.sn === '01' || location.hash === '#scene-' + plate.sn) {
+        frame.loading = 'eager';
+        frame.decoding = 'sync';
+      }
+      frame.onerror = () => { frame.onerror=null;frame.src=plate.file; };
+      frame.src = '../../../../shelf/rama/'+plate.file.replace('.png','.webp');
+      frame.alt = plate.alt || plate.title;
+      for (const field of ['note', 'sound']) card.querySelector('.' + field).textContent = plate[field];
+      setVoice(card.querySelector('.voice'), plate.caption || '');
+      card.querySelector('.lens').textContent = plate.shot;
+      return card;
+    }
+
+    function makeBoard() {
+      const time = lengthOf(plates);
+      const count = Math.ceil(plates.length / size);
+      const clock = document.createElement('span');
+      clock.textContent = Math.floor(time / 60) + '′' + number(time % 60) + '″';
+      byId('timing').replaceChildren(count + ' 场 · ' + plates.length + ' 镜', clock);
+      for (let start = 0; start < plates.length; start += size) {
+        const group = plates.slice(start, start + size);
+        const no = number(start / size + 1);
+        const scene = byId('scene-template').content.firstElementChild.cloneNode(true);
+        scene.id = 'scene-' + no;
+        scene.querySelector('.scene-no').textContent = '第 ' + no + ' 场';
+        scene.querySelector('.scene-title').textContent = group[0].scene;
+        scene.querySelector('.location').textContent = group[0].location;
+        scene.querySelector('.scene-length').textContent = lengthOf(group) + ' 秒';
+        const shots = scene.querySelector('.shots');
+        shots.style.setProperty('--columns', group.map(p => ratio(p) + 'fr').join(' '));
+        group.forEach((plate, i) => shots.append(makeShot(plate, start + i)));
+        const details = document.createElement('details');
+        details.className = 'fieldnotes';
+        const summary = document.createElement('summary');
+        summary.textContent = '场记';
+        const timecode = document.createElement('span');
+        timecode.textContent = group[0].start+' – '+group[group.length-1].end;
+        summary.append(timecode);
+        details.append(summary);
+        sceneNotes[start/size].forEach((line, n) => {
+          const text = document.createElement('p');
+          if (!n) text.className = 'cue';
+          setVoice(text, line);
+          details.append(text);
+        });
+        const go = document.createElement('a');
+        go.href = '../../#12-'+group[0].no;
+        go.textContent = '从这一场开始读';
+        details.append(go);
+        scene.append(details);
+        byId('scenes').append(scene);
+        const link = document.createElement('a');
+        link.href = '#' + scene.id;
+        link.textContent = no;
+        link.title = group[0].scene;
+        link.setAttribute('aria-label', '第 ' + no + ' 场，' + group[0].scene);
+        board.querySelector('.jump').append(link);
+      }
+    }
+
+    function show(i, updateHash = true) {
+      if (i < 0 || i >= plates.length) return;
+      page = i;
+      const plate = plates[i];
+      board.hidden = true;
+      reader.hidden = false;
+      art.src = plate.file;
+      art.alt = plate.alt || plate.title;
+      byId('caption').textContent = plate.title;
+      setVoice(byId('story'), plate.caption || '〔' + plate.sound.replace(/。$/, '') + '〕');
+      byId('scene-label').textContent = '第 ' + number(Math.floor(i / size) + 1) + ' 场　' + plate.scene;
+      byId('original').href = plate.file;
+      back.href = '#shot-' + code(plate);
+      document.title = plate.title + ' · 众神的阶梯 · 与罗摩相会';
+      byId('current').textContent = number(i + 1);
+      prev.disabled = i === 0;
+      next.disabled = i === plates.length - 1;
+      if (updateHash) history.replaceState(null, '', '#' + code(plate));
+    }
+
+    function openBookmark() {
+      const hash = location.hash.slice(1);
+      const index = plates.findIndex(plate => code(plate) === hash);
+      if (index >= 0) {
+        show(index, false);
+        window.scrollTo(0, 0);
+        return;
+      }
+      reader.hidden = true;
+      board.hidden = false;
+      document.title = overviewTitle;
+      if (hash.startsWith('shot-') || hash.startsWith('scene-')) {
+        const target = byId(hash);
+        if (target) target.scrollIntoView({ block: hash.startsWith('shot-') ? 'center' : 'start' });
+      }
+    }
+    window.addEventListener('hashchange', openBookmark);
+    byId('total').textContent = number(plates.length);
+    prev.onclick = () => show(page - 1);
+    next.onclick = () => show(page + 1);
+    document.addEventListener('keydown', e => {
+      if (reader.hidden || e.altKey || e.ctrlKey || e.metaKey || e.shiftKey) return;
+      switch (e.key) {
+        case 'ArrowLeft': case 'PageUp': show(page - 1); break;
+        case 'ArrowRight': case 'PageDown': show(page + 1); break;
+        case 'Home': show(0); break;
+        case 'End': show(plates.length - 1); break;
+        case 'Escape': back.click(); break;
+        default: return;
+      }
+      e.preventDefault();
+    });
+
+    let start = null;
+    art.addEventListener('pointerdown', e => {
+      if (!e.isPrimary || e.button !== 0) { start = null; return; }
+      art.setPointerCapture(e.pointerId);
+      start = { id: e.pointerId, x: e.clientX, y: e.clientY };
+    });
+    art.addEventListener('pointercancel', () => { start = null; });
+    art.addEventListener('pointerup', e => {
+      if (!start || start.id !== e.pointerId) return;
+      const dx = e.clientX - start.x;
+      const dy = e.clientY - start.y;
+      start = null;
+      if (Math.abs(dx) > 36 && Math.abs(dx) > 1.5 * Math.abs(dy)) {
+        show(page + (dx < 0 ? 1 : -1));
+      } else if (Math.hypot(dx, dy) < 8) {
+        const box = art.getBoundingClientRect();
+        show(page + (e.clientX < box.left + box.width / 2 ? -1 : 1));
+      }
+    });
+    makeBoard();
+    openBookmark();
+  </script>
+</body>
+</html>
