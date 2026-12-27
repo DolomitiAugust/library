@@ -84,4 +84,12 @@
 
 [从雪坡读起](https://dolomitiaugust.github.io/library/fall-of-hyperion/#F229)　·　[六页手稿](chapter-10/Fall-of-Hyperion-10.pdf)　·　[十八幅画](chapter-10/gallery.md)　·　[旁白与场记](chapter-10/continuity.md)　·　[绘制记录](chapter-10/art-direction.md)　·　[前十章原画与离线版](https://github.com/DolomitiAugust/library/releases/tag/fall-of-hyperion-10)
 
-十章共 246 镜，82 页手稿，试排 41 分 27 秒。点章名直接读，点右侧箭头选择场次。翻镜用方向键或左右轻扫。点画面放大，点「手稿」按页翻阅。查找、镜头对照和下载在右上角的「···」里。书签保存在当前浏览器。
+## [第十一章　九十分钟](chapter-11/README.md)
+
+[![晨光下的杰克镇](chapter-11/images/F256.webp)](https://dolomitiaugust.github.io/library/fall-of-hyperion/#F247)
+
+回程的邮船上，赛文把西塞罗酒吧的圆窗画了下来。回到议会再看表，这一趟才用了九十分钟。
+
+[从梦醒读起](https://dolomitiaugust.github.io/library/fall-of-hyperion/#F247)　·　[十二页手稿](chapter-11/Fall-of-Hyperion-11.pdf)　·　[三十六幅画](chapter-11/gallery.md)　·　[旁白与场记](chapter-11/continuity.md)　·　[绘制记录](chapter-11/art-direction.md)　·　[前十一章原画与离线版](https://github.com/DolomitiAugust/library/releases/tag/fall-of-hyperion-11)
+
+十一章共 282 镜，94 页手稿，试排 48 分 02 秒。点章名直接读，点右侧箭头选择场次。翻镜用方向键或左右轻扫。点画面放大，点「手稿」按页翻阅。查找、镜头对照和下载在右上角的「···」里。书签保存在当前浏览器。
