@@ -4,7 +4,7 @@
 
 [![画页预览，门边的两道身影和被沿的三针黄线](images/D002.png)](gallery.md)
 
-**[在线翻阅](https://dolomitiaugust.github.io/library/dune/01-dune/)**　·　[从《土地在呼吸》开始](https://dolomitiaugust.github.io/library/dune/01-dune/#D181)　·　[人物与画风](art-direction.md)　·　[开篇十二幅](first-batch.md)
+**[在线翻阅](https://dolomitiaugust.github.io/library/dune/01-dune/)**　·　[从《岩石后面的笑声》开始](https://dolomitiaugust.github.io/library/dune/01-dune/#D187)　·　[人物与画风](art-direction.md)　·　[开篇十二幅](first-batch.md)
 
 以弗兰克·赫伯特《沙丘六部曲》中潘振华译的第一本《沙丘》为底本。三卷共 48 个叙事单元，按题记划分。这里的编号和小标题为插画编排所加。
 
@@ -68,9 +68,11 @@
 
 [第三十八组《土地在呼吸》](gallery.md#batch-38)回到烈日下。凯恩斯轻轻挖着沙，听见父亲又给他讲起了草根怎样留住水。眼前那丛草消失后，一只沙鹰落在了他手边。
 
+[第三十九组《岩石后面的笑声》](gallery.md#batch-39)里，保罗好不容易爬上岩缝，才发现早有人在上面等他。翻到[第一百九十一镜](https://dolomitiaugust.github.io/library/dune/01-dune/#D191)，点「对照」，可以看看他在卡拉丹做过的那个梦。
+
 [人物造型修订](art-direction.md#cast)　前文有 53 幅按电影的角色造型重新绘制。[按镜号查看](prompts-30.md)。
 
-正文共 320 幅，另有本册扉页 1 幅、卷首 3 幅、卷末图鉴 12 幅。共计划 336 幅，第一卷正文 D001–D137 已绘完，第二卷已绘至 D186，余下 150 幅待绘。
+正文共 320 幅，另有本册扉页 1 幅、卷首 3 幅、卷末图鉴 12 幅。共计划 336 幅，第一卷正文 D001–D137 已绘完，第二卷已绘至 D193，余下 143 幅待绘。
 
 **全书索引**　[65 批分镜与卷内定位](storyboard.md) · [连续性手册](continuity.md) · [16 幅扉页与图鉴](extras.md)　以下链接涉及完整情节。
 
@@ -80,7 +82,7 @@
 | [卷二　穆阿迪布](vol-02.md) | 23–37 | D138–D238 | 29–49 | 101 |
 | [卷三　先知](vol-03.md) | 38–48 | D239–D320 | 50–65 | 82 |
 
-[阅读页](index.html) 和同级 images 目录保存在一起即可离线翻页、搜索场景、按批次查看或导出清单。在 GitHub 可直接看[一百八十六幅画](gallery.md)，以及[《卡拉丹的清晨》](boards-02.md)、[《戈姆刺》](boards-03.md)、[《桌上的星球》](boards-04.md)、[《老师也会流泪》](boards-05.md)、[《训练室里的乐声》](boards-06.md)、[《掌心里的书》](boards-07.md)、[《父亲的雨天》](boards-08.md)、[《拆箱的第一天》](boards-09.md)、[《二十棵枣椰树》](boards-10.md)、[《不能动的房间》](boards-11.md)、[《不该存在的花园》](boards-12.md)、[《控制塔下》](boards-13.md)、[《长桌上的沙漠》](boards-14.md)、[《清晨的收露人》](boards-15.md)、[《早餐前的秘密》](boards-16.md)、[《第一次看见沙虫》](boards-17.md)、[《一杯水的晚宴》](boards-20.md)、[《一把有椅套的椅子》](boards-22.md)、[《夜班结束以前》](boards-23.md)、[《被带往夜色深处》](boards-24.md)、[《藏在座位下的东西》](boards-25.md)、[《公爵想起的风筝》](boards-26.md)、[《帐篷里的一滴水》](boards-27.md)、[《把门开在沙子里》](boards-29.md)、[《掌心的小信使》](boards-30.md)、[《实验站的灯》](boards-31.md)、[《没有椅子的会客室》](boards-33.md)、[《背包被埋住了》](boards-34.md)、[《哥尼还有一把琴》](boards-36.md)、[《沙丘也会打鼓》](boards-37.md)与[《土地在呼吸》](boards-38.md)的分镜手稿。
+[阅读页](index.html) 和同级 images 目录保存在一起即可离线翻页、搜索场景、按批次查看或导出清单。在 GitHub 可直接看[一百九十三幅画](gallery.md)，以及[《卡拉丹的清晨》](boards-02.md)、[《戈姆刺》](boards-03.md)、[《桌上的星球》](boards-04.md)、[《老师也会流泪》](boards-05.md)、[《训练室里的乐声》](boards-06.md)、[《掌心里的书》](boards-07.md)、[《父亲的雨天》](boards-08.md)、[《拆箱的第一天》](boards-09.md)、[《二十棵枣椰树》](boards-10.md)、[《不能动的房间》](boards-11.md)、[《不该存在的花园》](boards-12.md)、[《控制塔下》](boards-13.md)、[《长桌上的沙漠》](boards-14.md)、[《清晨的收露人》](boards-15.md)、[《早餐前的秘密》](boards-16.md)、[《第一次看见沙虫》](boards-17.md)、[《一杯水的晚宴》](boards-20.md)、[《一把有椅套的椅子》](boards-22.md)、[《夜班结束以前》](boards-23.md)、[《被带往夜色深处》](boards-24.md)、[《藏在座位下的东西》](boards-25.md)、[《公爵想起的风筝》](boards-26.md)、[《帐篷里的一滴水》](boards-27.md)、[《把门开在沙子里》](boards-29.md)、[《掌心的小信使》](boards-30.md)、[《实验站的灯》](boards-31.md)、[《没有椅子的会客室》](boards-33.md)、[《背包被埋住了》](boards-34.md)、[《哥尼还有一把琴》](boards-36.md)、[《沙丘也会打鼓》](boards-37.md)、[《土地在呼吸》](boards-38.md)与[《岩石后面的笑声》](boards-39.md)的分镜手稿。
 
 ## 绘本的画法
 
