@@ -1,8 +1,8 @@
 # 逐章分镜 · 与罗摩相会
 
-[插画计划](README.md)　·　[第一章旁白与场记](first-batch.md)　·　[第一章成图](gallery.md)　·　[第二章成图](chapter-02.md)　·　[第三章成图](chapter-03.md)　·　[第四章成图](chapter-04.md)　·　[第五章成图](chapter-05.md)　·　[第六章成图](chapter-06.md)　·　[第七章成图](chapter-07.md)　·　[第八章成图](chapter-08.md)　·　[第九章成图](chapter-09.md)　·　[第十章成图](chapter-10.md)　·　[第十一章成图](chapter-11.md)　·　[第十二章成图](chapter-12.md)　·　[第十三章成图](chapter-13.md)
+[插画计划](README.md)　·　[第一章旁白与场记](first-batch.md)　·　[第一章成图](gallery.md)　·　[第二章成图](chapter-02.md)　·　[第三章成图](chapter-03.md)　·　[第四章成图](chapter-04.md)　·　[第五章成图](chapter-05.md)　·　[第六章成图](chapter-06.md)　·　[第七章成图](chapter-07.md)　·　[第八章成图](chapter-08.md)　·　[第九章成图](chapter-09.md)　·　[第十章成图](chapter-10.md)　·　[第十一章成图](chapter-11.md)　·　[第十二章成图](chapter-12.md)　·　[第十三章成图](chapter-13.md)　·　[第十四章成图](chapter-14.md)
 
-**以下含全书情节。** 共 35 批、600 个正文镜头。每行是一个镜头，回用前文原画的镜头另作注明，按书内出现的顺序编号。勾选表示成图已核对。封面在表末单列。
+**以下含全书情节。** 共 35 批、645 个正文镜头。每行是一个镜头，回用前文原画的镜头另作注明，按书内出现的顺序编号。勾选表示成图已核对。封面在表末单列。
 
 **如何定位**　以这版 46 章中文 EPUB 为准。每章从章标题后第一个非空正文段开始计数，小段对话也算一段。章内范围用于回读上下文。第 1 章文件为 `text/part0002.html`，第 46 章为 `text/part0047.html`。不同版本可按章名和事件定位。
 
@@ -554,9 +554,56 @@
 
 ### 第 14 章　风暴警告
 
-- [ ] `14-01`　段 4–6　委员会传看巴黎的照片，整齐的楼块没有窗和门。
-- [ ] `14-02`　段 7–9　照片放大，地上的细槽一路伸进墙里。
-- [ ] `14-03`　段 26–32　类比小图：烤阿拉斯加外热里冷，和受热的罗摩剖面对照。
+[导演分镜手稿](output/pdf/storm-storyboard.pdf)　·　[旁白与场记](chapter-14-script.md)　·　16 场 48 镜
+
+- [x] [`14-01`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch14/14-01.png)　镜 01　段 1　蓝白色地球悬在月面上方，远处一个发着金光的玻璃穹顶里，几个人围坐在桌边。
+- [x] [`14-02`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch14/14-02.png)　镜 02　段 1　布斯穿赤褐色立领上衣，转过脸，把短铅笔举到圆眼镜旁边。
+- [x] [`14-03`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch14/14-03.png)　镜 03　段 1　地球书房的树影下，白发的佩雷拉皱起眉，指头紧按桌上的一叠纸。
+- [x] [`14-04`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch14/14-04.png)　镜 04　段 1–2　两把红椅子并排空着，话筒旁的蓝皮本都还合着。
+- [x] [`14-05`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch14/14-05.png)　镜 05　段 1、3　普莱斯围着黄围巾，手里摊开几张照片，第一张上有许多小方块。
+- [x] [`14-06`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch14/14-06.png)　镜 06　段 3　阳光照着干燥的海床和残墙，普莱斯正用小刷子轻扫陶罐旁的沙土。
+- [x] [`14-07`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch14/14-07.png)　镜 07　段 4　蓝色圆盘边缘均匀分布着三个红点，各有一条细虚线连到圆心。
+- [x] [`14-08`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch14/14-08.png)　镜 08　段 4–5　本子上，红点线从台阶边经过直谷，拐向铅笔尖所指的一小群方块。
+- [x] [`14-09`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch14/14-09.png)　镜 09　段 5　从中轴俯瞰巴黎，几百座一样高的灰色方块排成一片，宽街在其间交错。
+- [x] [`14-10`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch14/14-10.png)　镜 10　段 6　诺顿和两名队员站在没有门窗的巨墙前，三条细长的影子拖到街上。
+- [x] [`14-11`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch14/14-11.png)　镜 11　段 6　从墙角仰望，探照灯照亮了立方体的一面，两边的方楼一样高。
+- [x] [`14-12`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch14/14-12.png)　镜 12　段 6　光斑扫过墙脚，墙面沿一道圆弧平滑地过渡到地面，看不到接缝。
+- [x] [`14-13`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch14/14-13.png)　镜 13　段 7–8　街面中央有一道细细的暗槽，两侧分支弯向一座座建筑。
+- [x] [`14-14`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch14/14-14.png)　镜 14　段 8　一只深蓝色登山靴停在笔直的窄槽边，槽中空无一物。
+- [x] [`14-15`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch14/14-15.png)　镜 15　段 8　一条直槽一路通到圆滑的墙根，墙面仍然封得严严实实。
+- [x] [`14-16`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch14/14-16.png)　镜 16　段 8　阳光穿过梧桐树，一辆红色有轨电车正沿石板路上的钢轨驶向车站。
+- [x] [`14-17`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch14/14-17.png)　镜 17　段 9　乘客提着包走下电车，一位母亲牵着孩子沿树荫下的人行道往家走。
+- [x] [`14-18`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch14/14-18.png)　镜 18　段 7–9　蓝皮本上画着一名工人推着比自己还高的木箱，沿轨道驶向仓库。
+- [x] [`14-19`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch14/14-19.png)　镜 19　段 10–12　戴地球徽章的麦凯一手拿着相片，另一手抬起食指。
+- [x] [`14-20`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch14/14-20.png)　镜 20　段 13　光圈落在一堵巨大的灰墙上，诺顿仰头，把手掌贴在光滑的墙面上。
+- [x] [`14-21`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch14/14-21.png)　镜 21　段 14　从普莱斯肩后望去，麦凯举起拳头，桌上摊着方块建筑的照片。
+- [x] [`14-22`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch14/14-22.png)　镜 22　段 15　普莱斯的手放在照片和蓝皮本上，朝麦凯轻轻摇头。
+- [x] [`14-23`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch14/14-23.png)　镜 23　段 16　戴方框眼镜、穿赭黄色外套的所罗门斯倾身向前，兴奋地举起一根食指。
+- [x] [`14-24`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch14/14-24.png)　镜 24　段 17　赭黄色袖口上方的食指还举着，布斯睁大眼睛，铅笔尖停在下巴旁。
+- [x] [`14-25`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch14/14-25.png)　镜 25　段 18　一架铜制显微镜完整地包在透明密封袋里，袋口压出一道宽边。
+- [x] [`14-26`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch14/14-26.png)　镜 26　段 18　一艘军舰从船头到船尾都包了起来，码头旁站着一个小小的人影。
+- [x] [`14-27`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch14/14-27.png)　镜 27　段 18　地下库房两侧摆满封好的藏品，灯光落在一个看不清里面装了什么的包裹上。
+- [x] [`14-28`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch14/14-28.png)　镜 28　段 19　桌面上，佩雷拉卷起袖口的手指正敲在几页纸上，旁边是黄铅笔和话筒。
+- [x] [`14-29`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch14/14-29.png)　镜 29　段 20　佩雷拉穿着蓝背心，从会议桌旁探出身来，伸手示意大家停一停。
+- [x] [`14-30`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch14/14-30.png)　镜 30　段 21　布斯把铅笔放在本子上，向佩雷拉摊开手掌。
+- [x] [`14-31`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch14/14-31.png)　镜 31　段 22　窗边的小架子上立着五只空玻璃管，后面是柱面海的照片。
+- [x] [`14-32`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch14/14-32.png)　镜 32　段 22　阳光直射停在罗摩上的“奋进”号，船身和支脚投下长长的影子。
+- [x] [`14-33`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch14/14-33.png)　镜 33　段 23　星图旁，一小股细沙从铜沙漏的上半部流下来，下半部已经堆成了山。
+- [x] [`14-34`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch14/14-34.png)　镜 34　段 24　在细长的椭圆光斑里，三个小人背着行囊走向平原深处。
+- [x] [`14-35`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch14/14-35.png)　镜 35　段 24　巨大的阿尔法扶梯脚下，队员正搬动几只箱子和卷起的行李。
+- [x] [`14-36`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch14/14-36.png)　镜 36　段 24–25　本子上从台阶分出两条红色虚线，一枚蓝棋子靠近水边，另一枚黄棋子在另一条路上。
+- [x] [`14-37`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch14/14-37.png)　镜 37　段 25　一只手按着铜怀表的边缘，表针朝上，纸上用红铅笔绕表盘画了一圈。
+- [x] [`14-38`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch14/14-38.png)　镜 38　段 26　星图上，代表罗摩的小圆柱已经飞进金星的轨道。
+- [x] [`14-39`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch14/14-39.png)　镜 39　段 26　太阳晒着圆柱向阳的一侧，背面的金属处在深蓝阴影里。
+- [x] [`14-40`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch14/14-40.png)　镜 40　段 27　寒冷的星际空间中，暗淡的小圆筒离每一颗星都很远。
+- [x] [`14-41`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch14/14-41.png)　镜 41　段 27　翻开的本子上画着罗摩的厚壁，向阳的外缘是金色的，内沿却泛着冷蓝。
+- [x] [`14-42`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch14/14-42.png)　镜 42　段 26–27　暗淡的蓝白色冰环绕过黑漆漆的中轴，一直延伸到头顶。
+- [x] [`14-43`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch14/14-43.png)　镜 43　段 28　佩雷拉仰头回想，双手在胸前比出一个小小的圆顶。
+- [x] [`14-44`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch14/14-44.png)　镜 44　段 29　麦凯扭过头，嘴角露出一点笑意，蓝领带边别着地球胸针。
+- [x] [`14-45`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch14/14-45.png)　镜 45　段 28–30　银匙旁摆着切开的烤阿拉斯加，焦黄的蛋白霜下面藏着一大团冰激凌。
+- [x] [`14-46`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch14/14-46.png)　镜 46　段 30　纸上的红色曲线开始很平，到右端突然往上拐。
+- [x] [`14-47`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch14/14-47.png)　镜 47　段 30–31　布斯双手压在桌边，身子向前，蓝皮本上的铅笔纹丝不动。
+- [x] [`14-48`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch14/14-48.png)　镜 48　段 32　佩雷拉的脸靠近话筒，一双眼睛直视前方，身后是安静的月面。
 
 ## 第 12 批　海边
 

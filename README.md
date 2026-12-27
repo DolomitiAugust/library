@@ -20,9 +20,9 @@
 
 **第一部　[与罗摩相会](rama/01-rendezvous-with-rama/README.md)**　阿瑟·克拉克
 
-《太空卫士》《入侵者》《罗摩和悉多》《会合》《首次出舱》《委员会》《两个妻子》《穿过中轴区》《勘察》《深入黑暗》《男人、女人和猴子》《众神的阶梯》《罗摩平原》共 459 镜，配中文旁白和导演手记。
+《太空卫士》《入侵者》《罗摩和悉多》《会合》《首次出舱》《委员会》《两个妻子》《穿过中轴区》《勘察》《深入黑暗》《男人、女人和猴子》《众神的阶梯》《罗摩平原》《风暴警告》共 507 镜，配中文旁白和导演手记。
 
-- [在线翻页](https://dolomitiaugust.github.io/library/rama/01-rendezvous-with-rama/) · [从第十三章开始](https://dolomitiaugust.github.io/library/rama/01-rendezvous-with-rama/#13-01)
+- [在线翻页](https://dolomitiaugust.github.io/library/rama/01-rendezvous-with-rama/) · [从第十四章开始](https://dolomitiaugust.github.io/library/rama/01-rendezvous-with-rama/#14-01)
 - [第一章《太空卫士》](rama/01-rendezvous-with-rama/gallery.md) · [六页导演手稿](rama/01-rendezvous-with-rama/output/pdf/spaceguard-storyboard.pdf)
 - [第二章《入侵者》](rama/01-rendezvous-with-rama/chapter-02.md) · [九页导演手稿](rama/01-rendezvous-with-rama/output/pdf/intruder-storyboard.pdf) · [旁白与场记](rama/01-rendezvous-with-rama/chapter-02-script.md)
 - [第三章《罗摩和悉多》](rama/01-rendezvous-with-rama/chapter-03.md) · [八页导演手稿](rama/01-rendezvous-with-rama/output/pdf/rama-sita-storyboard.pdf) · [旁白与场记](rama/01-rendezvous-with-rama/chapter-03-script.md)
@@ -36,6 +36,7 @@
 - [第十一章《男人、女人和猴子》](rama/01-rendezvous-with-rama/chapter-11.md) · [十四页导演手稿](rama/01-rendezvous-with-rama/output/pdf/crew-storyboard.pdf) · [旁白与场记](rama/01-rendezvous-with-rama/chapter-11-script.md)
 - [第十二章《众神的阶梯》](rama/01-rendezvous-with-rama/chapter-12.md) · [十五页导演手稿](rama/01-rendezvous-with-rama/output/pdf/stair-storyboard.pdf) · [旁白与场记](rama/01-rendezvous-with-rama/chapter-12-script.md)
 - [第十三章《罗摩平原》](rama/01-rendezvous-with-rama/chapter-13.md) · [十六页导演手稿](rama/01-rendezvous-with-rama/output/pdf/plain-storyboard.pdf) · [旁白与场记](rama/01-rendezvous-with-rama/chapter-13-script.md)
+- [第十四章《风暴警告》](rama/01-rendezvous-with-rama/chapter-14.md) · [十六页导演手稿](rama/01-rendezvous-with-rama/output/pdf/storm-storyboard.pdf) · [旁白与场记](rama/01-rendezvous-with-rama/chapter-14-script.md)
 - [全书分镜与制作进度](rama/01-rendezvous-with-rama/storyboard.md)（含后续情节）
 
 ## 沙丘系列
