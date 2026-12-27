@@ -2,9 +2,9 @@
 
 阿瑟·克拉克　·　罗摩系列第一部　·　46 章
 
-**[在线阅读《深入黑暗》](https://dolomitiaugust.github.io/library/rama/01-rendezvous-with-rama/#10-01)**　·　[从第一章开始](https://dolomitiaugust.github.io/library/rama/01-rendezvous-with-rama/#01-01)　·　[全部章节分镜](storyboard.md)（含剧透）
+**[在线阅读《男人、女人和猴子》](https://dolomitiaugust.github.io/library/rama/01-rendezvous-with-rama/#11-01)**　·　[从第一章开始](https://dolomitiaugust.github.io/library/rama/01-rendezvous-with-rama/#01-01)　·　[全部章节分镜](storyboard.md)（含剧透）
 
-[![梅瑟、乔和迈伦顺着扶手滑进黑暗](../../shelf/rama/10-33.webp)](https://dolomitiaugust.github.io/library/rama/01-rendezvous-with-rama/#10-01)
+[![小金把手搭在诺顿船长的衣袖上](../../shelf/rama/11-36.webp)](https://dolomitiaugust.github.io/library/rama/01-rendezvous-with-rama/#11-01)
 
 | 章节 | 分镜 | 手稿 PDF | 制作记录 |
 |---|---|---|---|
@@ -18,10 +18,11 @@
 | [第八章　穿过中轴区](chapter-08.md) | 11 场 33 镜 | [11 页](output/pdf/axis-storyboard.pdf) | [旁白与场记](chapter-08-script.md) · [画风与道具](chapter-08-art.md) |
 | [第九章　勘察](chapter-09.md) | 17 场 51 镜 | [17 页](output/pdf/survey-storyboard.pdf) | [旁白与场记](chapter-09-script.md) · [画风与道具](chapter-09-art.md) |
 | [第十章　深入黑暗](chapter-10.md) | 16 场 48 镜 | [16 页](output/pdf/descent-storyboard.pdf) | [旁白与场记](chapter-10-script.md) · [画风与道具](chapter-10-art.md) |
+| [第十一章　男人、女人和猴子](chapter-11.md) | 14 场 42 镜 | [14 页](output/pdf/crew-storyboard.pdf) | [旁白与场记](chapter-11-script.md) · [画风与道具](chapter-11-art.md) |
 
 阅读时点画面两侧或用左右键翻页，手机可滑动。点页码选镜头，点“导演手记”查看取景、音效和整章手稿。旁白据小说改写，声效以文字标注。
 
-**已完成 324 镜**，共 321 幅独立原画。全书暂按 35 批、477 镜和 1 幅封面规划。下一章是第 11 章《男人、女人和猴子》。
+**已完成 366 镜**，共 363 幅独立原画。全书暂按 35 批、516 镜和 1 幅封面规划。下一章是第 12 章《众神的阶梯》。
 
 ## 画面怎么讲故事
 
@@ -36,14 +37,14 @@
 |---|---|---:|
 | 1–5 | 天空里的陌生来客 | 129 |
 | 6–10 | 第一道门后 | 195 |
-| 11–15 | 阶梯、平原和海岸 | 21 |
+| 11–15 | 阶梯、平原和海岸 | 60 |
 | 16–20 | 罗摩的清晨 | 19 |
 | 21–25 | 渡海与试飞 | 23 |
 | 26–30 | 南端的冒险 | 25 |
 | 31–36 | 营救与新发现 | 26 |
 | 37–41 | 迫近的危机 | 17 |
 | 42–46 | 最后一次探访 | 22 |
-| **合计** | **46 章** | **477** |
+| **合计** | **46 章** | **516** |
 
 选图时给需要“等待”的段落留空间。比如第 5 章，手轮陷在墙里、被拉出来、转不动、换方向、门缝亮起，这组动作必须能按顺序认出来。遇到会议场景，只画能帮助理解新发现的物件或人物反应。
 

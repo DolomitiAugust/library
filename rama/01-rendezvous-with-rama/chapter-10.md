@@ -361,3 +361,5 @@
 ---
 
 [第九章　勘察](chapter-09.md)　·　[回到目录](README.md)
+
+[接着读第十一章《男人、女人和猴子》](chapter-11.md)　·　[在线翻页](https://dolomitiaugust.github.io/library/rama/01-rendezvous-with-rama/#11-01)
