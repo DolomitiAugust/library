@@ -2,9 +2,9 @@
 
 阿瑟·克拉克　·　罗摩系列第一部　·　46 章
 
-**[在线阅读《黎明》](https://dolomitiaugust.github.io/library/rama/01-rendezvous-with-rama/#18-01)**　·　[从第一章开始](https://dolomitiaugust.github.io/library/rama/01-rendezvous-with-rama/#01-01)　·　[全部章节分镜](storyboard.md)（含剧透）
+**[在线阅读《水星警告》](https://dolomitiaugust.github.io/library/rama/01-rendezvous-with-rama/#19-01)**　·　[从第一章开始](https://dolomitiaugust.github.io/library/rama/01-rendezvous-with-rama/#01-01)　·　[全部章节分镜](storyboard.md)（含剧透）
 
-[![蓝色的柱面海绕成一整圈，六道灯带隔海相对](../../shelf/rama/18-19.webp)](https://dolomitiaugust.github.io/library/rama/01-rendezvous-with-rama/#18-01)
+[![水星上，货箱从金色的电磁发射架飞向太空](../../shelf/rama/19-27.webp)](https://dolomitiaugust.github.io/library/rama/01-rendezvous-with-rama/#19-01)
 
 | 章节 | 分镜 | 手稿 PDF | 制作记录 |
 |---|---|---|---|
@@ -26,10 +26,11 @@
 | [第十六章　凯阿拉凯夸湾](chapter-16.md) | 18 场 54 镜 | [18 页](output/pdf/bay-storyboard.pdf) | [旁白与场记](chapter-16-script.md) · [画风与道具](chapter-16-art.md) |
 | [第十七章　春天](chapter-17.md) | 18 场 54 镜 | [18 页](output/pdf/spring-storyboard.pdf) | [旁白与场记](chapter-17-script.md) · [画风与道具](chapter-17-art.md) |
 | [第十八章　黎明](chapter-18.md) | 20 场 60 镜 | [20 页](output/pdf/dawn-storyboard.pdf) | [旁白与场记](chapter-18-script.md) · [画风与道具](chapter-18-art.md) |
+| [第十九章　水星警告](chapter-19.md) | 20 场 60 镜 | [20 页](output/pdf/mercury-storyboard.pdf) | [旁白与场记](chapter-19-script.md) · [画风与道具](chapter-19-art.md) |
 
 阅读时点画面两侧或用左右键翻页，手机可滑动。点页码选镜头，点“导演手记”查看取景、音效和整章手稿。旁白据小说改写，声效以文字标注。
 
-**已完成 723 镜**，共 720 幅独立原画。全书暂按 35 批、841 镜和 1 幅封面规划。下一章是第 19 章《水星警告》。
+**已完成 783 镜**，共 780 幅独立原画。全书暂按 35 批、898 镜和 1 幅封面规划。下一章是第 20 章《启示录》。
 
 ## 画面怎么讲故事
 
@@ -45,13 +46,13 @@
 | 1–5 | 天空里的陌生来客 | 129 |
 | 6–10 | 第一道门后 | 195 |
 | 11–15 | 阶梯、平原和海岸 | 231 |
-| 16–20 | 罗摩的清晨 | 173 |
+| 16–20 | 罗摩的清晨 | 230 |
 | 21–25 | 渡海与试飞 | 23 |
 | 26–30 | 南端的冒险 | 25 |
 | 31–36 | 营救与新发现 | 26 |
 | 37–41 | 迫近的危机 | 17 |
 | 42–46 | 最后一次探访 | 22 |
-| **合计** | **46 章** | **841** |
+| **合计** | **46 章** | **898** |
 
 选图时给需要“等待”的段落留空间。比如第 5 章，手轮陷在墙里、被拉出来、转不动、换方向、门缝亮起，这组动作必须能按顺序认出来。遇到会议场景，只画能帮助理解新发现的物件或人物反应。
 

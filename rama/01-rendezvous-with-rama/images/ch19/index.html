@@ -1,0 +1,619 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f8f3e6">
+  <title>水星警告 · 分镜手稿 · 与罗摩相会</title>
+  <style>
+    :root {
+      --paper: #f8f3e6;
+      --ink: #21333e;
+      --accent: #993e2e;
+      --muted: #5f6056;
+      --rule: #bcb39e;
+      --kai: KaiTi, STKaiti, "Kaiti SC", Kai, "楷体", "Noto Serif CJK SC", SimSun, serif;
+      --pen: STXingkai, "华文行楷", Xingkai, var(--kai);
+      --edge: clamp(12px, 2.2vmin, 28px);
+    }
+    * { box-sizing: border-box; }
+    [hidden] { display: none !important; }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: "Songti SC", STSong, SimSun, serif;
+    }
+    h1, h2, h3, p { margin: 0; font-weight: 400; }
+    a { color: inherit; text-decoration: none; }
+    a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+    .figures { font: 16px/1.25 Georgia, "Times New Roman", serif; font-variant-numeric: tabular-nums; }
+    .fine { color: var(--muted); font: 15px/1.65 var(--kai); }
+    .action {
+      display: inline-flex;
+      gap: .6em;
+      align-items: center;
+      min-height: 42px;
+      color: var(--accent);
+      font: 18px/1.2 var(--kai);
+    }
+    .action::after { content: "→"; font-family: Georgia, serif; }
+    .action:hover, .jump a:hover { text-decoration: underline; text-underline-offset: .25em; }
+    #board {
+      max-width: 1480px;
+      margin: auto;
+      padding: clamp(18px, 3.6vw, 52px) max(4vw, env(safe-area-inset-right), 16px)
+               max(22px, env(safe-area-inset-bottom)) max(4vw, env(safe-area-inset-left), 16px);
+    }
+    .mast, .row, .scene-head, .shot-heading, footer, .reader-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .book { letter-spacing: .1em; }
+    .mast h1 {
+      display: flex;
+      align-items: center;
+      gap: .42em;
+      margin: .08em 0 .18em;
+      font: clamp(40px, 5vw, 64px)/1.15 var(--pen);
+      letter-spacing: .04em;
+      white-space: nowrap;
+    }
+    .stamp {
+      display: inline-block;
+      padding: .22em .18em .18em .27em;
+      color: var(--accent);
+      border: 1.5px solid;
+      border-radius: 3px 2px 4px 2px;
+      transform: rotate(-4deg);
+      font: clamp(15px, 1.55vw, 20px)/1.12 var(--kai);
+      letter-spacing: .1em;
+    }
+    .summary { text-align: right; }
+    .summary .action { font-size: 20px; }
+    .row { border-bottom: 1.5px solid var(--ink); padding-bottom: 8px; }
+    .jump { display: flex; align-items: center; gap: 2px; }
+    .jump a {
+      display: grid;
+      place-items: center;
+      width: clamp(39px, 3.1vw, 47px);
+      height: 40px;
+      color: var(--accent);
+    }
+    .scene { padding: clamp(24px, 2.5vw, 36px) 0 clamp(32px, 3vw, 48px); }
+    .scene + .scene { border-top: 1px solid var(--rule); }
+    .scene-head { margin-bottom: 18px; }
+    .scene-head h2 { font: clamp(25px, 2.4vw, 32px)/1.25 var(--kai); }
+    .scene-no { font-size: 18px; color: var(--accent); margin-right: .9em; white-space: nowrap; }
+    .where { text-align: right; font-size: 16px; }
+    .scene-length { white-space: nowrap; margin-left: 1em; }
+    .shots {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      column-gap: clamp(18px, 2vw, 34px);
+    }
+    .shot { min-width: 0; scroll-margin: 16px; }
+    .open { display: block; }
+    .shot-heading { margin-bottom: 9px; gap: 8px; align-items: baseline; }
+    .shot-heading h3 { flex: 1; font: clamp(17px, 1.5vw, 21px)/1.4 var(--kai); }
+    .cut { color: var(--accent); font-size: 18px; font-style: italic; }
+    .seconds { color: var(--muted); font-size: 15px; white-space: nowrap; }
+    .frame {
+      display: block;
+      width: 100%;
+      aspect-ratio: 3 / 2;
+      object-fit: contain;
+      background: #eae4d5;
+      outline: 1px solid #7c70574d;
+      outline-offset: -1px;
+    }
+    .open:hover .frame, .shot:target .frame { outline: 2px solid var(--accent); outline-offset: 2px; }
+    .voice {
+      padding: .65em 0;
+      font: clamp(18px, 1.45vw, 21px)/1.55 var(--kai);
+      text-wrap: pretty;
+    }
+    .margins { border-top: 1px dashed var(--rule); padding-top: .55em; }
+    .direction { color: var(--accent); font: clamp(19px, 1.6vw, 23px)/1.38 var(--pen); }
+    .lens { margin-right: .72em; font: 16px/1.5 var(--kai); }
+    .sound { margin-top: .24em; font-size: 16px; }
+    .sound::before { content: "声"; margin-right: .6em; color: var(--accent); }
+    footer .action { white-space: nowrap; }
+    footer { border-top: 1px solid var(--ink); padding-top: 8px; }
+    @supports (grid-template-rows: subgrid) {
+      .shot { display: grid; grid-row: span 3; grid-template-rows: subgrid; }
+      .open { align-self: end; }
+    }
+    @media (min-width: 1120px) {
+      .shots { grid-template-columns: var(--columns); }
+      .frame { aspect-ratio: var(--ratio); }
+    }
+    @media (max-width: 840px) {
+      .row { flex-wrap: wrap; gap: 4px; }
+      .jump { width: 100%; justify-content: space-between; }
+      .jump a { min-width: 0; flex: 1; height: 44px; }
+      .where { max-width: 48%; }
+    }
+    @media screen and (max-width: 740px) {
+      .shots { display: block; }
+      .shot { display: block; }
+      .shot + .shot { margin-top: 30px; }
+      .shot-heading h3 { font-size: 20px; }
+      .frame { aspect-ratio: var(--ratio); max-height: 72svh; }
+      .voice:empty { padding: .36em 0; }
+      .scene-head { display: block; }
+      .where { max-width: none; text-align: left; margin-top: 4px; }
+      .direction { font-size: 21px; }
+      footer { display: block; }
+    }
+    @media screen and (max-width: 540px) {
+      .mast { align-items: flex-start; gap: 4px; }
+      .mast h1 { gap: .24em; font-size: clamp(28px, 8.6vw, 46px); letter-spacing: 0; margin-bottom: .34em; }
+      .stamp { font-size: 14px; }
+      .summary .action { white-space: nowrap; font-size: 17px; gap: .2em; }
+      .summary .fine { font-size: 14px; text-wrap: balance; }
+      .book { font-size: 14px; }
+    }
+    @media screen and (max-width: 359px) {
+      .mast h1 { font-size: min(27px,8.4vw); }
+      .stamp { font-size: 12px; }
+      .row .fine { font-size: 14px; }
+      .row .fine span { display: block; }
+    }
+    #reader {
+      height: 100vh;
+      height: 100dvh;
+      padding: max(var(--edge), env(safe-area-inset-top)) max(var(--edge), env(safe-area-inset-right))
+               max(var(--edge), env(safe-area-inset-bottom)) max(var(--edge), env(safe-area-inset-left));
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      gap: clamp(8px, 1.4vh, 18px);
+    }
+    .reader-head { width: min(100%, 1280px); flex: none; }
+    .reader-head .action { font-size: 16px; }
+    #return::after { display: none; }
+    #return::before { content: "←"; font-family: Georgia, serif; }
+    #original::after { content: "↗"; }
+    #art {
+      width: 100%;
+      min-height: 0;
+      object-fit: contain;
+      touch-action: pan-y pinch-zoom;
+      user-select: none;
+      -webkit-user-select: none;
+    }
+    #pager {
+      display: grid;
+      grid-template-columns: 48px minmax(0, 1fr) 48px;
+      align-items: center;
+      width: min(100%, 45rem);
+      flex: none;
+      text-align: center;
+    }
+    #caption { font: clamp(19px, 2.6vmin, 24px)/1.35 var(--kai); letter-spacing: .06em; }
+    #story {
+      grid-column: 1 / -1;
+      margin: .44em 0 0;
+      font: clamp(17px, 2.3vmin, 21px)/1.55 var(--kai);
+      text-wrap: balance;
+    }
+    #story:empty { display: none; }
+    #folio {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      margin-top: 4px;
+      font-size: 14px;
+      color: var(--accent);
+    }
+    #folio::before { content: ""; order: 1; width: 32px; height: 1px; background: var(--rule); }
+    #total { order: 2; }
+    button {
+      display: grid;
+      place-items: center;
+      height: 48px;
+      padding: 0;
+      border: none;
+      border-radius: 50%;
+      background: transparent;
+      color: inherit;
+      cursor: pointer;
+      touch-action: manipulation;
+    }
+    button:disabled { opacity: .22; cursor: default; }
+    button:not(:disabled):hover { background: #ede6d7; }
+    button::before {
+      content: "";
+      width: 12px;
+      height: 12px;
+      border-top: 1.5px solid;
+      border-right: 1.5px solid;
+      transform: rotate(45deg);
+    }
+    #prev::before { transform: rotate(-135deg); }
+    @media (max-width: 600px), (max-height: 480px) {
+      #scene-label { display: none; }
+    }
+    @media (max-height: 480px) {
+      :root { --edge: 6px; }
+      #reader { gap: 2px; }
+      .reader-head .action { min-height: 30px; }
+      #caption, #folio { display: inline-flex; vertical-align: middle; }
+      #folio { margin: 0 0 0 12px; }
+      #story { margin: 0; font-size: 15px; line-height: 1.4; }
+    }
+    #timing { white-space: nowrap; }
+    #timing span { margin-left: 1em; }
+    @media screen and (max-width: 540px) {
+      #timing span { display: block; margin-left: 0; }
+    }
+    /* scene grid */
+    @media screen and (max-width: 1290px) {
+      .row { flex-wrap: wrap; gap: 4px; }
+      .jump { width: 100%; justify-content: space-between; }
+      .jump a { flex: 1; min-width: 0; height: 44px; }
+    }
+    @media screen and (max-width: 1020px) {
+      .jump { display: grid; grid-template-columns: repeat(10,minmax(0,1fr)); gap: 0; }
+      .jump a { width: 100%; }
+    }
+    @media screen and (min-width: 320px) and (max-width: 379px) {
+      .jump { margin-inline: -12px; width: calc(100% + 24px); }
+    }
+    @media screen and (max-width: 429px) {
+      .jump { grid-template-columns: repeat(5,minmax(0,1fr)); }
+    }
+    .voice, #story { line-break: strict; }
+    .extras{display:flex;gap:8px 24px;align-items:center;flex-wrap:wrap;padding:.9rem 0 0}
+    .extras a,.fieldnotes a{color:#984431;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.23em}
+    .extras a{padding:4px 0;white-space:nowrap}
+    .direction,.fieldnotes p{text-wrap:balance}
+    @media(max-width:560px){.lens{display:block;margin:0 0 4px}.direction{text-wrap:pretty;font-size:19px}}
+    .fieldnotes{margin-top:1.15rem;font:17px/1.85 var(--kai);max-width:48em}
+    .fieldnotes summary{cursor:pointer;width:max-content;max-width:100%;color:#984431;padding:6px 0;letter-spacing:.05em}
+    .fieldnotes summary span{padding-left:.75em;color:var(--muted);letter-spacing:.025em;font:14px Georgia,serif}
+    .fieldnotes p{margin:.2rem 0 .55rem;text-wrap:pretty}
+    .fieldnotes a{display:inline-block;padding:.35em 0;font-size:.94em}
+    .fieldnotes .cue{color:#984431}
+    @media(max-width:560px){.extras{gap:.3rem 1.2rem}.fieldnotes{font-size:16px}}
+    @media print{.fieldnotes,.extras{display:none}}
+    @media screen and (max-width:359px) { .row .fine span { display:block!important; } }
+    .scene-head h2,.shot-heading h3,#caption,.fieldnotes p { line-break: strict; text-wrap: pretty; }
+    .reader-head .action { white-space: nowrap; }
+    .scene-title { text-wrap: balance; }
+    @media screen and (max-width: 640px) {
+      .mast { display: block; }
+      .mast h1 { font-size: min(9.2vw, 46px); letter-spacing: 0; gap: .26em; margin: .19em 0 .08em; }
+      .summary { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+      .summary .action { font-size: 17px; gap: .3em; }
+      #timing span { display: inline; margin-left: .65em; }
+      .row .fine span { display: inline; white-space: nowrap; }
+      .row .fine { text-wrap: balance; }
+      .extras { justify-content: space-between; gap: .3rem .5rem; }
+    }
+    @media screen and (max-width: 319px) {
+      #timing span { display: block; }
+      .extras { display: grid; grid-template-columns: repeat(2,1fr); }
+    }
+    @media screen and (max-width: 380px) {
+      .scene-head h2 { font-size: 23px; }
+      .scene-no { margin-right: .56em; }
+    }
+    #scene-label { text-align: center; line-break: strict; text-wrap: balance; }
+  </style>
+</head>
+<body>
+  <main id="board">
+    <header id="top">
+      <div class="mast">
+        <div>
+          <p class="book fine">与罗摩相会　第十九章</p>
+          <h1>水星警告<span class="stamp">分镜<br>手稿</span></h1>
+        </div>
+        <div class="summary">
+          <a class="action" href="#01">单幅阅读</a>
+          <p class="fine" id="timing"></p>
+        </div>
+      </div>
+      <div class="row">
+        <p class="fine">中文旁白据原著改写，<span>机位与声音为导演构想。</span></p>
+        <nav aria-label="按场次跳转" class="jump figures"></nav>
+      </div>
+    </header>
+    <nav aria-label="章节资料" class="extras fine">
+      <a href="../../#19-01">翻页阅读</a>
+      <a href="../../output/pdf/mercury-storyboard.pdf" target="_blank" rel="noopener">手稿 PDF</a>
+      <a href="https://github.com/DolomitiAugust/library/blob/main/rama/01-rendezvous-with-rama/chapter-19-art.md" target="_blank" rel="noopener">绘图手记</a>
+      <a href="../../../../#rama/242">书架</a>
+    </nav>
+    <div id="scenes"></div>
+    <footer>
+      <p class="fine">原著　阿瑟·克拉克《与罗摩相会》　中文旁白据原著改写，机位与声音为导演构想。</p>
+      <a href="#top" class="action">回到开头</a>　<a class="action" href="../../index.html#19-01">十九章翻页版</a>
+    </footer>
+  </main>
+  <template id="scene-template">
+    <section class="scene">
+      <div class="scene-head">
+        <h2><span class="scene-no"></span><span class="scene-title"></span></h2>
+        <p class="fine where"><span class="location"></span><span class="scene-length"></span></p>
+      </div>
+      <div class="shots"></div>
+    </section>
+  </template>
+  <template id="shot-template">
+    <article class="shot">
+      <a class="open">
+        <div class="shot-heading">
+          <span class="cut figures"></span>
+          <h3></h3>
+          <span class="seconds figures"></span>
+        </div>
+        <img class="frame" loading="lazy" decoding="async">
+      </a>
+      <p class="voice" aria-label="旁白"></p>
+      <div class="margins">
+        <p class="direction"><span class="lens"></span><span class="note"></span></p>
+        <p class="sound fine" aria-label="声音"></p>
+      </div>
+    </article>
+  </template>
+  <main id="reader" aria-label="与罗摩相会，第十九章 水星警告" hidden>
+    <div class="reader-head">
+      <a class="action" id="return" href="#top">分镜总览</a>
+      <span id="scene-label" class="fine"></span>
+      <a class="action" id="original" target="_blank" rel="noopener">原图</a>
+    </div>
+    <img id="art" alt="" draggable="false">
+    <nav id="pager" aria-label="插画翻页" aria-live="polite">
+      <button id="prev" aria-label="上一幅" disabled></button>
+      <div aria-atomic="true">
+        <h1 id="caption"></h1>
+        <div id="folio" class="figures"><span id="current"></span><span id="total"></span></div>
+      </div>
+      <button id="next" aria-label="下一幅"></button>
+      <p id="story"></p>
+    </nav>
+  </main>
+  <script>
+    const plates = [
+      {"file":"19-01.png","title":"两把空椅子","caption":"还记得这两把椅子吗？今天都有人坐了。几个星期来，罗摩委员会头一回到得这么齐。","alt":"两把红椅子上，戴方眼镜的所罗门斯和卷发的泰勒挨着坐。窗外是月球。","scene":"这回人齐了","location":"月球会场 · 太平洋深处","shot":"中景 · 正面","note":"接上回那两把空椅子","sound":"几声招呼","duration":8,"id":"01","par":"1","no":"01","sn":"01","start":"00:00","end":"00:08"},
+      {"file":"19-02.png","title":"窗外是海底","caption":"咦，所罗门斯怎么还在海底？他在太平洋深处看人家采矿。去月球开会的，是他的立体影像。","alt":"所罗门斯坐在圆舷窗旁，深蓝海水里，远处一辆小采矿车亮着灯。","scene":"这回人齐了","location":"月球会场 · 太平洋深处","shot":"中景 · 侧拍","note":"眼镜没换，窗户换了","sound":"低低的机器声","duration":9,"id":"02","par":"1","no":"02","sn":"01","start":"00:08","end":"00:17"},
+      {"file":"19-03.png","title":"他也来了","caption":"连泰勒博士都回来了。先前尽是些没生命的东西。现在嘛，说不定有大新闻！","alt":"棕红卷发的泰勒斜眼一笑，指尖搁在一本暗红封皮的书上。","scene":"这回人齐了","location":"月球会场 · 太平洋深处","shot":"近景 · 平视","note":"顺着手指看一眼书","sound":"椅子轻响","duration":7,"id":"03","par":"1","no":"03","sn":"01","start":"00:17","end":"00:24"},
+      {"file":"19-04.png","title":"您猜对啦","caption":"“佩雷拉博士，您说会有飓风，还真叫您说中了！”大家忙着向他道贺。","alt":"前景里两只手正在鼓掌。对面的佩雷拉穿着蓝背心，低下了头。","scene":"猜对了，怎么还难过","location":"月球 · 佩雷拉的书房","shot":"中景 · 过肩","note":"先看手，后看低下的头","sound":"零星的掌声","duration":7,"id":"04","par":"2","no":"04","sn":"02","start":"00:24","end":"00:31"},
+      {"file":"19-05.png","title":"笑得怪勉强","caption":"主席正等着听他得意一番。可博士这副神情，怎么倒像是答错了题？","alt":"树影落在地球书房的墙上。佩雷拉眼皮垂着，嘴角勉强往上翘了翘。","scene":"猜对了，怎么还难过","location":"月球 · 佩雷拉的书房","shot":"近景 · 切回地球","note":"留一点没笑出来的意思","sound":"掌声渐远","duration":7,"id":"05","par":"2–3","no":"05","sn":"02","start":"00:31","end":"00:38"},
+      {"file":"19-06.png","title":"忘了冰","caption":"热空气会往上跑，他想到了。可是冰一化成水，占的地方就小了。他怎么偏偏忘了这个！","alt":"回忆里，两块蓝冰翻开，碎冰从裂口中间飞溅出来，四周留着一道暖白纸边。","scene":"猜对了，怎么还难过","location":"月球 · 佩雷拉的书房","shot":"插叙 · 近景","note":"白纸边里再听一次冰裂","sound":"一声闷响","duration":9,"id":"06","par":"3","no":"06","sn":"02","start":"00:38","end":"00:47"},
+      {"file":"19-07.png","title":"下一场呢","caption":"“要是我没算错，这一场过去，天气就会慢慢平静下来。不过，罗摩这地方呀……”","alt":"蓝皮本上左边的浪头高高卷起，到了右边，水面上只剩几道细纹。","scene":"还要等两天","location":"蓝皮本 · 两张桌子","shot":"插页 · 俯拍","note":"沿着浪尖往右走","sound":"浪声渐轻","duration":8,"id":"07","par":"4–5","no":"07","sn":"03","start":"00:47","end":"00:55"},
+      {"file":"19-08.png","title":"能回去了吗","caption":"离太阳越近，里面还会越热。“奋进”号得早早离开。主席问：“很快就能再进去了吧？”","alt":"布斯用短铅笔的橡皮头抵着下巴，隔着圆眼镜向右看。","scene":"还要等两天","location":"蓝皮本 · 两张桌子","shot":"近景 · 反打","note":"铅笔停在下巴底下","sound":"话筒边一声轻咳","duration":9,"id":"08","par":"5–6","no":"08","sn":"03","start":"00:55","end":"01:04"},
+      {"file":"19-09.png","title":"再等等","caption":"“嗯……也许吧。再等四十八小时，咱们就知道了。”这回，博士说得可真小心。","alt":"黄铜沙漏立在一张白纸上。细细的沙线刚在底下堆起一个小尖。","scene":"还要等两天","location":"蓝皮本 · 两张桌子","shot":"特写 · 静物","note":"等一点沙子落下来","sound":"一小段安静","duration":8,"id":"09","par":"7","no":"09","sn":"03","start":"01:04","end":"01:12"},
+      {"file":"19-10.png","title":"不能再等了","caption":"水星大使一下子凑到话筒前。“得赶紧回去弄明白。现在，谁还能说罗摩是艘废船？”","alt":"穿赭黄立领外套的水星大使一手按住蓝皮本，侧身向前，嘴唇快碰到话筒了。","scene":"谁在掌舵","location":"月球 · 水星大使发言","shot":"近景 · 侧拍","note":"话音赶在沙漏前头","sound":"衣袖擦过桌面","duration":8,"id":"10","par":"8–10","no":"10","sn":"04","start":"01:12","end":"01:20"},
+      {"file":"19-11.png","title":"谁在掌舵","caption":"“船上可以一个人也没有。万一有机器人在照着命令办事呢？要是对咱们不利，咱们怎么保护自己？”","alt":"本子上，三枚齿轮悬在罗摩上方，两道虚线落向圆筒的两端。","scene":"谁在掌舵","location":"月球 · 水星大使发言","shot":"插页 · 猜想","note":"让虚线落到罗摩上","sound":"想象里一声轻响","duration":10,"id":"11","par":"10","no":"11","sn":"04","start":"01:20","end":"01:30"},
+      {"file":"19-12.png","title":"让他说完","caption":"屋里一下子炸开了锅。主席举起手。“让大使说完。这件事，咱们得好好想想。”","alt":"月球窗前，布斯举起右手。短铅笔已经放回蓝皮本上。","scene":"谁在掌舵","location":"月球 · 水星大使发言","shot":"中景 · 正面","note":"手掌抬到眼睛上方","sound":"人声渐低","duration":7,"id":"12","par":"11–12","no":"12","sn":"04","start":"01:30","end":"01:37"},
+      {"file":"19-13.png","title":"我写过一本书","caption":"泰勒说：“罗摩人有这么大的本事，早该学会与人相处了。要不，早就毁了自己！我书里写过。”","alt":"地球书房里，泰勒托起那本暗红封皮的新书，树影在身后晃动。","scene":"一片绿叶","location":"地球 · 大使打的比方","shot":"近景 · 反打","note":"让刚才那本书站起来","sound":"书脊磕了一下","duration":10,"id":"13","par":"13","no":"13","sn":"05","start":"01:37","end":"01:47"},
+      {"file":"19-14.png","title":"只来得及读序","caption":"“谢谢，我恐怕只来得及看篇序。”大使说，“咱们对蚂蚁总没有恶意吧？”","alt":"阳光下，几只小蚂蚁排着队爬上土堆，其中一只背着一片绿叶。","scene":"一片绿叶","location":"地球 · 大使打的比方","shot":"插页 · 微距","note":"跟着背绿叶的那一只","sound":"草叶轻响","duration":8,"id":"14","par":"14","no":"14","sn":"05","start":"01:47","end":"01:55"},
+      {"file":"19-15.png","title":"房子盖在哪儿","caption":"“可要是咱们挑中了这块地，想在这儿盖一幢房子呢……”","alt":"一支红铅笔画出房子的浅色轮廓，地基正好横过蚁冢。绿叶还在慢慢往上走。","scene":"一片绿叶","location":"地球 · 大使打的比方","shot":"插页 · 同机位","note":"先别把那片叶子挡住","sound":"铅笔沙沙","duration":7,"id":"15","par":"14","no":"15","sn":"05","start":"01:55","end":"02:02"},
+      {"file":"19-16.png","title":"谁说他们是坏蛋","caption":"“这简直跟潘多拉党一个腔调！人家从外星来，就得先当坏蛋防着吗？”","alt":"泰勒眉头拧在了一起，身子往前冲，手掌压在合上的红书上。","scene":"月球上瞪来的一眼","location":"地球与月球 · 两张脸","shot":"近景 · 平视","note":"让那本书一下子合上","sound":"一声抗议","duration":8,"id":"16","par":"15–16","no":"16","sn":"06","start":"02:02","end":"02:10"},
+      {"file":"19-17.png","title":"三十八万公里","caption":"“好啦！”隔着三十八万公里，主席从月球上狠狠瞪了泰勒一眼。","alt":"一双眼睛从金丝眼镜上方直瞪过来，镜框后是两道紧紧皱起的眉毛。","scene":"月球上瞪来的一眼","location":"地球与月球 · 两张脸","shot":"大特写 · 正面","note":"只给这双眼睛","sound":"忽然静了","duration":7,"id":"17","par":"16–17","no":"17","sn":"06","start":"02:10","end":"02:17"},
+      {"file":"19-18.png","title":"只剩一声哼","caption":"“我们水星人尤其得当心。”大使说。泰勒鼻子里哼了一声。那座小火山，好歹没喷出来。","alt":"泰勒斜着眼，脸颊微微鼓起，嘴巴闭得紧紧的。","scene":"月球上瞪来的一眼","location":"地球与月球 · 两张脸","shot":"大特写 · 反打","note":"停在闭紧的嘴上","sound":"哼","duration":8,"id":"18","par":"17–19","no":"18","sn":"06","start":"02:17","end":"02:25"},
+      {"file":"19-19.png","title":"为什么是水星","caption":"“为什么偏偏是水星？”“您看，罗摩离太阳已经比我们还近了。再过三天，它就到离太阳最近的地方了。”","alt":"水星大使的侧脸占满画面，鬓角一绺银白，眼睛盯着右边。","scene":"要是它留下来","location":"月球 · 两条路线","shot":"大特写 · 侧拍","note":"把目光送向下一页","sound":"语速放慢","duration":10,"id":"19","par":"20–21","no":"19","sn":"07","start":"02:25","end":"02:35"},
+      {"file":"19-20.png","title":"原来以为","caption":"原来大家以为，罗摩会绕过太阳，越飞越远，一直飞回星星中间去。","alt":"蓝皮本上，红线从左上方进来，绕过金色太阳，箭头从右上方飞了出去。","scene":"要是它留下来","location":"月球 · 两条路线","shot":"插页 · 俯拍","note":"从来路看到箭头","sound":"一笔划过去","duration":7,"id":"20","par":"21","no":"20","sn":"07","start":"02:35","end":"02:42"},
+      {"file":"19-21.png","title":"万一它慢下来","caption":"“可要是它在那儿减速，拐进一条圆轨道呢？离太阳只有两千五百万公里。那它就留下来了。”","alt":"红线成了一个闭合的圆。水星是外面那圈细线上的小灰点，太阳在两个圈的正中。","scene":"要是它留下来","location":"月球 · 两条路线","shot":"插页 · 同机位","note":"看红线在哪里接上了","sound":"笔尖停住","duration":9,"id":"21","par":"21","no":"21","sn":"07","start":"02:42","end":"02:51"},
+      {"file":"19-22.png","title":"连泰勒也没说话","caption":"谁也没接话。连泰勒都安静了。大家不约而同地想到了那个离太阳很近的世界。","alt":"黄铜话筒前空着。主席的一只手平放在蓝皮本上，铅笔横在桌边。","scene":"水星的一天","location":"静下来的会场 · 水星","shot":"特写 · 固定","note":"把话筒前的空处留出来","sound":"静一会儿","duration":8,"id":"22","par":"22","no":"22","sn":"08","start":"02:51","end":"02:59"},
+      {"file":"19-23.png","title":"过不完的一天","caption":"在水星，从一个正午等到下一个正午，水星绕太阳跑一圈还不够。水星人说起来，可神气啦。","alt":"漆蓝的天空下，一轮太阳低低照着水星，环形山拖出一条条长影子。","scene":"水星的一天","location":"静下来的会场 · 水星","shot":"大远景 · 低机位","note":"沿着山影找到太阳","sound":"安静","duration":9,"id":"23","par":"23","no":"23","sn":"08","start":"02:59","end":"03:08"},
+      {"file":"19-24.png","title":"亮闪闪的河","caption":"在他们讲的家乡故事里，河里流着亮闪闪的东西。水吗？是熔化的金属。","alt":"一条金银相间的河流沿着赭色山谷蜿蜒，遇到一块岩石，分开，又合拢。","scene":"水星的一天","location":"静下来的会场 · 水星","shot":"远景 · 鸟瞰","note":"跟着亮线拐一道弯","sound":"低低的流动声","duration":8,"id":"24","par":"23–24","no":"24","sn":"08","start":"03:08","end":"03:16"},
+      {"file":"19-25.png","title":"敲开一块石头","caption":"地球上的人老担心，要紧的金属总有一天会用光。瞧瞧水星的矿藏！这一下，够用好久啦。","alt":"一只带橙色袖边的手套托起一块褐色矿石，裂口里露出银色和铜色的矿脉。","scene":"石头和阳光","location":"水星 · 矿区与发射架","shot":"特写 · 俯拍","note":"从河的亮边接到矿脉","sound":"小石子轻碰","duration":8,"id":"25","par":"25","no":"25","sn":"09","start":"03:16","end":"03:24"},
+      {"file":"19-26.png","title":"太阳送来的","caption":"还有头顶上这轮太阳。照在同样大的一块地方，送来的能量差不多有地球上的十倍。","alt":"三排深青色太阳能板闪着金光。右上方有几座小圆顶，远处是环形山。","scene":"石头和阳光","location":"水星 · 矿区与发射架","shot":"大远景 · 俯拍","note":"找出接住阳光的那一排","sound":"机器匀匀地转","duration":8,"id":"26","par":"25","no":"26","sn":"09","start":"03:24","end":"03:32"},
+      {"file":"19-27.png","title":"下一站，太空","caption":"金属有了，能量也有了。做好的货物往电磁发射架上一放，嗖，就能送到别的星球去。","alt":"金色线圈沿着崖顶的双轨排开，一只扎着橙色带子的货箱已经飞离轨道。","scene":"石头和阳光","location":"水星 · 矿区与发射架","shot":"远景 · 斜仰","note":"把目光送过轨道的尽头","sound":"线圈低鸣，骤停","duration":8,"id":"27","par":"26","no":"27","sn":"09","start":"03:32","end":"03:40"},
+      {"file":"19-28.png","title":"要是照向木星","caption":"有人说，将来水星的激光，连木星都能烧开锅。别的星球一听，心里可有些发毛。","alt":"蓝皮本上，一道金线向木星伸过去。在碰到木星以前，线停住了。","scene":"把太阳带在身上","location":"纸上的木星 · 面罩 · 印度","shot":"插页 · 设想","note":"给金线和木星留一道缝","sound":"笔尖一顿","duration":8,"id":"28","par":"26–27","no":"28","sn":"10","start":"03:40","end":"03:48"},
+      {"file":"19-29.png","title":"面罩里的太阳","caption":"大家常开玩笑，说水星人把太阳当成自家的了。现在，偏有个大家伙，跑到他们和太阳中间来了。","alt":"白头盔上一道橙色条纹。面罩里映出刚才那轮太阳，还有脚边的环形山。","scene":"把太阳带在身上","location":"纸上的木星 · 面罩 · 印度","shot":"近景 · 正面","note":"在面罩里认出刚才的山","sound":"头盔里一口气","duration":9,"id":"29","par":"28","no":"29","sn":"10","start":"03:48","end":"03:57"},
+      {"file":"19-30.png","title":"在树荫下","caption":"主席想起在印度晒过的太阳。那就够厉害了。再想想水星上的……","alt":"纸边围起一座旧凉台。太阳从枝叶间照进来，花窗的影子落在砖地上。","scene":"把太阳带在身上","location":"纸上的木星 · 面罩 · 印度","shot":"插叙 · 远景","note":"把那轮太阳缩到叶缝里","sound":"叶子沙沙响","duration":7,"id":"30","par":"29","no":"30","sn":"10","start":"03:57","end":"04:04"},
+      {"file":"19-31.png","title":"打了个寒战","caption":"光是这么一想，主席就打了个哆嗦。他慢慢地问：“大使先生，您说咱们该怎么办？”","alt":"布斯缩起肩膀，短铅笔落在纸上。他朝左边看，桌子那头留着一大片空处。","scene":"它能给自己拐弯吗","location":"月球 · 罗摩外壳","shot":"中景 · 平视","note":"先耸肩，后开口","sound":"一声轻轻的吸气","duration":8,"id":"31","par":"29–30","no":"31","sn":"11","start":"04:04","end":"04:12"},
+      {"file":"19-32.png","title":"一个问题","caption":"“罗摩长什么样，咱们知道了。可它能做什么？它能不能靠自己的力气，换一条路飞？”","alt":"水星大使抬起一根手指。桌面上有一卷纸，样子有点像罗摩。","scene":"它能给自己拐弯吗","location":"月球 · 罗摩外壳","shot":"近景 · 过肩","note":"从指尖落到那卷纸","sound":"话筒前的声音很清楚","duration":8,"id":"32","par":"31","no":"32","sn":"11","start":"04:12","end":"04:20"},
+      {"file":"19-33.png","title":"找一找喷口","caption":"佩雷拉说：“当初，也许有人从外面推了它一把。反正整个外壳上，连个火箭喷口都没找着。”","alt":"罗摩灰蓝的圆形端面朝着左下方，光滑的长筒上只有一道淡金色的亮边。","scene":"它能给自己拐弯吗","location":"月球 · 罗摩外壳","shot":"大远景 · 太空","note":"沿着亮边找一遍","sound":"静默","duration":9,"id":"33","par":"32–33","no":"33","sn":"11","start":"04:20","end":"04:29"},
+      {"file":"19-34.png","title":"会不会藏起来了","caption":"“那燃料罐藏在哪儿呢？地震仪探过了，罗摩的外壳大部分都是实心的。”","alt":"黄铜笔尖贴着地震仪的白纸卷，细细的墨线起伏了几下，又走平了。","scene":"从北极找到南极","location":"地震仪 · 北极气闸 · 南极","shot":"特写 · 俯拍","note":"跟着笔尖走到平处","sound":"纸卷轻转","duration":7,"id":"34","par":"33–34","no":"34","sn":"12","start":"04:29","end":"04:36"},
+      {"file":"19-35.png","title":"北极的洞","caption":"北极那几个洞呢？你还认得这只六根辐条的轮子吗？那是进出罗摩用的气闸。","alt":"六根银色辐条在灰墙上投下细影，旁边张开一道两头尖尖的黑缝。","scene":"从北极找到南极","location":"地震仪 · 北极气闸 · 南极","shot":"插叙 · 近景","note":"把辐条的影子和门缝分开","sound":"想起门开的那一刻","duration":8,"id":"35","par":"34","no":"35","sn":"12","start":"04:36","end":"04:44"},
+      {"file":"19-36.png","title":"海那一头","caption":"“还有南极。隔着十公里宽的海，谁也没去过。要是那儿真有动力装置，恐怕就是大家猜了两百年的……”","alt":"蓝色海岸远处是南端的碗形凹地，一根长刺和六根短刺向中央伸出。","scene":"从北极找到南极","location":"地震仪 · 北极气闸 · 南极","shot":"远景 · 长焦","note":"推到能辨认尖刺就停","sound":"尾音拉长","duration":10,"id":"36","par":"35–38","no":"36","sn":"12","start":"04:44","end":"04:54"},
+      {"file":"19-37.png","title":"宇宙推进器","caption":"“宇宙推进器？那是什么？”罗伯特爵士问。“让飞船前进，却不用像火箭那样朝后喷东西的装置。”","alt":"系浅蓝领带的地球大使摊开一只手，眉毛一高一低，神情有些为难。","scene":"让火箭歇一歇","location":"月球 · 会议桌两侧","shot":"近景 · 斜俯","note":"让手掌摊开等回答","sound":"问完稍停","duration":9,"id":"37","par":"39–40","no":"37","sn":"13","start":"04:54","end":"05:03"},
+      {"file":"19-38.png","title":"牛顿可不答应","caption":"“胡扯！”戴维森的手指点了下来。“你推人家一下，人家也会推你一下。反作用力呢？”","alt":"白发翘起的戴维森从椅子里探出身，食指直直点在深色封面的书上。","scene":"让火箭歇一歇","location":"月球 · 会议桌两侧","shot":"中景 · 侧拍","note":"手指落下就切","sound":"笃","duration":8,"id":"38","par":"41","no":"38","sn":"13","start":"05:03","end":"05:11"},
+      {"file":"19-39.png","title":"那就没有","caption":"出奇的是，佩雷拉没生气。“也许您说得对。那它恐怕就没装推进器。装燃料的地方实在不够呀。”","alt":"佩雷拉把两只手交叠在纸上，朝左边微微一笑，红铅笔就在手边。","scene":"让火箭歇一歇","location":"月球 · 会议桌两侧","shot":"近景 · 反打","note":"红铅笔先别动","sound":"语气忽然软了","duration":9,"id":"39","par":"42","no":"39","sn":"13","start":"05:11","end":"05:20"},
+      {"file":"19-40.png","title":"要是推它一下","caption":"所罗门斯歪了歪头。“这么大一个世界，推着它走？里头的东西岂不要滚得到处都是？”","alt":"所罗门斯伸出手，一支黄铅笔眼看就要滚到桌边了。","scene":"没说完的半句话","location":"月球 · 地球书房","shot":"近景 · 低机位","note":"守着快滚落的铅笔","sound":"木头轻轻滚动","duration":8,"id":"40","par":"43","no":"40","sn":"14","start":"05:20","end":"05:28"},
+      {"file":"19-41.png","title":"水怎么办","caption":"“加速得慢些就是了。麻烦的是那一海的水。怎么才能不让水……”佩雷拉忽然不说了。","alt":"书房里，佩雷拉的嘴还微微张着，眼睛却越过话筒，望向远处。","scene":"没说完的半句话","location":"月球 · 地球书房","shot":"特写 · 切回地球","note":"多等他一会儿","sound":"说到水字停下","duration":9,"id":"41","par":"44–45","no":"41","sn":"14","start":"05:28","end":"05:37"},
+      {"file":"19-42.png","title":"想通了","caption":"砰！他一拳捶在桌子上。“怪不得！我知道南边的崖为什么那么高了！”“我可还不知道。”","alt":"蓝背心下，一只拳头落在桌面，旁边的红铅笔跳了起来。","scene":"没说完的半句话","location":"月球 · 地球书房","shot":"大特写 · 桌面","note":"只看拳头和跳起的笔","sound":"一声砰，接一声嘟囔","duration":8,"id":"42","par":"45–46","no":"42","sn":"14","start":"05:37","end":"05:45"},
+      {"file":"19-43.png","title":"把海切开看","caption":"佩雷拉把图摊开。“把柱面海从当中切开，咱们从旁边瞧。左边是北岸，右边是南岸。”","alt":"蓝皮本上，蓝色的水留在两道金色断崖之间。左边低，右边高，水面平平的。","scene":"一低一高","location":"柱面海 · 纵向剖面","shot":"插页 · 纵剖面","note":"认清左右，再看水面","sound":"纸张展开","duration":8,"id":"43","par":"47","no":"43","sn":"15","start":"05:45","end":"05:53"},
+      {"file":"19-44.png","title":"北岸","caption":"先看北边。还记得队员们踩过的那道斜梯吗？从崖顶到水面，只有五十米。","alt":"一道斜梯沿着低矮的北岸落到蓝色水面上，崖顶是一片平地。","scene":"一低一高","location":"柱面海 · 纵向剖面","shot":"远景 · 平视","note":"顺着那架斜梯往下看","sound":"水声很轻","duration":7,"id":"44","par":"47","no":"44","sn":"15","start":"05:53","end":"06:00"},
+      {"file":"19-45.png","title":"南岸","caption":"再看对面。得把脖子仰起来。这儿的崖有将近五百米高。为什么要差这么多？","alt":"南岸一整面高墙几乎占满画面，贴着水面只剩下一带薄雾。","scene":"一低一高","location":"柱面海 · 纵向剖面","shot":"大远景 · 仰拍","note":"只留一条窄窄的水边","sound":"回声轻轻荡开","duration":8,"id":"45","par":"47","no":"45","sn":"15","start":"06:00","end":"06:08"},
+      {"file":"19-46.png","title":"假如北极在前","caption":"“想想看，假如罗摩把北极朝前，朝左边越飞越快……”先别翻页。猜猜水会往哪边挤？","alt":"同一张剖面图上，水面还平着。水面上方多了一支朝左的红箭头。","scene":"水往哪边跑","location":"佩雷拉的推想 · 书房","shot":"插页 · 纵剖面","note":"给读者一拍，先猜再翻页","sound":"静一拍","duration":9,"id":"46","par":"48","no":"46","sn":"16","start":"06:08","end":"06:17"},
+      {"file":"19-47.png","title":"水留在后头","caption":"往右！罗摩朝北加速，水就往后涌。南边的水面也许会抬高几百米。幸亏那儿有一道高崖！","alt":"红箭头仍朝左。蓝色的水面斜了，左边低下去，右边高高贴住南岸。","scene":"水往哪边跑","location":"佩雷拉的推想 · 书房","shot":"插页 · 同机位","note":"从左边水线看到右边","sound":"轻轻一声哗","duration":9,"id":"47","par":"48","no":"47","sn":"16","start":"06:17","end":"06:26"},
+      {"file":"19-48.png","title":"还不到二十秒","caption":"“再快一点儿行不行呢？”红铅笔刷刷地跑了起来。还不到二十秒，佩雷拉就有了答案。","alt":"一只厚实的手握着红铅笔，在纸上飞快地画线。旁边沙漏里的沙快落完了。","scene":"水往哪边跑","location":"佩雷拉的推想 · 书房","shot":"特写 · 斜俯","note":"跟住笔尖，忽然停下","sound":"短促的沙沙声","duration":8,"id":"48","par":"49","no":"48","sn":"16","start":"06:26","end":"06:34"},
+      {"file":"19-49.png","title":"有一滴越过去了","caption":"“照这样算，加速度只要超过地球重力加速度的百分之二，水就会漫过高崖，涌上南岸。”","alt":"蓝色的水爬上右边高崖，越过崖顶，沿着外侧落下几滴。左边已经露出一截海底。","scene":"一滴水的分量","location":"剖面图 · 月球 · 太空","shot":"插页 · 纵剖面","note":"在最右边等一滴水","sound":"嗒","duration":10,"id":"49","par":"50","no":"49","sn":"17","start":"06:34","end":"06:44"},
+      {"file":"19-50.png","title":"才这么一点儿","caption":"“百分之二？那就是把地球的重力加速度分成五十份，只取其中一份。没多大嘛。”","alt":"罗伯特爵士把食指和拇指凑到一起，指尖之间只留下一点点空隙。","scene":"一滴水的分量","location":"剖面图 · 月球 · 太空","shot":"特写 · 侧拍","note":"把指尖对着暗处","sound":"一声轻轻的疑问","duration":8,"id":"50","par":"51","no":"50","sn":"17","start":"06:44","end":"06:52"},
+      {"file":"19-51.png","title":"得看推的是什么","caption":"“还不大？罗摩足有十万亿吨重！让这么个大家伙加起速来，连它绕太阳走的路都能改。”","alt":"深蓝太空里，罗摩迎着斜下方的太阳，沉甸甸的圆筒有一边镶上了金色。","scene":"一滴水的分量","location":"剖面图 · 月球 · 太空","shot":"大远景 · 太空","note":"从一小条缝切到整个罗摩","sound":"最后几个字读慢一点","duration":9,"id":"51","par":"52","no":"51","sn":"17","start":"06:52","end":"07:01"},
+      {"file":"19-52.png","title":"一定得去南极","caption":"“得提醒诺顿船长，南极要紧！”“他正想办法呢。可是，要先过这片海呀。”","alt":"桌上摊着两张照片。上面一张拍到南极的尖刺，下面一张露出纽约岛。一只手指向尖刺。","scene":"先得过海","location":"照片与草图 · 会场","shot":"特写 · 俯拍","note":"看手指选了哪张照片","sound":"照片轻轻错开","duration":8,"id":"52","par":"53–54","no":"52","sn":"18","start":"07:01","end":"07:09"},
+      {"file":"19-53.png","title":"先到纽约","caption":"船员们正动脑筋，想造一只筏子。只要能下水，至少能先到海中央那座叫纽约的小岛。","alt":"本子左下角画了一只简易筏子，右上角是一小片蓝海和岛上的塔。两者中间还空着。","scene":"先得过海","location":"照片与草图 · 会场","shot":"插页 · 设想","note":"别急着让筏子下水","sound":"铅笔轻划","duration":8,"id":"53","par":"54–55","no":"53","sn":"18","start":"07:09","end":"07:17"},
+      {"file":"19-54.png","title":"等一下","caption":"火星大使要把这些材料交给联合星球大会。没人反对。大家正要切断连线的时候……","alt":"一根手指停在绿色通话器的按键上方，桌子另一头隐约可见一杯水和酒红衣袖。","scene":"先得过海","location":"照片与草图 · 会场","shot":"大特写 · 低机位","note":"别让手指落到按钮上","sound":"等着那声没响的咔哒","duration":8,"id":"54","par":"55–56","no":"54","sn":"18","start":"07:17","end":"07:25"},
+      {"file":"19-55.png","title":"还有一只手","caption":"路易斯爵士举起了手。老历史学家很少开口。他一开口，谁都舍不得漏掉一个字。","alt":"白胡子的路易斯坐在红椅子里，抬起手，玻璃杯就在他面前。","scene":"他还有话","location":"月球 · 路易斯爵士的座位","shot":"中景 · 正面","note":"从杯子移到举起的手","sound":"椅子不响了","duration":8,"id":"55","par":"56–57","no":"55","sn":"19","start":"07:25","end":"07:33"},
+      {"file":"19-56.png","title":"两件事","caption":"“就算罗摩真是活的吧。它能做什么，和它打算做什么，可是两回事。”","alt":"路易斯的双手在玻璃杯两旁轻轻摊开。杯中的水纹丝不动。","scene":"他还有话","location":"月球 · 路易斯爵士的座位","shot":"特写 · 正面","note":"两句话分放在杯子两边","sound":"中间停一拍","duration":8,"id":"56","par":"58","no":"56","sn":"19","start":"07:33","end":"07:41"},
+      {"file":"19-57.png","title":"还等得起吗","caption":"水星大使问：“要等多久，咱们才能知道它打算干什么？等到弄明白，也许已经迟了。”","alt":"水星大使的眉头收紧了，两手的指尖在下巴前碰到一起。","scene":"他还有话","location":"月球 · 路易斯爵士的座位","shot":"近景 · 反打","note":"别抢走最后那个迟字","sound":"声音低下来","duration":8,"id":"57","par":"59","no":"57","sn":"19","start":"07:41","end":"07:49"},
+      {"file":"19-58.png","title":"早就晚了","caption":"“早就迟啦。咱们已经拿罗摩没办法了。说真的，也许咱们从来就没这个本事。”","alt":"地球的绿树和书架旁，路易斯微微偏过头，窗外的阳光照在他的白发上。","scene":"谁在写诗","location":"地球书房 · 太空 · 月球","shot":"近景 · 切回地球","note":"让树影替月坑接话","sound":"爵士的声音很轻","duration":8,"id":"58","par":"60","no":"58","sn":"20","start":"07:49","end":"07:57"},
+      {"file":"19-59.png","title":"太阳在孵一颗蛋","caption":"“有办法，可得快。”大使说，“罗摩就像一颗蛋。太阳把它焐得暖暖的，随时都可能孵出来。”","alt":"深蓝的星空里，太阳的金光照在一颗带小斑点的蛋上。蛋壳完好无损。","scene":"谁在写诗","location":"地球书房 · 太空 · 月球","shot":"插页 · 比喻","note":"别让蛋壳裂开","sound":"只留下大使的声音","duration":11,"id":"59","par":"61","no":"59","sn":"20","start":"07:57","end":"08:08"},
+      {"file":"19-60.png","title":"这倒真没想到","caption":"主席吃惊地望着他。开了这么多年的会，他做梦也没想到，水星人说起话来，竟然还像个诗人。","alt":"布斯从圆眼镜上方望过去，眉毛扬起，两眼睁大了，手里的铅笔悬在半空。","scene":"谁在写诗","location":"地球书房 · 太空 · 月球","shot":"特写 · 正面","note":"再看一遍那两道眉毛","sound":"停一会儿再合上书","duration":9,"id":"60","par":"62–63","no":"60","sn":"20","start":"08:08","end":"08:17"}
+    ];
+    const byId = id => document.getElementById(id);
+    const number = n => String(n).padStart(2, '0');
+    const code = p => p.file.slice(3, -4);
+    const ratios = {"19-01.png":2.0,"19-02.png":1.5,"19-03.png":1.5,"19-04.png":1.5,"19-05.png":2.0,"19-06.png":2.0,"19-07.png":1.5,"19-08.png":1.5,"19-09.png":1.5,"19-10.png":1.776833,"19-11.png":1.5,"19-12.png":2.0,"19-13.png":1.5,"19-14.png":1.5,"19-15.png":1.5,"19-16.png":1.5,"19-17.png":2.0,"19-18.png":2.0,"19-19.png":1.5,"19-20.png":1.5,"19-21.png":1.5,"19-22.png":1.5,"19-23.png":2.0,"19-24.png":1.5,"19-25.png":1.5,"19-26.png":2.0,"19-27.png":2.0,"19-28.png":1.5,"19-29.png":1.5,"19-30.png":2.0,"19-31.png":1.5,"19-32.png":1.5,"19-33.png":1.5,"19-34.png":1.5,"19-35.png":1.5,"19-36.png":1.5,"19-37.png":1.5,"19-38.png":1.5,"19-39.png":1.5,"19-40.png":1.5,"19-41.png":1.5,"19-42.png":1.5,"19-43.png":1.5,"19-44.png":1.776833,"19-45.png":1.5,"19-46.png":1.5,"19-47.png":1.5,"19-48.png":1.5,"19-49.png":1.5,"19-50.png":1.5,"19-51.png":1.5,"19-52.png":1.5,"19-53.png":1.5,"19-54.png":1.5,"19-55.png":1.5,"19-56.png":1.5,"19-57.png":1.776833,"19-58.png":1.776833,"19-59.png":1.776833,"19-60.png":1.5};
+    const sceneNotes = [["先认椅子，再看窗外。座位上那两个人，到底坐在哪里？","上章诺顿想到委员会，画里留着两把空椅子。这回接上两位客人。所罗门斯待在深海，泰勒在地球，坐在月球这间屋子里的，是他们的立体影像。按第六章的说法，看起来和真人一样。"],["掌声送到一半，跟着博士低下去的眼睛，回到那片碎冰。","上回他一口气说出了“飓风”两个字。飓风来了，佩雷拉想的却是更早发生的事。第六镜给冰块留一道白纸边，标出这是他的回想。"],["浪头低下去，铅笔抵到下巴上。到了沙漏这一幅，谁也别催他。","从风暴过后的海说到返航期限，主席关心的是能不能进去。佩雷拉的回答只说四十八小时后能有把握作判断。沙漏替读者等一会儿，不能拿它来定出发的时刻。"],["一个人往前凑，另一个人举起手。把齿轮留在本子上。","上一章诺顿刚问过谁开的灯。这回水星大使问的是，倘若有谁在照着命令行事，罗摩会不会给人类带来危险？纸上两条线都是猜想，探险队还没找到发号施令的机器。"],["跟住那只背叶子的蚂蚁。红铅笔画完最后一笔，它还在往家走。","第三镜那本暗红色的书是泰勒的《道德与宇宙》。他相信，能活到这么久的文明，应当早已懂得克制。大使答话时，把话题从一整个文明缩到一小片地。房子只画轮廓。"],["泰勒张嘴，主席瞪眼，泰勒闭嘴。隔着这么远，也管用。","把泰勒的两幅画放在一处看。枣红书、树影、翘起的一绺卷发。切到主席，把脸推得和书页一样大。第六章里，地月之间的信号单程要走一秒半，这儿留得出这点停顿。"],["两张图，先找右上方的灰点。灰点不动，红线变了。","灰点代表水星，细圈标出它的轨道。第一条红线绕过太阳飞走，第二条在里头合拢。画的是大使担心的另一种可能。距离、形状和天体大小都只示意。"],["话筒空一会儿。让手背上那一小块亮光变成水星的太阳。","书里大家都没有作声。水星这一段就放在这阵沉默里。第一个远景把太阳和它照亮的岩壁放到一起，接下来跟那条流动的金线走。熔金河是小说里水星的景象。"],["一块矿石，一排排接住阳光的板子。最后看货箱飞出画面。","先低头去看矿石里夹的两条亮线。往后退，看成排的太阳能板。再放低视线，把最后一道金圈画到崖边。在这幅画里，离开水星的第一件东西是一只捆好的货箱。"],["让金线停在木星前。回到水星，从面罩里找刚才那道山影。","金线只画在纸上。把木星烧开锅是人们议论的远景，其他星球担心的是如此强大的能量会落到谁的手里。第二十九镜重画第二十三镜的山和太阳，再把同一轮太阳藏到主席记忆里的树叶间。"],["先看桌上的纸卷。再把纸卷放大，找找圆筒上有没有喷口。","第三十一镜接印度的暑气，先让主席打个寒战。桌上一张卷起的纸把我们带到罗摩外面去。外面看不见火箭喷口，能不能就此断定它没有动力？"],["地震仪的细线，气闸的细缝，海那边又细又长的尖刺。","前两件东西都在第五章出现过。外壳大体实心，北端的开口也早知道了用途。隔着海，南极的照片只拍到了外形。把尖刺放到足够看清的位置就停，别替它安排一个用途。"],["一只手摊开来问，一根指头点下去，两只手轻轻叠在一起。","凡是不用火箭原理的推进装置，佩雷拉都把它叫作宇宙推进器。有人拿反重力举例，戴维森却认定行不通。这里的问答据小说压缩，讨论到此，没有一个人能指出罗摩的推进装置究竟在哪儿。"],["铅笔快滚下去了。等一等。换到另一张桌子，红铅笔跳了一下。","所罗门斯说到会滚落的东西。到了佩雷拉，话说到“水”就断了。给他想明白的那一瞬间多留一点时间。桌子响了，月球大使那声没听懂的嘟囔接在后头。"],["左北右南。先把两道崖画在一页上，再去水边各看一回。","顺着罗摩的长轴把柱面海切开来看，北岸在左，南岸在右。第十五章那架斜梯能把人带到海边。换到对岸看，得仰起头。剖面为辨认方向拉大了高度，远近和坡度都不按比例。"],["红箭头朝左，右边的水却高了起来。最后回到笔尖上。","箭头表示罗摩假设中的加速度方向。假如北极朝前加速，站在罗摩里看，海水就相对向南堆积。第四十六镜先标方向，第四十七镜才画水面的变化。让读者有机会先猜一步。"],["水越过崖顶，手指比出一条小缝。最后把整座罗摩放到眼前。","百分之二和五十分之一说的是同一个量。这里沿用书中佩雷拉给的估算，插图只示意方向，不能拿图上的斜率重新计算。水漫过高崖，也只发生在他的推演中。"],["一张照片压住另一张。手指从南极移开，落到通话器上方。","大使想知道南极有什么。船员要做的第一步，是想办法到海中央的纽约。筏子还在筹划，外形是给读者看的草图。等人们同意把材料送交大会，再让手指靠近按钮。"],["从第六章那杯水开始，听爵士把两件事慢慢分开。","路易斯是历史学家。他的立体影像坐在月球这边，面前还是那杯特地替他备的水。水面平平的，和纸上那片倾斜的海相对。两手分开，接到大使碰在一起的指尖。"],["给蛋壳留一圈完整的边。最后一幅，再看一次主席的眉毛。","路易斯回到地球书房。水星大使答话时，先把罗摩放回深蓝的天空，再用同一束光照亮蛋壳。最后一句交给主席。还记得他隔着眼镜瞪泰勒的样子吗？"]];
+    const ratio = plate => ratios[plate.file];
+    const preview = plate => '../../../../shelf/rama/'+plate.file.replace('.png','.webp');
+    const lengthOf = shots => shots.reduce((sum, p) => sum + p.duration, 0);
+    const size = 3;
+    const board = byId('board');
+    const reader = byId('reader');
+    const art = byId('art');
+    const prev = byId('prev');
+    const next = byId('next');
+    const back = byId('return');
+    const overviewTitle = document.title;
+    let page = 0;
+
+    function setVoice(node, text) {
+      const parts = text.split(/(水星大使|地球重力加速度|所罗门斯|罗摩委员会|罗伯特爵士|罗伯特|路易斯爵士|路易斯|火星大使|佩雷拉博士|佩雷拉|泰勒博士|泰勒|戴维森|布斯|宇宙推进器|加速度|推进器|气闸|气闸舱|麦凯|一秒半|机器人|月球|地球|水星|木星|太平洋|罗摩|柱面海|飓风|轨道|太阳|主席|南岸|北岸|南极|北极|垂直|洛杉矶|正午|电磁发射架|发射架|喷口|奋进|地震仪|筏子|纽约|反作用力|重力|百分之二|五十分之一|潘多拉党|(?:[一二两三四五六七八九十百千万几〇零\d]+[多来]?[到至–—～])?[一二两三四五六七八九十百千万几〇零\d]+[多来]?(?:个小时|公里|千米|小时|分钟|秒钟|钟头|毫升|光分|星期|米|吨|年|月|日|天|里|盏|处|艘|次|遍|队|封|步|把|辆|级|个))/);
+      node.replaceChildren(...parts.map((part, j) => {
+        if (j % 2 === 0) return part;
+        const span = document.createElement('span');
+        span.style.whiteSpace = 'nowrap';
+        span.textContent = part;
+        return span;
+      }));
+    }
+
+    function makeShot(plate, i) {
+      const card = byId('shot-template').content.firstElementChild.cloneNode(true);
+      card.id = 'shot-' + code(plate);
+      card.querySelector('.open').href = '#' + code(plate);
+      card.querySelector('.cut').textContent = number(i + 1);
+      card.querySelector('h3').textContent = plate.title;
+      card.querySelector('.seconds').textContent = plate.duration + '″';
+      const frame = card.querySelector('.frame');
+      frame.style.setProperty('--ratio', ratio(plate));
+      if (plate.sn === '01' || location.hash === '#scene-' + plate.sn) {
+        frame.loading = 'eager';
+        frame.decoding = 'sync';
+      }
+      frame.src = preview(plate);
+      frame.alt = plate.alt || plate.title;
+      for (const field of ['note', 'sound']) card.querySelector('.' + field).textContent = plate[field];
+      setVoice(card.querySelector('.voice'), plate.caption || '');
+      card.querySelector('.lens').textContent = plate.shot;
+      return card;
+    }
+
+    function makeBoard() {
+      const time = lengthOf(plates);
+      const count = Math.ceil(plates.length / size);
+      const clock = document.createElement('span');
+      clock.textContent = Math.floor(time / 60) + '′' + number(time % 60) + '″';
+      byId('timing').replaceChildren(count + ' 场 · ' + plates.length + ' 镜', clock);
+      for (let start = 0; start < plates.length; start += size) {
+        const group = plates.slice(start, start + size);
+        const no = number(start / size + 1);
+        const scene = byId('scene-template').content.firstElementChild.cloneNode(true);
+        scene.id = 'scene-' + no;
+        scene.querySelector('.scene-no').textContent = '第 ' + no + ' 场';
+        scene.querySelector('.scene-title').textContent = group[0].scene;
+        scene.querySelector('.location').textContent = group[0].location;
+        scene.querySelector('.scene-length').textContent = lengthOf(group) + ' 秒';
+        const shots = scene.querySelector('.shots');
+        shots.style.setProperty('--columns', group.map(p => ratio(p) + 'fr').join(' '));
+        group.forEach((plate, i) => shots.append(makeShot(plate, start + i)));
+        const details = document.createElement('details');
+        details.className = 'fieldnotes';
+        const summary = document.createElement('summary');
+        summary.textContent = '场记';
+        const timecode = document.createElement('span');
+        timecode.textContent = group[0].start+' – '+group[group.length-1].end;
+        summary.append(timecode);
+        details.append(summary);
+        sceneNotes[start/size].forEach((line, n) => {
+          const text = document.createElement('p');
+          if (!n) text.className = 'cue';
+          setVoice(text, line);
+          details.append(text);
+        });
+        const go = document.createElement('a');
+        go.href = '../../#19-'+group[0].no;
+        go.textContent = '从这一场开始读';
+        details.append(go);
+        scene.append(details);
+        byId('scenes').append(scene);
+        const link = document.createElement('a');
+        link.href = '#' + scene.id;
+        link.textContent = no;
+        link.title = group[0].scene;
+        link.setAttribute('aria-label', '第 ' + no + ' 场，' + group[0].scene);
+        board.querySelector('.jump').append(link);
+      }
+    }
+
+    function show(i, updateHash = true) {
+      if (i < 0 || i >= plates.length) return;
+      page = i;
+      const plate = plates[i];
+      board.hidden = true;
+      reader.hidden = false;
+      art.src = preview(plate);
+      art.alt = plate.alt || plate.title;
+      byId('caption').textContent = plate.title;
+      setVoice(byId('story'), plate.caption || '〔' + plate.sound.replace(/。$/, '') + '〕');
+      byId('scene-label').textContent = '第 ' + number(Math.floor(i / size) + 1) + ' 场　' + plate.scene;
+      byId('original').href = 'https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch19/'+plate.file;
+      back.href = '#shot-' + code(plate);
+      document.title = plate.title + ' · 水星警告 · 与罗摩相会';
+      byId('current').textContent = number(i + 1);
+      prev.disabled = i === 0;
+      next.disabled = i === plates.length - 1;
+      if (updateHash) history.replaceState(null, '', '#' + code(plate));
+    }
+
+    function openBookmark() {
+      const hash = location.hash.slice(1);
+      const index = plates.findIndex(plate => code(plate) === hash);
+      if (index >= 0) {
+        show(index, false);
+        window.scrollTo(0, 0);
+        return;
+      }
+      reader.hidden = true;
+      board.hidden = false;
+      document.title = overviewTitle;
+      if (hash.startsWith('shot-') || hash.startsWith('scene-')) {
+        const target = byId(hash);
+        if (target) target.scrollIntoView({ block: hash.startsWith('shot-') ? 'center' : 'start' });
+      }
+    }
+    window.addEventListener('hashchange', openBookmark);
+    byId('total').textContent = number(plates.length);
+    prev.onclick = () => show(page - 1);
+    next.onclick = () => show(page + 1);
+    document.addEventListener('keydown', e => {
+      if (reader.hidden || e.altKey || e.ctrlKey || e.metaKey || e.shiftKey) return;
+      switch (e.key) {
+        case 'ArrowLeft': case 'PageUp': show(page - 1); break;
+        case 'ArrowRight': case 'PageDown': show(page + 1); break;
+        case 'Home': show(0); break;
+        case 'End': show(plates.length - 1); break;
+        case 'Escape': back.click(); break;
+        default: return;
+      }
+      e.preventDefault();
+    });
+
+    let start = null;
+    art.addEventListener('pointerdown', e => {
+      if (!e.isPrimary || e.button !== 0) { start = null; return; }
+      art.setPointerCapture(e.pointerId);
+      start = { id: e.pointerId, x: e.clientX, y: e.clientY };
+    });
+    art.addEventListener('pointercancel', () => { start = null; });
+    art.addEventListener('pointerup', e => {
+      if (!start || start.id !== e.pointerId) return;
+      const dx = e.clientX - start.x;
+      const dy = e.clientY - start.y;
+      start = null;
+      if (Math.abs(dx) > 36 && Math.abs(dx) > 1.5 * Math.abs(dy)) {
+        show(page + (dx < 0 ? 1 : -1));
+      } else if (Math.hypot(dx, dy) < 8) {
+        const box = art.getBoundingClientRect();
+        show(page + (e.clientX < box.left + box.width / 2 ? -1 : 1));
+      }
+    });
+    makeBoard();
+    openBookmark();
+  </script>
+</body>
+</html>

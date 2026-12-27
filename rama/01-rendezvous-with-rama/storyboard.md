@@ -1,8 +1,8 @@
 # 逐章分镜 · 与罗摩相会
 
-[插画计划](README.md)　·　[第一章旁白与场记](first-batch.md)　·　[第一章成图](gallery.md)　·　[第二章成图](chapter-02.md)　·　[第三章成图](chapter-03.md)　·　[第四章成图](chapter-04.md)　·　[第五章成图](chapter-05.md)　·　[第六章成图](chapter-06.md)　·　[第七章成图](chapter-07.md)　·　[第八章成图](chapter-08.md)　·　[第九章成图](chapter-09.md)　·　[第十章成图](chapter-10.md)　·　[第十一章成图](chapter-11.md)　·　[第十二章成图](chapter-12.md)　·　[第十三章成图](chapter-13.md)　·　[第十四章成图](chapter-14.md)　·　[第十五章成图](chapter-15.md)　·　[第十六章成图](chapter-16.md)　·　[第十七章成图](chapter-17.md)　·　[第十八章成图](chapter-18.md)
+[插画计划](README.md)　·　[第一章旁白与场记](first-batch.md)　·　[第一章成图](gallery.md)　·　[第二章成图](chapter-02.md)　·　[第三章成图](chapter-03.md)　·　[第四章成图](chapter-04.md)　·　[第五章成图](chapter-05.md)　·　[第六章成图](chapter-06.md)　·　[第七章成图](chapter-07.md)　·　[第八章成图](chapter-08.md)　·　[第九章成图](chapter-09.md)　·　[第十章成图](chapter-10.md)　·　[第十一章成图](chapter-11.md)　·　[第十二章成图](chapter-12.md)　·　[第十三章成图](chapter-13.md)　·　[第十四章成图](chapter-14.md)　·　[第十五章成图](chapter-15.md)　·　[第十六章成图](chapter-16.md)　·　[第十七章成图](chapter-17.md)　·　[第十八章成图](chapter-18.md)　·　[第十九章成图](chapter-19.md)
 
-**以下含全书情节。** 共 35 批、841 个正文镜头。每行是一个镜头，回用前文原画的镜头另作注明，按书内出现的顺序编号。勾选表示成图已核对。封面在表末单列。
+**以下含全书情节。** 共 35 批、898 个正文镜头。每行是一个镜头，回用前文原画的镜头另作注明，按书内出现的顺序编号。勾选表示成图已核对。封面在表末单列。
 
 **如何定位**　以这版 46 章中文 EPUB 为准。每章从章标题后第一个非空正文段开始计数，小段对话也算一段。章内范围用于回读上下文。第 1 章文件为 `text/part0002.html`，第 46 章为 `text/part0047.html`。不同版本可按章名和事件定位。
 
@@ -853,9 +853,68 @@
 
 ### 第 19 章　水星警告
 
-- [ ] `19-01`　段 17–26　从发言的水星代表切向水星工业区，热光照着发射架。
-- [ ] `19-02`　段 43–47　佩雷拉摊开剖面图，手指两岸约五十米与近五百米的高差。
-- [ ] `19-03`　段 48–49　推演小图：假如北端向前加速，水会向南岸堆高。
+[导演分镜手稿](output/pdf/mercury-storyboard.pdf)　·　[旁白与场记](chapter-19-script.md)　·　20 场 60 镜
+
+- [x] [`19-01`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch19/19-01.png)　镜 01　段 1　两把红椅子上，戴方眼镜的所罗门斯和卷发的泰勒挨着坐。窗外是月球。
+- [x] [`19-02`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch19/19-02.png)　镜 02　段 1　所罗门斯坐在圆舷窗旁，深蓝海水里，远处一辆小采矿车亮着灯。
+- [x] [`19-03`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch19/19-03.png)　镜 03　段 1　棕红卷发的泰勒斜眼一笑，指尖搁在一本暗红封皮的书上。
+- [x] [`19-04`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch19/19-04.png)　镜 04　段 2　前景里两只手正在鼓掌。对面的佩雷拉穿着蓝背心，低下了头。
+- [x] [`19-05`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch19/19-05.png)　镜 05　段 2–3　树影落在地球书房的墙上。佩雷拉眼皮垂着，嘴角勉强往上翘了翘。
+- [x] [`19-06`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch19/19-06.png)　镜 06　段 3　回忆里，两块蓝冰翻开，碎冰从裂口中间飞溅出来，四周留着一道暖白纸边。
+- [x] [`19-07`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch19/19-07.png)　镜 07　段 4–5　蓝皮本上左边的浪头高高卷起，到了右边，水面上只剩几道细纹。
+- [x] [`19-08`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch19/19-08.png)　镜 08　段 5–6　布斯用短铅笔的橡皮头抵着下巴，隔着圆眼镜向右看。
+- [x] [`19-09`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch19/19-09.png)　镜 09　段 7　黄铜沙漏立在一张白纸上。细细的沙线刚在底下堆起一个小尖。
+- [x] [`19-10`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch19/19-10.png)　镜 10　段 8–10　穿赭黄立领外套的水星大使一手按住蓝皮本，侧身向前，嘴唇快碰到话筒了。
+- [x] [`19-11`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch19/19-11.png)　镜 11　段 10　本子上，三枚齿轮悬在罗摩上方，两道虚线落向圆筒的两端。
+- [x] [`19-12`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch19/19-12.png)　镜 12　段 11–12　月球窗前，布斯举起右手。短铅笔已经放回蓝皮本上。
+- [x] [`19-13`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch19/19-13.png)　镜 13　段 13　地球书房里，泰勒托起那本暗红封皮的新书，树影在身后晃动。
+- [x] [`19-14`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch19/19-14.png)　镜 14　段 14　阳光下，几只小蚂蚁排着队爬上土堆，其中一只背着一片绿叶。
+- [x] [`19-15`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch19/19-15.png)　镜 15　段 14　一支红铅笔画出房子的浅色轮廓，地基正好横过蚁冢。绿叶还在慢慢往上走。
+- [x] [`19-16`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch19/19-16.png)　镜 16　段 15–16　泰勒眉头拧在了一起，身子往前冲，手掌压在合上的红书上。
+- [x] [`19-17`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch19/19-17.png)　镜 17　段 16–17　一双眼睛从金丝眼镜上方直瞪过来，镜框后是两道紧紧皱起的眉毛。
+- [x] [`19-18`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch19/19-18.png)　镜 18　段 17–19　泰勒斜着眼，脸颊微微鼓起，嘴巴闭得紧紧的。
+- [x] [`19-19`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch19/19-19.png)　镜 19　段 20–21　水星大使的侧脸占满画面，鬓角一绺银白，眼睛盯着右边。
+- [x] [`19-20`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch19/19-20.png)　镜 20　段 21　蓝皮本上，红线从左上方进来，绕过金色太阳，箭头从右上方飞了出去。
+- [x] [`19-21`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch19/19-21.png)　镜 21　段 21　红线成了一个闭合的圆。水星是外面那圈细线上的小灰点，太阳在两个圈的正中。
+- [x] [`19-22`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch19/19-22.png)　镜 22　段 22　黄铜话筒前空着。主席的一只手平放在蓝皮本上，铅笔横在桌边。
+- [x] [`19-23`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch19/19-23.png)　镜 23　段 23　漆蓝的天空下，一轮太阳低低照着水星，环形山拖出一条条长影子。
+- [x] [`19-24`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch19/19-24.png)　镜 24　段 23–24　一条金银相间的河流沿着赭色山谷蜿蜒，遇到一块岩石，分开，又合拢。
+- [x] [`19-25`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch19/19-25.png)　镜 25　段 25　一只带橙色袖边的手套托起一块褐色矿石，裂口里露出银色和铜色的矿脉。
+- [x] [`19-26`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch19/19-26.png)　镜 26　段 25　三排深青色太阳能板闪着金光。右上方有几座小圆顶，远处是环形山。
+- [x] [`19-27`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch19/19-27.png)　镜 27　段 26　金色线圈沿着崖顶的双轨排开，一只扎着橙色带子的货箱已经飞离轨道。
+- [x] [`19-28`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch19/19-28.png)　镜 28　段 26–27　蓝皮本上，一道金线向木星伸过去。在碰到木星以前，线停住了。
+- [x] [`19-29`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch19/19-29.png)　镜 29　段 28　白头盔上一道橙色条纹。面罩里映出刚才那轮太阳，还有脚边的环形山。
+- [x] [`19-30`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch19/19-30.png)　镜 30　段 29　纸边围起一座旧凉台。太阳从枝叶间照进来，花窗的影子落在砖地上。
+- [x] [`19-31`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch19/19-31.png)　镜 31　段 29–30　布斯缩起肩膀，短铅笔落在纸上。他朝左边看，桌子那头留着一大片空处。
+- [x] [`19-32`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch19/19-32.png)　镜 32　段 31　水星大使抬起一根手指。桌面上有一卷纸，样子有点像罗摩。
+- [x] [`19-33`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch19/19-33.png)　镜 33　段 32–33　罗摩灰蓝的圆形端面朝着左下方，光滑的长筒上只有一道淡金色的亮边。
+- [x] [`19-34`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch19/19-34.png)　镜 34　段 33–34　黄铜笔尖贴着地震仪的白纸卷，细细的墨线起伏了几下，又走平了。
+- [x] [`19-35`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch19/19-35.png)　镜 35　段 34　六根银色辐条在灰墙上投下细影，旁边张开一道两头尖尖的黑缝。
+- [x] [`19-36`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch19/19-36.png)　镜 36　段 35–38　蓝色海岸远处是南端的碗形凹地，一根长刺和六根短刺向中央伸出。
+- [x] [`19-37`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch19/19-37.png)　镜 37　段 39–40　系浅蓝领带的地球大使摊开一只手，眉毛一高一低，神情有些为难。
+- [x] [`19-38`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch19/19-38.png)　镜 38　段 41　白发翘起的戴维森从椅子里探出身，食指直直点在深色封面的书上。
+- [x] [`19-39`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch19/19-39.png)　镜 39　段 42　佩雷拉把两只手交叠在纸上，朝左边微微一笑，红铅笔就在手边。
+- [x] [`19-40`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch19/19-40.png)　镜 40　段 43　所罗门斯伸出手，一支黄铅笔眼看就要滚到桌边了。
+- [x] [`19-41`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch19/19-41.png)　镜 41　段 44–45　书房里，佩雷拉的嘴还微微张着，眼睛却越过话筒，望向远处。
+- [x] [`19-42`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch19/19-42.png)　镜 42　段 45–46　蓝背心下，一只拳头落在桌面，旁边的红铅笔跳了起来。
+- [x] [`19-43`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch19/19-43.png)　镜 43　段 47　蓝皮本上，蓝色的水留在两道金色断崖之间。左边低，右边高，水面平平的。
+- [x] [`19-44`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch19/19-44.png)　镜 44　段 47　一道斜梯沿着低矮的北岸落到蓝色水面上，崖顶是一片平地。
+- [x] [`19-45`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch19/19-45.png)　镜 45　段 47　南岸一整面高墙几乎占满画面，贴着水面只剩下一带薄雾。
+- [x] [`19-46`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch19/19-46.png)　镜 46　段 48　同一张剖面图上，水面还平着。水面上方多了一支朝左的红箭头。
+- [x] [`19-47`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch19/19-47.png)　镜 47　段 48　红箭头仍朝左。蓝色的水面斜了，左边低下去，右边高高贴住南岸。
+- [x] [`19-48`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch19/19-48.png)　镜 48　段 49　一只厚实的手握着红铅笔，在纸上飞快地画线。旁边沙漏里的沙快落完了。
+- [x] [`19-49`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch19/19-49.png)　镜 49　段 50　蓝色的水爬上右边高崖，越过崖顶，沿着外侧落下几滴。左边已经露出一截海底。
+- [x] [`19-50`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch19/19-50.png)　镜 50　段 51　罗伯特爵士把食指和拇指凑到一起，指尖之间只留下一点点空隙。
+- [x] [`19-51`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch19/19-51.png)　镜 51　段 52　深蓝太空里，罗摩迎着斜下方的太阳，沉甸甸的圆筒有一边镶上了金色。
+- [x] [`19-52`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch19/19-52.png)　镜 52　段 53–54　桌上摊着两张照片。上面一张拍到南极的尖刺，下面一张露出纽约岛。一只手指向尖刺。
+- [x] [`19-53`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch19/19-53.png)　镜 53　段 54–55　本子左下角画了一只简易筏子，右上角是一小片蓝海和岛上的塔。两者中间还空着。
+- [x] [`19-54`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch19/19-54.png)　镜 54　段 55–56　一根手指停在绿色通话器的按键上方，桌子另一头隐约可见一杯水和酒红衣袖。
+- [x] [`19-55`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch19/19-55.png)　镜 55　段 56–57　白胡子的路易斯坐在红椅子里，抬起手，玻璃杯就在他面前。
+- [x] [`19-56`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch19/19-56.png)　镜 56　段 58　路易斯的双手在玻璃杯两旁轻轻摊开。杯中的水纹丝不动。
+- [x] [`19-57`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch19/19-57.png)　镜 57　段 59　水星大使的眉头收紧了，两手的指尖在下巴前碰到一起。
+- [x] [`19-58`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch19/19-58.png)　镜 58　段 60　地球的绿树和书架旁，路易斯微微偏过头，窗外的阳光照在他的白发上。
+- [x] [`19-59`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch19/19-59.png)　镜 59　段 61　深蓝的星空里，太阳的金光照在一颗带小斑点的蛋上。蛋壳完好无损。
+- [x] [`19-60`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch19/19-60.png)　镜 60　段 62–63　布斯从圆眼镜上方望过去，眉毛扬起，两眼睁大了，手里的铅笔悬在半空。
 
 ### 第 20 章　启示录
 

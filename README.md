@@ -20,9 +20,9 @@
 
 **第一部　[与罗摩相会](rama/01-rendezvous-with-rama/README.md)**　阿瑟·克拉克
 
-《太空卫士》《入侵者》《罗摩和悉多》《会合》《首次出舱》《委员会》《两个妻子》《穿过中轴区》《勘察》《深入黑暗》《男人、女人和猴子》《众神的阶梯》《罗摩平原》《风暴警告》《海边》《凯阿拉凯夸湾》《春天》《黎明》共 723 镜，配中文旁白和导演手记。
+《太空卫士》《入侵者》《罗摩和悉多》《会合》《首次出舱》《委员会》《两个妻子》《穿过中轴区》《勘察》《深入黑暗》《男人、女人和猴子》《众神的阶梯》《罗摩平原》《风暴警告》《海边》《凯阿拉凯夸湾》《春天》《黎明》《水星警告》共 783 镜，配中文旁白和导演手记。
 
-- [在线翻页](https://dolomitiaugust.github.io/library/rama/01-rendezvous-with-rama/) · [从第十八章开始](https://dolomitiaugust.github.io/library/rama/01-rendezvous-with-rama/#18-01)
+- [在线翻页](https://dolomitiaugust.github.io/library/rama/01-rendezvous-with-rama/) · [从第十九章开始](https://dolomitiaugust.github.io/library/rama/01-rendezvous-with-rama/#19-01)
 - [第一章《太空卫士》](rama/01-rendezvous-with-rama/gallery.md) · [六页导演手稿](rama/01-rendezvous-with-rama/output/pdf/spaceguard-storyboard.pdf)
 - [第二章《入侵者》](rama/01-rendezvous-with-rama/chapter-02.md) · [九页导演手稿](rama/01-rendezvous-with-rama/output/pdf/intruder-storyboard.pdf) · [旁白与场记](rama/01-rendezvous-with-rama/chapter-02-script.md)
 - [第三章《罗摩和悉多》](rama/01-rendezvous-with-rama/chapter-03.md) · [八页导演手稿](rama/01-rendezvous-with-rama/output/pdf/rama-sita-storyboard.pdf) · [旁白与场记](rama/01-rendezvous-with-rama/chapter-03-script.md)
@@ -41,6 +41,7 @@
 - [第十六章《凯阿拉凯夸湾》](rama/01-rendezvous-with-rama/chapter-16.md) · [十八页导演手稿](rama/01-rendezvous-with-rama/output/pdf/bay-storyboard.pdf) · [旁白与场记](rama/01-rendezvous-with-rama/chapter-16-script.md)
 - [第十七章《春天》](rama/01-rendezvous-with-rama/chapter-17.md) · [十八页导演手稿](rama/01-rendezvous-with-rama/output/pdf/spring-storyboard.pdf) · [旁白与场记](rama/01-rendezvous-with-rama/chapter-17-script.md)
 - [第十八章《黎明》](rama/01-rendezvous-with-rama/chapter-18.md) · [二十页导演手稿](rama/01-rendezvous-with-rama/output/pdf/dawn-storyboard.pdf) · [旁白与场记](rama/01-rendezvous-with-rama/chapter-18-script.md)
+- [第十九章《水星警告》](rama/01-rendezvous-with-rama/chapter-19.md) · [二十页导演手稿](rama/01-rendezvous-with-rama/output/pdf/mercury-storyboard.pdf) · [旁白与场记](rama/01-rendezvous-with-rama/chapter-19-script.md)
 - [全书分镜与制作进度](rama/01-rendezvous-with-rama/storyboard.md)（含后续情节）
 
 ## 沙丘系列
