@@ -140,4 +140,12 @@
 
 [从第十层读起](https://dolomitiaugust.github.io/library/fall-of-hyperion/#F439)　·　[十一页手稿](chapter-17/Fall-of-Hyperion-17.pdf)　·　[三十三幅画](chapter-17/gallery.md)　·　[旁白与场记](chapter-17/continuity.md)　·　[绘制记录](chapter-17/art-direction.md)　·　[前十七章原画与离线版](https://github.com/DolomitiAugust/library/releases/tag/fall-of-hyperion-17)
 
-十七章共 471 镜，157 页手稿，试排 84 分 08 秒。点章名直接读，点右侧箭头选择场次。翻镜用方向键或左右轻扫。点画面放大，点「手稿」按页翻阅。查找、镜头对照和下载在右上角的「···」里。书签保存在当前浏览器。
+## [第十八章　天亮以前](chapter-18/README.md)
+
+[![悦石的房间](chapter-18/images/F472.webp)](https://dolomitiaugust.github.io/library/fall-of-hyperion/#F472)
+
+鲸心还没天亮，悦石已经赶上了别处的早祷、下班的人潮和树梢的日出。她想去看看那七个人长大的地方。轮到最后一个，门开不到那儿。
+
+[从鲸心的半夜读起](https://dolomitiaugust.github.io/library/fall-of-hyperion/#F472)　·　[十四页手稿](chapter-18/Fall-of-Hyperion-18.pdf)　·　[四十二幅画](chapter-18/gallery.md)　·　[旁白与场记](chapter-18/continuity.md)　·　[绘制记录](chapter-18/art-direction.md)　·　[前十八章原画与离线版](https://github.com/DolomitiAugust/library/releases/tag/fall-of-hyperion-18)
+
+十八章共 513 镜，171 页手稿，试排 93 分 17 秒。点章名直接读，点右侧箭头选择场次。翻镜用方向键或左右轻扫。点画面放大，点「手稿」按页翻阅。查找、镜头对照和下载在右上角的「···」里。书签保存在当前浏览器。
