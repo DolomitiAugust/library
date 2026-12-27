@@ -1,8 +1,8 @@
 # 逐章分镜 · 与罗摩相会
 
-[插画计划](README.md)　·　[第一章旁白与场记](first-batch.md)　·　[第一章成图](gallery.md)　·　[第二章成图](chapter-02.md)　·　[第三章成图](chapter-03.md)　·　[第四章成图](chapter-04.md)　·　[第五章成图](chapter-05.md)　·　[第六章成图](chapter-06.md)　·　[第七章成图](chapter-07.md)　·　[第八章成图](chapter-08.md)　·　[第九章成图](chapter-09.md)　·　[第十章成图](chapter-10.md)　·　[第十一章成图](chapter-11.md)　·　[第十二章成图](chapter-12.md)　·　[第十三章成图](chapter-13.md)　·　[第十四章成图](chapter-14.md)　·　[第十五章成图](chapter-15.md)　·　[第十六章成图](chapter-16.md)
+[插画计划](README.md)　·　[第一章旁白与场记](first-batch.md)　·　[第一章成图](gallery.md)　·　[第二章成图](chapter-02.md)　·　[第三章成图](chapter-03.md)　·　[第四章成图](chapter-04.md)　·　[第五章成图](chapter-05.md)　·　[第六章成图](chapter-06.md)　·　[第七章成图](chapter-07.md)　·　[第八章成图](chapter-08.md)　·　[第九章成图](chapter-09.md)　·　[第十章成图](chapter-10.md)　·　[第十一章成图](chapter-11.md)　·　[第十二章成图](chapter-12.md)　·　[第十三章成图](chapter-13.md)　·　[第十四章成图](chapter-14.md)　·　[第十五章成图](chapter-15.md)　·　[第十六章成图](chapter-16.md)　·　[第十七章成图](chapter-17.md)
 
-**以下含全书情节。** 共 35 批、737 个正文镜头。每行是一个镜头，回用前文原画的镜头另作注明，按书内出现的顺序编号。勾选表示成图已核对。封面在表末单列。
+**以下含全书情节。** 共 35 批、786 个正文镜头。每行是一个镜头，回用前文原画的镜头另作注明，按书内出现的顺序编号。勾选表示成图已核对。封面在表末单列。
 
 **如何定位**　以这版 46 章中文 EPUB 为准。每章从章标题后第一个非空正文段开始计数，小段对话也算一段。章内范围用于回读上下文。第 1 章文件为 `text/part0002.html`，第 46 章为 `text/part0047.html`。不同版本可按章名和事件定位。
 
@@ -725,11 +725,62 @@
 
 ### 第 17 章　春天
 
-- [ ] `17-01`　段 4–8　黑暗里的巨响惊醒营地，探照灯转向高处。
-- [ ] `17-02`　段 9–11　冰块像巨门一样在头顶竖起。
-- [ ] `17-03`　段 12–16　冰翻沉入水，白色泡沫沿弯曲的海面荡开。
-- [ ] `17-04`　段 19–27　诺顿殿后，朝上望见沿梯子排列的头灯。
-- [ ] `17-05`　段 28–30　扶梯前的墙壁突然变白，画面在这一瞬切断。
+[导演分镜手稿](output/pdf/spring-storyboard.pdf)　·　[旁白与场记](chapter-17-script.md)　·　18 场 54 镜
+
+- [x] [`17-01`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch17/17-01.png)　镜 01　段 1　高大的扶梯下，几个睡袋散在营灯周围。灯光以外是一片很深的蓝。
+- [x] [`17-02`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch17/17-02.png)　镜 02　段 1–2　红棕色睡袋里，一名脸上有雀斑的队员把被沿拉到下巴底下，眯起眼睛。
+- [x] [`17-03`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch17/17-03.png)　镜 03　段 1–2　另一个队员坐起身来，手拢在耳边。眼前的平原空荡荡的。
+- [x] [`17-04`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch17/17-04.png)　镜 04　段 2　劳拉蹲在木箱边，用指尖轻轻转动蓝绿色小音箱的旋钮。
+- [x] [`17-05`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch17/17-05.png)　镜 05　段 2　小音箱上有一个圆圆的黄铜网罩。远处，队员已经在灯下睡熟了。
+- [x] [`17-06`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch17/17-06.png)　镜 06　段 3　诺顿裹着深蓝色睡袋，枕着卷起来的垫子，睁着眼睛朝上看。
+- [x] [`17-07`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch17/17-07.png)　镜 07　段 3　一缕银发拂过诺顿的脸，眼睛还睁着。
+- [x] [`17-08`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch17/17-08.png)　镜 08　段 4　诺顿还是枕在那块赭黄色垫子上，两只眼睛终于合上了。
+- [x] [`17-09`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch17/17-09.png)　镜 09　段 4　穿黄夹克的值班员戴着耳机，守在两只发着橙光的表盘前。
+- [x] [`17-10`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch17/17-10.png)　镜 10　段 5　诺顿单手撑地，从蓝色睡袋里猛然坐起，惊愕地望向上方。
+- [x] [`17-11`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch17/17-11.png)　镜 11　段 5　队员纷纷从睡袋里坐起来，诺顿穿过营地，跑向右边的通信台。
+- [x] [`17-12`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch17/17-12.png)　镜 12　段 5–7　诺顿一手按着桌子，俯身对着有线话筒急问。戴耳机的值班员抬起头。
+- [x] [`17-13`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch17/17-13.png)　镜 13　段 8　蓝色的探照灯架在黄铜转轴上，圆圆的灯面朝左下方转去。
+- [x] [`17-14`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch17/17-14.png)　镜 14　段 8　黑蓝的平原上，一道金色亮斑从左下方一直伸到远处的海岸。
+- [x] [`17-15`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch17/17-15.png)　镜 15　段 8–9　冰蓝的海面从脚下向两侧弯起，椭圆的金色光斑停在右侧高处。
+- [x] [`17-16`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch17/17-16.png)　镜 16　段 9　斜斜的冰面被照得发金，光斑里翻起一团深蓝的浪。
+- [x] [`17-17`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch17/17-17.png)　镜 17　段 9　在探照灯下，一道宽阔的白沫斜穿过蓝色冰面，前头不断涌起新浪。
+- [x] [`17-18`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch17/17-18.png)　镜 18　段 10　冰板上沿露出一条金边，底下裂开一道黑缝。上方仍是一片深蓝。
+- [x] [`17-19`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch17/17-19.png)　镜 19　段 10　巨大的蓝冰板陡然斜立，几乎顶到画面上沿。透亮的冰里有斜斜的细纹。
+- [x] [`17-20`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch17/17-20.png)　镜 20　段 10　巨浪翻起，浪尖后面还露着冰板最后一个亮闪闪的尖角。
+- [x] [`17-21`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch17/17-21.png)　镜 21　段 10　正上方望下去，深蓝色的水面中央空了出来，一圈白沫卷向四周的碎冰。
+- [x] [`17-22`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch17/17-22.png)　镜 22　段 11　诺顿仰起脸，眉毛高高挑着，眼里映着冰面上的亮光。
+- [x] [`17-23`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch17/17-23.png)　镜 23　段 11–12　蓝皮本上，厚厚的浅蓝冰层下面有一带深蓝的水，最底下是金色的外壳。
+- [x] [`17-24`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch17/17-24.png)　镜 24　段 12–13　本子上的水面退低了。冰和水之间，多出一条横贯整幅图的白缝。
+- [x] [`17-25`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch17/17-25.png)　镜 25　段 13　纸上一座木桥的中间往下弯，桥板断了。水面只剩一小截木桩。
+- [x] [`17-26`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch17/17-26.png)　镜 26　段 13　一大群淡蓝色的浮冰挤在一起，深色的水道像一道道不规则的缝。
+- [x] [`17-27`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch17/17-27.png)　镜 27　段 13　纸上的红底雪橇停在冰缝前。小岛在远处，雪橇上画着一个红叉。
+- [x] [`17-28`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch17/17-28.png)　镜 28　段 14–15　诺顿握紧蓝色通话器，望向右边。身后的营灯成了几个小点。
+- [x] [`17-29`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch17/17-29.png)　镜 29　段 15　穿橙色外套的波瑞斯对着同样的通话器回答，脸上带着一点笑意。
+- [x] [`17-30`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch17/17-30.png)　镜 30　段 15　笔直的北岸断崖上，一条窄梯斜着伸到水里。白浪拍在墙脚，离崖顶还很远。
+- [x] [`17-31`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch17/17-31.png)　镜 31　段 16　海在左边高高弯起。灯光落在一片片分开的浮冰上，水面几乎不动了。
+- [x] [`17-32`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch17/17-32.png)　镜 32　段 17　两块浮冰的尖角互相挤压，左边一块骑上另一块的边缘，细小的冰屑迸出来。
+- [x] [`17-33`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch17/17-33.png)　镜 33　段 14、18　一滴融水吊在薄薄的冰角上。下面的水里，还有一圈小小的金色波纹。
+- [x] [`17-34`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch17/17-34.png)　镜 34　段 19　诺顿转头望向左边，风把一绺绺银发向后吹起，露出了额头。
+- [x] [`17-35`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch17/17-35.png)　镜 35　段 19、22　背着行囊的诺顿踏上大扶梯，身后留着摆齐的箱子、折叠椅和铺盖。
+- [x] [`17-36`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch17/17-36.png)　镜 36　段 21–22　两只棕皮靴一前一后，前一只踩稳了，后面那一只才抬起脚跟。
+- [x] [`17-37`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch17/17-37.png)　镜 37　段 20　金色头灯光斑里只有几级宽阔的台阶。右边细细的扶手伸进黑暗。
+- [x] [`17-38`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch17/17-38.png)　镜 38　段 21　画面带浅色纸边。诺顿背着包，笑着一大步蹿过好几级台阶。
+- [x] [`17-39`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch17/17-39.png)　镜 39　段 21　纸边里，诺顿弯腰坐在台阶上，双手紧紧抱着腿，头灯照在膝盖旁边。
+- [x] [`17-40`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch17/17-40.png)　镜 40　段 22–23　诺顿的头灯贴近右下角，远处一串小灯沿着高高的阶梯伸向左上方。
+- [x] [`17-41`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch17/17-41.png)　镜 41　段 23　蓝皮本上，白色的云带一圈圈旋转，正中间留着一个安静的蓝圆点。
+- [x] [`17-42`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch17/17-42.png)　镜 42　段 24　诺顿扶着栏杆往上走，眉心微微皱着，头灯向前照亮了几级台阶。
+- [x] [`17-43`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch17/17-43.png)　镜 43　段 25　诺顿和两名同伴坐在平台边。诺顿正揉着小腿，旁边的人仰起了脸。
+- [x] [`17-44`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch17/17-44.png)　镜 44　段 25　三盏黄铜头灯排在地上，细线连着同一块方电池。后面是一双靴子。
+- [x] [`17-45`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch17/17-45.png)　镜 45　段 25　诺顿换上带绿袖带的白色供氧服，双手捧起那顶金色面罩的头盔。
+- [x] [`17-46`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch17/17-46.png)　镜 46　段 26　弧形平台上，几名白衣队员聚在直梯脚边。横档一根根向上伸出画面。
+- [x] [`17-47`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch17/17-47.png)　镜 47　段 26　两只白手套托着连接供氧管的圆形表盘，指针停在绿色的一段。
+- [x] [`17-48`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch17/17-48.png)　镜 48　段 27　从绿袖带的诺顿身后向上望，先出发的队员正沿着横档往高处爬。
+- [x] [`17-49`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch17/17-49.png)　镜 49　段 27　三名队员沿笔直的长梯排开，两两之间都空出一大段横档。
+- [x] [`17-50`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch17/17-50.png)　镜 50　段 27　右手的白手套握住一根横档，手腕上露出一圈绿色，金属上有暖黄的倒影。
+- [x] [`17-51`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch17/17-51.png)　镜 51　段 27　两只手之间，墙上有一块暖黄色的光。左手指尖还差一点儿才够到上面的横档。
+- [x] [`17-52`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch17/17-52.png)　镜 52　段 28　左手刚碰到上一根横档。同一面深蓝色的墙上，暖黄的光斑忽然发白。
+- [x] [`17-53`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch17/17-53.png)　镜 53　段 28–29　一道白光在诺顿的面罩上亮起来。他睁大眼睛，脸还朝着梯子。
+- [x] [`17-54`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch17/17-54.png)　镜 54　段 29–30　纸白几乎淹没了整个画面，只能依稀辨出一根横档和那只戴白手套的右手。
 
 ## 第 15 批　黎明
 

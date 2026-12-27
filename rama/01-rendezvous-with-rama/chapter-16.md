@@ -405,3 +405,5 @@
 ---
 
 [第十五章　海边](chapter-15.md)　·　[画风与参考图](chapter-16-art.md)　·　[回到目录](README.md)
+
+[接着读第十七章《春天》](chapter-17.md)　·　[在线翻页](https://dolomitiaugust.github.io/library/rama/01-rendezvous-with-rama/#17-01)
