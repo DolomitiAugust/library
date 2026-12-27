@@ -1,8 +1,8 @@
 # 逐章分镜 · 与罗摩相会
 
-[插画计划](README.md)　·　[第一章旁白与场记](first-batch.md)　·　[第一章成图](gallery.md)　·　[第二章成图](chapter-02.md)　·　[第三章成图](chapter-03.md)　·　[第四章成图](chapter-04.md)　·　[第五章成图](chapter-05.md)　·　[第六章成图](chapter-06.md)　·　[第七章成图](chapter-07.md)　·　[第八章成图](chapter-08.md)　·　[第九章成图](chapter-09.md)　·　[第十章成图](chapter-10.md)　·　[第十一章成图](chapter-11.md)　·　[第十二章成图](chapter-12.md)　·　[第十三章成图](chapter-13.md)　·　[第十四章成图](chapter-14.md)　·　[第十五章成图](chapter-15.md)　·　[第十六章成图](chapter-16.md)　·　[第十七章成图](chapter-17.md)　·　[第十八章成图](chapter-18.md)　·　[第十九章成图](chapter-19.md)
+[插画计划](README.md)　·　[第一章旁白与场记](first-batch.md)　·　[第一章成图](gallery.md)　·　[第二章成图](chapter-02.md)　·　[第三章成图](chapter-03.md)　·　[第四章成图](chapter-04.md)　·　[第五章成图](chapter-05.md)　·　[第六章成图](chapter-06.md)　·　[第七章成图](chapter-07.md)　·　[第八章成图](chapter-08.md)　·　[第九章成图](chapter-09.md)　·　[第十章成图](chapter-10.md)　·　[第十一章成图](chapter-11.md)　·　[第十二章成图](chapter-12.md)　·　[第十三章成图](chapter-13.md)　·　[第十四章成图](chapter-14.md)　·　[第十五章成图](chapter-15.md)　·　[第十六章成图](chapter-16.md)　·　[第十七章成图](chapter-17.md)　·　[第十八章成图](chapter-18.md)　·　[第十九章成图](chapter-19.md)　·　[第二十章成图](chapter-20.md)
 
-**以下含全书情节。** 共 35 批、898 个正文镜头。每行是一个镜头，回用前文原画的镜头另作注明，按书内出现的顺序编号。勾选表示成图已核对。封面在表末单列。
+**以下含全书情节。** 共 35 批、944 个正文镜头。每行是一个镜头，回用前文原画的镜头另作注明，按书内出现的顺序编号。勾选表示成图已核对。封面在表末单列。
 
 **如何定位**　以这版 46 章中文 EPUB 为准。每章从章标题后第一个非空正文段开始计数，小段对话也算一段。章内范围用于回读上下文。第 1 章文件为 `text/part0002.html`，第 46 章为 `text/part0047.html`。不同版本可按章名和事件定位。
 
@@ -918,8 +918,56 @@
 
 ### 第 20 章　启示录
 
-- [ ] `20-01`　段 4–10　罗德里格单独同船长谈话，眼神平静。
-- [ ] `20-02`　段 13–20　猜想：古老的木方舟与空心圆筒叠印在谈话旁。
+[导演分镜手稿](output/pdf/revelation-storyboard.pdf)　·　[旁白与场记](chapter-20-script.md)　·　16 场 48 镜
+
+- [x] [`20-01`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch20/20-01.png)　镜 01　段 1　波瑞斯扶着圆圆的门框，探身飘进舱室。诺顿的银发和绿色肩头在画面左边。
+- [x] [`20-02`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch20/20-02.png)　镜 02　段 2　深青色的舱门快合上了，门边一线暖黄，映亮了几颗小铜钉。
+- [x] [`20-03`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch20/20-03.png)　镜 03　段 2　诺顿坐在左边，摊开一只手。波瑞斯在右边，两手相扣。桌沿上并排嵌着地球和火星。
+- [x] [`20-04`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch20/20-04.png)　镜 04　段 3　波瑞斯挺直了背，目光向左，桌角露出一只蓝绿色的小通话器。
+- [x] [`20-05`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch20/20-05.png)　镜 05　段 4　蓝皮本上，一道红虚线从左边的飞船出发，经过上方的小水星，落向右边的地球。
+- [x] [`20-06`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch20/20-06.png)　镜 06　段 4　叶影落在一张木桌上。黄铜钟旁的接收机吐出一张印着地球的卡片，下面还压着几封信。
+- [x] [`20-07`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch20/20-07.png)　镜 07　段 4–5　三只表针都偏向右边。三排发亮的波形下面，三盏小灯全亮着。
+- [x] [`20-08`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch20/20-08.png)　镜 08　段 5　越过橙色袖带，诺顿皱着眉，朝波瑞斯伸出一只手。
+- [x] [`20-09`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch20/20-09.png)　镜 09　段 6　两只手平平地交叠在桌上。藏蓝袖子上有一圈橙色，旁边是蓝皮本的一角。
+- [x] [`20-10`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch20/20-10.png)　镜 10　段 7–9　诺顿一根手指抵着脸颊，低头看着桌面，通话器的按钮就在手边。
+- [x] [`20-11`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch20/20-11.png)　镜 11　段 10　波瑞斯的蓝眼睛安静地望向左边，眉弓下有一点灯光。
+- [x] [`20-12`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch20/20-12.png)　镜 12　段 11–12　两个人隔着小桌对望。身后的圆舷窗里，有一颗小星星。
+- [x] [`20-13`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch20/20-13.png)　镜 13　段 13　一条街从方方正正的楼房中间穿过去，在远处往上弯。街上空无一人。
+- [x] [`20-14`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch20/20-14.png)　镜 14　段 13　一朵小浪在眼前卷起金边，远处一座细长的小岛躺在蓝色的水面上。
+- [x] [`20-15`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch20/20-15.png)　镜 15　段 13　回忆里，波瑞斯还穿着毛领橙外套。他合上眼睛，微微仰起脸，灯光照亮了鼻尖。
+- [x] [`20-16`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch20/20-16.png)　镜 16　段 13　画面左下角有一小截银色圆筒，另一头的星光远远地亮着，中间隔着大片深蓝。
+- [x] [`20-17`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch20/20-17.png)　镜 17　段 13　冷蓝色的平面在一处圆角相接。一线光滑过来，一点儿磨损也看不出。
+- [x] [`20-18`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch20/20-18.png)　镜 18　段 14　诺顿的指节抵着胡子，眉毛微微抬起，眼睛看向右边。
+- [x] [`20-19`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch20/20-19.png)　镜 19　段 15　一本金边旧书摊开在红丝带那一页。深蓝圆画里，白鸽衔着一根橄榄枝。
+- [x] [`20-20`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch20/20-20.png)　镜 20　段 15　深蓝云层下，木方舟浮在一道浪脊上，一排小窗透出灯光。右上角有只白鸽。
+- [x] [`20-21`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch20/20-21.png)　镜 21　段 15　木船的位置换成了银灰色的圆筒。浪花成了星尘，白鸽的地方亮着一颗星。
+- [x] [`20-22`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch20/20-22.png)　镜 22　段 15　波瑞斯垂下眼睛，望着自己摊开的手掌。身后是深青色的舱门。
+- [x] [`20-23`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch20/20-23.png)　镜 23　段 16　桌沿一蓝一红两颗小星球挨在一起。铅笔躺在蓝皮本旁，通话器还没有响。
+- [x] [`20-24`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch20/20-24.png)　镜 24　段 17　小小的蓝地球上方，一大片金色星尘弯过来，像要轻轻护住它。画边淡进纸里。
+- [x] [`20-25`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch20/20-25.png)　镜 25　段 18　铜沙漏里的金沙不断落下。深蓝的桌面上，一枚银色圆筒模型小得可怜。
+- [x] [`20-26`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch20/20-26.png)　镜 26　段 18　太阳的一道亮弧占着左下角。深蓝太空里，罗摩在右上方缩成一小截。
+- [x] [`20-27`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch20/20-27.png)　镜 27　段 18　本子上，红线绕过太阳，银筒已经快到右上角了。左下角留着一枚小金棋子。
+- [x] [`20-28`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch20/20-28.png)　镜 28　段 19–20　巨大的银灰圆面朝着太阳，边上镶了一线金光。两者之间还留着一道深蓝。
+- [x] [`20-29`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch20/20-29.png)　镜 29　段 19　蓝皮本上，一条红色椭圆在右边碰到铅笔画的大圈，交会处有一点蓝。
+- [x] [`20-30`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch20/20-30.png)　镜 30　段 19–20　纸白的画边里，蓝色地球弯成一道弧。银色的罗摩悬在它上方，隔着一片太空。
+- [x] [`20-31`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch20/20-31.png)　镜 31　段 21–22　蓝皮本上，一只掀开盖子的黄铜机芯露出几枚齿轮，旁边放着一把上弦钥匙。
+- [x] [`20-32`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch20/20-32.png)　镜 32　段 22　蓝色的一团淡影里只剩一缕白雾，细细的雾尖向右弯。
+- [x] [`20-33`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch20/20-33.png)　镜 33　段 23　木桌上有一本蓝封皮的旧书，黄色书签露在外头。封面的小行星上也飘着一缕弯弯的白雾。
+- [x] [`20-34`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch20/20-34.png)　镜 34　段 24　诺顿坐直了身子，手里的短铅笔竖了起来。他向右看，嘴角有了一点笑意。
+- [x] [`20-35`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch20/20-35.png)　镜 35　段 25　分规的两只脚刚好抵住一个小信封的两角。红铅笔比信封还长。
+- [x] [`20-36`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch20/20-36.png)　镜 36　段 26　波瑞斯微微低下头，抬眼看着船长。画面左下方，铅笔尖只探出了一点儿。
+- [x] [`20-37`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch20/20-37.png)　镜 37　段 27　蓝皮本上，红线从金色的太阳旁弯过，一小截银筒正沿着红线走。旁边有分规和铅笔。
+- [x] [`20-38`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch20/20-38.png)　镜 38　段 27　月球会场的红椅子前，红蜡封口的小信封悬在桌面上方，左边是黄铜话筒。
+- [x] [`20-39`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch20/20-39.png)　镜 39　段 27　小信封没挪地方，桌边却换成了画着白鸽的书。窗外是树叶和阳光下的石头房子。
+- [x] [`20-40`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch20/20-40.png)　镜 40　段 28　波瑞斯朝船长俯过身来，脸上露出笑容。左边近处是诺顿的银发和绿色肩头。
+- [x] [`20-41`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch20/20-41.png)　镜 41　段 29　诺顿把一只手放在蓝皮本上，另一只手轻轻碰着自己的胸口，眼睛望向波瑞斯。
+- [x] [`20-42`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch20/20-42.png)　镜 42　段 30　波瑞斯侧过脸，望向左边。深蓝的舷窗只剩下一小段圆弧。
+- [x] [`20-43`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch20/20-43.png)　镜 43　段 31　诺顿朝右看，侧脸和银胡子上镶了一线暖光。右边也有一小段舷窗的圆弧。
+- [x] [`20-44`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch20/20-44.png)　镜 44　段 32　波瑞斯背对船长，扶着舱门飘向走廊。诺顿的手还伸在半空中。
+- [x] [`20-45`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch20/20-45.png)　镜 45　段 32　绿袖口下，一根手指按下通话器上的浅色按钮。旁边就是圆圆的金色扬声器。
+- [x] [`20-46`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch20/20-46.png)　镜 46　段 32　舰桥的通信台上，一排小灯中有一盏亮起绿光。下方留着一截空白纸带。
+- [x] [`20-47`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch20/20-47.png)　镜 47　段 32　诺顿独自坐在桌前，望向圆舷窗。波瑞斯坐过的椅子空了，桌上还搁着蓝皮本。
+- [x] [`20-48`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch20/20-48.png)　镜 48　段 33　诺顿悄悄挑起一边的眉毛，银白胡子上方，嘴角翘了起来。舷窗里有一点星光。
 
 ## 第 17 批　风暴过后
 
