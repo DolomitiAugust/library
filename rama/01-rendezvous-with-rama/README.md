@@ -2,9 +2,9 @@
 
 阿瑟·克拉克　·　罗摩系列第一部　·　46 章
 
-**[在线阅读《众神的阶梯》](https://dolomitiaugust.github.io/library/rama/01-rendezvous-with-rama/#12-01)**　·　[从第一章开始](https://dolomitiaugust.github.io/library/rama/01-rendezvous-with-rama/#01-01)　·　[全部章节分镜](storyboard.md)（含剧透）
+**[在线阅读《罗摩平原》](https://dolomitiaugust.github.io/library/rama/01-rendezvous-with-rama/#13-01)**　·　[从第一章开始](https://dolomitiaugust.github.io/library/rama/01-rendezvous-with-rama/#01-01)　·　[全部章节分镜](storyboard.md)（含剧透）
 
-[![巨大的扶梯上，一点暖光罩着三个小小的身影](../../shelf/rama/12-02.webp)](https://dolomitiaugust.github.io/library/rama/01-rendezvous-with-rama/#12-01)
+[![直谷在三个人脚下突然开始，乳白的谷底一直伸进黑暗](../../shelf/rama/13-09.webp)](https://dolomitiaugust.github.io/library/rama/01-rendezvous-with-rama/#13-01)
 
 | 章节 | 分镜 | 手稿 PDF | 制作记录 |
 |---|---|---|---|
@@ -20,10 +20,11 @@
 | [第十章　深入黑暗](chapter-10.md) | 16 场 48 镜 | [16 页](output/pdf/descent-storyboard.pdf) | [旁白与场记](chapter-10-script.md) · [画风与道具](chapter-10-art.md) |
 | [第十一章　男人、女人和猴子](chapter-11.md) | 14 场 42 镜 | [14 页](output/pdf/crew-storyboard.pdf) | [旁白与场记](chapter-11-script.md) · [画风与道具](chapter-11-art.md) |
 | [第十二章　众神的阶梯](chapter-12.md) | 15 场 45 镜 | [15 页](output/pdf/stair-storyboard.pdf) | [旁白与场记](chapter-12-script.md) · [画风与道具](chapter-12-art.md) |
+| [第十三章　罗摩平原](chapter-13.md) | 16 场 48 镜 | [16 页](output/pdf/plain-storyboard.pdf) | [旁白与场记](chapter-13-script.md) · [画风与道具](chapter-13-art.md) |
 
 阅读时点画面两侧或用左右键翻页，手机可滑动。点页码选镜头，点“导演手记”查看取景、音效和整章手稿。旁白据小说改写，声效以文字标注。
 
-**已完成 411 镜**，共 408 幅独立原画。全书暂按 35 批、557 镜和 1 幅封面规划。下一章是第 13 章《罗摩平原》。
+**已完成 459 镜**，共 456 幅独立原画。全书暂按 35 批、600 镜和 1 幅封面规划。下一章是第 14 章《风暴警告》。
 
 ## 画面怎么讲故事
 
@@ -38,14 +39,14 @@
 |---|---|---:|
 | 1–5 | 天空里的陌生来客 | 129 |
 | 6–10 | 第一道门后 | 195 |
-| 11–15 | 阶梯、平原和海岸 | 101 |
+| 11–15 | 阶梯、平原和海岸 | 144 |
 | 16–20 | 罗摩的清晨 | 19 |
 | 21–25 | 渡海与试飞 | 23 |
 | 26–30 | 南端的冒险 | 25 |
 | 31–36 | 营救与新发现 | 26 |
 | 37–41 | 迫近的危机 | 17 |
 | 42–46 | 最后一次探访 | 22 |
-| **合计** | **46 章** | **557** |
+| **合计** | **46 章** | **600** |
 
 选图时给需要“等待”的段落留空间。比如第 5 章，手轮陷在墙里、被拉出来、转不动、换方向、门缝亮起，这组动作必须能按顺序认出来。遇到会议场景，只画能帮助理解新发现的物件或人物反应。
 
@@ -54,7 +55,7 @@
 1. 依据[分镜表](storyboard.md)回读目标段落和前后文。检查年代、地点、在场人员、重力、光源和物件状态。正文说的是推测或回忆时，用铅笔淡边或局部暖色把它和实景分开。
 2. 人物和重要物件初次出现时，记下外貌和比例。每次回到同一地点，带上上一次全景和最近一张细节图作参照。对照上一幅，保持手里拿的东西、人物朝向、光源位置和损伤状态连贯。
 3. 每批成图按阅读顺序排成一行，遮住说明看一遍。动作接不上时补过渡图，构图重复时合并。调整清单时保留原图号，补图用 a、b 后缀。
-4. 成图放在本书目录的 `images/ch01/`、`images/ch02/` 等子目录。图号 `05-06` 表示第 5 章第 6 幅，文件名形如 `05-06.png`。验过再勾选，并为定稿补一行可读的图片描述。
+4. 前十二章原画在主分支，第十三章原画在 [rama-originals](https://github.com/DolomitiAugust/library/tree/rama-originals/rama/01-rendezvous-with-rama/images/ch13)。网页使用主分支的 WebP。各章原画放在对应分支本书目录的 `images/ch01/`、`images/ch02/` 等子目录。图号 `05-06` 表示第 5 章第 6 幅，文件名形如 `05-06.png`。验过再勾选，并为定稿补一行可读的图片描述。
 5. 封面只借用开篇“有人仰望天空”的构图和一处微光，避免提前揭开来客的形状。若制作插图版 EPUB，在副本中保留原中文正文、目录和注释。
 
 ## 读到哪里，画到哪里

@@ -1,8 +1,8 @@
 # 逐章分镜 · 与罗摩相会
 
-[插画计划](README.md)　·　[第一章旁白与场记](first-batch.md)　·　[第一章成图](gallery.md)　·　[第二章成图](chapter-02.md)　·　[第三章成图](chapter-03.md)　·　[第四章成图](chapter-04.md)　·　[第五章成图](chapter-05.md)　·　[第六章成图](chapter-06.md)　·　[第七章成图](chapter-07.md)　·　[第八章成图](chapter-08.md)　·　[第九章成图](chapter-09.md)　·　[第十章成图](chapter-10.md)　·　[第十一章成图](chapter-11.md)　·　[第十二章成图](chapter-12.md)
+[插画计划](README.md)　·　[第一章旁白与场记](first-batch.md)　·　[第一章成图](gallery.md)　·　[第二章成图](chapter-02.md)　·　[第三章成图](chapter-03.md)　·　[第四章成图](chapter-04.md)　·　[第五章成图](chapter-05.md)　·　[第六章成图](chapter-06.md)　·　[第七章成图](chapter-07.md)　·　[第八章成图](chapter-08.md)　·　[第九章成图](chapter-09.md)　·　[第十章成图](chapter-10.md)　·　[第十一章成图](chapter-11.md)　·　[第十二章成图](chapter-12.md)　·　[第十三章成图](chapter-13.md)
 
-**以下含全书情节。** 共 35 批、557 个正文镜头。每行是一个镜头，回用前文原画的镜头另作注明，按书内出现的顺序编号。勾选表示成图已核对。封面在表末单列。
+**以下含全书情节。** 共 35 批、600 个正文镜头。每行是一个镜头，回用前文原画的镜头另作注明，按书内出现的顺序编号。勾选表示成图已核对。封面在表末单列。
 
 **如何定位**　以这版 46 章中文 EPUB 为准。每章从章标题后第一个非空正文段开始计数，小段对话也算一段。章内范围用于回读上下文。第 1 章文件为 `text/part0002.html`，第 46 章为 `text/part0047.html`。不同版本可按章名和事件定位。
 
@@ -501,11 +501,56 @@
 
 ### 第 13 章　罗摩平原
 
-- [ ] `13-01`　段 1–4　卡尔弗特边走边吹口哨，灰色地面伸入黑暗。
-- [ ] `13-02`　段 6–9　同伴拉着绳，让诺顿下到笔直的谷底。
-- [ ] `13-03`　段 10–11　地质锤从乳白半透明的表面弹开，谷底不发光。
-- [ ] `13-04`　段 18–21　回忆：两侧斜坡换成英格兰铁路路堑，青年诺顿在蒸汽机车上添煤。
-- [ ] `13-05`　段 22–25　回到同一根绳和锤子，诺顿示意同伴拉他上去。
+[导演分镜手稿](output/pdf/plain-storyboard.pdf)　·　[旁白与场记](chapter-13-script.md)　·　16 场 48 镜
+
+- [x] [`13-01`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch13/13-01.png)　镜 01　段 1　三双深蓝色登山靴踏过灰蓝的平地，鞋底的齿纹被灯光照亮。
+- [x] [`13-02`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch13/13-02.png)　镜 02　段 1　一片小小的暖光中，三个人背着背包走向黑暗，身后拖着长影。
+- [x] [`13-03`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch13/13-03.png)　镜 03　段 1　纸上一个深蓝的大圆，最底下站着三个小人，边上搁着红铅笔。
+- [x] [`13-04`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch13/13-04.png)　镜 04　段 2　波瑞斯在前，红头发的乔低着头走在中间，诺顿跟在后头。
+- [x] [`13-05`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch13/13-05.png)　镜 05　段 2–3　乔抬起头，红棕色卷发边上透着暖光，噘起的嘴前浮着一小团白气。
+- [x] [`13-06`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch13/13-06.png)　镜 06　段 3　琥珀色的胶片在深蓝底上弯成弧，格子里的小火车正穿过高架桥。
+- [x] [`13-07`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch13/13-07.png)　镜 07　段 4　诺顿转脸举起食指，身边的乔低头笑了。
+- [x] [`13-08`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch13/13-08.png)　镜 08　段 5　摊开的本子上，蓝虚线从台阶通向红点，一段红虚线拐向旁边的长沟。
+- [x] [`13-09`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch13/13-09.png)　镜 09　段 5–7　三个人站在直谷齐整的端头，两面陡坡夹着白色谷底，伸向远处的黑暗。
+- [x] [`13-10`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch13/13-10.png)　镜 10　段 5、7　本子上的梯形剖面两侧陡斜，左上角三个人只有笔尖那么大。
+- [x] [`13-11`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch13/13-11.png)　镜 11　段 5–6　纸上画着一道蓝色水带，两岸各有三条平行的短线，线头与岸边全都留着空隙。
+- [x] [`13-12`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch13/13-12.png)　镜 12　段 7　乔、诺顿和波瑞斯从边缘向下探看，细细一道光勾出谷口。
+- [x] [`13-13`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch13/13-13.png)　镜 13　段 8　一根金棕色安全绳在绿外套的腰带处打了结，小圆灯还扣在旁边。
+- [x] [`13-14`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch13/13-14.png)　镜 14　段 8　橙衣的波瑞斯和蓝衣的乔并排坐稳，两人各用双手抓着安全绳。
+- [x] [`13-15`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch13/13-15.png)　镜 15　段 8　两人在高处拉住绳头，诺顿靠着绷直的绳索斜身沿坡而下。
+- [x] [`13-16`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch13/13-16.png)　镜 16　段 8　两只系着黄鞋带的靴子稳稳踏在泛白的表面。
+- [x] [`13-17`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch13/13-17.png)　镜 17　段 8　绿袖口下伸出一只手，食指轻按谷底，表面没有凹下去。
+- [x] [`13-18`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch13/13-18.png)　镜 18　段 9　船长俯身靠近地面，头灯在乳白色的表面投下一小圈黄光。
+- [x] [`13-19`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch13/13-19.png)　镜 19　段 10　一只手从背包里拿出木柄地质锤，里面还有蓝水壶和系绳的纸包。
+- [x] [`13-20`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch13/13-20.png)　镜 20　段 10　带铜铆钉的钢锤平头碰上白色的谷底。
+- [x] [`13-21`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch13/13-21.png)　镜 21　段 10　诺顿一手撑地，一手握锤，平整的地面与锤头之间空出一小段。
+- [x] [`13-22`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch13/13-22.png)　镜 22　段 10　船长单膝跪地，锤子高高悬在肩后，视线盯住面前的一点。
+- [x] [`13-23`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch13/13-23.png)　镜 23　段 11　蓝皮本上画着一扇木框窗，右上角有道细小的裂纹。
+- [x] [`13-24`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch13/13-24.png)　镜 24　段 11　地质锤平躺在光洁的地面上，张开的手指刚刚松开锤柄。
+- [x] [`13-25`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch13/13-25.png)　镜 25　段 11　光圈扫过斜壁与谷底的交界处，墙脚干干净净，右边露出一只靴尖。
+- [x] [`13-26`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch13/13-26.png)　镜 26　段 11–12　头灯的光落在坡面上，银发船长抬头细看。
+- [x] [`13-27`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch13/13-27.png)　镜 27　段 13　从高处俯望，一根金线连着白色谷底上独行的小小身影。
+- [x] [`13-28`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch13/13-28.png)　镜 28　段 13　橙色和蓝色的袖口露出两只手，守着同一根绳子。
+- [x] [`13-29`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch13/13-29.png)　镜 29　段 14–15　诺顿突然睁大眼睛，眉头紧紧皱起，画面右上角露出头灯。
+- [x] [`13-30`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch13/13-30.png)　镜 30　段 15–16　从谷底正中望去，两面蓝黑色斜坡与乳白的地面在远方汇成一点。
+- [x] [`13-31`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch13/13-31.png)　镜 31　段 17–18　同一个角度，两堵墙变成青草坡，中间铺着碎裂不平的石板。
+- [x] [`13-32`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch13/13-32.png)　镜 32　段 17–19　银发船长闭上眼睛长舒一口气，胸袋里的蓝皮本旁还插着红铅笔。
+- [x] [`13-33`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch13/13-33.png)　镜 33　段 19　棉纺厂外，年轻的比尔拿着蓝皮本，笑着望向辫子上系着蓝丝带的女同学。
+- [x] [`13-34`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch13/13-34.png)　镜 34　段 19–20　斜阳照进废弃的棉纺厂。两个人走到一排排纺纱机中间，停下来仰头细看。
+- [x] [`13-35`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch13/13-35.png)　镜 35　段 20–21　一把小刷子拂去泥土，铁轨边露出锈迹斑斑的方头螺栓。
+- [x] [`13-36`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch13/13-36.png)　镜 36　段 20–21　比尔站在铁轨旁，仰望一辆漆面簇新的深绿色蒸汽机车。
+- [x] [`13-37`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch13/13-37.png)　镜 37　段 21　比尔握紧铁锹，把煤块送进火光通红的炉膛。
+- [x] [`13-38`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch13/13-38.png)　镜 38　段 21　三个绿色大车轮飞转，连杆在阳光里一闪。
+- [x] [`13-39`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch13/13-39.png)　镜 39　段 22　汽笛喷出一股白气，机车冲向山坡上的隧道口。
+- [x] [`13-40`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch13/13-40.png)　镜 40　段 22　窗外漆黑一片，烟从头顶掠过，炉火照亮比尔的侧脸。
+- [x] [`13-41`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch13/13-41.png)　镜 41　段 22　隧道尽头漏进来一小块天光，两道铁轨直通绿坡之间。
+- [x] [`13-42`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch13/13-42.png)　镜 42　段 22　阳光落在修剪整齐的草坡上。两道钢轨和两边的坡顶向远方伸去，汇在同一点。
+- [x] [`13-43`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch13/13-43.png)　镜 43　段 23　波瑞斯在高处俯身，一手抓着安全绳，另一手把蓝色通话器举到嘴边。
+- [x] [`13-44`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch13/13-44.png)　镜 44　段 24　一根金绳系在银发船长腰间。面前的两道蓝灰色谷壁在远处收拢，和记忆里的草坡一样。
+- [x] [`13-45`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch13/13-45.png)　镜 45　段 24　手掌合上帆布包盖，铜盖蓝水壶旁还露着一点锤头。
+- [x] [`13-46`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch13/13-46.png)　镜 46　段 25　诺顿举起通话器，微笑着仰头向上方作答。
+- [x] [`13-47`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch13/13-47.png)　镜 47　段 25　乔和波瑞斯往后仰，一起把绳子往上拉，绳索从近处斜穿画面。
+- [x] [`13-48`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch13/13-48.png)　镜 48　段 25　宽阔的暗蓝中，一道金线从高处斜向下，牵着坡脚那个小小的身影。
 
 ### 第 14 章　风暴警告
 

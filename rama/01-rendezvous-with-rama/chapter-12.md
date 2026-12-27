@@ -339,3 +339,5 @@
 ---
 
 [第十一章　男人、女人和猴子](chapter-11.md)　·　[画风与参考图](chapter-12-art.md)　·　[回到目录](README.md)
+
+[接着读第十三章《罗摩平原》](chapter-13.md)　·　[在线翻页](https://dolomitiaugust.github.io/library/rama/01-rendezvous-with-rama/#13-01)
