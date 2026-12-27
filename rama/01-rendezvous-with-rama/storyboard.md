@@ -1,8 +1,8 @@
 # 逐章分镜 · 与罗摩相会
 
-[插画计划](README.md)　·　[第一章旁白与场记](first-batch.md)　·　[第一章成图](gallery.md)　·　[第二章成图](chapter-02.md)　·　[第三章成图](chapter-03.md)　·　[第四章成图](chapter-04.md)　·　[第五章成图](chapter-05.md)　·　[第六章成图](chapter-06.md)　·　[第七章成图](chapter-07.md)　·　[第八章成图](chapter-08.md)　·　[第九章成图](chapter-09.md)　·　[第十章成图](chapter-10.md)　·　[第十一章成图](chapter-11.md)　·　[第十二章成图](chapter-12.md)　·　[第十三章成图](chapter-13.md)　·　[第十四章成图](chapter-14.md)
+[插画计划](README.md)　·　[第一章旁白与场记](first-batch.md)　·　[第一章成图](gallery.md)　·　[第二章成图](chapter-02.md)　·　[第三章成图](chapter-03.md)　·　[第四章成图](chapter-04.md)　·　[第五章成图](chapter-05.md)　·　[第六章成图](chapter-06.md)　·　[第七章成图](chapter-07.md)　·　[第八章成图](chapter-08.md)　·　[第九章成图](chapter-09.md)　·　[第十章成图](chapter-10.md)　·　[第十一章成图](chapter-11.md)　·　[第十二章成图](chapter-12.md)　·　[第十三章成图](chapter-13.md)　·　[第十四章成图](chapter-14.md)　·　[第十五章成图](chapter-15.md)
 
-**以下含全书情节。** 共 35 批、645 个正文镜头。每行是一个镜头，回用前文原画的镜头另作注明，按书内出现的顺序编号。勾选表示成图已核对。封面在表末单列。
+**以下含全书情节。** 共 35 批、687 个正文镜头。每行是一个镜头，回用前文原画的镜头另作注明，按书内出现的顺序编号。勾选表示成图已核对。封面在表末单列。
 
 **如何定位**　以这版 46 章中文 EPUB 为准。每章从章标题后第一个非空正文段开始计数，小段对话也算一段。章内范围用于回读上下文。第 1 章文件为 `text/part0002.html`，第 46 章为 `text/part0047.html`。不同版本可按章名和事件定位。
 
@@ -609,12 +609,56 @@
 
 ### 第 15 章　海边
 
-- [ ] `15-01`　段 3–10　劳拉、露比和波瑞斯的长影突然在崖边截断。
-- [ ] `15-02`　段 10–12　从崖边向下看，影子落在向上弯曲的冰面。
-- [ ] `15-03`　段 13–17　移动的光斑第一次照亮岛上的高塔与储罐。
-- [ ] `15-04`　段 19–22　劳拉沿无扶手窄梯靠近冰面，俯身取样。
-- [ ] `15-05`　段 24–34　小瓶里冰屑融成几毫升浑水。
-- [ ] `15-06`　段 35–37　返程时劳拉微微偏头，脸颊感到一丝风。
+[导演分镜手稿](output/pdf/shore-storyboard.pdf)　·　[旁白与场记](chapter-15-script.md)　·　16 场 48 镜
+
+- [x] [`15-01`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch15/15-01.png)　镜 01　段 1　几名队员沿宽阔的扶梯往下走，尽头的一团暖光照着两只木箱。
+- [x] [`15-02`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch15/15-02.png)　镜 02　段 1　金毛小猴坐在红椅扶手上，卷着长尾巴，看蓝皮书从眼前飘过。
+- [x] [`15-03`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch15/15-03.png)　镜 03　段 2　摊开的蓝皮本上立着三枚棋子，红铅笔指向磨旧的橙色那枚。
+- [x] [`15-04`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch15/15-04.png)　镜 04　段 3　劳拉穿浅绿外套走在前头，橙衣的波瑞斯和挂着望远镜的彼得跟在身旁。
+- [x] [`15-05`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch15/15-05.png)　镜 05　段 3　彼得穿深青色外套，双手举起便携望远镜，镜片上亮了一小圈金光。
+- [x] [`15-06`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch15/15-06.png)　镜 06　段 4　三个人坐在光斑里，放下背包，劳拉低头看表。
+- [x] [`15-07`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch15/15-07.png)　镜 07　段 5　三人小得像三个墨点，细长的金色光斑横穿深蓝的平原。
+- [x] [`15-08`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch15/15-08.png)　镜 08　段 5–7　瞭望员从大望远镜前抬起头，举起蓝色通话器。
+- [x] [`15-09`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch15/15-09.png)　镜 09　段 4–7　三个人还在远处，细长的亮斑已被平原尽头笔直的边缘截断。
+- [x] [`15-10`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch15/15-10.png)　镜 10　段 8　一双深蓝登山靴停在笔直的金属崖沿，前面一片漆黑。
+- [x] [`15-11`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch15/15-11.png)　镜 11　段 9　从背后望去，劳拉抬起右手，三个人的影子齐齐断在崖沿。
+- [x] [`15-12`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch15/15-12.png)　镜 12　段 9　远处的冰面上落着三个大得出奇的人影，中间那个举起一只手。
+- [x] [`15-13`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch15/15-13.png)　镜 13　段 10　三人站在崖顶，蓝色冰面从两侧高高卷起，没入黑暗。
+- [x] [`15-14`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch15/15-14.png)　镜 14　段 10　劳拉歪着头，把食指横过来，比着远处扬起的蓝色弧线。
+- [x] [`15-15`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch15/15-15.png)　镜 15　段 11　一抹金色倒影在平直的深蓝色冰面上渐渐变细，尽头隐约可见一点黑影。
+- [x] [`15-16`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch15/15-16.png)　镜 16　段 12　劳拉握着蓝色通话器，仰脸望向中轴区的探照灯。
+- [x] [`15-17`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch15/15-17.png)　镜 17　段 13　金色光斑移向远处，三人弯着膝盖，身子齐齐向后倾。
+- [x] [`15-18`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch15/15-18.png)　镜 18　段 13–14　一座很小的岛在冰面上亮起，中央方塔高高耸立，两侧排列着圆顶。
+- [x] [`15-19`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch15/15-19.png)　镜 19　段 14–16　方塔两侧的圆球、穹顶和弯管一一相对，找不到一扇窗。
+- [x] [`15-20`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch15/15-20.png)　镜 20　段 16　交错的管道和球罐之间，一块平整金属的边沿亮起一个白点。
+- [x] [`15-21`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch15/15-21.png)　镜 21　段 16　彼得捧着望远镜闭了闭眼，波瑞斯惊得往后一仰。
+- [x] [`15-22`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch15/15-22.png)　镜 22　段 17　三个人沿平原边缘向右走，脚下的直壁一直通到冰面。
+- [x] [`15-23`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch15/15-23.png)　镜 23　段 18　蓝皮本上画着一艘收起黄帆的小木船，船绳系在码头上。
+- [x] [`15-24`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch15/15-24.png)　镜 24　段 17–19　越过劳拉的肩头，一道空荡荡的崖壁向远处收窄，底下露出一线蓝。
+- [x] [`15-25`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch15/15-25.png)　镜 25　段 19　浅绿色袖口下，一双手正解开背包旁盘好的绳子。
+- [x] [`15-26`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch15/15-26.png)　镜 26　段 19　波瑞斯伏在崖边，伸出食指，指向下方的暗处。
+- [x] [`15-27`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch15/15-27.png)　镜 27　段 19　一条细得几乎看不见的阶梯从崖顶斜穿整面直壁，没入冰里。
+- [x] [`15-28`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch15/15-28.png)　镜 28　段 20　两团头灯的光落在狭窄的台阶上，左边贴着直壁，右边空荡荡的。
+- [x] [`15-29`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch15/15-29.png)　镜 29　段 20　戴着头灯的劳拉和波瑞斯对视，劳拉手里握着通话器。
+- [x] [`15-30`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch15/15-30.png)　镜 30　段 20　两个身影留在高高的崖顶，穿浅绿外套的劳拉独自沿窄梯走向冰面。
+- [x] [`15-31`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch15/15-31.png)　镜 31　段 21　深蓝色靴子的鞋尖触到冰面，下方映出淡淡的倒影。
+- [x] [`15-32`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch15/15-32.png)　镜 32　段 21–22　钢锤抵在蓝色冰面上，几条细白的裂纹向外伸展。
+- [x] [`15-33`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch15/15-33.png)　镜 33　段 22　小镊子夹着一片薄冰，一滴水悬在瓶口正上方，锤子搁在远处。
+- [x] [`15-34`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch15/15-34.png)　镜 34　段 22　劳拉把敞口的玻璃小瓶举到眼前，水里还剩一点没化完的冰。
+- [x] [`15-35`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch15/15-35.png)　镜 35　段 23–25　波瑞斯拢起双手朝下喊，彼得从旁边探出头来，崖壁占了大半个画面。
+- [x] [`15-36`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch15/15-36.png)　镜 36　段 24–26　劳拉把瓶子拿远，皱起鼻子，仰起头向上答话。
+- [x] [`15-37`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch15/15-37.png)　镜 37　段 27–29　彼得胸前挂着望远镜，笑着伸手指向海上的小岛。
+- [x] [`15-38`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch15/15-38.png)　镜 38　段 30　劳拉双脚分开站在冰面上，一手拿瓶，一手指向自己的靴子。
+- [x] [`15-39`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch15/15-39.png)　镜 39　段 31　摊开的本子里画着一双有银色冰刀的高帮溜冰鞋，旁边搁着红铅笔。
+- [x] [`15-40`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch15/15-40.png)　镜 40　段 32　波瑞斯抬起手腕，和彼得一起低头看表盘。
+- [x] [`15-41`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch15/15-41.png)　镜 41　段 33–34　劳拉回到两个人中间，彼得和波瑞斯都凑近了看她手里的小瓶。
+- [x] [`15-42`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch15/15-42.png)　镜 42　段 34　两根手指捏着蓝盖玻璃小瓶，瓶底浅浅一层浑水，远处小岛模糊成一团。
+- [x] [`15-43`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch15/15-43.png)　镜 43　段 35　三个人背着行囊向左轻跃，靴子微微离地，影子落在身后。
+- [x] [`15-44`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch15/15-44.png)　镜 44　段 35　彼得一手抓着背带，回头张望，远处的波瑞斯也扭过头来。
+- [x] [`15-45`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch15/15-45.png)　镜 45　段 35　远处只剩一小排暗色的塔影，海面和黑暗几乎连在一起。
+- [x] [`15-46`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch15/15-46.png)　镜 46　段 36　劳拉微微闭上眼睛，耳边一缕银发贴近脸颊。
+- [x] [`15-47`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch15/15-47.png)　镜 47　段 36–37　劳拉抬起手指碰了碰脸颊，波瑞斯已经往前走了几步。
+- [x] [`15-48`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch15/15-48.png)　镜 48　段 37　三个人又成了细长光斑里的小点。光斑外，整片平原沉在深蓝色的夜里。
 
 ## 第 13 批　凯阿拉凯夸湾
 

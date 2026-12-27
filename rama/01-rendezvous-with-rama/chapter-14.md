@@ -361,3 +361,5 @@
 ---
 
 [第十三章　罗摩平原](chapter-13.md)　·　[画风与参考图](chapter-14-art.md)　·　[回到目录](README.md)
+
+[接着读第十五章《海边》](chapter-15.md)　·　[在线翻页](https://dolomitiaugust.github.io/library/rama/01-rendezvous-with-rama/#15-01)
