@@ -100,4 +100,12 @@
 
 [从画廊读起](https://dolomitiaugust.github.io/library/fall-of-hyperion/#F283)　·　[六页手稿](chapter-12/Fall-of-Hyperion-12.pdf)　·　[十八幅画](chapter-12/gallery.md)　·　[旁白与场记](chapter-12/continuity.md)　·　[绘制记录](chapter-12/art-direction.md)　·　[前十二章原画与离线版](https://github.com/DolomitiAugust/library/releases/tag/fall-of-hyperion-12)
 
-十二章共 300 镜，100 页手稿，试排 51 分 12 秒。点章名直接读，点右侧箭头选择场次。翻镜用方向键或左右轻扫。点画面放大，点「手稿」按页翻阅。查找、镜头对照和下载在右上角的「···」里。书签保存在当前浏览器。
+## [第十三章　第十层](chapter-13/README.md)
+
+[![从升降机井底抬头望去](chapter-13/images/F320.webp)](https://dolomitiaugust.github.io/library/fall-of-hyperion/#F301)
+
+卡萨德走进独碑，仰头望去。第十层的火光前站着一个人。他退回雪里，想从外面再看一眼。
+
+[从山谷读起](https://dolomitiaugust.github.io/library/fall-of-hyperion/#F301)　·　[十页手稿](chapter-13/Fall-of-Hyperion-13.pdf)　·　[三十幅画](chapter-13/gallery.md)　·　[旁白与场记](chapter-13/continuity.md)　·　[绘制记录](chapter-13/art-direction.md)　·　[前十三章原画与离线版](https://github.com/DolomitiAugust/library/releases/tag/fall-of-hyperion-13)
+
+十三章共 330 镜，110 页手稿，试排 56 分 15 秒。点章名直接读，点右侧箭头选择场次。翻镜用方向键或左右轻扫。点画面放大，点「手稿」按页翻阅。查找、镜头对照和下载在右上角的「···」里。书签保存在当前浏览器。
