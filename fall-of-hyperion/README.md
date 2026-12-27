@@ -132,4 +132,12 @@
 
 [从梦里读起](https://dolomitiaugust.github.io/library/fall-of-hyperion/#F403)　·　[十二页手稿](chapter-16/Fall-of-Hyperion-16.pdf)　·　[三十六幅画](chapter-16/gallery.md)　·　[旁白与场记](chapter-16/continuity.md)　·　[绘制记录](chapter-16/art-direction.md)　·　[前十六章原画与离线版](https://github.com/DolomitiAugust/library/releases/tag/fall-of-hyperion-16)
 
-十六章共 438 镜，146 页手稿，试排 77 分 50 秒。点章名直接读，点右侧箭头选择场次。翻镜用方向键或左右轻扫。点画面放大，点「手稿」按页翻阅。查找、镜头对照和下载在右上角的「···」里。书签保存在当前浏览器。
+## [第十七章　记忆之女](chapter-17/README.md)
+
+[![红沙吹过螺旋梯](chapter-17/images/F439.webp)](https://dolomitiaugust.github.io/library/fall-of-hyperion/#F439)
+
+卡萨德记得她说话的口音，记得她的头发往哪边分。莫尼塔只想知道，以前他怎么叫她。
+
+[从第十层读起](https://dolomitiaugust.github.io/library/fall-of-hyperion/#F439)　·　[十一页手稿](chapter-17/Fall-of-Hyperion-17.pdf)　·　[三十三幅画](chapter-17/gallery.md)　·　[旁白与场记](chapter-17/continuity.md)　·　[绘制记录](chapter-17/art-direction.md)　·　[前十七章原画与离线版](https://github.com/DolomitiAugust/library/releases/tag/fall-of-hyperion-17)
+
+十七章共 471 镜，157 页手稿，试排 84 分 08 秒。点章名直接读，点右侧箭头选择场次。翻镜用方向键或左右轻扫。点画面放大，点「手稿」按页翻阅。查找、镜头对照和下载在右上角的「···」里。书签保存在当前浏览器。
