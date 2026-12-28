@@ -1,0 +1,614 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f8f3e6">
+  <title>罗摩的纽约 · 分镜手稿 · 与罗摩相会</title>
+  <style>
+    :root {
+      --paper: #f8f3e6;
+      --ink: #21333e;
+      --accent: #993e2e;
+      --muted: #5f6056;
+      --rule: #bcb39e;
+      --kai: KaiTi, STKaiti, "Kaiti SC", Kai, "楷体", "Noto Serif CJK SC", SimSun, serif;
+      --pen: STXingkai, "华文行楷", Xingkai, var(--kai);
+      --edge: clamp(12px, 2.2vmin, 28px);
+    }
+    * { box-sizing: border-box; }
+    [hidden] { display: none !important; }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: "Songti SC", STSong, SimSun, serif;
+    }
+    h1, h2, h3, p { margin: 0; font-weight: 400; }
+    a { color: inherit; text-decoration: none; }
+    a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+    .figures { font: 16px/1.25 Georgia, "Times New Roman", serif; font-variant-numeric: tabular-nums; }
+    .fine { color: var(--muted); font: 15px/1.65 var(--kai); }
+    .action {
+      display: inline-flex;
+      gap: .6em;
+      align-items: center;
+      min-height: 42px;
+      color: var(--accent);
+      font: 18px/1.2 var(--kai);
+    }
+    .action::after { content: "→"; font-family: Georgia, serif; }
+    .action:hover, .jump a:hover { text-decoration: underline; text-underline-offset: .25em; }
+    #board {
+      max-width: 1480px;
+      margin: auto;
+      padding: clamp(18px, 3.6vw, 52px) max(4vw, env(safe-area-inset-right), 16px)
+               max(22px, env(safe-area-inset-bottom)) max(4vw, env(safe-area-inset-left), 16px);
+    }
+    .mast, .row, .scene-head, .shot-heading, footer, .reader-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .book { letter-spacing: .1em; }
+    .mast h1 {
+      display: flex;
+      align-items: center;
+      gap: .42em;
+      margin: .08em 0 .18em;
+      font: clamp(40px, 5vw, 64px)/1.15 var(--pen);
+      letter-spacing: .04em;
+      white-space: nowrap;
+    }
+    .stamp {
+      display: inline-block;
+      padding: .22em .18em .18em .27em;
+      color: var(--accent);
+      border: 1.5px solid;
+      border-radius: 3px 2px 4px 2px;
+      transform: rotate(-4deg);
+      font: clamp(15px, 1.55vw, 20px)/1.12 var(--kai);
+      letter-spacing: .1em;
+    }
+    .summary { text-align: right; }
+    .summary .action { font-size: 20px; }
+    .row { border-bottom: 1.5px solid var(--ink); padding-bottom: 8px; }
+    .jump { display: flex; align-items: center; gap: 2px; }
+    .jump a {
+      display: grid;
+      place-items: center;
+      width: clamp(39px, 3.1vw, 47px);
+      height: 40px;
+      color: var(--accent);
+    }
+    .scene { padding: clamp(24px, 2.5vw, 36px) 0 clamp(32px, 3vw, 48px); }
+    .scene + .scene { border-top: 1px solid var(--rule); }
+    .scene-head { margin-bottom: 18px; }
+    .scene-head h2 { font: clamp(25px, 2.4vw, 32px)/1.25 var(--kai); }
+    .scene-no { font-size: 18px; color: var(--accent); margin-right: .9em; white-space: nowrap; }
+    .where { text-align: right; font-size: 16px; }
+    .scene-length { white-space: nowrap; margin-left: 1em; }
+    .shots {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      column-gap: clamp(18px, 2vw, 34px);
+    }
+    .shot { min-width: 0; scroll-margin: 16px; }
+    .open { display: block; }
+    .shot-heading { margin-bottom: 9px; gap: 8px; align-items: baseline; }
+    .shot-heading h3 { flex: 1; font: clamp(17px, 1.5vw, 21px)/1.4 var(--kai); }
+    .cut { color: var(--accent); font-size: 18px; font-style: italic; }
+    .seconds { color: var(--muted); font-size: 15px; white-space: nowrap; }
+    .frame {
+      display: block;
+      width: 100%;
+      aspect-ratio: var(--ratio, 16 / 9);
+      object-fit: contain;
+      background: #eae4d5;
+      outline: 1px solid #7c70574d;
+      outline-offset: -1px;
+    }
+    .open:hover .frame, .shot:target .frame { outline: 2px solid var(--accent); outline-offset: 2px; }
+    .voice {
+      padding: .65em 0;
+      font: clamp(18px, 1.45vw, 21px)/1.55 var(--kai);
+      text-wrap: pretty;
+    }
+    .margins { border-top: 1px dashed var(--rule); padding-top: .55em; }
+    .direction { color: var(--accent); font: clamp(19px, 1.6vw, 23px)/1.38 var(--pen); }
+    .lens { margin-right: .72em; font: 16px/1.5 var(--kai); }
+    .sound { margin-top: .24em; font-size: 16px; }
+    .sound::before { content: "声"; margin-right: .6em; color: var(--accent); }
+    footer .action { white-space: nowrap; }
+    footer { border-top: 1px solid var(--ink); padding-top: 8px; }
+    @supports (grid-template-rows: subgrid) {
+      .shot { display: grid; grid-row: span 3; grid-template-rows: subgrid; }
+      .open { align-self: end; }
+    }
+    @media (min-width: 1120px) {
+      .shots { grid-template-columns: var(--columns); }
+      .frame { aspect-ratio: var(--ratio); }
+    }
+    @media (max-width: 840px) {
+      .row { flex-wrap: wrap; gap: 4px; }
+      .jump { width: 100%; justify-content: space-between; }
+      .jump a { min-width: 0; flex: 1; height: 44px; }
+      .where { max-width: 48%; }
+    }
+    @media screen and (max-width: 740px) {
+      .shots { display: block; }
+      .shot { display: block; }
+      .shot + .shot { margin-top: 30px; }
+      .shot-heading h3 { font-size: 20px; }
+      .frame { aspect-ratio: var(--ratio); max-height: 72svh; }
+      .voice:empty { padding: .36em 0; }
+      .scene-head { display: block; }
+      .where { max-width: none; text-align: left; margin-top: 4px; }
+      .direction { font-size: 21px; }
+      footer { display: block; }
+    }
+    @media screen and (max-width: 540px) {
+      .mast { align-items: flex-start; gap: 4px; }
+      .mast h1 { gap: .24em; font-size: clamp(28px, 8.6vw, 46px); letter-spacing: 0; margin-bottom: .34em; }
+      .stamp { font-size: 14px; }
+      .summary .action { white-space: nowrap; font-size: 17px; gap: .2em; }
+      .summary .fine { font-size: 14px; text-wrap: balance; }
+      .book { font-size: 14px; }
+    }
+    @media screen and (max-width: 359px) {
+      .mast h1 { font-size: min(27px,8.4vw); }
+      .stamp { font-size: 12px; }
+      .row .fine { font-size: 14px; }
+      .row .fine span { display: block; }
+    }
+    #reader {
+      height: 100vh;
+      height: 100dvh;
+      padding: max(var(--edge), env(safe-area-inset-top)) max(var(--edge), env(safe-area-inset-right))
+               max(var(--edge), env(safe-area-inset-bottom)) max(var(--edge), env(safe-area-inset-left));
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      gap: clamp(8px, 1.4vh, 18px);
+    }
+    .reader-head { width: min(100%, 1280px); flex: none; }
+    .reader-head .action { font-size: 16px; }
+    #return::after { display: none; }
+    #return::before { content: "←"; font-family: Georgia, serif; }
+    #original::after { content: "↗"; }
+    #art {
+      width: 100%;
+      min-height: 0;
+      object-fit: contain;
+      touch-action: pan-y pinch-zoom;
+      user-select: none;
+      -webkit-user-select: none;
+    }
+    #pager {
+      display: grid;
+      grid-template-columns: 48px minmax(0, 1fr) 48px;
+      align-items: center;
+      width: min(100%, 45rem);
+      flex: none;
+      text-align: center;
+    }
+    #caption { font: clamp(19px, 2.6vmin, 24px)/1.35 var(--kai); letter-spacing: .06em; }
+    #story {
+      grid-column: 1 / -1;
+      margin: .44em 0 0;
+      font: clamp(17px, 2.3vmin, 21px)/1.55 var(--kai);
+      text-wrap: balance;
+    }
+    #story:empty { display: none; }
+    #folio {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      margin-top: 4px;
+      font-size: 14px;
+      color: var(--accent);
+    }
+    #folio::before { content: ""; order: 1; width: 32px; height: 1px; background: var(--rule); }
+    #total { order: 2; }
+    button {
+      display: grid;
+      place-items: center;
+      height: 48px;
+      padding: 0;
+      border: none;
+      border-radius: 50%;
+      background: transparent;
+      color: inherit;
+      cursor: pointer;
+      touch-action: manipulation;
+    }
+    button:disabled { opacity: .22; cursor: default; }
+    button:not(:disabled):hover { background: #ede6d7; }
+    button::before {
+      content: "";
+      width: 12px;
+      height: 12px;
+      border-top: 1.5px solid;
+      border-right: 1.5px solid;
+      transform: rotate(45deg);
+    }
+    #prev::before { transform: rotate(-135deg); }
+    @media (max-width: 600px), (max-height: 480px) {
+      #scene-label { display: none; }
+    }
+    @media (max-height: 480px) {
+      :root { --edge: 6px; }
+      #reader { gap: 2px; }
+      .reader-head .action { min-height: 30px; }
+      #caption, #folio { display: inline-flex; vertical-align: middle; }
+      #folio { margin: 0 0 0 12px; }
+      #story { margin: 0; font-size: 15px; line-height: 1.4; }
+    }
+    #timing { white-space: nowrap; }
+    #timing span { margin-left: 1em; }
+    @media screen and (max-width: 540px) {
+      #timing span { display: block; margin-left: 0; }
+    }
+    /* scene grid */
+    @media screen and (max-width: 1290px) {
+      .row { flex-wrap: wrap; gap: 4px; }
+      .jump { width: 100%; justify-content: space-between; }
+      .jump a { flex: 1; min-width: 0; height: 44px; }
+    }
+    @media screen and (max-width: 960px) {
+      .jump { display: grid; grid-template-columns: repeat(6,minmax(0,1fr)); gap: 0; }
+      .jump a { width: 100%; }
+    }
+    @media screen and (min-width: 320px) and (max-width: 379px) {
+      .jump { margin-inline: 0; width: 100%; }
+    }
+    @media screen and (max-width: 509px) {
+      .jump { grid-template-columns: repeat(6,minmax(0,1fr)); }
+    }
+    .voice, #story { line-break: strict; }
+    .extras{display:flex;gap:8px 24px;align-items:center;flex-wrap:wrap;padding:.9rem 0 0}
+    .extras a,.fieldnotes a{color:#984431;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.23em}
+    .extras a{padding:4px 0;white-space:nowrap}
+    .direction,.fieldnotes p{text-wrap:balance}
+    @media(max-width:560px){.lens{display:block;margin:0 0 4px}.direction{text-wrap:pretty;font-size:19px}}
+    .fieldnotes{margin-top:1.15rem;font:17px/1.85 var(--kai);max-width:48em}
+    .fieldnotes summary{cursor:pointer;width:max-content;max-width:100%;color:#984431;padding:6px 0;letter-spacing:.05em}
+    .fieldnotes summary span{padding-left:.75em;color:var(--muted);letter-spacing:.025em;font:14px Georgia,serif}
+    .fieldnotes p{margin:.2rem 0 .55rem;text-wrap:pretty}
+    .fieldnotes a{display:inline-block;padding:.35em 0;font-size:.94em}
+    .fieldnotes .cue{color:#984431}
+    @media(max-width:560px){.extras{gap:.3rem 1.2rem}.fieldnotes{font-size:16px}}
+    @media print{.fieldnotes,.extras{display:none}}
+    @media screen and (max-width:359px) { .row .fine span { display:block!important; } }
+    .scene-head h2,.shot-heading h3,#caption,.fieldnotes p { line-break: strict; text-wrap: pretty; }
+    .reader-head .action { white-space: nowrap; }
+    .scene-title { text-wrap: balance; }
+    @media screen and (max-width: 640px) {
+      .mast { display: block; }
+      .mast h1 { font-size: min(9.2vw, 46px); letter-spacing: 0; gap: .26em; margin: .19em 0 .08em; }
+      .summary { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+      .summary .action { font-size: 17px; gap: .3em; }
+      #timing span { display: inline; margin-left: .65em; }
+      .row .fine span { display: inline; white-space: nowrap; }
+      .row .fine { text-wrap: balance; }
+      .extras { justify-content: space-between; gap: .3rem .5rem; }
+    }
+    @media screen and (max-width: 319px) {
+      #timing span { display: block; }
+      .extras { display: grid; grid-template-columns: repeat(2,1fr); }
+    }
+    @media screen and (max-width: 380px) {
+      .scene-head h2 { font-size: 23px; }
+      .scene-no { margin-right: .56em; }
+    }
+    #scene-label { text-align: center; line-break: strict; text-wrap: balance; }
+    .mast h1 { padding-right: 4px; }
+  </style>
+</head>
+<body>
+  <main id="board">
+    <header id="top">
+      <div class="mast">
+        <div>
+          <p class="book fine">与罗摩相会　第二十三章</p>
+          <h1>罗摩的纽约<span class="stamp">分镜<br>手稿</span></h1>
+        </div>
+        <div class="summary">
+          <a class="action" href="#01">单幅阅读</a>
+          <p class="fine" id="timing"></p>
+        </div>
+      </div>
+      <div class="row">
+        <p class="fine">中文旁白据原著改写，<span>机位与声音为导演构想。</span></p>
+        <nav aria-label="按场次跳转" class="jump figures"></nav>
+      </div>
+    </header>
+    <nav aria-label="章节资料" class="extras fine">
+      <a href="../../#23-01">翻页阅读</a>
+      <a href="../../output/pdf/rama-new-york-storyboard.pdf" target="_blank" rel="noopener">手稿 PDF</a>
+      <a href="https://github.com/DolomitiAugust/library/blob/main/rama/01-rendezvous-with-rama/chapter-23-art.md" target="_blank" rel="noopener">绘图手记</a>
+      <a href="../../../../#rama/323">书架</a>
+    </nav>
+    <div id="scenes"></div>
+    <footer>
+      <p class="fine">原著　阿瑟·克拉克《与罗摩相会》　中文旁白据原著改写，机位与声音为导演构想。</p>
+      <a href="#top" class="action">回到开头</a>　<a class="action" href="../../index.html#23-01">二十三章翻页版</a>
+    </footer>
+  </main>
+  <template id="scene-template">
+    <section class="scene">
+      <div class="scene-head">
+        <h2><span class="scene-no"></span><span class="scene-title"></span></h2>
+        <p class="fine where"><span class="location"></span><span class="scene-length"></span></p>
+      </div>
+      <div class="shots"></div>
+    </section>
+  </template>
+  <template id="shot-template">
+    <article class="shot">
+      <a class="open">
+        <div class="shot-heading">
+          <span class="cut figures"></span>
+          <h3></h3>
+          <span class="seconds figures"></span>
+        </div>
+        <img class="frame" loading="lazy" decoding="async">
+      </a>
+      <p class="voice" aria-label="旁白"></p>
+      <div class="margins">
+        <p class="direction"><span class="lens"></span><span class="note"></span></p>
+        <p class="sound fine" aria-label="声音"></p>
+      </div>
+    </article>
+  </template>
+  <main id="reader" aria-label="与罗摩相会，第二十三章 罗摩的纽约" hidden>
+    <div class="reader-head">
+      <a class="action" id="return" href="#top">分镜总览</a>
+      <span id="scene-label" class="fine"></span>
+      <a class="action" id="original" target="_blank" rel="noopener">原图</a>
+    </div>
+    <img id="art" alt="" draggable="false">
+    <nav id="pager" aria-label="插画翻页" aria-live="polite">
+      <button id="prev" aria-label="上一幅" disabled></button>
+      <div aria-atomic="true">
+        <h1 id="caption"></h1>
+        <div id="folio" class="figures"><span id="current"></span><span id="total"></span></div>
+      </div>
+      <button id="next" aria-label="下一幅"></button>
+      <p id="story"></p>
+    </nav>
+  </main>
+  <script>
+    const plates = [
+      {"file":"23-01.png","title":"上来啦","caption":"诺顿的手还没放下，彼得和波瑞斯就上来了。露比呢？她留在下面看船。","alt":"诺顿举起的手还在半空。彼得胸前挂着望远镜，和波瑞斯一起从海边的台阶走上来。","scene":"从墙头下来","location":"纽约岛北堤 · 城内","shot":"过肩 · 俯拍","note":"接住上回那只挥动的手","sound":"两个人的脚步一前一后","duration":7,"id":"01","par":"1","no":"01","sn":"01","start":"00:00","end":"00:07"},
+      {"file":"23-02.png","title":"这边也有台阶","caption":"三个人翻过墙头，沿着另一边的台阶，一直下到纽约城里。","alt":"两道蓝色斜坡中间，三件黄背心排成一队。走在最前面的诺顿手里提着摄像机。","scene":"从墙头下来","location":"纽约岛北堤 · 城内","shot":"远景 · 跟拍","note":"数着三件黄背心往下走","sound":"脚步声由近到远","duration":6,"id":"02","par":"1","no":"02","sn":"01","start":"00:07","end":"00:13"},
+      {"file":"23-03.png","title":"十分钟","caption":"才走了十分钟，诺顿就有些怀疑了。这么多高楼，哪一座能住人呀？","alt":"三个人站在弯道旁，抬头仰望高得看不见顶的圆塔。淡金色的路面上拖着长长的蓝影子。","scene":"从墙头下来","location":"纽约岛北堤 · 城内","shot":"大全景 · 平视","note":"让人和塔在同一幅里站一会儿","sound":"脚步停下","duration":8,"id":"03","par":"1","no":"03","sn":"01","start":"00:13","end":"00:21"},
+      {"file":"23-04.png","title":"住在哪儿","caption":"城里总得有个住的地方吧。就算大伙儿全住在地下，楼梯呢？升降梯呢？","alt":"彼得用手搭起凉棚朝上望。波瑞斯蹲在旁边，盯着圆塔的墙脚。","scene":"门呢","location":"环形建筑 · 墙脚","shot":"双人中景 · 侧拍","note":"一路往上找，一路往下找","sound":"鞋底轻轻蹭过地面","duration":8,"id":"04","par":"1","no":"04","sn":"02","start":"00:21","end":"00:29"},
+      {"file":"23-05.png","title":"一条缝也没有","caption":"诺顿摸了摸。就连一扇像门的东西，他也没找着。","alt":"诺顿张开一只手，手指贴在蓝灰色的墙上。墙面上一道缝也没有。","scene":"门呢","location":"环形建筑 · 墙脚","shot":"大特写 · 侧光","note":"手指慢慢扫过墙面","sound":"指腹擦墙的沙沙声","duration":6,"id":"05","par":"1","no":"05","sn":"02","start":"00:29","end":"00:35"},
+      {"file":"23-06.png","title":"整座岛","caption":"他忽然想到，脚下这整座岛，兴许是一部大机器！后来走遍了纽约，他还是这么想。","alt":"诺顿扭头望着身后的圆塔，一边眉毛微微挑起。","scene":"门呢","location":"环形建筑 · 墙脚","shot":"近景 · 仰拍","note":"让眼睛先亮起来","sound":"轻轻吸一口气","duration":8,"id":"06","par":"1","no":"06","sn":"02","start":"00:35","end":"00:43"},
+      {"file":"23-07.png","title":"倒有点像","caption":"在地球上，诺顿见过一大片化工厂。远远看去，也是这么多大大小小的圆罐子。","alt":"地球海边的一座工厂。圆罐、管道和直立的高塔之间，停着一辆红色罐车。","scene":"要是开工了","location":"地球的记忆 · 纽约街头","shot":"远景 · 回想","note":"沿管子找一找运货的车","sound":"远处一声汽车喇叭","duration":7,"id":"07","par":"2","no":"07","sn":"03","start":"00:43","end":"00:50"},
+      {"file":"23-08.png","title":"货呢","caption":"可在这儿，原料堆在哪儿？靠什么运进去？做好的东西，又从哪儿运出来呢？","alt":"从上面望去，圆塔之间留出一条空荡荡的弯路，上面只有塔投下的影子。","scene":"要是开工了","location":"地球的记忆 · 纽约街头","shot":"大远景 · 俯拍","note":"顺着空路从这头走到那头","sound":"喇叭声断掉","duration":8,"id":"08","par":"2","no":"08","sn":"03","start":"00:50","end":"00:58"},
+      {"file":"23-09.png","title":"谁来猜","caption":"他干脆问起了所有能听见的人。“谁来猜猜，纽约用什么原料？造的又是什么？”","alt":"诺顿一手捏着领口的小话筒，一手朝空空的路摊开。","scene":"要是开工了","location":"地球的记忆 · 纽约街头","shot":"中景 · 侧拍","note":"手掌摊向空街","sound":"话筒轻轻响了一下","duration":7,"id":"09","par":"3","no":"09","sn":"03","start":"00:58","end":"01:05"},
+      {"file":"23-10.png","title":"对岸有了回音","caption":"“头儿，我倒有个主意。”是海对岸的卡尔·梅瑟。“你看，海水怎么样？”","alt":"梅瑟拿起小小的绿通话器，说起自己的想法。望远镜搁在了堤岸上。","scene":"海里什么都有","location":"北岸 · 船长的猜想","shot":"近景 · 切到北岸","note":"先听见回答，再看清是谁","sound":"梅瑟的声音从听筒里传来","duration":6,"id":"10","par":"4","no":"10","sn":"04","start":"01:05","end":"01:11"},
+      {"file":"23-11.png","title":"一勺原料","caption":"“听医生说，这海水里呀，你能想到的东西，差不多全有。”","alt":"一勺豌豆绿的海水里，细小的斑点和气泡亮了起来。勺边挂着一滴水。","scene":"海里什么都有","location":"北岸 · 船长的猜想","shot":"特写 · 水面高度","note":"让绿水在亮处晃一晃","sound":"小浪声","duration":6,"id":"11","par":"4","no":"11","sn":"04","start":"01:11","end":"01:17"},
+      {"file":"23-12.png","title":"要是有根管子","caption":"诺顿也想过。办这么大一家工厂，得用多少水呀。说不定，地下就有管子通到海里。","alt":"蓝皮本上，三组塔并排立着。海中的灰管沿红箭头向右伸，在岛下拐了个弯。","scene":"海里什么都有","location":"北岸 · 船长的猜想","shot":"插页 · 俯拍","note":"只让铅笔钻到海底去","sound":"铅笔划过纸面","duration":9,"id":"12","par":"5","no":"12","sn":"04","start":"01:17","end":"01:26"},
+      {"file":"23-13.png","title":"还有半个问题","caption":"不过，听着挺像那么回事的答案，偏偏常会猜错。“卡尔，水有了，拿它来做什么呢？”","alt":"银胡子底下，拇指和食指把一只圆头小话筒送到嘴边。","scene":"谁先开口","location":"纽约岛 · 无线电里","shot":"大特写 · 话筒","note":"嘴边留一个小小的停顿","sound":"略停，再开口","duration":9,"id":"13","par":"5–6","no":"13","sn":"05","start":"01:26","end":"01:35"},
+      {"file":"23-14.png","title":"船上","caption":"“奋进”号上，没人回答。","alt":"耳机挂在铜钩上，电线连着桌上的通话器。舱灯下，控制台上一排小灯都暗着。","scene":"谁先开口","location":"纽约岛 · 无线电里","shot":"插入镜头 · 静物","note":"问号落在听筒上","sound":"只留一点微弱的底噪","duration":5,"id":"14","par":"7","no":"14","sn":"05","start":"01:35","end":"01:40"},
+      {"file":"23-15.png","title":"还有人听吗","caption":"中轴区没回音。北边的平原也没回音。等了好久，好久……","alt":"中轴区的环形平台空荡荡的。一根橙色细绳穿过凹坑，伸进坡道底下的小门。","scene":"谁先开口","location":"纽约岛 · 无线电里","shot":"大远景 · 固定","note":"把这一次等待拉长","sound":"静一会儿","duration":7,"id":"15","par":"7","no":"15","sn":"05","start":"01:40","end":"01:47"},
+      {"file":"23-16.png","title":"你们准会笑","caption":"“头儿，这还不简单？可我要是说了，你们准会笑话我。”“没人笑你，拉维。说吧。”","alt":"只露出一小撮黑胡子和微微张开的嘴唇，手里的小话筒挨着下巴。","scene":"拉维也在听","location":"“奋进”号 · 餐厅","shot":"特写 · 侧面","note":"先别让人看清整张脸","sound":"很轻的清嗓声","duration":8,"id":"16","par":"8–9","no":"16","sn":"06","start":"01:47","end":"01:55"},
+      {"file":"23-17.png","title":"是他呀","caption":"咦，是拉维·麦克安德鲁斯中士！平时大伙儿一谈起机器，他可是最不爱插话的那一个。","alt":"拉维穿着绿围裙，手里的小话筒靠近下巴。小黄蹲在架子上，侧耳听着。","scene":"拉维也在听","location":"“奋进”号 · 餐厅","shot":"中景 · 揭晓","note":"从说话的人看到他身边","sound":"餐具轻轻碰响","duration":8,"id":"17","par":"10","no":"17","sn":"06","start":"01:55","end":"02:03"},
+      {"file":"23-18.png","title":"两份差事","caption":"拉维管餐厅，还要照料笨笨。说起随机应变的本事，船上人人都服他。","alt":"拉维的手扶着一碗汤。小黄把胡萝卜片往餐盘里排，旁边还有两只豌豆荚。","scene":"拉维也在听","location":"“奋进”号 · 餐厅","shot":"特写 · 俯拍","note":"找找餐盘旁边的小手","sound":"盘子轻轻搁下","duration":7,"id":"18","par":"10","no":"18","sn":"06","start":"02:03","end":"02:10"},
+      {"file":"23-19.png","title":"先想想海水","caption":"“我想，这儿的确是家工厂。卡尔说的海水，恐怕也没错。”","alt":"拉维垂下眼皮，眉间挤出一道皱纹。眼睛里映着两点暖光。","scene":"他猜到了什么","location":"餐厅 · 蓝皮本","shot":"大特写 · 眼睛","note":"等他想好怎么说","sound":"拉维放慢了语速","duration":6,"id":"19","par":"11","no":"19","sn":"07","start":"02:10","end":"02:16"},
+      {"file":"23-20.png","title":"地球的海","caption":"“想想咱们地球，海里不也生出了生命吗？当然，法子可不一样。”","alt":"蓝皮本上画着地球。蓝色浪花里有三个浅绿色的小椭圆，旁边浮起两颗气泡。","scene":"他猜到了什么","location":"餐厅 · 蓝皮本","shot":"插页 · 俯拍","note":"把海的颜色从绿换成蓝","sound":"一阵轻轻的潮声","duration":7,"id":"20","par":"11","no":"20","sn":"07","start":"02:16","end":"02:23"},
+      {"file":"23-21.png","title":"造的是什么","caption":"“我猜，纽约这家工厂造的是……罗摩人。”","alt":"拉维抬眼直视前方，握住话筒，认认真真地说出了最后几个字。","scene":"他猜到了什么","location":"餐厅 · 蓝皮本","shot":"近景 · 正面","note":"把最后三个字留给拉维","sound":"停一拍，说出那三个字","duration":7,"id":"21","par":"11","no":"21","sn":"07","start":"02:23","end":"02:30"},
+      {"file":"23-22.png","title":"谁笑了","caption":"不知哪儿传来一声轻笑。只笑了那么一下。谁也没出来认账。","alt":"画角只露出半边布满小孔的黄铜扬声器，旁边亮着一颗小小的橙灯。","scene":"谁笑了一声","location":"无线电里 · 纽约岛","shot":"特写 · 固定","note":"别去找笑的是谁","sound":"噗嗤一声，立刻打住","duration":6,"id":"22","par":"12","no":"22","sn":"08","start":"02:30","end":"02:36"},
+      {"file":"23-23.png","title":"万一呢","caption":"好一会儿，诺顿才开口。“拉维，亏你想得出来！可万一真叫你说中了呢？”","alt":"诺顿的眼睛转向一边。白胡子里，一边嘴角慢慢翘了起来。","scene":"谁笑了一声","location":"无线电里 · 纽约岛","shot":"近景 · 反应","note":"等船长把眼睛转过来","sound":"先吸口气再说","duration":8,"id":"23","par":"13","no":"23","sn":"08","start":"02:36","end":"02:44"},
+      {"file":"23-24.png","title":"等我先回去","caption":"“至于要不要亲眼看看嘛……唔，至少等我先回到海对面再说吧！”","alt":"彼得手里握着望远镜，波瑞斯抱着膝盖。两个年轻人相互看了一眼。","scene":"谁笑了一声","location":"无线电里 · 纽约岛","shot":"双人近景 · 反打","note":"两双眼睛碰个正着","sound":"船长的后半句从画外传来","duration":7,"id":"24","par":"13","no":"24","sn":"08","start":"02:44","end":"02:51"},
+      {"file":"23-25.png","title":"差不多大","caption":"罗摩的纽约，跟地球上的曼哈顿岛差不多大。可把两张地图搁在一起看看。","alt":"蓝皮本上，两幅岛屿草图上下相对。曼哈顿画满方格，罗摩的纽约画着三个蓝圈。","scene":"两座纽约","location":"蓝皮本 · 弧形街道","shot":"插页 · 顶拍","note":"手指从棋盘挪到三个圆","sound":"翻一页纸","duration":7,"id":"25","par":"14","no":"25","sn":"09","start":"02:51","end":"02:58"},
+      {"file":"23-26.png","title":"像个车轮","caption":"这里几乎没有笔直的大街。一段段弯路围着同一个圆心，短短的直路像车轮的辐条，把它们连了起来。","alt":"从高处看，几道弧墙在相同的位置断开，露出一条穿过弯街的金色小路。","scene":"两座纽约","location":"蓝皮本 · 弧形街道","shot":"鸟瞰 · 斜俯","note":"从一段圆弧找到另一段","sound":"鞋跟声从远处传来","duration":8,"id":"26","par":"14","no":"26","sn":"09","start":"02:58","end":"03:06"},
+      {"file":"23-27.png","title":"拐过弯去","caption":"从上头看，一眼就明白。走到里头去，可就成了个大迷宫。","alt":"彼得、诺顿和波瑞斯穿着黄救生衣，沿圆墙之间的弯路往前走。","scene":"两座纽约","location":"蓝皮本 · 弧形街道","shot":"低机位 · 跟拍","note":"贴着鞋底跟进弯道","sound":"靴子嗒嗒地走","duration":6,"id":"27","par":"14","no":"27","sn":"09","start":"03:06","end":"03:12"},
+      {"file":"23-28.png","title":"左边还是右边","caption":"走哪边呢？刚才是从哪一边来的？","alt":"一座巨大的圆柱立在路口，两条空巷沿底座分向左右。","scene":"南北在哪儿","location":"岔路口 · 塔顶之间","shot":"全景 · 平视","note":"留时间给读者挑一条路","sound":"脚步声停住","duration":5,"id":"28","par":"14","no":"28","sn":"10","start":"03:12","end":"03:17"},
+      {"file":"23-29.png","title":"往上瞧","caption":"好在罗摩有个好处。要认方向，抬起头就行啦。","alt":"诺顿停下脚步，仰头望向高楼之间。","scene":"南北在哪儿","location":"岔路口 · 塔顶之间","shot":"近景 · 仰拍","note":"跟着船长抬起头","sound":"衣领轻轻一响","duration":5,"id":"29","par":"14","no":"29","sn":"10","start":"03:17","end":"03:22"},
+      {"file":"23-30.png","title":"天上那条线","caption":"地上的路拐来拐去，头顶那条光带却一直伸向远方。南和北，又分得清了。","alt":"从圆筒楼之间向上望，一道笔直的白色光带划过蓝金相间的罗摩内壁。","scene":"南北在哪儿","location":"岔路口 · 塔顶之间","shot":"主观镜头 · 仰望","note":"沿光带一直看到画外","sound":"停两拍","duration":7,"id":"30","par":"14","no":"30","sn":"10","start":"03:22","end":"03:29"},
+      {"file":"23-31.png","title":"路口停一停","caption":"一路上，他们每到一个路口就停下来。端起摄像机，把四面八方都拍进去。","alt":"诺顿举起黑色摄影机，站在岔路口拍摄整片街景。","scene":"给路口拍照","location":"城内 · 全景扫描","shot":"过肩 · 摇摄","note":"慢慢转一整圈","sound":"摄像机轻轻转动","duration":8,"id":"31","par":"15","no":"31","sn":"11","start":"03:29","end":"03:37"},
+      {"file":"23-32.png","title":"镜头里的圆塔","caption":"一个路口，又一个路口。积下来的照片，得有好几百张！","alt":"摄影机的玻璃镜头里映出一簇高低不同的圆柱。","scene":"给路口拍照","location":"城内 · 全景扫描","shot":"大特写 · 正拍","note":"把高塔收到小圆圈里","sound":"轻轻一声咔","duration":6,"id":"32","par":"15","no":"32","sn":"11","start":"03:37","end":"03:43"},
+      {"file":"23-33.png","title":"好大的拼图","caption":"要是把它们一张张拼好，就能照着做出一座小纽约。光研究它，诺顿想，够好几代科学家忙的了。","alt":"十五张相片边沿相叠，拼出弯道、矮墙和整排圆筒楼。下方搁着一截红铅笔。","scene":"给路口拍照","location":"城内 · 全景扫描","shot":"插入镜头 · 俯拍","note":"找两张能对上的照片","sound":"相纸相互摩擦","duration":9,"id":"33","par":"15","no":"33","sn":"11","start":"03:43","end":"03:52"},
+      {"file":"23-34.png","title":"好静啊","caption":"罗摩平原也静。可一部像座城这么大的机器，怎么连一点儿嗡嗡声都没有？","alt":"空旷的金色街面沿蓝灰矮墙伸向远处，看不见一个人。","scene":"把耳朵贴过去","location":"圆塔脚下 · 墙边","shot":"远景 · 固定","note":"人走出画面，等一等","sound":"留白，不加机器声","duration":8,"id":"34","par":"16","no":"34","sn":"12","start":"03:52","end":"04:00"},
+      {"file":"23-35.png","title":"贴着地面","caption":"诺顿俯下身，把一只耳朵贴在地上。等了等。没动静。","alt":"诺顿跪下来，一手撑地，侧着脸把耳朵贴在路面上。","scene":"把耳朵贴过去","location":"圆塔脚下 · 墙边","shot":"近景 · 低机位","note":"一直降到和耳朵一样高","sound":"衣袖擦过地面","duration":6,"id":"35","par":"16","no":"35","sn":"12","start":"04:00","end":"04:06"},
+      {"file":"23-36.png","title":"咚，咚","caption":"换面墙听听。咚，咚。听见了！再仔细一听，是他自己的脉搏。","alt":"诺顿闭着眼，耳朵紧贴着蓝灰色的墙面。","scene":"把耳朵贴过去","location":"圆塔脚下 · 墙边","shot":"特写 · 贴墙","note":"让他的耳朵挨着画边","sound":"两下很轻的脉搏声","duration":7,"id":"36","par":"16","no":"36","sn":"12","start":"04:06","end":"04:13"},
+      {"file":"23-37.png","title":"连空转都没有","caption":"这么些机器，睡得可真熟。可你瞧，每一样东西都还好好的。","alt":"几道光滑完整的圆环一层层套在圆柱底部，和旁边的矮墙相连。","scene":"只差一下吗","location":"纽约城内 · 船长的设想","shot":"俯视 · 局部","note":"让弧线绕回原处","sound":"心跳声停下","duration":6,"id":"37","par":"17","no":"37","sn":"13","start":"04:13","end":"04:19"},
+      {"file":"23-38.png","title":"差这么一点","caption":"说不定，哪儿就藏着一台耐心等候的电脑。它只消接通一个小小的回路……","alt":"蓝皮本上画着一只铜开关，红柄翘起，离触点还差一小截。","scene":"只差一下吗","location":"纽约城内 · 船长的设想","shot":"插页 · 特写","note":"让红柄悬在半空","sound":"不让开关响","duration":8,"id":"38","par":"17","no":"38","sn":"13","start":"04:19","end":"04:27"},
+      {"file":"23-39.png","title":"会醒吗","caption":"整个迷宫就会醒过来吗？醒过来以后，它又要干什么呢？","alt":"三件黄救生衣在巨大的圆柱间显得格外小，前方一道高墙横过街道尽头。","scene":"只差一下吗","location":"纽约城内 · 船长的设想","shot":"大远景 · 背拍","note":"再看看街上谁在动","sound":"远处又响起三个人的脚步声","duration":7,"id":"39","par":"17","no":"39","sn":"13","start":"04:27","end":"04:34"},
+      {"file":"23-40.png","title":"翻过迷宫","caption":"三个人总算走到了城市的另一边。又一道高墙。爬上去，墙外头还是柱面海。","alt":"诺顿一只靴子迈上堤顶。彼得胸前挂着望远镜，和波瑞斯一起跟在他身后。","scene":"另一边的海","location":"南侧堤顶 · 隔海望去","shot":"中远景 · 正拍","note":"在台阶顶上等他们","sound":"脚步一声比一声近","duration":7,"id":"40","par":"18","no":"40","sn":"14","start":"04:34","end":"04:41"},
+      {"file":"23-41.png","title":"黑边","caption":"这一回，他们望向南方。海的那一头，横着一道黑森森的断崖。","alt":"越过诺顿银灰的鬓发望去，碧绿的海面尽头横着一整道乌黑的高崖。","scene":"另一边的海","location":"南侧堤顶 · 隔海望去","shot":"过肩 · 平视","note":"把那道黑边横放在水上","sound":"风声又回来了","duration":7,"id":"41","par":"18","no":"41","sn":"14","start":"04:41","end":"04:48"},
+      {"file":"23-42.png","title":"北岸的十倍","caption":"北岸的断崖已经有五十米高了。眼前这一道，足足五百米！诺顿举着望远镜看了好久。","alt":"诺顿把双筒望远镜举到眼前。两片圆镜上都映着绿色海面和一道黑影。","scene":"另一边的海","location":"南侧堤顶 · 隔海望去","shot":"近景 · 侧拍","note":"望远镜抬起来，先不切走","sound":"背带轻擦救生衣","duration":8,"id":"42","par":"18","no":"42","sn":"14","start":"04:48","end":"04:56"},
+      {"file":"23-43.png","title":"从水边找起","caption":"北岸有台阶通到水边。可这儿呢？一路找过去，连一架梯子也没有。","alt":"望远镜里，黑崖平直地落进绿水中。浪沫在崖脚碎成一条细细的白边。","scene":"找一架梯子","location":"南崖 · 望远镜内外","shot":"主观镜头 · 望远镜","note":"沿黑与绿相接的地方找","sound":"隔着镜筒听海浪","duration":7,"id":"43","par":"18","no":"43","sn":"15","start":"04:56","end":"05:03"},
+      {"file":"23-44.png","title":"整整一圈","caption":"那道黑墙跟着海水弯上去，围了整整一圈。罗摩最叫人好奇的那一半，偏偏全给它挡在了后头。","alt":"顺着海岸望过去，黑色的高墙和海水一起向左弯起，一路伸出画面顶端。","scene":"找一架梯子","location":"南崖 · 望远镜内外","shot":"大远景 · 沿弧上摇","note":"从水线沿着崖壁往上走","sound":"浪声渐远","duration":9,"id":"44","par":"18","no":"44","sn":"15","start":"05:03","end":"05:12"},
+      {"file":"23-45.png","title":"他们呢","caption":"那么，罗摩人要是想到南边去，他们怎么走呢？","alt":"双筒镜放低了，诺顿抿着嘴，目光转向左下方的水面。","scene":"找一架梯子","location":"南崖 · 望远镜内外","shot":"特写 · 反应","note":"把黑墙留在画外","sound":"静一拍","duration":6,"id":"45","par":"19","no":"45","sn":"15","start":"05:12","end":"05:18"},
+      {"file":"23-46.png","title":"从海底走","caption":"会不会在海底下，另有一条路，从纽约一直通到南边？","alt":"蓝皮本上，一道红色虚线从小岛下方穿过海床，再沿着对岸的黑崖往上拐。","scene":"怎么过去","location":"堤顶 · 城里和海下","shot":"插页 · 剖面","note":"沿红虚线从左往右","sound":"铅笔一下一下点过去","duration":6,"id":"46","par":"19","no":"46","sn":"16","start":"05:18","end":"05:24"},
+      {"file":"23-47.png","title":"从天上来","caption":"诺顿还认定他们会飞。城里那么多空地，降落一架飞行器，绰绰有余。","alt":"从堤上俯视，圆柱和弧墙之间留出好大一片金色的平地，只有几道蓝灰色的影子。","scene":"怎么过去","location":"堤顶 · 城里和海下","shot":"远景 · 高位俯拍","note":"给空地正中留出位置","sound":"一阵风掠过空场","duration":7,"id":"47","par":"19","no":"47","sn":"16","start":"05:24","end":"05:31"},
+      {"file":"23-48.png","title":"像座大机库","caption":"这座像不像机库？要能找到一架飞行器，再学会怎么开……可几十万年过去，它还有动力吗？","alt":"淡金色空地上伏着一座很长的建筑，弯弯的屋顶一直落到地面，蓝灰色的半圆端面上找不到门。","scene":"怎么过去","location":"堤顶 · 城里和海下","shot":"全景 · 斜侧","note":"先看屋顶的形状","sound":"风停了","duration":9,"id":"48","par":"19","no":"48","sn":"16","start":"05:31","end":"05:40"},
+      {"file":"23-49.png","title":"哪儿都封死了","caption":"可这些像机库、像车库的地方，连扇窗也没有。到处封得严严实实，一条缝也不留。","alt":"彼得弯腰凑近光滑的外壁。诺顿站在他身后，仰头看得很高。","scene":"要不要打开","location":"空地边 · 封住的建筑","shot":"中近景 · 侧拍","note":"沿着墙的侧面去找缝","sound":"衣料窸窣作响","duration":7,"id":"49","par":"19","no":"49","sn":"17","start":"05:40","end":"05:47"},
+      {"file":"23-50.png","title":"最后的办法","caption":"真到了万不得已的时候，也许得用上炸药和激光。诺顿想，先把这办法搁一搁。","alt":"诺顿眉心皱紧，眼睛望向一旁。瞳仁里映着几根浅色圆柱。","scene":"要不要打开","location":"空地边 · 封住的建筑","shot":"大特写 · 眼睛","note":"留在眉头上，不画工具","sound":"短短的一次吸气","duration":7,"id":"50","par":"19","no":"50","sn":"17","start":"05:47","end":"05:54"},
+      {"file":"23-51.png","title":"客人的手","caption":"哪有客人上别人家，碰到个弄不懂的东西，就非要砸开瞧瞧的？何况，人家还没请他来呢。","alt":"绿袖口伸出一只微微弯着手指的手。指节和墙上的影子之间还隔着一线亮光。","scene":"要不要打开","location":"空地边 · 封住的建筑","shot":"大特写 · 侧光","note":"让手和墙之间留一点光","sound":"等一下，别敲","duration":9,"id":"51","par":"20","no":"51","sn":"17","start":"05:54","end":"06:03"},
+      {"file":"23-52.png","title":"还有件事","caption":"还有一点，他也有些担心。罗摩人想得那么周到，谁知道他们会用什么法子看家呢？","alt":"诺顿回过头去。弯道边上，两个穿着黄背心的同伴在等他。","scene":"空手","location":"墙边 · 归路","shot":"中景 · 回望","note":"目光从墙边移向两个同伴","sound":"慢慢呼出一口气","duration":8,"id":"52","par":"21","no":"52","sn":"18","start":"06:03","end":"06:11"},
+      {"file":"23-53.png","title":"什么也没拿","caption":"诺顿放下手，转过身去。","alt":"两只空手垂在深绿色裤腿两旁，掌心朝着身后。","scene":"空手","location":"墙边 · 归路","shot":"近景 · 背拍","note":"跟着两只垂下来的手","sound":"鞋底落地","duration":5,"id":"53","par":"21","no":"53","sn":"18","start":"06:11","end":"06:16"},
+      {"file":"23-54.png","title":"弯过去了","caption":"回到海对岸的时候，船长的两只手，还会像来时一样，空空的。","alt":"从高处看，三个小小的背影绕着圆塔往前走。金色的弯道上拖着三道长长的影子。","scene":"空手","location":"墙边 · 归路","shot":"大远景 · 高角度","note":"把三个背影送到转角","sound":"脚步声消失在拐弯处","duration":8,"id":"54","par":"21","no":"54","sn":"18","start":"06:16","end":"06:24"}
+    ];
+    const byId = id => document.getElementById(id);
+    const number = n => String(n).padStart(2, '0');
+    const code = p => p.file.slice(3, -4);
+    const ratios = {"23-01.png":1.776833,"23-02.png":1.776833,"23-03.png":1.776833,"23-04.png":1.776833,"23-05.png":1.776833,"23-06.png":1.776833,"23-07.png":1.776833,"23-08.png":1.776833,"23-09.png":1.776833,"23-10.png":1.776833,"23-11.png":1.776833,"23-12.png":1.776833,"23-13.png":1.776833,"23-14.png":1.776833,"23-15.png":1.776833,"23-16.png":1.776833,"23-17.png":1.776833,"23-18.png":1.776833,"23-19.png":1.776833,"23-20.png":1.776833,"23-21.png":1.776833,"23-22.png":1.776833,"23-23.png":1.776833,"23-24.png":1.776833,"23-25.png":1.776833,"23-26.png":1.776833,"23-27.png":1.776833,"23-28.png":1.776833,"23-29.png":1.776833,"23-30.png":1.776833,"23-31.png":1.776833,"23-32.png":1.776833,"23-33.png":1.776833,"23-34.png":1.776833,"23-35.png":1.776833,"23-36.png":1.776833,"23-37.png":1.776833,"23-38.png":1.776833,"23-39.png":1.776833,"23-40.png":1.776833,"23-41.png":1.776833,"23-42.png":1.776833,"23-43.png":1.776833,"23-44.png":1.776833,"23-45.png":1.776833,"23-46.png":1.776833,"23-47.png":1.776833,"23-48.png":1.776833,"23-49.png":1.776833,"23-50.png":1.776833,"23-51.png":1.776833,"23-52.png":1.776833,"23-53.png":1.776833,"23-54.png":1.776833};
+    const sceneNotes = [["把上一章的挥手接过来。墙头多了两个人，船上还留着谁？","沿用彼得的青袖子和波瑞斯的红袖子。露比按约定守在“决心”号上。等三个背影都下了台阶，才把镜头放回他们眼睛的高度。"],["给读者一点时间，跟他们一块儿找门。","先看头顶，再看脚边。斜着过去的手，留到最后一场再看一次。诺顿给这座城下的判断，后面还要经得住一路的细看。"],["从一排圆罐切回一排圆塔。一样圆，少了些什么？","地球的厂子里，给眼睛留条小路。从车子追到管道，从管道追到罐子。回到岛上，跟到一半，线索就断了。"],["梅瑟在北岸答话。等短红铅笔出现，才往水下看。","海水是看得见的，管子是诺顿猜的。管道只画在蓝皮本里。别让这根线一直伸进真实的街道。"],["让一句话跑得很远。三幅画只说一次话。","把最后一个问号送出岛。切回船上，再移向中轴。先不急着交代，哪一头会有人接话。"],["先听见声音，再认出那张脸。给老朋友留个位置。","第十一章，小黄和拉维用手势聊天。这一回，先让他们的手在画面里忙一会儿。拉维平时很少加入这样的讨论。"],["“造的是”后面空出一拍。等翻过这页，再让人回话。","地球的海用蓝色。柱面海用绿色。拉维把两片海连在了一起。最后回到他的脸上，画里不替他下结论。"],["那一下笑声不配人脸。船长接住了拉维的话。","把笑声收得快些。诺顿的话分成两幅。前半句给拉维，后半句让岛上这两位听一听。"],["从纸上找路。挑一条弧线，跟着它拐进画里去。","上面的岛像棋盘，下面的岛像车轮。先从高处看清两条路怎样相交，再把读者带回地面。地图只比街形，不用它来量距离。"],["路上没有路牌。跟着诺顿的下巴，把视线送上去。","把三幅连起来看。地面的弧线让人转晕，高处沿着罗摩长轴伸去的光带却不跟着拐弯。"],["先让镜头转过来，再从小圆镜里看一次街道。","接下来这堆照片，画的是他们打算怎样把城市拼回来。给相邻的两张照片留一段相同的墙，看看哪里能接上。"],["这三幅可以读得很轻。最后一幅，听听自己的心跳。","先给整条街留白，再贴到地面，再靠近墙。听见的那几下只跟着船长走。换到空镜，就让它消失。"],["开关留一道缝。翻到下一页，看看什么动了。","蓝皮本里，两个触点还差一点点。再看街道，只有三个探险者在走。原著留给诺顿的两个问题，到这儿都还没有答案。"],["再走一段台阶，方向调了个头。这次先看船长的眼睛。","进城时从背后跟下去，出城时站在上面等他们走来。越过堤顶，第一次给黑色这么大一块地方。"],["先让眼睛沿水线走，再退远，找黑墙的尽头。","北岸五十米，南岸五百米。让读者想起“决心”号试航的蓝崖。两回都沿着水边看，这回连一级台阶也找不到。"],["海底的路只画在纸上。回到岛上，看看那片空地。","一条路从海底穿过去，另一条从空中飞过去。两条都是诺顿的设想。给空场留够位置，别替他画一架飞行器。"],["留意那只手。让它停一停，再把手放下。","从像机库的轮廓走到墙跟前。船长想过最后的办法。把那一念留在话里，不在墙上开洞。"],["再看第五镜的手。上一次在找东西，这一次什么也没拿。","那一道弯后面会是什么，留给读者。只送他们走到转角，不跟去海上。"]];
+    const ratio = plate => ratios[plate.file];
+    const preview = plate => '../../../../shelf/rama/'+plate.file.replace('.png','.webp');
+    const lengthOf = shots => shots.reduce((sum, p) => sum + p.duration, 0);
+    const size = 3;
+    const board = byId('board');
+    const reader = byId('reader');
+    const art = byId('art');
+    const prev = byId('prev');
+    const next = byId('next');
+    const back = byId('return');
+    const overviewTitle = document.title;
+    let page = 0;
+
+    function setVoice(node, text) {
+      const parts = text.split(/(波瑞斯·罗德里格|罗德里格上尉|罗摩委员会|波瑞斯|诺顿船长|诺顿|罗德里格|第五教派|通信官|优先频道|优先权|全人类|最高优先级|近日点|远日点|中继站|一千字节|三个星期|五六个钟头|太阳系|太空|罗摩|宇宙方舟|诺亚方舟|停泊轨道|轨道|信号|地球|水星|月球|火星|耶稣|诺亚|机器人|鬼魂|小行星|橄榄枝|方舟|教会|审判日|通话器|舷窗|舱门|消息|舰桥|总堂|太阳|船长|(?:[一二两三四五六七八九十百千万几〇零\d]+[多来]?[到至–—～])?[一二两三四五六七八九十百千万几〇零\d]+[多来]?(?:个小时|公里|千米|小时|分钟|秒钟|钟头|毫升|光分|星期|米|吨|年|月|日|天|里|盏|处|艘|次|遍|队|封|步|把|辆|级|个))/);
+      node.replaceChildren(...parts.map((part, j) => {
+        if (j % 2 === 0) return part;
+        const span = document.createElement('span');
+        span.style.whiteSpace = 'nowrap';
+        span.textContent = part;
+        return span;
+      }));
+    }
+
+    function makeShot(plate, i) {
+      const card = byId('shot-template').content.firstElementChild.cloneNode(true);
+      card.id = 'shot-' + code(plate);
+      card.querySelector('.open').href = '#' + code(plate);
+      card.querySelector('.cut').textContent = number(i + 1);
+      card.querySelector('h3').textContent = plate.title;
+      card.querySelector('.seconds').textContent = plate.duration + '″';
+      const frame = card.querySelector('.frame');
+      frame.style.setProperty('--ratio', ratio(plate));
+      if (plate.sn === '01' || location.hash === '#scene-' + plate.sn) {
+        frame.loading = 'eager';
+        frame.decoding = 'sync';
+      }
+      frame.src = preview(plate);
+      frame.alt = plate.alt || plate.title;
+      for (const field of ['note', 'sound']) card.querySelector('.' + field).textContent = plate[field];
+      setVoice(card.querySelector('.voice'), plate.caption || '');
+      card.querySelector('.lens').textContent = plate.shot;
+      return card;
+    }
+
+    function makeBoard() {
+      const time = lengthOf(plates);
+      const count = Math.ceil(plates.length / size);
+      const clock = document.createElement('span');
+      clock.textContent = Math.floor(time / 60) + '′' + number(time % 60) + '″';
+      byId('timing').replaceChildren(count + ' 场 · ' + plates.length + ' 镜', clock);
+      for (let start = 0; start < plates.length; start += size) {
+        const group = plates.slice(start, start + size);
+        const no = number(start / size + 1);
+        const scene = byId('scene-template').content.firstElementChild.cloneNode(true);
+        scene.id = 'scene-' + no;
+        scene.querySelector('.scene-no').textContent = '第 ' + no + ' 场';
+        scene.querySelector('.scene-title').textContent = group[0].scene;
+        scene.querySelector('.location').textContent = group[0].location;
+        scene.querySelector('.scene-length').textContent = lengthOf(group) + ' 秒';
+        const shots = scene.querySelector('.shots');
+        shots.style.setProperty('--columns', group.map(p => ratio(p) + 'fr').join(' '));
+        group.forEach((plate, i) => shots.append(makeShot(plate, start + i)));
+        const details = document.createElement('details');
+        details.className = 'fieldnotes';
+        const summary = document.createElement('summary');
+        summary.textContent = '场记';
+        const timecode = document.createElement('span');
+        timecode.textContent = group[0].start+' – '+group[group.length-1].end;
+        summary.append(timecode);
+        details.append(summary);
+        sceneNotes[start/size].forEach((line, n) => {
+          const text = document.createElement('p');
+          if (!n) text.className = 'cue';
+          setVoice(text, line);
+          details.append(text);
+        });
+        const go = document.createElement('a');
+        go.href = '../../#23-'+group[0].no;
+        go.textContent = '从这一场开始读';
+        details.append(go);
+        scene.append(details);
+        byId('scenes').append(scene);
+        const link = document.createElement('a');
+        link.href = '#' + scene.id;
+        link.textContent = no;
+        link.title = group[0].scene;
+        link.setAttribute('aria-label', '第 ' + no + ' 场，' + group[0].scene);
+        board.querySelector('.jump').append(link);
+      }
+    }
+
+    function show(i, updateHash = true) {
+      if (i < 0 || i >= plates.length) return;
+      page = i;
+      const plate = plates[i];
+      board.hidden = true;
+      reader.hidden = false;
+      art.src = preview(plate);
+      art.alt = plate.alt || plate.title;
+      byId('caption').textContent = plate.title;
+      setVoice(byId('story'), plate.caption || '〔' + plate.sound.replace(/。$/, '') + '〕');
+      byId('scene-label').textContent = '第 ' + number(Math.floor(i / size) + 1) + ' 场　' + plate.scene;
+      byId('original').href = 'https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch23/'+plate.file;
+      back.href = '#shot-' + code(plate);
+      document.title = plate.title + ' · 罗摩的纽约 · 与罗摩相会';
+      byId('current').textContent = number(i + 1);
+      prev.disabled = i === 0;
+      next.disabled = i === plates.length - 1;
+      if (updateHash) history.replaceState(null, '', '#' + code(plate));
+    }
+
+    function openBookmark() {
+      const hash = location.hash.slice(1);
+      const index = plates.findIndex(plate => code(plate) === hash);
+      if (index >= 0) {
+        show(index, false);
+        window.scrollTo(0, 0);
+        return;
+      }
+      reader.hidden = true;
+      board.hidden = false;
+      document.title = overviewTitle;
+      if (hash.startsWith('shot-') || hash.startsWith('scene-')) {
+        const target = byId(hash);
+        if (target) target.scrollIntoView({ block: hash.startsWith('shot-') ? 'center' : 'start' });
+      }
+    }
+    window.addEventListener('hashchange', openBookmark);
+    byId('total').textContent = number(plates.length);
+    prev.onclick = () => show(page - 1);
+    next.onclick = () => show(page + 1);
+    document.addEventListener('keydown', e => {
+      if (reader.hidden || e.altKey || e.ctrlKey || e.metaKey || e.shiftKey) return;
+      switch (e.key) {
+        case 'ArrowLeft': case 'PageUp': show(page - 1); break;
+        case 'ArrowRight': case 'PageDown': show(page + 1); break;
+        case 'Home': show(0); break;
+        case 'End': show(plates.length - 1); break;
+        case 'Escape': back.click(); break;
+        default: return;
+      }
+      e.preventDefault();
+    });
+
+    let start = null;
+    art.addEventListener('pointerdown', e => {
+      if (!e.isPrimary || e.button !== 0) { start = null; return; }
+      art.setPointerCapture(e.pointerId);
+      start = { id: e.pointerId, x: e.clientX, y: e.clientY };
+    });
+    art.addEventListener('pointercancel', () => { start = null; });
+    art.addEventListener('pointerup', e => {
+      if (!start || start.id !== e.pointerId) return;
+      const dx = e.clientX - start.x;
+      const dy = e.clientY - start.y;
+      start = null;
+      if (Math.abs(dx) > 36 && Math.abs(dx) > 1.5 * Math.abs(dy)) {
+        show(page + (dx < 0 ? 1 : -1));
+      } else if (Math.hypot(dx, dy) < 8) {
+        const box = art.getBoundingClientRect();
+        show(page + (e.clientX < box.left + box.width / 2 ? -1 : 1));
+      }
+    });
+    makeBoard();
+    openBookmark();
+  </script>
+</body>
+</html>

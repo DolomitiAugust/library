@@ -559,3 +559,5 @@
 ---
 
 [第二十一章　风暴过后](chapter-21.md)　·　[画风与参考图](chapter-22-art.md)　·　[回到目录](README.md)
+
+[接着读第二十三章《罗摩的纽约》](chapter-23.md)　·　[在线翻页](https://dolomitiaugust.github.io/library/rama/01-rendezvous-with-rama/#23-01)

@@ -1,8 +1,8 @@
 # 逐章分镜 · 与罗摩相会
 
-[插画计划](README.md)　·　[第一章旁白与场记](first-batch.md)　·　[第一章成图](gallery.md)　·　[第二章成图](chapter-02.md)　·　[第三章成图](chapter-03.md)　·　[第四章成图](chapter-04.md)　·　[第五章成图](chapter-05.md)　·　[第六章成图](chapter-06.md)　·　[第七章成图](chapter-07.md)　·　[第八章成图](chapter-08.md)　·　[第九章成图](chapter-09.md)　·　[第十章成图](chapter-10.md)　·　[第十一章成图](chapter-11.md)　·　[第十二章成图](chapter-12.md)　·　[第十三章成图](chapter-13.md)　·　[第十四章成图](chapter-14.md)　·　[第十五章成图](chapter-15.md)　·　[第十六章成图](chapter-16.md)　·　[第十七章成图](chapter-17.md)　·　[第十八章成图](chapter-18.md)　·　[第十九章成图](chapter-19.md)　·　[第二十章成图](chapter-20.md)　·　[第二十一章成图](chapter-21.md)　·　[第二十二章成图](chapter-22.md)
+[插画计划](README.md)　·　[第一章旁白与场记](first-batch.md)　·　[第一章成图](gallery.md)　·　[第二章成图](chapter-02.md)　·　[第三章成图](chapter-03.md)　·　[第四章成图](chapter-04.md)　·　[第五章成图](chapter-05.md)　·　[第六章成图](chapter-06.md)　·　[第七章成图](chapter-07.md)　·　[第八章成图](chapter-08.md)　·　[第九章成图](chapter-09.md)　·　[第十章成图](chapter-10.md)　·　[第十一章成图](chapter-11.md)　·　[第十二章成图](chapter-12.md)　·　[第十三章成图](chapter-13.md)　·　[第十四章成图](chapter-14.md)　·　[第十五章成图](chapter-15.md)　·　[第十六章成图](chapter-16.md)　·　[第十七章成图](chapter-17.md)　·　[第十八章成图](chapter-18.md)　·　[第十九章成图](chapter-19.md)　·　[第二十章成图](chapter-20.md)　·　[第二十一章成图](chapter-21.md)　·　[第二十二章成图](chapter-22.md)　·　[第二十三章成图](chapter-23.md)
 
-**以下含全书情节。** 共 35 批、1068 个正文镜头。每行是一个镜头，回用前文原画的镜头另作注明，按书内出现的顺序编号。勾选表示成图已核对。封面在表末单列。
+**以下含全书情节。** 共 35 批、1118 个正文镜头。每行是一个镜头，回用前文原画的镜头另作注明，按书内出现的顺序编号。勾选表示成图已核对。封面在表末单列。
 
 **如何定位**　以这版 46 章中文 EPUB 为准。每章从章标题后第一个非空正文段开始计数，小段对话也算一段。章内范围用于回读上下文。第 1 章文件为 `text/part0002.html`，第 46 章为 `text/part0047.html`。不同版本可按章名和事件定位。
 
@@ -1122,10 +1122,62 @@
 
 ### 第 23 章　罗摩的纽约
 
-- [ ] `23-01`　段 1–4　从塔楼间看过去，尽是机器，找不到寻常住处。
-- [ ] `23-02`　段 14–15　三人停在弧形街道的路口，逐一拍下四周。
-- [ ] `23-03`　段 16–17　诺顿把耳朵贴到墙上，听不见动静。
-- [ ] `23-04`　段 18–21　出了迷宫，远处只有一整圈黑色崖壁。
+[导演分镜手稿](output/pdf/rama-new-york-storyboard.pdf)　·　[旁白与场记](chapter-23-script.md)　·　18 场 54 镜
+
+- [x] [`23-01`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch23/23-01.png)　镜 01　段 1　诺顿举起的手还在半空。彼得胸前挂着望远镜，和波瑞斯一起从海边的台阶走上来。
+- [x] [`23-02`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch23/23-02.png)　镜 02　段 1　两道蓝色斜坡中间，三件黄背心排成一队。走在最前面的诺顿手里提着摄像机。
+- [x] [`23-03`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch23/23-03.png)　镜 03　段 1　三个人站在弯道旁，抬头仰望高得看不见顶的圆塔。淡金色的路面上拖着长长的蓝影子。
+- [x] [`23-04`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch23/23-04.png)　镜 04　段 1　彼得用手搭起凉棚朝上望。波瑞斯蹲在旁边，盯着圆塔的墙脚。
+- [x] [`23-05`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch23/23-05.png)　镜 05　段 1　诺顿张开一只手，手指贴在蓝灰色的墙上。墙面上一道缝也没有。
+- [x] [`23-06`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch23/23-06.png)　镜 06　段 1　诺顿扭头望着身后的圆塔，一边眉毛微微挑起。
+- [x] [`23-07`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch23/23-07.png)　镜 07　段 2　地球海边的一座工厂。圆罐、管道和直立的高塔之间，停着一辆红色罐车。
+- [x] [`23-08`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch23/23-08.png)　镜 08　段 2　从上面望去，圆塔之间留出一条空荡荡的弯路，上面只有塔投下的影子。
+- [x] [`23-09`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch23/23-09.png)　镜 09　段 3　诺顿一手捏着领口的小话筒，一手朝空空的路摊开。
+- [x] [`23-10`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch23/23-10.png)　镜 10　段 4　梅瑟拿起小小的绿通话器，说起自己的想法。望远镜搁在了堤岸上。
+- [x] [`23-11`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch23/23-11.png)　镜 11　段 4　一勺豌豆绿的海水里，细小的斑点和气泡亮了起来。勺边挂着一滴水。
+- [x] [`23-12`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch23/23-12.png)　镜 12　段 5　蓝皮本上，三组塔并排立着。海中的灰管沿红箭头向右伸，在岛下拐了个弯。
+- [x] [`23-13`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch23/23-13.png)　镜 13　段 5–6　银胡子底下，拇指和食指把一只圆头小话筒送到嘴边。
+- [x] [`23-14`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch23/23-14.png)　镜 14　段 7　耳机挂在铜钩上，电线连着桌上的通话器。舱灯下，控制台上一排小灯都暗着。
+- [x] [`23-15`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch23/23-15.png)　镜 15　段 7　中轴区的环形平台空荡荡的。一根橙色细绳穿过凹坑，伸进坡道底下的小门。
+- [x] [`23-16`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch23/23-16.png)　镜 16　段 8–9　只露出一小撮黑胡子和微微张开的嘴唇，手里的小话筒挨着下巴。
+- [x] [`23-17`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch23/23-17.png)　镜 17　段 10　拉维穿着绿围裙，手里的小话筒靠近下巴。小黄蹲在架子上，侧耳听着。
+- [x] [`23-18`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch23/23-18.png)　镜 18　段 10　拉维的手扶着一碗汤。小黄把胡萝卜片往餐盘里排，旁边还有两只豌豆荚。
+- [x] [`23-19`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch23/23-19.png)　镜 19　段 11　拉维垂下眼皮，眉间挤出一道皱纹。眼睛里映着两点暖光。
+- [x] [`23-20`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch23/23-20.png)　镜 20　段 11　蓝皮本上画着地球。蓝色浪花里有三个浅绿色的小椭圆，旁边浮起两颗气泡。
+- [x] [`23-21`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch23/23-21.png)　镜 21　段 11　拉维抬眼直视前方，握住话筒，认认真真地说出了最后几个字。
+- [x] [`23-22`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch23/23-22.png)　镜 22　段 12　画角只露出半边布满小孔的黄铜扬声器，旁边亮着一颗小小的橙灯。
+- [x] [`23-23`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch23/23-23.png)　镜 23　段 13　诺顿的眼睛转向一边。白胡子里，一边嘴角慢慢翘了起来。
+- [x] [`23-24`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch23/23-24.png)　镜 24　段 13　彼得手里握着望远镜，波瑞斯抱着膝盖。两个年轻人相互看了一眼。
+- [x] [`23-25`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch23/23-25.png)　镜 25　段 14　蓝皮本上，两幅岛屿草图上下相对。曼哈顿画满方格，罗摩的纽约画着三个蓝圈。
+- [x] [`23-26`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch23/23-26.png)　镜 26　段 14　从高处看，几道弧墙在相同的位置断开，露出一条穿过弯街的金色小路。
+- [x] [`23-27`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch23/23-27.png)　镜 27　段 14　彼得、诺顿和波瑞斯穿着黄救生衣，沿圆墙之间的弯路往前走。
+- [x] [`23-28`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch23/23-28.png)　镜 28　段 14　一座巨大的圆柱立在路口，两条空巷沿底座分向左右。
+- [x] [`23-29`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch23/23-29.png)　镜 29　段 14　诺顿停下脚步，仰头望向高楼之间。
+- [x] [`23-30`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch23/23-30.png)　镜 30　段 14　从圆筒楼之间向上望，一道笔直的白色光带划过蓝金相间的罗摩内壁。
+- [x] [`23-31`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch23/23-31.png)　镜 31　段 15　诺顿举起黑色摄影机，站在岔路口拍摄整片街景。
+- [x] [`23-32`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch23/23-32.png)　镜 32　段 15　摄影机的玻璃镜头里映出一簇高低不同的圆柱。
+- [x] [`23-33`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch23/23-33.png)　镜 33　段 15　十五张相片边沿相叠，拼出弯道、矮墙和整排圆筒楼。下方搁着一截红铅笔。
+- [x] [`23-34`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch23/23-34.png)　镜 34　段 16　空旷的金色街面沿蓝灰矮墙伸向远处，看不见一个人。
+- [x] [`23-35`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch23/23-35.png)　镜 35　段 16　诺顿跪下来，一手撑地，侧着脸把耳朵贴在路面上。
+- [x] [`23-36`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch23/23-36.png)　镜 36　段 16　诺顿闭着眼，耳朵紧贴着蓝灰色的墙面。
+- [x] [`23-37`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch23/23-37.png)　镜 37　段 17　几道光滑完整的圆环一层层套在圆柱底部，和旁边的矮墙相连。
+- [x] [`23-38`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch23/23-38.png)　镜 38　段 17　蓝皮本上画着一只铜开关，红柄翘起，离触点还差一小截。
+- [x] [`23-39`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch23/23-39.png)　镜 39　段 17　三件黄救生衣在巨大的圆柱间显得格外小，前方一道高墙横过街道尽头。
+- [x] [`23-40`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch23/23-40.png)　镜 40　段 18　诺顿一只靴子迈上堤顶。彼得胸前挂着望远镜，和波瑞斯一起跟在他身后。
+- [x] [`23-41`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch23/23-41.png)　镜 41　段 18　越过诺顿银灰的鬓发望去，碧绿的海面尽头横着一整道乌黑的高崖。
+- [x] [`23-42`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch23/23-42.png)　镜 42　段 18　诺顿把双筒望远镜举到眼前。两片圆镜上都映着绿色海面和一道黑影。
+- [x] [`23-43`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch23/23-43.png)　镜 43　段 18　望远镜里，黑崖平直地落进绿水中。浪沫在崖脚碎成一条细细的白边。
+- [x] [`23-44`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch23/23-44.png)　镜 44　段 18　顺着海岸望过去，黑色的高墙和海水一起向左弯起，一路伸出画面顶端。
+- [x] [`23-45`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch23/23-45.png)　镜 45　段 19　双筒镜放低了，诺顿抿着嘴，目光转向左下方的水面。
+- [x] [`23-46`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch23/23-46.png)　镜 46　段 19　蓝皮本上，一道红色虚线从小岛下方穿过海床，再沿着对岸的黑崖往上拐。
+- [x] [`23-47`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch23/23-47.png)　镜 47　段 19　从堤上俯视，圆柱和弧墙之间留出好大一片金色的平地，只有几道蓝灰色的影子。
+- [x] [`23-48`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch23/23-48.png)　镜 48　段 19　淡金色空地上伏着一座很长的建筑，弯弯的屋顶一直落到地面，蓝灰色的半圆端面上找不到门。
+- [x] [`23-49`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch23/23-49.png)　镜 49　段 19　彼得弯腰凑近光滑的外壁。诺顿站在他身后，仰头看得很高。
+- [x] [`23-50`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch23/23-50.png)　镜 50　段 19　诺顿眉心皱紧，眼睛望向一旁。瞳仁里映着几根浅色圆柱。
+- [x] [`23-51`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch23/23-51.png)　镜 51　段 20　绿袖口伸出一只微微弯着手指的手。指节和墙上的影子之间还隔着一线亮光。
+- [x] [`23-52`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch23/23-52.png)　镜 52　段 21　诺顿回过头去。弯道边上，两个穿着黄背心的同伴在等他。
+- [x] [`23-53`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch23/23-53.png)　镜 53　段 21　两只空手垂在深绿色裤腿两旁，掌心朝着身后。
+- [x] [`23-54`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch23/23-54.png)　镜 54　段 21　从高处看，三个小小的背影绕着圆塔往前走。金色的弯道上拖着三道长长的影子。
 
 ### 第 24 章　“蜻蜓”号
 
