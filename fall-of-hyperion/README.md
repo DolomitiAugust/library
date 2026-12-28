@@ -188,4 +188,12 @@
 
 [从紫光读起](https://dolomitiaugust.github.io/library/fall-of-hyperion/#F679)　·　[十四页手稿](chapter-23/Fall-of-Hyperion-23.pdf)　·　[四十二幅画](chapter-23/gallery.md)　·　[旁白与场记](chapter-23/continuity.md)　·　[绘制记录](chapter-23/art-direction.md)　·　[前二十三章原画与离线版](https://github.com/DolomitiAugust/library/releases/tag/fall-of-hyperion-23)
 
-二十三章共 720 镜，240 页手稿，试排 135 分 10 秒。点章名直接读，点右侧箭头选择场次。翻镜用方向键或左右轻扫。点画面放大，点「手稿」按页翻阅。查找、镜头对照和下载在右上角的「···」里。书签保存在当前浏览器。
+## [第二十四章　鱼向水宣战](chapter-24/README.md)
+
+[![门的另一头](chapter-24/images/F721.webp)](https://dolomitiaugust.github.io/library/fall-of-hyperion/#F721)
+
+莫泊阁念到第三颗星球时，悦石已经听见了两个熟悉的名字。昨晚她还在那儿。散会后，她留下阿尔贝都，请他替自己捎句话。顾问听了，笑出声来。
+
+[从回程的门读起](https://dolomitiaugust.github.io/library/fall-of-hyperion/#F721)　·　[十七页手稿](chapter-24/Fall-of-Hyperion-24.pdf)　·　[五十一幅画](chapter-24/gallery.md)　·　[旁白与场记](chapter-24/continuity.md)　·　[绘制记录](chapter-24/art-direction.md)　·　[前二十四章离线版与本章原稿](https://github.com/DolomitiAugust/library/releases/tag/fall-of-hyperion-24)
+
+二十四章共 771 镜，257 页手稿，试排 144 分 31 秒。点章名直接读，点右侧箭头选择场次。翻镜用方向键或左右轻扫。点画面放大，点「手稿」按页翻阅。查找、镜头对照和下载在右上角的「···」里。书签保存在当前浏览器。
