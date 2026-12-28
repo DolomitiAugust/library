@@ -1,6 +1,6 @@
 # 沙丘 · 住在山里的孩子们
 
-[从第224镜开始](https://dolomitiaugust.github.io/library/dune/01-dune/#D224)　·　[看上一组](boards-46.md)　·　[六幅原画](gallery.md#batch-47)　·　[打印版](https://dolomitiaugust.github.io/library/dune/01-dune/boards-47.html)　·　[下一章《记忆的长廊》](vol-02.md#scene-37)
+[从第224镜开始](https://dolomitiaugust.github.io/library/dune/01-dune/#D224)　·　[看上一组](boards-46.md)　·　[六幅原画](gallery.md#batch-47)　·　[打印版](https://dolomitiaugust.github.io/library/dune/01-dune/boards-47.html)　·　[下一章《记忆的长廊》](boards-48.md)
 
 <a name="batch-47"></a>
 
@@ -79,4 +79,4 @@
 
 <sub>旁白据弗兰克·赫伯特《沙丘》潘振华译本另写。机位、时长、声音与画面调度为分镜设计。</sub>
 
-[原画制作记录](prompts-47.md)　·　[下一章《记忆的长廊》](vol-02.md#scene-37)
+[原画制作记录](prompts-47.md)　·　[下一章《记忆的长廊》](boards-48.md)
