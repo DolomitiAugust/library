@@ -449,3 +449,5 @@
 ---
 
 [第二十章　启示录](chapter-20.md)　·　[画风与参考图](chapter-21-art.md)　·　[回到目录](README.md)
+
+[接着读第二十二章《柱面海之旅》](chapter-22.md)　·　[在线翻页](https://dolomitiaugust.github.io/library/rama/01-rendezvous-with-rama/#22-01)

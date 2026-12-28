@@ -2,9 +2,9 @@
 
 阿瑟·克拉克　·　罗摩系列第一部　·　46 章
 
-**[在线阅读《风暴过后》](https://dolomitiaugust.github.io/library/rama/01-rendezvous-with-rama/#21-01)**　·　[从第一章开始](https://dolomitiaugust.github.io/library/rama/01-rendezvous-with-rama/#01-01)　·　[全部章节分镜](storyboard.md)（含剧透）
+**[在线阅读《柱面海之旅》](https://dolomitiaugust.github.io/library/rama/01-rendezvous-with-rama/#22-01)**　·　[从第一章开始](https://dolomitiaugust.github.io/library/rama/01-rendezvous-with-rama/#01-01)　·　[全部章节分镜](storyboard.md)（含剧透）
 
-[![还没看见平原，先看见了云里透出的三道光](../../shelf/rama/21-07.webp)](https://dolomitiaugust.github.io/library/rama/01-rendezvous-with-rama/#21-01)
+[![穿着黄背心的四个人乘决心号驶向纽约岛](../../shelf/rama/22-36.webp)](https://dolomitiaugust.github.io/library/rama/01-rendezvous-with-rama/#22-01)
 
 | 章节 | 分镜 | 手稿 PDF | 制作记录 |
 |---|---|---|---|
@@ -29,10 +29,11 @@
 | [第十九章　水星警告](chapter-19.md) | 20 场 60 镜 | [20 页](output/pdf/mercury-storyboard.pdf) | [旁白与场记](chapter-19-script.md) · [画风与道具](chapter-19-art.md) |
 | [第二十章　启示录](chapter-20.md) | 16 场 48 镜 | [16 页](output/pdf/revelation-storyboard.pdf) | [旁白与场记](chapter-20-script.md) · [画风与道具](chapter-20-art.md) |
 | [第二十一章　风暴过后](chapter-21.md) | 20 场 60 镜 | [20 页](output/pdf/after-the-storm-storyboard.pdf) | [旁白与场记](chapter-21-script.md) · [画风与道具](chapter-21-art.md) |
+| [第二十二章　柱面海之旅](chapter-22.md) | 25 场 75 镜 | [25 页](output/pdf/cylindrical-sea-storyboard.pdf) | [旁白与场记](chapter-22-script.md) · [画风与道具](chapter-22-art.md) |
 
 阅读时点画面两侧或用左右键翻页，手机可滑动。点页码选镜头，点“导演手记”查看取景、音效和整章手稿。旁白据小说改写，声效以文字标注。
 
-**已完成 891 镜**，共 888 幅独立原画。全书暂按 35 批、999 镜和 1 幅封面规划。下一章是第 22 章《柱面海之旅》。
+**已完成 966 镜**，共 963 幅独立原画。全书暂按 35 批、1068 镜和 1 幅封面规划。下一章是第 23 章《罗摩的纽约》。
 
 ## 画面怎么讲故事
 
@@ -49,12 +50,12 @@
 | 6–10 | 第一道门后 | 195 |
 | 11–15 | 阶梯、平原和海岸 | 231 |
 | 16–20 | 罗摩的清晨 | 276 |
-| 21–25 | 渡海与试飞 | 78 |
+| 21–25 | 渡海与试飞 | 147 |
 | 26–30 | 南端的冒险 | 25 |
 | 31–36 | 营救与新发现 | 26 |
 | 37–41 | 迫近的危机 | 17 |
 | 42–46 | 最后一次探访 | 22 |
-| **合计** | **46 章** | **999** |
+| **合计** | **46 章** | **1068** |
 
 选图时给需要“等待”的段落留空间。比如第 5 章，手轮陷在墙里、被拉出来、转不动、换方向、门缝亮起，这组动作必须能按顺序认出来。遇到会议场景，只画能帮助理解新发现的物件或人物反应。
 

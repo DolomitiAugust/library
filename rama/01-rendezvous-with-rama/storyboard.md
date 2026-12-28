@@ -1,8 +1,8 @@
 # 逐章分镜 · 与罗摩相会
 
-[插画计划](README.md)　·　[第一章旁白与场记](first-batch.md)　·　[第一章成图](gallery.md)　·　[第二章成图](chapter-02.md)　·　[第三章成图](chapter-03.md)　·　[第四章成图](chapter-04.md)　·　[第五章成图](chapter-05.md)　·　[第六章成图](chapter-06.md)　·　[第七章成图](chapter-07.md)　·　[第八章成图](chapter-08.md)　·　[第九章成图](chapter-09.md)　·　[第十章成图](chapter-10.md)　·　[第十一章成图](chapter-11.md)　·　[第十二章成图](chapter-12.md)　·　[第十三章成图](chapter-13.md)　·　[第十四章成图](chapter-14.md)　·　[第十五章成图](chapter-15.md)　·　[第十六章成图](chapter-16.md)　·　[第十七章成图](chapter-17.md)　·　[第十八章成图](chapter-18.md)　·　[第十九章成图](chapter-19.md)　·　[第二十章成图](chapter-20.md)　·　[第二十一章成图](chapter-21.md)
+[插画计划](README.md)　·　[第一章旁白与场记](first-batch.md)　·　[第一章成图](gallery.md)　·　[第二章成图](chapter-02.md)　·　[第三章成图](chapter-03.md)　·　[第四章成图](chapter-04.md)　·　[第五章成图](chapter-05.md)　·　[第六章成图](chapter-06.md)　·　[第七章成图](chapter-07.md)　·　[第八章成图](chapter-08.md)　·　[第九章成图](chapter-09.md)　·　[第十章成图](chapter-10.md)　·　[第十一章成图](chapter-11.md)　·　[第十二章成图](chapter-12.md)　·　[第十三章成图](chapter-13.md)　·　[第十四章成图](chapter-14.md)　·　[第十五章成图](chapter-15.md)　·　[第十六章成图](chapter-16.md)　·　[第十七章成图](chapter-17.md)　·　[第十八章成图](chapter-18.md)　·　[第十九章成图](chapter-19.md)　·　[第二十章成图](chapter-20.md)　·　[第二十一章成图](chapter-21.md)　·　[第二十二章成图](chapter-22.md)
 
-**以下含全书情节。** 共 35 批、999 个正文镜头。每行是一个镜头，回用前文原画的镜头另作注明，按书内出现的顺序编号。勾选表示成图已核对。封面在表末单列。
+**以下含全书情节。** 共 35 批、1068 个正文镜头。每行是一个镜头，回用前文原画的镜头另作注明，按书内出现的顺序编号。勾选表示成图已核对。封面在表末单列。
 
 **如何定位**　以这版 46 章中文 EPUB 为准。每章从章标题后第一个非空正文段开始计数，小段对话也算一段。章内范围用于回读上下文。第 1 章文件为 `text/part0002.html`，第 46 章为 `text/part0047.html`。不同版本可按章名和事件定位。
 
@@ -1040,12 +1040,83 @@
 
 ### 第 22 章　柱面海之旅
 
-- [ ] `22-01`　段 8–9　六个空桶套在轻金属网里，组成决心号。
-- [ ] `22-02`　段 16–21　露比掌舵，试航的筏子从岸边冲出去。
-- [ ] `22-03`　段 27–29　正式航行时从筏上仰望，绿色海面在头顶合成拱门。
-- [ ] `22-04`　段 30–34　放大视野：水滴里漂着小小的球形微生物。
-- [ ] `22-05`　段 36–39　卵形岛基座上三组环形建筑逼近，诺顿先上岸。
-- [ ] `22-06`　段 42–45　先把仪器举过堤墙，再探头看岛上景象。
+[导演分镜手稿](output/pdf/cylindrical-sea-storyboard.pdf)　·　[旁白与场记](chapter-22-script.md)　·　25 场 75 镜
+
+- [x] [`22-01`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch22/22-01.png)　镜 01　段 1　三人停在最后几级台阶上。前面睡袋散了一地，连三脚灯也翻倒了。
+- [x] [`22-02`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch22/22-02.png)　镜 02　段 1　箱子里缺了一把扳手。旁边的地上，一把铜扳手和一只小铁杯挨在一起。
+- [x] [`22-03`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch22/22-03.png)　镜 03　段 2　蓝袖口的白手套拈起了绳头。橙色绳子的一端还穿在箱子上的铜环里。
+- [x] [`22-04`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch22/22-04.png)　镜 04　段 1–2　卡尔弗特低头看着手里那小截绳头，皱起眉头，脸颊通红。
+- [x] [`22-05`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch22/22-05.png)　镜 05　段 2　从倒着的铁杯往远处看，金属盒、红睡袋和提灯一路散过去，最远一件只剩一个小点。
+- [x] [`22-06`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch22/22-06.png)　镜 06　段 3　平静的绿海映着暖白色的云，蓝金相间的平原沿着两边往上翘。
+- [x] [`22-07`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch22/22-07.png)　镜 07　段 4–5　蓝皮本上画着一瓶系着红蝴蝶结的香槟。瓶子一晃一晃，边上躺着一截短红铅笔。
+- [x] [`22-08`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch22/22-08.png)　镜 08　段 5–7　岸边的石阶旁，穿灰蓝色衬衫的吉米转过头，露出了一口白牙。
+- [x] [`22-09`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch22/22-09.png)　镜 09　段 8　两排奶白色的桶箍着橙色细圈，轻金属网兜住六只桶，后端有一台小马达。筏子浮在台阶边的绿水上。
+- [x] [`22-10`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch22/22-10.png)　镜 10　段 8　两只手把金属丝紧紧缠在圆管上。菱形网眼后面露出一道橙色桶箍。
+- [x] [`22-11`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch22/22-11.png)　镜 11　段 8　筏子底下装了一只黄轮毂的车轮。拖绳绷直，前面那只靴子的后跟正抬起来。
+- [x] [`22-12`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch22/22-12.png)　镜 12　段 9　隔着一片豌豆绿的海水，细长的小岛上冒出一排白色高塔，几点金光闪闪发亮。
+- [x] [`22-13`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch22/22-13.png)　镜 13　段 10–11　诺顿仰头大笑。眼角的细纹挤成了一团。
+- [x] [`22-14`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch22/22-14.png)　镜 14　段 11–13　诺顿收住笑，睁开眼，低头看向右下方。嘴唇微微张开。
+- [x] [`22-15`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch22/22-15.png)　镜 15　段 14–15　蓝色的海面上，一艘三桅木帆船驶向右方。船尾拖出一道弯弯的白浪。
+- [x] [`22-16`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch22/22-16.png)　镜 16　段 15　露比系着砖红发带，穿着黄色救生衣。她一手叉腰，一手摊开，向岸上的人招呼。
+- [x] [`22-17`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch22/22-17.png)　镜 17　段 15　彼得、波瑞斯和吉米都高高举起了手，身后两个伙伴也一样。
+- [x] [`22-18`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch22/22-18.png)　镜 18　段 16　露比穿着黄救生衣，身旁还排着三件，每件都缝了两道搭扣。
+- [x] [`22-19`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch22/22-19.png)　镜 19　段 17　一绺卷发从红发带下钻了出来。露比微笑着望向远处的绿水。
+- [x] [`22-20`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch22/22-20.png)　镜 20　段 17　在深蓝的海面上，露比驾驶的白色帆船有三道细长的船身。
+- [x] [`22-21`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch22/22-21.png)　镜 21　段 18　蓝皮本上，海水立成一根绿柱子，一艘红底白帆的小船漂在柱顶。
+- [x] [`22-22`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch22/22-22.png)　镜 22　段 19　三个小伙子套上救生衣，弯着膝盖坐在横放的空桶上，手扶住桶身。
+- [x] [`22-23`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch22/22-23.png)　镜 23　段 19　青色马达里，链条绕过一大一小两个链轮，底下是银色的金属网。
+- [x] [`22-24`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch22/22-24.png)　镜 24　段 19　岸上两个人挥着手。几道白色的水痕从台阶边一直拖到画外。
+- [x] [`22-25`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch22/22-25.png)　镜 25　段 20　蓝色断崖下，四个人坐着小筏向左驶去。船尾的马达后面拖出一条细白线。
+- [x] [`22-26`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch22/22-26.png)　镜 26　段 20　拇指按在黄铜秒表上，长针直指下方。绿水上的白色尾迹转了个弯。
+- [x] [`22-27`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch22/22-27.png)　镜 27　段 20　露比坐在桶上，一手握着马达的木柄，脸上笑开了花。
+- [x] [`22-28`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch22/22-28.png)　镜 28　段 21　蓝皮本里画着四支木桨。桨叶上依次涂着深蓝、橙、灰蓝和深青色的横条。
+- [x] [`22-29`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch22/22-29.png)　镜 29　段 21　两组带提手的深青色电池并排绑在两列桶之间的金属网上。
+- [x] [`22-30`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch22/22-30.png)　镜 30　段 21　越过露比的红发带望去，绿海尽头的灰蓝色断崖看得清清楚楚。
+- [x] [`22-31`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch22/22-31.png)　镜 31　段 22　露比挺起身子，右手举到眉梢，敬了一个礼。
+- [x] [`22-32`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch22/22-32.png)　镜 32　段 23–24　诺顿穿着肩头缀两道金边的绿制服，向露比笑着俯下身。
+- [x] [`22-33`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch22/22-33.png)　镜 33　段 24–26　台阶上备好了两个包、一卷毯子和一盘绳子，空筏子系在水边。
+- [x] [`22-34`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch22/22-34.png)　镜 34　段 27、39　诺顿低头把救生衣胸前的搭扣合在一起，深绿色袖子上还看得见两道金边。
+- [x] [`22-35`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch22/22-35.png)　镜 35　段 27、39　彼得查看望远镜，旁边的波瑞斯卷起一块帆布。两个人坐在桶上，都穿着黄色救生衣。
+- [x] [`22-36`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch22/22-36.png)　镜 36　段 27　银发的诺顿坐在前头，露比守着后面的马达。绿色水面上，四件黄背心围成一小簇。
+- [x] [`22-37`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch22/22-37.png)　镜 37　段 27　从船尾望出去，两条细长的白浪越靠越近，直指北岸那条窄窄的蓝边。
+- [x] [`22-38`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch22/22-38.png)　镜 38　段 27　隔着辽阔的绿水，远处地平线中央只有一点发亮的塔尖。
+- [x] [`22-39`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch22/22-39.png)　镜 39　段 28　彼得放下望远镜，和波瑞斯一同抬起头。脸颊上晃着点点绿色水光。
+- [x] [`22-40`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch22/22-40.png)　镜 40　段 29　左边的绿色海面顺着弧壁越升越高，旁边的蓝黄地块也跟着竖了起来。
+- [x] [`22-41`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch22/22-41.png)　镜 41　段 29　露比从左下角仰起头，右边的绿水一直弯到头顶，成片的细浪倒挂在上面。
+- [x] [`22-42`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch22/22-42.png)　镜 42　段 29　左右两边的绿海从头顶连起来，围成一整圈。圈中是蓝金色的平原和远处发亮的轴心。
+- [x] [`22-43`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch22/22-43.png)　镜 43　段 29–30　两道浅绿色的波光映到诺顿脸上。他仰着头，银胡子底下露出了笑意。
+- [x] [`22-44`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch22/22-44.png)　镜 44　段 30–31　奶白色的浮桶贴着绿水滑过，网边卷起一道白沫。
+- [x] [`22-45`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch22/22-45.png)　镜 45　段 31　一把银勺里盛着绿水。下沿挂着一滴水，海面上漾开一圈圈细纹。
+- [x] [`22-46`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch22/22-46.png)　镜 46　段 31–32　深蓝色里亮起一扇圆窗，淡绿的视野里浮着许多圆溜溜的小绿球。
+- [x] [`22-47`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch22/22-47.png)　镜 47　段 32　劳拉俯身望进显微镜，灯光照亮了鬓角的一绺银发。蓝皮本和短红铅笔就在手边。
+- [x] [`22-48`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch22/22-48.png)　镜 48　段 32　蓝皮本上，几颗透明的气泡从一颗小绿球旁边一路往上升。
+- [x] [`22-49`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch22/22-49.png)　镜 49　段 33　圆窗里只剩下两颗较大的绿球和三个极小的绿点。
+- [x] [`22-50`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch22/22-50.png)　镜 50　段 33　劳拉抬起头，越过黄铜镜筒望向帐篷外，眉头皱了起来。
+- [x] [`22-51`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch22/22-51.png)　镜 51　段 34　岸边，劳拉看着露比，把食指横着按在紧闭的嘴唇上。
+- [x] [`22-52`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch22/22-52.png)　镜 52　段 35　蓝皮本上，六只浮桶排成两列，每列中间一只涂成蓝灰色。
+- [x] [`22-53`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch22/22-53.png)　镜 53　段 35　在岸边的台阶上，红头发的乔抱着双臂，歪头朝下看，嘴角一翘。
+- [x] [`22-54`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch22/22-54.png)　镜 54　段 35　水珠挂在救生衣上。几针粗线缝住一小块补丁，深蓝带子上的金属扣扣得牢牢的。
+- [x] [`22-55`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch22/22-55.png)　镜 55　段 36　蓝灰色长堤上立着三组一模一样的塔，正中那一组底下有一架梯子通到水面。
+- [x] [`22-56`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch22/22-56.png)　镜 56　段 36　蓝皮本上，一座长长的椭圆岛里排着三个蓝圆环。每个圆都由三根细线分成三等份。
+- [x] [`22-57`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch22/22-57.png)　镜 57　段 36–37　三个圆一共分成九块。红铅笔指着中间那个圆最下头的一块，只有它涂上了红色。
+- [x] [`22-58`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch22/22-58.png)　镜 58　段 38　露比的手握住木柄，铜色的舵杆连着深青色马达，底下是起伏的绿水。
+- [x] [`22-59`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch22/22-59.png)　镜 59　段 38　浅色阶梯沿着蓝灰色高墙斜伸入水。梯脚旁伸出一小段码头，立着两根矮柱。
+- [x] [`22-60`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch22/22-60.png)　镜 60　段 38　露比满脸笑容地朝左望去。她的红发带下露出几绺卷发，身后是绿海和一道蓝墙。
+- [x] [`22-61`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch22/22-61.png)　镜 61　段 38–39　黄绳在矮柱上绕了两圈，决心号的白桶和细网就在码头边。
+- [x] [`22-62`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch22/22-62.png)　镜 62　段 39　一只棕色短靴踏上浅色石阶。左边还能看见筏子边缘和一道水光。
+- [x] [`22-63`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch22/22-63.png)　镜 63　段 39　诺顿一脚踏上台阶，回头朝筏子竖起手掌，请同伴先别跟来。
+- [x] [`22-64`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch22/22-64.png)　镜 64　段 39–40　从上面看，露比仰头答话，手还搭在马达旁的舵柄上。
+- [x] [`22-65`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch22/22-65.png)　镜 65　段 41　诺顿朝高处望，银灰色眉毛下的眼睛微微眯起，肩上是厚厚的黄背心。
+- [x] [`22-66`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch22/22-66.png)　镜 66　段 41　蓝色大洋里，一艘小帆船贴着长长的白浪穿过浅绿色礁区。
+- [x] [`22-67`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch22/22-67.png)　镜 67　段 41　长阶梯从蓝色堤墙底下通到顶端，诺顿独自向上，背上那点黄色很显眼。
+- [x] [`22-68`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch22/22-68.png)　镜 68　段 41　对岸的梅瑟把一副黑色望远镜举到眼前，身旁的通话器伸出细细的天线。
+- [x] [`22-69`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch22/22-69.png)　镜 69　段 41　海面上一道细长的金光直通对岸。小岛和塔就在远处，水面平平的。
+- [x] [`22-70`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch22/22-70.png)　镜 70　段 42　诺顿蹲在墙边，把小话筒贴近下巴，低头查看手里那块带圆表盘的仪器。
+- [x] [`22-71`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch22/22-71.png)　镜 71　段 42　伸出绿色袖口的一只手把小仪器举过墙沿，金属探头高高露在外面。
+- [x] [`22-72`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch22/22-72.png)　镜 72　段 42–43　诺顿的头还在墙沿下，他一只手举得高高的，另一只手拿着话筒，笑着朝上看。
+- [x] [`22-73`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch22/22-73.png)　镜 73　段 44　从堤顶俯看，浅色台阶和光滑的蓝色坡道并排通向低处，远处露出几座圆柱的底脚。
+- [x] [`22-74`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch22/22-74.png)　镜 74　段 44–45　从船长肩后望去，环形建筑群里有三组高塔。诺顿贴着取景器，正把全景拍下来。
+- [x] [`22-75`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch22/22-75.png)　镜 75　段 45　从筏子上望去，诺顿站在长阶梯尽头，向船上高高挥起一只手。
 
 ## 第 19 批　罗摩的纽约、“蜻蜓”号
 
