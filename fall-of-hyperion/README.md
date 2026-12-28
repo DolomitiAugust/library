@@ -172,4 +172,12 @@
 
 [从旧书房读起](https://dolomitiaugust.github.io/library/fall-of-hyperion/#F595)　·　[十四页手稿](chapter-21/Fall-of-Hyperion-21.pdf)　·　[四十二幅画](chapter-21/gallery.md)　·　[旁白与场记](chapter-21/continuity.md)　·　[绘制记录](chapter-21/art-direction.md)　·　[前二十一章原画与离线版](https://github.com/DolomitiAugust/library/releases/tag/fall-of-hyperion-21)
 
-二十一章共 636 镜，212 页手稿，试排 118 分 56 秒。点章名直接读，点右侧箭头选择场次。翻镜用方向键或左右轻扫。点画面放大，点「手稿」按页翻阅。查找、镜头对照和下载在右上角的「···」里。书签保存在当前浏览器。
+## [第二十二章　谁来搭把手](chapter-22/README.md)
+
+[![绕城的路](chapter-22/images/F637.webp)](https://dolomitiaugust.github.io/library/fall-of-hyperion/#F637)
+
+拉米亚算过，来回四个钟头。等她背着吃的和十几瓶水回到谷口，已经走了十个钟头。还有几百米，她想着总该有人来接一把了。
+
+[从沙脊读起](https://dolomitiaugust.github.io/library/fall-of-hyperion/#F637)　·　[十四页手稿](chapter-22/Fall-of-Hyperion-22.pdf)　·　[四十二幅画](chapter-22/gallery.md)　·　[旁白与场记](chapter-22/continuity.md)　·　[绘制记录](chapter-22/art-direction.md)　·　[前二十二章原画与离线版](https://github.com/DolomitiAugust/library/releases/tag/fall-of-hyperion-22)
+
+二十二章共 678 镜，226 页手稿，试排 126 分 24 秒。点章名直接读，点右侧箭头选择场次。翻镜用方向键或左右轻扫。点画面放大，点「手稿」按页翻阅。查找、镜头对照和下载在右上角的「···」里。书签保存在当前浏览器。
