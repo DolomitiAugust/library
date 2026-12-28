@@ -1,6 +1,6 @@
 # 沙丘 · 他给自己取了一个名字 · 友索
 
-[从第203镜开始](https://dolomitiaugust.github.io/library/dune/01-dune/#D203)　·　[看上一组](boards-41.md)　·　[四幅原画](gallery.md#batch-42)　·　[打印版](https://dolomitiaugust.github.io/library/dune/01-dune/boards-42.html)　·　[下一章《为詹米留下的水》](vol-02.md#scene-34)
+[从第203镜开始](https://dolomitiaugust.github.io/library/dune/01-dune/#D203)　·　[看上一组](boards-41.md)　·　[四幅原画](gallery.md#batch-42)　·　[打印版](https://dolomitiaugust.github.io/library/dune/01-dune/boards-42.html)　·　[下一章《为詹米留下的水》](boards-43.md)
 
 <a name="batch-42"></a>
 
@@ -55,4 +55,4 @@
 
 <sub>旁白据弗兰克·赫伯特《沙丘》潘振华译本另写。机位、时长、声音与画面调度为分镜设计。</sub>
 
-[原画制作记录](prompts-41.md)　·　[下一章《为詹米留下的水》](vol-02.md#scene-34)
+[原画制作记录](prompts-41.md)　·　[下一章《为詹米留下的水》](boards-43.md)
