@@ -1,6 +1,6 @@
 # 沙丘 · 为詹米留下的水 · 秘密的水池
 
-[从第211镜开始](https://dolomitiaugust.github.io/library/dune/01-dune/#D211)　·　[看上一组](boards-43.md)　·　[四幅原画](gallery.md#batch-44)　·　[打印版](https://dolomitiaugust.github.io/library/dune/01-dune/boards-44.html)　·　[下一章《黑手套与白手套》](vol-02.md#scene-35)
+[从第211镜开始](https://dolomitiaugust.github.io/library/dune/01-dune/#D211)　·　[看上一组](boards-43.md)　·　[四幅原画](gallery.md#batch-44)　·　[打印版](https://dolomitiaugust.github.io/library/dune/01-dune/boards-44.html)　·　[下一章《黑手套与白手套》](boards-45.md)
 
 <a name="batch-44"></a>
 
@@ -57,4 +57,4 @@
 
 <sub>旁白据弗兰克·赫伯特《沙丘》潘振华译本另写。机位、时长、声音与画面调度为分镜设计。</sub>
 
-[原画制作记录](prompts-43.md)　·　[下一章《黑手套与白手套》](vol-02.md#scene-35)
+[原画制作记录](prompts-43.md)　·　[下一章《黑手套与白手套》](boards-45.md)
