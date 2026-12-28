@@ -1,8 +1,8 @@
 # 逐章分镜 · 与罗摩相会
 
-[插画计划](README.md)　·　[第一章旁白与场记](first-batch.md)　·　[第一章成图](gallery.md)　·　[第二章成图](chapter-02.md)　·　[第三章成图](chapter-03.md)　·　[第四章成图](chapter-04.md)　·　[第五章成图](chapter-05.md)　·　[第六章成图](chapter-06.md)　·　[第七章成图](chapter-07.md)　·　[第八章成图](chapter-08.md)　·　[第九章成图](chapter-09.md)　·　[第十章成图](chapter-10.md)　·　[第十一章成图](chapter-11.md)　·　[第十二章成图](chapter-12.md)　·　[第十三章成图](chapter-13.md)　·　[第十四章成图](chapter-14.md)　·　[第十五章成图](chapter-15.md)　·　[第十六章成图](chapter-16.md)　·　[第十七章成图](chapter-17.md)　·　[第十八章成图](chapter-18.md)　·　[第十九章成图](chapter-19.md)　·　[第二十章成图](chapter-20.md)　·　[第二十一章成图](chapter-21.md)　·　[第二十二章成图](chapter-22.md)　·　[第二十三章成图](chapter-23.md)　·　[第二十四章成图](chapter-24.md)
+[插画计划](README.md)　·　[第一章旁白与场记](first-batch.md)　·　[第一章成图](gallery.md)　·　[第二章成图](chapter-02.md)　·　[第三章成图](chapter-03.md)　·　[第四章成图](chapter-04.md)　·　[第五章成图](chapter-05.md)　·　[第六章成图](chapter-06.md)　·　[第七章成图](chapter-07.md)　·　[第八章成图](chapter-08.md)　·　[第九章成图](chapter-09.md)　·　[第十章成图](chapter-10.md)　·　[第十一章成图](chapter-11.md)　·　[第十二章成图](chapter-12.md)　·　[第十三章成图](chapter-13.md)　·　[第十四章成图](chapter-14.md)　·　[第十五章成图](chapter-15.md)　·　[第十六章成图](chapter-16.md)　·　[第十七章成图](chapter-17.md)　·　[第十八章成图](chapter-18.md)　·　[第十九章成图](chapter-19.md)　·　[第二十章成图](chapter-20.md)　·　[第二十一章成图](chapter-21.md)　·　[第二十二章成图](chapter-22.md)　·　[第二十三章成图](chapter-23.md)　·　[第二十四章成图](chapter-24.md)　·　[第二十五章成图](chapter-25.md)
 
-**以下含全书情节。** 共 35 批、1163 个正文镜头。每行是一个镜头，回用前文原画的镜头另作注明，按书内出现的顺序编号。勾选表示成图已核对。封面在表末单列。
+**以下含全书情节。** 共 35 批、1212 个正文镜头。每行是一个镜头，回用前文原画的镜头另作注明，按书内出现的顺序编号。勾选表示成图已核对。封面在表末单列。
 
 **如何定位**　以这版 46 章中文 EPUB 为准。每章从章标题后第一个非空正文段开始计数，小段对话也算一段。章内范围用于回读上下文。第 1 章文件为 `text/part0002.html`，第 46 章为 `text/part0047.html`。不同版本可按章名和事件定位。
 
@@ -1236,11 +1236,62 @@
 
 ### 第 25 章　处女航
 
-- [ ] `25-01`　段 1–3　中轴区组装完毕，薄翼在一个角度下泛起彩虹色。
-- [ ] `25-02`　段 4–9　吉米骑上车，踏板带着螺旋桨转起来。
-- [ ] `25-03`　段 10–17　飞行器离开绳网，沿中轴试飞，再划弧折返。
-- [ ] `25-04`　段 18–20　吉米离座抓住安全绳，车仍在向前漂。
-- [ ] `25-05`　段 20–23　他从绳上荡回来，双手正好接住车。
+[导演分镜手稿](output/pdf/maiden-flight-storyboard.pdf)　·　[旁白与场记](chapter-25-script.md)　·　18 场 54 镜
+
+- [x] [`25-01`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch25/25-01.png)　镜 01　段 1　几根细弯的翼骨在蓝绿色的远景前收成一个尖。
+- [x] [`25-02`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch25/25-02.png)　镜 02　段 1　细骨之间泛出一带粉红、淡紫和青绿，远处的蓝色从膜后透出来。
+- [x] [`25-03`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch25/25-03.png)　镜 03　段 1–3　绳网边浮着一辆空中自行车，细长双翼下吊着棕红座椅，车头有脚蹬和透明的双叶桨。
+- [x] [`25-04`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch25/25-04.png)　镜 04　段 3　一根手指正伸向翼膜，离那抹彩色还有一点距离。
+- [x] [`25-05`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch25/25-05.png)　镜 05　段 3　吉米抬起张开的手掌，认真地望向来人。
+- [x] [`25-06`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch25/25-06.png)　镜 06　段 2–4　吉米将身体安进棕红色斜靠座，身边只有细细的金色车架。
+- [x] [`25-07`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch25/25-07.png)　镜 07　段 2　一只手握住金色操纵杆顶端有细纹的黑把手。
+- [x] [`25-08`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch25/25-08.png)　镜 08　段 2　一条朱红飘带系在细杆上，另一头缀着一颗小金珠。
+- [x] [`25-09`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch25/25-09.png)　镜 09　段 4　诺顿微微皱着眉，隔着眼前的细线往远处看。
+- [x] [`25-10`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch25/25-10.png)　镜 10　段 4　一根极细的拉线绷在翼梁的小环上，线还是好好的。
+- [x] [`25-11`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch25/25-11.png)　镜 11　段 4–5　绿色的海绕过罗摩内壁，隔岸陡壁向上伸展，海那头的陆地隐入薄雾。
+- [x] [`25-12`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch25/25-12.png)　镜 12　段 6　厄恩斯特医生把一只手按在胸前，提醒吉米留意呼吸。
+- [x] [`25-13`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch25/25-13.png)　镜 13　段 7　吉米微低着头，靠在座椅里试着扳动操纵杆。
+- [x] [`25-14`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch25/25-14.png)　镜 14　段 7　长长的金色尾杆尽头，透明的舵面交叉在一起。
+- [x] [`25-15`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch25/25-15.png)　镜 15　段 7　翼后缘有一块细薄的副翼偏了下去，露出一道窄缝。
+- [x] [`25-16`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch25/25-16.png)　镜 16　段 8　乔抬手招呼，摆出一副老电影里地勤员的架势。
+- [x] [`25-17`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch25/25-17.png)　镜 17　段 9　棕色皮鞋蹬上黑色踏板，机头前的金色链轮带动链条。
+- [x] [`25-18`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch25/25-18.png)　镜 18　段 9　机头的金色桨毂仍清楚，两片薄桨逐渐融入微光。
+- [x] [`25-19`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch25/25-19.png)　镜 19　段 9–10　吉米斜倚在座位里，两脚一前一后，薄翼下的车架刚离开绳网。
+- [x] [`25-20`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch25/25-20.png)　镜 20　段 10　飞车的背影在圆筒深处渐渐变小。
+- [x] [`25-21`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch25/25-21.png)　镜 21　段 10　吉米连人带车横悬在空中，双翼舒展，脚下没有任何支撑。
+- [x] [`25-22`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch25/25-22.png)　镜 22　段 11　诺顿握住绳结，朝上拢起手掌喊话。
+- [x] [`25-23`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch25/25-23.png)　镜 23　段 12　细长的双翼一高一低，吉米在倾斜的车架里操纵。
+- [x] [`25-24`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch25/25-24.png)　镜 24　段 12–13　吉米从座位上探头，目光越过机身朝下望。
+- [x] [`25-25`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch25/25-25.png)　镜 25　段 14　蓝皮本上，短红铅笔浮在一圈圈的罗摩正中间。
+- [x] [`25-26`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch25/25-26.png)　镜 26　段 14–15　纸上的圆环一圈套一圈，从圆心向外，红箭头越画越长。
+- [x] [`25-27`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch25/25-27.png)　镜 27　段 16　吉米靠在车座上转头回答，脸上带着一点笑意。
+- [x] [`25-28`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch25/25-28.png)　镜 28　段 17　细小的飞车沿着北端倾斜的扶梯向下盘旋，远处的内壁向上卷起。
+- [x] [`25-29`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch25/25-29.png)　镜 29　段 17　逆光中机翼几乎隐去，吉米弯起一条腿，另一条腿向前蹬出。
+- [x] [`25-30`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch25/25-30.png)　镜 30　段 17　从车前部往下看，脚边的机件很近，脚底下的平原则远得多。
+- [x] [`25-31`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch25/25-31.png)　镜 31　段 18　从吉米身后望去，展开的双翼稳稳地横在平原上方。
+- [x] [`25-32`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch25/25-32.png)　镜 32　段 18　飞车斜过双翼转弯，弯曲的内壁从身下延伸到头顶。
+- [x] [`25-33`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch25/25-33.png)　镜 33　段 18　“蜻蜓”号朝中轴区爬升，平原渐渐退远。
+- [x] [`25-34`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch25/25-34.png)　镜 34　段 18　飞车停在同伴的头顶，和金色绳网之间还隔着一段空当。
+- [x] [`25-35`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch25/25-35.png)　镜 35　段 19　绳网间的诺顿抬头询问，手掌朝上。
+- [x] [`25-36`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch25/25-36.png)　镜 36　段 20　吉米扭过头来，一手握着操纵杆，另一手摆了摆。
+- [x] [`25-37`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch25/25-37.png)　镜 37　段 20　棕皮鞋向前压住黑脚蹬。车头旁已经看得见绳网。
+- [x] [`25-38`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch25/25-38.png)　镜 38　段 20　吉米身体前倾，准备从小座位上起身，前方不远就是安全绳。
+- [x] [`25-39`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch25/25-39.png)　镜 39　段 20　吉米与棕色座椅分开，向绳网飘去，身后留下空车。
+- [x] [`25-40`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch25/25-40.png)　镜 40　段 20　手掌攥住了金黄色的粗绳，细密的绳股清晰可见。
+- [x] [`25-41`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch25/25-41.png)　镜 41　段 20　吉米借绳子改变方向，转身迎向空车。
+- [x] [`25-42`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch25/25-42.png)　镜 42　段 20　吉米用双手接住座位旁的金色车架，避开薄翼。
+- [x] [`25-43`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch25/25-43.png)　镜 43　段 20　两双手在绳网前拍到一块儿。
+- [x] [`25-44`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch25/25-44.png)　镜 44　段 21–23　乔带笑开口，吉米忙举手拦住他。
+- [x] [`25-45`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch25/25-45.png)　镜 45　段 23　蓝皮本上，一只红色黏球连着一束绕好的细绳。
+- [x] [`25-46`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch25/25-46.png)　镜 46　段 24　医生把手指轻轻按在吉米的手腕上。
+- [x] [`25-47`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch25/25-47.png)　镜 47　段 24–25　吉米对着采气袋的小口吹气，透明袋子鼓了起来。
+- [x] [`25-48`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch25/25-48.png)　镜 48　段 25–26　厄恩斯特医生举起装着少量血样的小管，向吉米解释。
+- [x] [`25-49`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch25/25-49.png)　镜 49　段 27　月球赛场的跑道绕成一个大圈，透过穹顶能看见地球。
+- [x] [`25-50`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch25/25-50.png)　镜 50　段 28　厄恩斯特医生看着吉米，等他作答。
+- [x] [`25-51`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch25/25-51.png)　镜 51　段 29　吉米放松肩膀，神情很有把握。
+- [x] [`25-52`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch25/25-52.png)　镜 52　段 30　医生带着样本，示意吉米和她一道去实验室。
+- [x] [`25-53`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch25/25-53.png)　镜 53　段 31　吉米跟在医生身后往气闸舱飘去，笑着回过头来。
+- [x] [`25-54`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch25/25-54.png)　镜 54　段 32　诺顿抱起双臂，看着一段泛着彩色的翼尖，面前留了好大一段空隙。
 
 ## 第 21 批　罗摩的声音
 

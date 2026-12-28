@@ -2,9 +2,9 @@
 
 阿瑟·克拉克　·　罗摩系列第一部　·　46 章
 
-**[在线阅读《“蜻蜓”号》](https://dolomitiaugust.github.io/library/rama/01-rendezvous-with-rama/#24-01)**　·　[从第一章开始](https://dolomitiaugust.github.io/library/rama/01-rendezvous-with-rama/#01-01)　·　[全部章节分镜](storyboard.md)（含剧透）
+**[在线阅读《处女航》](https://dolomitiaugust.github.io/library/rama/01-rendezvous-with-rama/#25-01)**　·　[从第一章开始](https://dolomitiaugust.github.io/library/rama/01-rendezvous-with-rama/#01-01)　·　[全部章节分镜](storyboard.md)（含剧透）
 
-[![吉米把手掌放平，在船长面前比出飞行的样子](../../shelf/rama/24-09.webp)](https://dolomitiaugust.github.io/library/rama/01-rendezvous-with-rama/#24-01)
+[![吉米骑着“蜻蜓”号离开绳网](../../shelf/rama/25-19.webp)](https://dolomitiaugust.github.io/library/rama/01-rendezvous-with-rama/#25-01)
 
 | 章节 | 分镜 | 手稿 PDF | 制作记录 |
 |---|---|---|---|
@@ -32,10 +32,11 @@
 | [第二十二章　柱面海之旅](chapter-22.md) | 25 场 75 镜 | [25 页](output/pdf/cylindrical-sea-storyboard.pdf) | [旁白与场记](chapter-22-script.md) · [画风与道具](chapter-22-art.md) |
 | [第二十三章　罗摩的纽约](chapter-23.md) | 18 场 54 镜 | [18 页](output/pdf/rama-new-york-storyboard.pdf) | [旁白与场记](chapter-23-script.md) · [画风与道具](chapter-23-art.md) |
 | [第二十四章　“蜻蜓”号](chapter-24.md) | 16 场 48 镜 | [16 页](output/pdf/dragonfly-storyboard.pdf) | [旁白与场记](chapter-24-script.md) · [画风与道具](chapter-24-art.md) |
+| [第二十五章　处女航](chapter-25.md) | 18 场 54 镜 | [18 页](output/pdf/maiden-flight-storyboard.pdf) | [旁白与场记](chapter-25-script.md) · [画风与道具](chapter-25-art.md) |
 
 阅读时点画面两侧或用左右键翻页，手机可滑动。点页码选镜头，点“导演手记”查看取景、音效和整章手稿。旁白据小说改写，声效以文字标注。
 
-**已完成 1068 镜**，共 1065 幅独立原画。全书暂按 35 批、1163 镜和 1 幅封面规划。下一章是第 25 章《处女航》。
+**已完成 1122 镜**，共 1119 幅独立原画。全书暂按 35 批、1212 镜和 1 幅封面规划。下一章是第 26 章《罗摩的声音》。
 
 ## 画面怎么讲故事
 
@@ -52,12 +53,12 @@
 | 6–10 | 第一道门后 | 195 |
 | 11–15 | 阶梯、平原和海岸 | 231 |
 | 16–20 | 罗摩的清晨 | 276 |
-| 21–25 | 渡海与试飞 | 242 |
+| 21–25 | 渡海与试飞 | 291 |
 | 26–30 | 南端的冒险 | 25 |
 | 31–36 | 营救与新发现 | 26 |
 | 37–41 | 迫近的危机 | 17 |
 | 42–46 | 最后一次探访 | 22 |
-| **合计** | **46 章** | **1163** |
+| **合计** | **46 章** | **1212** |
 
 选图时给需要“等待”的段落留空间。比如第 5 章，手轮陷在墙里、被拉出来、转不动、换方向、门缝亮起，这组动作必须能按顺序认出来。遇到会议场景，只画能帮助理解新发现的物件或人物反应。
 
