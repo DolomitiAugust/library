@@ -196,4 +196,12 @@
 
 [从回程的门读起](https://dolomitiaugust.github.io/library/fall-of-hyperion/#F721)　·　[十七页手稿](chapter-24/Fall-of-Hyperion-24.pdf)　·　[五十一幅画](chapter-24/gallery.md)　·　[旁白与场记](chapter-24/continuity.md)　·　[绘制记录](chapter-24/art-direction.md)　·　[前二十四章离线版与本章原稿](https://github.com/DolomitiAugust/library/releases/tag/fall-of-hyperion-24)
 
-二十四章共 771 镜，257 页手稿，试排 144 分 31 秒。点章名直接读，点右侧箭头选择场次。翻镜用方向键或左右轻扫。点画面放大，点「手稿」按页翻阅。查找、镜头对照和下载在右上角的「···」里。书签保存在当前浏览器。
+## [第二十五章　线是热的](chapter-25/README.md)
+
+[![翡翠茔前](chapter-25/images/F772.webp)](https://dolomitiaugust.github.io/library/fall-of-hyperion/#F772)
+
+索尔摸到了脉搏。领事低头看了看拉米亚腕上的读数，又看了她一眼。一根银线从她的卷发里伸出来，横过石阶，一直通到墓门里面。领事拿过手电，顺着它往里走。
+
+[从日落读起](https://dolomitiaugust.github.io/library/fall-of-hyperion/#F772)　·　[十八页手稿](chapter-25/Fall-of-Hyperion-25.pdf)　·　[五十四幅画](chapter-25/gallery.md)　·　[旁白与场记](chapter-25/continuity.md)　·　[绘制记录](chapter-25/art-direction.md)　·　[前二十五章离线版与本章原稿](https://github.com/DolomitiAugust/library/releases/tag/fall-of-hyperion-25)
+
+二十五章共 825 镜，275 页手稿，试排 153 分 56 秒。点章名直接读，点右侧箭头选择场次。翻镜用方向键或左右轻扫。点画面放大，点「手稿」按页翻阅。查找、镜头对照和下载在右上角的「···」里。书签保存在当前浏览器。
