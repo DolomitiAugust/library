@@ -28,7 +28,7 @@
 
 ## 逐镜绘图记录
 
-内置图像生成工具逐幅绘制，文字单独排版。机位、音效提示、衣着和器物细节属于绘本设计。参考画按章号和镜号标记，试稿只供修画使用。48 幅定稿存于 [rama-originals 分支](https://github.com/DolomitiAugust/library/tree/rama-originals/rama/01-rendezvous-with-rama/images/ch19)。
+内置图像生成工具逐幅绘制，文字单独排版。机位、音效提示、衣着和器物细节属于绘本设计。参考画按章号和镜号标记，试稿只供修画使用。48 幅定稿存于 [rama-originals 分支](https://github.com/DolomitiAugust/library/tree/rama-originals/rama/01-rendezvous-with-rama/images/ch20)。
 
 <details>
 <summary>镜 01　船长　·　参考 12-34、11-01、04-21</summary>

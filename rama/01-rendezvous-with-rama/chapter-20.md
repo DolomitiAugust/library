@@ -361,3 +361,5 @@
 ---
 
 [第十九章　水星警告](chapter-19.md)　·　[画风与参考图](chapter-20-art.md)　·　[回到目录](README.md)
+
+[接着读第二十一章《风暴过后》](chapter-21.md)　·　[在线翻页](https://dolomitiaugust.github.io/library/rama/01-rendezvous-with-rama/#21-01)

@@ -1,8 +1,8 @@
 # 逐章分镜 · 与罗摩相会
 
-[插画计划](README.md)　·　[第一章旁白与场记](first-batch.md)　·　[第一章成图](gallery.md)　·　[第二章成图](chapter-02.md)　·　[第三章成图](chapter-03.md)　·　[第四章成图](chapter-04.md)　·　[第五章成图](chapter-05.md)　·　[第六章成图](chapter-06.md)　·　[第七章成图](chapter-07.md)　·　[第八章成图](chapter-08.md)　·　[第九章成图](chapter-09.md)　·　[第十章成图](chapter-10.md)　·　[第十一章成图](chapter-11.md)　·　[第十二章成图](chapter-12.md)　·　[第十三章成图](chapter-13.md)　·　[第十四章成图](chapter-14.md)　·　[第十五章成图](chapter-15.md)　·　[第十六章成图](chapter-16.md)　·　[第十七章成图](chapter-17.md)　·　[第十八章成图](chapter-18.md)　·　[第十九章成图](chapter-19.md)　·　[第二十章成图](chapter-20.md)
+[插画计划](README.md)　·　[第一章旁白与场记](first-batch.md)　·　[第一章成图](gallery.md)　·　[第二章成图](chapter-02.md)　·　[第三章成图](chapter-03.md)　·　[第四章成图](chapter-04.md)　·　[第五章成图](chapter-05.md)　·　[第六章成图](chapter-06.md)　·　[第七章成图](chapter-07.md)　·　[第八章成图](chapter-08.md)　·　[第九章成图](chapter-09.md)　·　[第十章成图](chapter-10.md)　·　[第十一章成图](chapter-11.md)　·　[第十二章成图](chapter-12.md)　·　[第十三章成图](chapter-13.md)　·　[第十四章成图](chapter-14.md)　·　[第十五章成图](chapter-15.md)　·　[第十六章成图](chapter-16.md)　·　[第十七章成图](chapter-17.md)　·　[第十八章成图](chapter-18.md)　·　[第十九章成图](chapter-19.md)　·　[第二十章成图](chapter-20.md)　·　[第二十一章成图](chapter-21.md)
 
-**以下含全书情节。** 共 35 批、944 个正文镜头。每行是一个镜头，回用前文原画的镜头另作注明，按书内出现的顺序编号。勾选表示成图已核对。封面在表末单列。
+**以下含全书情节。** 共 35 批、999 个正文镜头。每行是一个镜头，回用前文原画的镜头另作注明，按书内出现的顺序编号。勾选表示成图已核对。封面在表末单列。
 
 **如何定位**　以这版 46 章中文 EPUB 为准。每章从章标题后第一个非空正文段开始计数，小段对话也算一段。章内范围用于回读上下文。第 1 章文件为 `text/part0002.html`，第 46 章为 `text/part0047.html`。不同版本可按章名和事件定位。
 
@@ -973,11 +973,68 @@
 
 ### 第 21 章　风暴过后
 
-- [ ] `21-01`　段 1–5　绳网围着中轴，前方出现白云隧道。
-- [ ] `21-02`　段 6–8　梅瑟、卡尔弗特和迈伦沿原路下到平台，先检测空气。
-- [ ] `21-03`　段 21–29　扶手边的能见度极低，前后两人差点撞到一起。
-- [ ] `21-04`　段 30–35　穿出云层，瀑布在空中横向弯出很远。
-- [ ] `21-05`　段 39–43　海面已从蓝转为豌豆绿。
+[导演分镜手稿](output/pdf/after-the-storm-storyboard.pdf)　·　[旁白与场记](chapter-21-script.md)　·　20 场 60 镜
+
+- [x] [`21-01`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch21/21-01.png)　镜 01　段 1　穿白衣的三人沿深蓝色甬道飘向亮处。橙红色背包标记在前，蓝色在中间，芥黄色在最后。
+- [x] [`21-02`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch21/21-02.png)　镜 02　段 1　一只绿袖口的白手套搁在铜壳钟旁，远处的屏幕亮着。
+- [x] [`21-03`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch21/21-03.png)　镜 03　段 1　诺顿盯着监视器，屏幕上只有灰白色的雾，下面三盏小灯都亮着。
+- [x] [`21-04`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch21/21-04.png)　镜 04　段 2　诺顿的手指捏住一只橙色绳结。引导绳结成的网从舱门一直铺进白光里。
+- [x] [`21-05`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch21/21-05.png)　镜 05　段 2　诺顿睁着眼睛向右上方望。面罩里映着一小片柔和的暖光。
+- [x] [`21-06`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch21/21-06.png)　镜 06　段 3　白云自四面弯过来，围成一条长长的空心管。最远处露出几座淡紫色的山尖。
+- [x] [`21-07`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch21/21-07.png)　镜 07　段 4　浅金色的光从云里透了出来。上边一道，左下、右下各一道，一直伸向远处。
+- [x] [`21-08`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch21/21-08.png)　镜 08　段 3–5　两缕白云轻得像羽毛，飘在弯弯的云墙边。
+- [x] [`21-09`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch21/21-09.png)　镜 09　段 5　诺顿两脚悬空，双手抓住橙色的绳网，面前是一大片亮白的云。
+- [x] [`21-10`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch21/21-10.png)　镜 10　段 6　迈伦一手握绳，扭头笑了。背包上那块黄和他的袖带一样鲜亮。
+- [x] [`21-11`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch21/21-11.png)　镜 11　段 6–7　从上面看，三人头朝右，双手抓着横档。梅瑟打头，卡尔弗特居中，迈伦在后。
+- [x] [`21-12`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch21/21-12.png)　镜 12　段 7–8　浅蓝色的弧壁上，直梯和宽台阶在一道金色的弯弧上相接。三个人小得像三颗米粒。
+- [x] [`21-13`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch21/21-13.png)　镜 13　段 8　梅瑟站在扶梯边，举起一只带铜嘴的深蓝色小仪表，低头细看。
+- [x] [`21-14`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch21/21-14.png)　镜 14　段 8–9　黄铜圈里，红针越过了正中那道刻度，斜指向右上方。
+- [x] [`21-15`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch21/21-15.png)　镜 15　段 10–11　乔的眉毛皱了起来，手指碰着自己的面罩扣，右下角露出梅瑟的橙红袖带。
+- [x] [`21-16`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch21/21-16.png)　镜 16　段 11–12　白手套握着分析仪，把上头的小铜嘴接到供氧系统的检测口。
+- [x] [`21-17`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch21/21-17.png)　镜 17　段 12　乔皱着眉头，低头看去。头盔几乎挨在一起，迈伦扭头看了乔一眼。
+- [x] [`21-18`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch21/21-18.png)　镜 18　段 13　梅瑟再次把分析仪举到空中。原先接在衣服上的铜嘴露了出来，红针依然斜指右上方。
+- [x] [`21-19`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch21/21-19.png)　镜 19　段 14　梅瑟按住头盔耳边的圆钮，仰头呼叫。身后的长梯一直通到亮处。
+- [x] [`21-20`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch21/21-20.png)　镜 20　段 15　诺顿一手握着引导绳，低头看表。指挥台上的红针也朝着右上方。
+- [x] [`21-21`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch21/21-21.png)　镜 21　段 15　船长皱起眉头。表盘和红针的倒影落在面罩的左下角。
+- [x] [`21-22`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch21/21-22.png)　镜 22　段 16–17　梅瑟抬起眉毛，嘴角渐渐翘起来。
+- [x] [`21-23`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch21/21-23.png)　镜 23　段 18–19　诺顿双脚悬空，一手抓紧绳网，另一只手抬到耳旁。
+- [x] [`21-24`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch21/21-24.png)　镜 24　段 20　梅瑟闭起眼睛，戴白手套的指头按住了下巴底下的小方扣。
+- [x] [`21-25`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch21/21-25.png)　镜 25　段 21　面罩下沿露出一道细缝，梅瑟轻轻闭着眼。
+- [x] [`21-26`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch21/21-26.png)　镜 26　段 21　透明面罩的金边上挂着一串水珠。最大的一颗里，亮着一点圆圆的金光。
+- [x] [`21-27`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch21/21-27.png)　镜 27　段 21–22　一轮金黄的月亮悬在海面上，右边的棕榈叶垂向月光下的沙滩。
+- [x] [`21-28`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch21/21-28.png)　镜 28　段 22–23　橙红袖带的梅瑟皱眉往下看，金色面罩上映出一道斜光。
+- [x] [`21-29`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch21/21-29.png)　镜 29　段 24　扶手从左上通向右下。迈伦、乔和梅瑟坐成一排，六只靴子都没碰到台阶。
+- [x] [`21-30`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch21/21-30.png)　镜 30　段 24　越过乔的蓝袖带往下看，梅瑟背包上的橙色方块就快看不见了。
+- [x] [`21-31`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch21/21-31.png)　镜 31　段 24　几颗水珠旁边，橙红袖口下的白手套一下攥紧了扶手。
+- [x] [`21-32`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch21/21-32.png)　镜 32　段 24　乔睁大了眼睛，面罩离前头那只带橙色方块的背包只差一点点。
+- [x] [`21-33`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch21/21-33.png)　镜 33　段 24　黄袖带的迈伦一头碰上乔的背包，乔往前一栽，伸手稳住自己。
+- [x] [`21-34`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch21/21-34.png)　镜 34　段 25　梅瑟回过头，朝乔做了个掌心向下的手势。
+- [x] [`21-35`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch21/21-35.png)　镜 35　段 26　左下角是乔的手，顺着扶手往前找，雾里依稀看得见一点橙红。
+- [x] [`21-36`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch21/21-36.png)　镜 36　段 26　乔的蓝袖带在右下角。沿着沾满水珠的扶手往回看，迈伦的两条黄袖带隐约可见。
+- [x] [`21-37`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch21/21-37.png)　镜 37　段 27　梅瑟一只手搭在扶手上，另一只手在面罩前竖起一根手指。
+- [x] [`21-38`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch21/21-38.png)　镜 38　段 28　迈伦仰起头，眯着眼睛听。背后的台阶没入了雾里。
+- [x] [`21-39`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch21/21-39.png)　镜 39　段 29　回头张望的乔皱起了眉毛，面罩上沾了许多细小的水珠。
+- [x] [`21-40`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch21/21-40.png)　镜 40　段 30　雾里露出一道浅浅的弧线，三个小小的身影并排站在平台上，下面又是一段长梯。
+- [x] [`21-41`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch21/21-41.png)　镜 41　段 30　迈伦俯着身子往下滑，忽然张开嘴，朝前面的伙伴大声喊起来。
+- [x] [`21-42`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch21/21-42.png)　镜 42　段 31　乔眼睛睁得老大。一串小水珠聚成一大滴，顺着面罩往下滑。
+- [x] [`21-43`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch21/21-43.png)　镜 43　段 32　橙红袖带的梅瑟率先滑出云底，靴子和背包映着暖光。后面那个人还藏在半透明的雾里。
+- [x] [`21-44`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch21/21-44.png)　镜 44　段 32　低云下，一片蓝黄相间的平原从中间向两边缓缓翘起，远处隐约有一线水光。
+- [x] [`21-45`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch21/21-45.png)　镜 45　段 33　梅瑟在平台栏杆前抬起手指，按住头盔耳侧的通话钮。身后的地面一直弯到云底。
+- [x] [`21-46`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch21/21-46.png)　镜 46　段 33　一条细直的浅色道路斜穿蓝黄相间的地块，通向几座小小的方房子。
+- [x] [`21-47`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch21/21-47.png)　镜 47　段 33–34　三人并排站在平台边，黄、蓝、橙红三块背包标记朝着我们。三顶头盔一齐仰起来。
+- [x] [`21-48`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch21/21-48.png)　镜 48　段 34　水从左上方的云底落下，弯出一道长长的白弧，在蓝色的弧壁前一直甩到画面右边。
+- [x] [`21-49`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch21/21-49.png)　镜 49　段 34　一束束银白的水线从金色的厚云里倾泻而下，云后什么也看不见。
+- [x] [`21-50`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch21/21-50.png)　镜 50　段 34　水丝在深蓝的背景上弯向右侧，溅开一串串银亮的水滴。
+- [x] [`21-51`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch21/21-51.png)　镜 51　段 34　蓝皮本里，小云朵下垂着一条红色虚线。蓝色的水弧从同一点出发，末端却远在红点右边。
+- [x] [`21-52`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch21/21-52.png)　镜 52　段 35　梅瑟微微抬起下巴，目光沿着面罩上方的弧线向上。紧绷的嘴角略微松开。
+- [x] [`21-53`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch21/21-53.png)　镜 53　段 36　乔往右边看去，眉毛扬得高高的，嘴角挂着一丝苦笑，脸颊上有雀斑。
+- [x] [`21-54`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch21/21-54.png)　镜 54　段 37　迈伦笑着举起一根手指，在空中比画。芥黄的袖口衬着蓝色穹壁。
+- [x] [`21-55`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch21/21-55.png)　镜 55　段 38–39　梅瑟独自靠在栏杆上，背对我们，望向平原尽头细得几乎看不清的一道绿色。
+- [x] [`21-56`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch21/21-56.png)　镜 56　段 40　低云下，泛着白色细浪的豌豆绿海水，沿着两边的弧形平原高高扬起。
+- [x] [`21-57`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch21/21-57.png)　镜 57　段 41　透过面罩能看见乔睁大的眼睛。弧形的玻璃上，一条绿浪斜斜地往上扬。
+- [x] [`21-58`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch21/21-58.png)　镜 58　段 41–43　灯下，劳拉捏着一个蓝盖小瓶。淡黄色的冰水只占瓶底一小截，后面有一架显微镜。
+- [x] [`21-59`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch21/21-59.png)　镜 59　段 43　红铅笔旁的蓝皮本上，浅绿色的水滴里散着小绿点和几颗气泡。
+- [x] [`21-60`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch21/21-60.png)　镜 60　段 43　三个人在左下角的平台上一动不动。远处一条细细的绿带从一边弯到另一边，消失在云里。
 
 ## 第 18 批　柱面海之旅
 
