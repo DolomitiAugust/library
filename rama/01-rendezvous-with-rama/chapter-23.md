@@ -405,3 +405,5 @@
 ---
 
 [第二十二章　柱面海之旅](chapter-22.md)　·　[画风与参考图](chapter-23-art.md)　·　[回到目录](README.md)
+
+[接着读第二十四章《“蜻蜓”号》](chapter-24.md)　·　[在线翻页](https://dolomitiaugust.github.io/library/rama/01-rendezvous-with-rama/#24-01)

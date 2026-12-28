@@ -1,8 +1,8 @@
 # 逐章分镜 · 与罗摩相会
 
-[插画计划](README.md)　·　[第一章旁白与场记](first-batch.md)　·　[第一章成图](gallery.md)　·　[第二章成图](chapter-02.md)　·　[第三章成图](chapter-03.md)　·　[第四章成图](chapter-04.md)　·　[第五章成图](chapter-05.md)　·　[第六章成图](chapter-06.md)　·　[第七章成图](chapter-07.md)　·　[第八章成图](chapter-08.md)　·　[第九章成图](chapter-09.md)　·　[第十章成图](chapter-10.md)　·　[第十一章成图](chapter-11.md)　·　[第十二章成图](chapter-12.md)　·　[第十三章成图](chapter-13.md)　·　[第十四章成图](chapter-14.md)　·　[第十五章成图](chapter-15.md)　·　[第十六章成图](chapter-16.md)　·　[第十七章成图](chapter-17.md)　·　[第十八章成图](chapter-18.md)　·　[第十九章成图](chapter-19.md)　·　[第二十章成图](chapter-20.md)　·　[第二十一章成图](chapter-21.md)　·　[第二十二章成图](chapter-22.md)　·　[第二十三章成图](chapter-23.md)
+[插画计划](README.md)　·　[第一章旁白与场记](first-batch.md)　·　[第一章成图](gallery.md)　·　[第二章成图](chapter-02.md)　·　[第三章成图](chapter-03.md)　·　[第四章成图](chapter-04.md)　·　[第五章成图](chapter-05.md)　·　[第六章成图](chapter-06.md)　·　[第七章成图](chapter-07.md)　·　[第八章成图](chapter-08.md)　·　[第九章成图](chapter-09.md)　·　[第十章成图](chapter-10.md)　·　[第十一章成图](chapter-11.md)　·　[第十二章成图](chapter-12.md)　·　[第十三章成图](chapter-13.md)　·　[第十四章成图](chapter-14.md)　·　[第十五章成图](chapter-15.md)　·　[第十六章成图](chapter-16.md)　·　[第十七章成图](chapter-17.md)　·　[第十八章成图](chapter-18.md)　·　[第十九章成图](chapter-19.md)　·　[第二十章成图](chapter-20.md)　·　[第二十一章成图](chapter-21.md)　·　[第二十二章成图](chapter-22.md)　·　[第二十三章成图](chapter-23.md)　·　[第二十四章成图](chapter-24.md)
 
-**以下含全书情节。** 共 35 批、1118 个正文镜头。每行是一个镜头，回用前文原画的镜头另作注明，按书内出现的顺序编号。勾选表示成图已核对。封面在表末单列。
+**以下含全书情节。** 共 35 批、1163 个正文镜头。每行是一个镜头，回用前文原画的镜头另作注明，按书内出现的顺序编号。勾选表示成图已核对。封面在表末单列。
 
 **如何定位**　以这版 46 章中文 EPUB 为准。每章从章标题后第一个非空正文段开始计数，小段对话也算一段。章内范围用于回读上下文。第 1 章文件为 `text/part0002.html`，第 46 章为 `text/part0047.html`。不同版本可按章名和事件定位。
 
@@ -1181,9 +1181,56 @@
 
 ### 第 24 章　“蜻蜓”号
 
-- [ ] `24-01`　段 1–12　吉米带着冒险的提议来找诺顿。
-- [ ] `24-02`　段 18–22　回忆小图：火星穹顶下的空中自行车运动。
-- [ ] `24-03`　段 25–35　回到舱内，船长惊讶地追问飞行器的重量和来历。
+[导演分镜手稿](output/pdf/dragonfly-storyboard.pdf)　·　[旁白与场记](chapter-24-script.md)　·　16 场 48 镜
+
+- [x] [`24-01`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch24/24-01.png)　镜 01　段 1　吉米一手搭着扶栏，两脚浮在半空，望着走廊尽头关起来的绿色舱门。
+- [x] [`24-02`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch24/24-02.png)　镜 02　段 1–2　灯光照亮吉米额前垂下的一绺黑发。他抿着嘴，目光落向门边。
+- [x] [`24-03`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch24/24-03.png)　镜 03　段 2　一根手指伸向舱门边的黄铜按钮。指尖和按钮中间还差一点点。
+- [x] [`24-04`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch24/24-04.png)　镜 04　段 2　舱门开了。吉米扶着门框探进身来，桌角露出一本蓝皮本。
+- [x] [`24-05`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch24/24-05.png)　镜 05　段 3　圆舷窗下，穿绿制服的银发船长坐在左边。吉米坐在右边，两只手握在一起。
+- [x] [`24-06`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch24/24-06.png)　镜 06　段 3–4　船长回想起上一次谈话。坐在对面的是一头卷发的波瑞斯，深蓝衣袖上有一道橘红色的布带。
+- [x] [`24-07`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch24/24-07.png)　镜 07　段 5　诺顿歪头看着吉米，一只手轻轻搭在合着的蓝皮本上。
+- [x] [`24-08`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch24/24-08.png)　镜 08　段 6–7　绿浪拍在黑崖脚下。崖壁斜着升到画幅上方，只剩一角浅金和灰蓝色的平原。
+- [x] [`24-09`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch24/24-09.png)　镜 09　段 8　隔着船长的肩膀看去，吉米把一只手伸直，手心朝下，平平地划了过去。
+- [x] [`24-10`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch24/24-10.png)　镜 10　段 9　圆舷窗里，一颗蓝白色的地球浮在星星之间。台灯下，通讯器旁压着一叠草图。
+- [x] [`24-11`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch24/24-11.png)　镜 11　段 9　蓝皮本上，白色太空服背后有两个小喷口，喷出两缕细细的蓝气。
+- [x] [`24-12`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch24/24-12.png)　镜 12　段 9　红铅笔边画着一只半圆的燃料表。黑针已经落进最左边的红格。
+- [x] [`24-13`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch24/24-13.png)　镜 13　段 10–11　吉米直视左边，灯光在他的两只眼睛里各亮了一点。
+- [x] [`24-14`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch24/24-14.png)　镜 14　段 11　在桌子下方，吉米一只手牢牢攥着膝盖上的裤料，指间的布都皱了。
+- [x] [`24-15`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch24/24-15.png)　镜 15　段 12　诺顿笑着伸出食指，指了指自己肩上的两道金边。
+- [x] [`24-16`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch24/24-16.png)　镜 16　段 13–14　吉米低下头，一手搭着桌沿。他嘴角微微一弯，眉头还皱着。
+- [x] [`24-17`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch24/24-17.png)　镜 17　段 14–15　环形看台上坐满了人。越过月球赛场的透明穹顶，远处是灰白的月面和一颗蓝色的地球。
+- [x] [`24-18`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch24/24-18.png)　镜 18　段 16　吉米穿着灰蓝运动衫，坐在场边，胳膊搭在膝盖上，望着远处空着的领奖台。
+- [x] [`24-19`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch24/24-19.png)　镜 19　段 16–17　深蓝的星空中悬着锈红色的火星。暗红色的峡谷横过星球，极地露出一小片白色。
+- [x] [`24-20`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch24/24-20.png)　镜 20　段 16–17　夜里的洛威尔城，三位朋友背对窗户，凑在一盏黄灯下。他们把桌上的东西遮了个严实。
+- [x] [`24-21`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch24/24-21.png)　镜 21　段 18　火星的红色山谷里，几道浅色拱架撑起赞特穹顶。透过穹顶可以看到空荡荡的赛场和一圈看台。
+- [x] [`24-22`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch24/24-22.png)　镜 22　段 18　透过风洞的小窗，一缕缕白烟贴着金色的翼型绕过去。上方的烟线弯起来，下方的几乎是直的。
+- [x] [`24-23`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch24/24-23.png)　镜 23　段 19　蓝皮本上，两只一样大的黄铜砝码下方各画了一支红箭头。左边的长箭头指着火星，右边的短箭头指着月球。
+- [x] [`24-24`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch24/24-24.png)　镜 24　段 20–21　诺顿拿一根手指轻轻碰着上唇的胡子，眯起眼睛，有了一点笑意。
+- [x] [`24-25`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch24/24-25.png)　镜 25　段 22　台灯下，三只手凑到了绿毡上。一只手扶住铜座，一只指向细杆，第三只递来了螺丝刀。
+- [x] [`24-26`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch24/24-26.png)　镜 26　段 22　两根手指轻轻捏着一小截铜管。细丝从里面伸出来，斜斜地闪过一点亮光。
+- [x] [`24-27`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch24/24-27.png)　镜 27　段 22　红袖口伸出一只手，在灯下试转黑色脚蹬。旁边是金色链轮，银色链条伸向画外。
+- [x] [`24-28`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch24/24-28.png)　镜 28　段 22　蓝皮本里，红线从月球赛场的左下方升起，在穹顶下翻了个大跟头，再向右伸出去。
+- [x] [`24-29`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch24/24-29.png)　镜 29　段 23　红绶带下悬着一枚金牌，两枝月桂叶在下方交叠。背景里依稀看得见月球的赛场。
+- [x] [`24-30`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch24/24-30.png)　镜 30　段 24　吉米抬起眼睛，目光越过桌子，嘴角慢慢翘了起来。
+- [x] [`24-31`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch24/24-31.png)　镜 31　段 25　从吉米肩后看，诺顿举起一根黄色铅笔，让它横在桌子上方。
+- [x] [`24-32`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch24/24-32.png)　镜 32　段 25　沿着罗摩的中轴望去，绿海在蓝金相间的平原中围成一圈。远处三道光带伸向南极。
+- [x] [`24-33`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch24/24-33.png)　镜 33　段 25　蓝皮本上横着一截空心长筒。一条笔直的红虚线从左端中央指向右端中央。
+- [x] [`24-34`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch24/24-34.png)　镜 34　段 26　画在蓝皮本里的小圆钟，长针朝上，短针朝右。两根针之间的四分之一涂成浅黄色。
+- [x] [`24-35`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch24/24-35.png)　镜 35　段 26　红铅笔斜斜地悬在半空，背后是淡得快要看不清的环形海。
+- [x] [`24-36`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch24/24-36.png)　镜 36　段 25–26　长筒中央多了一条往回走的红虚线，两支箭头各指一边。下面的铅笔也调转了头。
+- [x] [`24-37`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch24/24-37.png)　镜 37　段 27　诺顿往椅背上一靠，一只手掌心向上摊开。那支黄铅笔还在蓝皮本旁。
+- [x] [`24-38`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch24/24-38.png)　镜 38　段 28　吉米低着头，肩膀垮了下来。两只手搭在膝盖上，嘴又闭紧了。
+- [x] [`24-39`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch24/24-39.png)　镜 39　段 29　银发下面，诺顿的眉毛挑了起来。眼角的几道细纹挤在一起。
+- [x] [`24-40`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch24/24-40.png)　镜 40　段 29　木桌上，蓝皮本合得好好的。诺顿的手指刚离开黄铅笔，左边的通话器一动不动。
+- [x] [`24-41`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch24/24-41.png)　镜 41　段 30　吉米抬眼往船长那边瞧，脸颊红了，嘴角悄悄翘起来。
+- [x] [`24-42`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch24/24-42.png)　镜 42　段 31　越过吉米的肩头，诺顿把手交叠在桌上，微微侧着头，笑着又问了一句。
+- [x] [`24-43`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch24/24-43.png)　镜 43　段 32　吉米竖起两根手指，朝船长笑了笑。
+- [x] [`24-44`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch24/24-44.png)　镜 44　段 33　诺顿往前一探，双手撑住桌面。两道眉毛都挑得高高的。
+- [x] [`24-45`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch24/24-45.png)　镜 45　段 34　蓝皮本上画着一根细细的空心管。管子中间扭出一道折痕，旁边的铅笔虚线却仍旧笔直。
+- [x] [`24-46`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch24/24-46.png)　镜 46　段 34　吉米挺直肩膀，抬起下巴，说到“蜻蜓”这个名字时，露出一口白牙。
+- [x] [`24-47`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch24/24-47.png)　镜 47　段 35　诺顿十指相抵，板起脸，嘴角却还藏着笑。
+- [x] [`24-48`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch24/24-48.png)　镜 48　段 35　两人都靠回椅背，隔着桌子望着对方。舷窗里，几点星光落在他们中间。
 
 ## 第 20 批　处女航
 
