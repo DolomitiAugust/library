@@ -180,4 +180,12 @@
 
 [从沙脊读起](https://dolomitiaugust.github.io/library/fall-of-hyperion/#F637)　·　[十四页手稿](chapter-22/Fall-of-Hyperion-22.pdf)　·　[四十二幅画](chapter-22/gallery.md)　·　[旁白与场记](chapter-22/continuity.md)　·　[绘制记录](chapter-22/art-direction.md)　·　[前二十二章原画与离线版](https://github.com/DolomitiAugust/library/releases/tag/fall-of-hyperion-22)
 
-二十二章共 678 镜，226 页手稿，试排 126 分 24 秒。点章名直接读，点右侧箭头选择场次。翻镜用方向键或左右轻扫。点画面放大，点「手稿」按页翻阅。查找、镜头对照和下载在右上角的「···」里。书签保存在当前浏览器。
+## [第二十三章　这回他先走](chapter-23/README.md)
+
+[![紫光后面](chapter-23/images/F679.webp)](https://dolomitiaugust.github.io/library/fall-of-hyperion/#F679)
+
+走出紫光，卡萨德一眼就认出了脚下的河湾。杰克镇在烧，连河面都着了火。他想问莫尼塔，这是不是正在发生的事。她却反过来问他，你说的「现在」是哪一天？
+
+[从紫光读起](https://dolomitiaugust.github.io/library/fall-of-hyperion/#F679)　·　[十四页手稿](chapter-23/Fall-of-Hyperion-23.pdf)　·　[四十二幅画](chapter-23/gallery.md)　·　[旁白与场记](chapter-23/continuity.md)　·　[绘制记录](chapter-23/art-direction.md)　·　[前二十三章原画与离线版](https://github.com/DolomitiAugust/library/releases/tag/fall-of-hyperion-23)
+
+二十三章共 720 镜，240 页手稿，试排 135 分 10 秒。点章名直接读，点右侧箭头选择场次。翻镜用方向键或左右轻扫。点画面放大，点「手稿」按页翻阅。查找、镜头对照和下载在右上角的「···」里。书签保存在当前浏览器。
