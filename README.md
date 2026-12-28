@@ -18,4 +18,6 @@
 
 [第二十一章《风暴过后》原画](rama/01-rendezvous-with-rama/images/ch21/)　·　[在线翻页](https://dolomitiaugust.github.io/library/rama/01-rendezvous-with-rama/#21-01)　·　[导演分镜手稿](https://dolomitiaugust.github.io/library/rama/01-rendezvous-with-rama/output/pdf/after-the-storm-storyboard.pdf)
 
+[第二十二章《柱面海之旅》原画](rama/01-rendezvous-with-rama/images/ch22/)　·　[在线翻页](https://dolomitiaugust.github.io/library/rama/01-rendezvous-with-rama/#22-01)　·　[导演分镜手稿](https://dolomitiaugust.github.io/library/rama/01-rendezvous-with-rama/output/pdf/cylindrical-sea-storyboard.pdf)
+
 本分支保存按章节和镜号排列的无损 PNG。网页、导演分镜手稿、旁白、场记与绘图记录均在 main 分支。前十二章原图仍在 main 的各章图册内。
