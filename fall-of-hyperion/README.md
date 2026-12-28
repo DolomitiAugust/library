@@ -164,4 +164,12 @@
 
 [从石阶读起](https://dolomitiaugust.github.io/library/fall-of-hyperion/#F550)　·　[十五页手稿](chapter-20/Fall-of-Hyperion-20.pdf)　·　[四十五幅画](chapter-20/gallery.md)　·　[旁白与场记](chapter-20/continuity.md)　·　[绘制记录](chapter-20/art-direction.md)　·　[前二十章原画与离线版](https://github.com/DolomitiAugust/library/releases/tag/fall-of-hyperion-20)
 
-二十章共 594 镜，198 页手稿，试排 109 分 52 秒。点章名直接读，点右侧箭头选择场次。翻镜用方向键或左右轻扫。点画面放大，点「手稿」按页翻阅。查找、镜头对照和下载在右上角的「···」里。书签保存在当前浏览器。
+## [第二十一章　让我写完](chapter-21/README.md)
+
+[![旧书房](chapter-21/images/F595.webp)](https://dolomitiaugust.github.io/library/fall-of-hyperion/#F595)
+
+塞利纳斯回到旧屋，连桌子也让人搬走了。他在会众厅找了张吃饭用的矮桌，坐下就写。等笔停下来，穹顶的破口里已经看得见星星。
+
+[从旧书房读起](https://dolomitiaugust.github.io/library/fall-of-hyperion/#F595)　·　[十四页手稿](chapter-21/Fall-of-Hyperion-21.pdf)　·　[四十二幅画](chapter-21/gallery.md)　·　[旁白与场记](chapter-21/continuity.md)　·　[绘制记录](chapter-21/art-direction.md)　·　[前二十一章原画与离线版](https://github.com/DolomitiAugust/library/releases/tag/fall-of-hyperion-21)
+
+二十一章共 636 镜，212 页手稿，试排 118 分 56 秒。点章名直接读，点右侧箭头选择场次。翻镜用方向键或左右轻扫。点画面放大，点「手稿」按页翻阅。查找、镜头对照和下载在右上角的「···」里。书签保存在当前浏览器。

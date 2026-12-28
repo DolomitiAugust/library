@@ -39,7 +39,7 @@ summary::-webkit-details-marker{display:none}
 .chapters h2{font:clamp(24px,2vw,32px) var(--kai);letter-spacing:.13em;margin-bottom:.44em}
 .chapter-line{border-bottom:1px solid var(--line)}
 .chapter-link{justify-content:flex-start;flex:1;min-height:clamp(51px,4.3vw,68px);font:clamp(18px,1.53vw,24px) var(--kai)}
-.chapter-link small{font-size:clamp(14px,1.11vw,17px);color:var(--muted);width:5.7em;letter-spacing:.045em}
+.chapter-link small{font-size:clamp(14px,1.11vw,17px);color:var(--muted);width:6.2em;flex-shrink:0;letter-spacing:.045em}
 .chapter-link strong{font-weight:400}
 .chapter-link[aria-current],.chapter-link[aria-current] small{color:var(--red)}
 .expand{width:44px;color:var(--muted);margin-right:-9px}
@@ -112,7 +112,7 @@ html:has(dialog[open]){overflow:hidden}dialog{color:var(--ink);background:var(--
  .chapters{margin-top:1.2rem}
  .chapters h2{font-size:21px}
  .chapter-link{min-height:48px}
- .chapter-link small{width:5.25em;font-size:15px}
+ .chapter-link small{width:6.1em;font-size:15px}
  .chapter-link strong{font-size:19px}
  .intro{margin-top:4px}
  .title h1{font-size:clamp(24px,7.6vw,49px)}
