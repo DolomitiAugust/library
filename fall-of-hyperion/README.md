@@ -204,4 +204,12 @@
 
 [从日落读起](https://dolomitiaugust.github.io/library/fall-of-hyperion/#F772)　·　[十八页手稿](chapter-25/Fall-of-Hyperion-25.pdf)　·　[五十四幅画](chapter-25/gallery.md)　·　[旁白与场记](chapter-25/continuity.md)　·　[绘制记录](chapter-25/art-direction.md)　·　[前二十五章离线版与本章原稿](https://github.com/DolomitiAugust/library/releases/tag/fall-of-hyperion-25)
 
-二十五章共 825 镜，275 页手稿，试排 153 分 56 秒。点章名直接读，点右侧箭头选择场次。翻镜用方向键或左右轻扫。点画面放大，点「手稿」按页翻阅。查找、镜头对照和下载在右上角的「···」里。书签保存在当前浏览器。
+## [第二十六章　右边第二颗](chapter-26/README.md)
+
+[![耳后的一点光](chapter-26/images/F826.webp)](https://dolomitiaugust.github.io/library/fall-of-hyperion/#F826)
+
+五岁那年，布劳恩在天窗上挂了一支小小的纸箭头。她怕来接她的人找不着房间。二十年后，海伯利安已经远在脚下，她忽然忘了该往哪儿飞。
+
+[从石阶读起](https://dolomitiaugust.github.io/library/fall-of-hyperion/#F826)　·　[十二页手稿](chapter-26/Fall-of-Hyperion-26.pdf)　·　[三十六幅画](chapter-26/gallery.md)　·　[旁白与场记](chapter-26/continuity.md)　·　[绘制记录](chapter-26/art-direction.md)　·　[前二十六章离线版与本章原稿](https://github.com/DolomitiAugust/library/releases/tag/fall-of-hyperion-26)
+
+二十六章共 861 镜，287 页手稿，试排 160 分 3 秒。点章名直接读，点右侧箭头选择场次。翻镜用方向键或左右轻扫。点画面放大，点「手稿」按页翻阅。查找、镜头对照和下载在右上角的「···」里。书签保存在当前浏览器。

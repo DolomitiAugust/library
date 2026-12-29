@@ -65,7 +65,7 @@ for(const book of library){
  }
 }
 const hyperion={id:'hyperion',title:'海伯利安',author:'丹·西蒙斯',label:'全书',count:270,color:'#263454',cover:'hyperion/epilogue/images/E008.webp',page:'hyperion/'}
-const fallOfHyperion={id:'fall-of-hyperion',title:'海伯利安的陨落',author:'丹·西蒙斯',label:'前二十五章',count:825,color:'#19433f',cover:'fall-of-hyperion/chapter-01/images/F002.webp',page:'fall-of-hyperion/'}
+const fallOfHyperion={id:'fall-of-hyperion',title:'海伯利安的陨落',author:'丹·西蒙斯',label:'前二十六章',count:861,color:'#19433f',cover:'fall-of-hyperion/chapter-01/images/F002.webp',page:'fall-of-hyperion/'}
 function shelf(){
  document.title='分镜书架'
  app.className='home'
@@ -153,7 +153,7 @@ function render(){
  window.ShotStudy?.close()
  let [id,sect,num]=location.hash.slice(1).split('/')
  if(!solo&&id==='fall-of-hyperion'){
-  const lengths=[18,18,24,24,24,27,30,30,33,18,36,18,30,36,36,36,33,42,36,45,42,42,42,51,54],chapter=Number(sect)-1,shot=Number(num)
+  const lengths=[18,18,24,24,24,27,30,30,33,18,36,18,30,36,36,36,33,42,36,45,42,42,42,51,54,36],chapter=Number(sect)-1,shot=Number(num)
   const first=lengths.slice(0,chapter).reduce((sum,n)=>sum+n,0)
   const frame=Number.isInteger(shot)&&shot>=1&&shot<=lengths[chapter]?shot:1
   location.replace(fallOfHyperion.page+(lengths[chapter]?'#F'+String(first+frame).padStart(3,'0'):''))
