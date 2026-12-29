@@ -405,3 +405,5 @@
 ---
 
 [第二十四章　“蜻蜓”号](chapter-24.md)　·　[画风与参考图](chapter-25-art.md)　·　[回到目录](README.md)
+
+[接着读第二十六章《罗摩的声音》](chapter-26.md)　·　[在线翻页](https://dolomitiaugust.github.io/library/rama/01-rendezvous-with-rama/#26-01)

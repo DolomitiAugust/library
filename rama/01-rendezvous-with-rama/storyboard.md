@@ -1,8 +1,8 @@
 # 逐章分镜 · 与罗摩相会
 
-[插画计划](README.md)　·　[第一章旁白与场记](first-batch.md)　·　[第一章成图](gallery.md)　·　[第二章成图](chapter-02.md)　·　[第三章成图](chapter-03.md)　·　[第四章成图](chapter-04.md)　·　[第五章成图](chapter-05.md)　·　[第六章成图](chapter-06.md)　·　[第七章成图](chapter-07.md)　·　[第八章成图](chapter-08.md)　·　[第九章成图](chapter-09.md)　·　[第十章成图](chapter-10.md)　·　[第十一章成图](chapter-11.md)　·　[第十二章成图](chapter-12.md)　·　[第十三章成图](chapter-13.md)　·　[第十四章成图](chapter-14.md)　·　[第十五章成图](chapter-15.md)　·　[第十六章成图](chapter-16.md)　·　[第十七章成图](chapter-17.md)　·　[第十八章成图](chapter-18.md)　·　[第十九章成图](chapter-19.md)　·　[第二十章成图](chapter-20.md)　·　[第二十一章成图](chapter-21.md)　·　[第二十二章成图](chapter-22.md)　·　[第二十三章成图](chapter-23.md)　·　[第二十四章成图](chapter-24.md)　·　[第二十五章成图](chapter-25.md)
+[插画计划](README.md)　·　[第一章旁白与场记](first-batch.md)　·　[第一章成图](gallery.md)　·　[第二章成图](chapter-02.md)　·　[第三章成图](chapter-03.md)　·　[第四章成图](chapter-04.md)　·　[第五章成图](chapter-05.md)　·　[第六章成图](chapter-06.md)　·　[第七章成图](chapter-07.md)　·　[第八章成图](chapter-08.md)　·　[第九章成图](chapter-09.md)　·　[第十章成图](chapter-10.md)　·　[第十一章成图](chapter-11.md)　·　[第十二章成图](chapter-12.md)　·　[第十三章成图](chapter-13.md)　·　[第十四章成图](chapter-14.md)　·　[第十五章成图](chapter-15.md)　·　[第十六章成图](chapter-16.md)　·　[第十七章成图](chapter-17.md)　·　[第十八章成图](chapter-18.md)　·　[第十九章成图](chapter-19.md)　·　[第二十章成图](chapter-20.md)　·　[第二十一章成图](chapter-21.md)　·　[第二十二章成图](chapter-22.md)　·　[第二十三章成图](chapter-23.md)　·　[第二十四章成图](chapter-24.md)　·　[第二十五章成图](chapter-25.md)　·　[第二十六章成图](chapter-26.md)
 
-**以下含全书情节。** 共 35 批、1212 个正文镜头。每行是一个镜头，回用前文原画的镜头另作注明，按书内出现的顺序编号。勾选表示成图已核对。封面在表末单列。
+**以下含全书情节。** 共 35 批、1266 个正文镜头。每行是一个镜头，回用前文原画的镜头另作注明，按书内出现的顺序编号。勾选表示成图已核对。封面在表末单列。
 
 **如何定位**　以这版 46 章中文 EPUB 为准。每章从章标题后第一个非空正文段开始计数，小段对话也算一段。章内范围用于回读上下文。第 1 章文件为 `text/part0002.html`，第 46 章为 `text/part0047.html`。不同版本可按章名和事件定位。
 
@@ -1297,12 +1297,68 @@
 
 ### 第 26 章　罗摩的声音
 
-- [ ] `26-01`　段 1–9　从细薄的机翼旁俯瞰环形海。
-- [ ] `26-02`　段 10–11　纽约岛从下方绕到斜上方，像一艘悬着的船。
-- [ ] `26-03`　段 17–20　南端穹顶把视野收窄，中央大角和六个小角显露出来。
-- [ ] `26-04`　段 25–27　黏球贴住大角，细绳绷紧，吉米短暂停靠。
-- [ ] `26-05`　段 34–52　六号小角附近，耳机里出现异响，无线电断续。
-- [ ] `26-06`　段 52–54　吉米丢开黏球，掉头离开。
+[导演分镜手稿](output/pdf/sound-of-rama-storyboard.pdf)　·　[旁白与场记](chapter-26-script.md)　·　20 场 60 镜
+
+- [x] [`26-01`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch26/26-01.png)　镜 01　段 1　金色飞车从一格格浅色的平原飞向绿海，岸线从身下斜穿过去。
+- [x] [`26-02`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch26/26-02.png)　镜 02　段 1　吉米从耳机旁回过头，身后淡蓝和浅黄的方格已经退得很远。
+- [x] [`26-03`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch26/26-03.png)　镜 03　段 2　棕色鞋尖旁边，脚蹬下方尽是绿色海水和细小的白浪。
+- [x] [`26-04`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch26/26-04.png)　镜 04　段 3　细细的翼骨从左下方伸出去，透明的膜上泛着一点彩色。
+- [x] [`26-05`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch26/26-05.png)　镜 05　段 3–4　吉米挑起眉毛，一双深色的眼睛往远处张望。
+- [x] [`26-06`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch26/26-06.png)　镜 06　段 4　吉米在座椅上抬起头，身后的绿海弯成一圈。
+- [x] [`26-07`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch26/26-07.png)　镜 07　段 5　小小的飞车悬在圆筒里，伦敦从上方垂下来，前面的绿海上是三组圆塔。
+- [x] [`26-08`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch26/26-08.png)　镜 08　段 6–8　一位戴耳机的观察员贴着长长的望远镜，手边放着小电台。
+- [x] [`26-09`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch26/26-09.png)　镜 09　段 7–8　吉米把飞车向转轴方向拉起，淡金色长翼掠过绿海上空。
+- [x] [`26-10`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch26/26-10.png)　镜 10　段 9　长长的岛像一艘船，岛上有三组环形街道和圆塔。
+- [x] [`26-11`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch26/26-11.png)　镜 11　段 10　吉米伸出手指调节车架上那台小摄像机，镜头前是海里的岛。
+- [x] [`26-12`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch26/26-12.png)　镜 12　段 10　圆筒、长廊和半圆屋顶紧挨在一起，几条路在楼群间分岔。
+- [x] [`26-13`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch26/26-13.png)　镜 13　段 11　飞车朝一堵高而陡的黑崖飞去，崖下是绿海，崖顶是平原。
+- [x] [`26-14`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch26/26-14.png)　镜 14　段 11–12　高崖在画面一侧退去，棋盘般的平原和一条弯曲的白线伸向远方。
+- [x] [`26-15`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch26/26-15.png)　镜 15　段 11–14　吉米低头笑了一下，一只手松松搭在座位旁，身后是南岸。
+- [x] [`26-16`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch26/26-16.png)　镜 16　段 13–15　指挥台的小屏幕上是刚传回的南岸，有人照着屏幕描下崖线。
+- [x] [`26-17`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch26/26-17.png)　镜 17　段 16　蓝皮本上，红色虚线从绿海的另一边出发，往上弯向转轴。
+- [x] [`26-18`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch26/26-18.png)　镜 18　段 17　从车尾看过去，吉米面前的圆筒越收越窄，远处隐约露出一点轮廓。
+- [x] [`26-19`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch26/26-19.png)　镜 19　段 18　吉米靠在棕红座椅里，耳机的细麦克风贴在嘴边，眼睛睁大了。
+- [x] [`26-20`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch26/26-20.png)　镜 20　段 19　穹顶中央耸起一根极高的尖刺，六根短一些的分列两边，底下连着巨拱。
+- [x] [`26-21`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch26/26-21.png)　镜 21　段 20　巨大的灰蓝色支撑从尖刺下部伸出，弯过一层层大拱，融进地面。
+- [x] [`26-22`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch26/26-22.png)　镜 22　段 21　巨大的光滑尖角从右边伸过来，左边的飞车小得像粒种子。
+- [x] [`26-23`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch26/26-23.png)　镜 23　段 21　棕色皮鞋停在脚蹬上，前方的红飘带浮着。
+- [x] [`26-24`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch26/26-24.png)　镜 24　段 21–22　吉米手里托着一只小表，表针靠近刻度最左端。
+- [x] [`26-25`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch26/26-25.png)　镜 25　段 23–24　大角弧面上细细的亮边一路收拢，最后合成极尖的一点。
+- [x] [`26-26`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch26/26-26.png)　镜 26　段 23–24　吉米抬起眉毛，往后仰了仰，嘴角勉强带着一点笑。
+- [x] [`26-27`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch26/26-27.png)　镜 27　段 24　蓝皮本上画着一只四翅蜻蜓，旁边单独放着一根大头针。
+- [x] [`26-28`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch26/26-28.png)　镜 28　段 25　吉米从金色小盒里取出砖红色黏球，细绳还一圈圈盘在盒里。
+- [x] [`26-29`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch26/26-29.png)　镜 29　段 25　吉米坐在飞车上朝右伸出手臂，黏球已经飞离掌心。
+- [x] [`26-30`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch26/26-30.png)　镜 30　段 25　砖红小球和金色细线悬在空中，离右边的金属外壁还差一点儿。
+- [x] [`26-31`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch26/26-31.png)　镜 31　段 26　红球贴在大角的弧面上，细线往左边伸出去。
+- [x] [`26-32`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch26/26-32.png)　镜 32　段 26　吉米的双手收拢细线。一圈松线落在座位边，金色小盒还开着。
+- [x] [`26-33`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch26/26-33.png)　镜 33　段 26　小球留在右边的弧面上不动，金色飞车被细线牵到跟前。
+- [x] [`26-34`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch26/26-34.png)　镜 34　段 26–27　两根手指的指尖贴上灰蓝色表面，和自己的倒影相接。
+- [x] [`26-35`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch26/26-35.png)　镜 35　段 27　吉米摸着光滑的大角，朝着自己的手笑了。
+- [x] [`26-36`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch26/26-36.png)　镜 36　段 27　小小的黑吸盘固定在大角上，吉米正把插头对准银色拾音筒。
+- [x] [`26-37`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch26/26-37.png)　镜 37　段 28　指挥台的接线员把耳机贴紧耳朵，低头听着。
+- [x] [`26-38`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch26/26-38.png)　镜 38　段 28–29　导线已经接好，黑色吸盘和一小截倒影安安静静贴在光滑表面。
+- [x] [`26-39`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch26/26-39.png)　镜 39　段 30　飞车沿着大角缓缓移动，远处是较矮的尖顶和飞扶壁。
+- [x] [`26-40`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch26/26-40.png)　镜 40　段 31–32　长焦镜头里，一根小角占满画幅，底部向两侧展开，形状和大角相似。
+- [x] [`26-41`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch26/26-41.png)　镜 41　段 32　诺顿船长接过话筒，亲自跟吉米通话。
+- [x] [`26-42`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch26/26-42.png)　镜 42　段 33　吉米把手放在车架上那台小摄像机的调节轮上。
+- [x] [`26-43`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch26/26-43.png)　镜 43　段 34　吉米顺着大角的斜坡向下飞，旁边的尖峰和弧形支撑渐渐包围了他。
+- [x] [`26-44`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch26/26-44.png)　镜 44　段 35　一重重光滑的灰蓝大拱相互交错，飞车藏在巨大的空隙中。
+- [x] [`26-45`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch26/26-45.png)　镜 45　段 35–36　吉米回过头，背后只有高大而安静的尖角和拱门。
+- [x] [`26-46`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch26/26-46.png)　镜 46　段 37–38　飞车与右侧巨大的拱脚之间牵着一根细线，车还没有停靠。
+- [x] [`26-47`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch26/26-47.png)　镜 47　段 39–40　吉米侧耳听着指挥台的回答，手边还有那条细绳。
+- [x] [`26-48`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch26/26-48.png)　镜 48　段 41–43　吉米的嘴唇一张一合，耳机上伸来的小话筒就靠在嘴边。
+- [x] [`26-49`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch26/26-49.png)　镜 49　段 43–45　吉米在金色车架边拨动小开关，一盏红灯亮起。
+- [x] [`26-50`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch26/26-50.png)　镜 50　段 45–46　吉米在耳机里听到新要求，手指按上摄像机。
+- [x] [`26-51`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch26/26-51.png)　镜 51　段 46　吉米坐在车上低垂着眼，嘴唇抿紧，等着回答。
+- [x] [`26-52`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch26/26-52.png)　镜 52　段 47　接线员贴近话筒，伸手按下接收机上的黄铜按钮。
+- [x] [`26-53`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch26/26-53.png)　镜 53　段 48　蓝皮本上，细细的红线匀速起伏，每个波峰都差不多高。
+- [x] [`26-54`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch26/26-54.png)　镜 54　段 48　吉米的指尖压着黑色耳机，耳边是短短的麦克风杆。
+- [x] [`26-55`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch26/26-55.png)　镜 55　段 48　纸上密密的红线时高时低，聚成两团相隔一段距离的波形。
+- [x] [`26-56`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch26/26-56.png)　镜 56　段 49–50　吉米抬眼望向周围冷蓝色的巨大弧面，神情疑惑。
+- [x] [`26-57`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch26/26-57.png)　镜 57　段 50–51　一只手伸向青色无线电台的旋钮，旁边的小灯还亮着。
+- [x] [`26-58`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch26/26-58.png)　镜 58　段 52　吉米张开手，放开牵住车子的细绳和黏球。
+- [x] [`26-59`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch26/26-59.png)　镜 59　段 52–53　飞车侧过长翼转向，离开六号小角的根部。
+- [x] [`26-60`](https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch26/26-60.png)　镜 60　段 53–54　高大的拱门包围着南极，吉米和飞车只剩亮处一个小小的影子。
 
 ## 第 22 批　电流风、伊卡洛斯
 
