@@ -212,4 +212,12 @@
 
 [从石阶读起](https://dolomitiaugust.github.io/library/fall-of-hyperion/#F826)　·　[十二页手稿](chapter-26/Fall-of-Hyperion-26.pdf)　·　[三十六幅画](chapter-26/gallery.md)　·　[旁白与场记](chapter-26/continuity.md)　·　[绘制记录](chapter-26/art-direction.md)　·　[前二十六章离线版与本章原稿](https://github.com/DolomitiAugust/library/releases/tag/fall-of-hyperion-26)
 
-二十六章共 861 镜，287 页手稿，试排 160 分 3 秒。点章名直接读，点右侧箭头选择场次。翻镜用方向键或左右轻扫。点画面放大，点「手稿」按页翻阅。查找、镜头对照和下载在右上角的「···」里。书签保存在当前浏览器。
+## [第二十七章　最先来的那个](chapter-27/README.md)
+
+[![沙脊上最后几步](chapter-27/images/F897.webp)](https://dolomitiaugust.github.io/library/fall-of-hyperion/#F862)
+
+卡萨德只走了十步，就遇上了他等了二十年的对手。他笑了。莫尼塔叫他回头，指给他看山谷另一头刚从墓门里走出来的那一个。
+
+[从传送门读起](https://dolomitiaugust.github.io/library/fall-of-hyperion/#F862)　·　[十二页手稿](chapter-27/Fall-of-Hyperion-27.pdf)　·　[三十六幅画](chapter-27/gallery.md)　·　[旁白与场记](chapter-27/continuity.md)　·　[绘制记录](chapter-27/art-direction.md)　·　[本章原稿与离线增补包](https://github.com/DolomitiAugust/library/releases/tag/fall-of-hyperion-27)
+
+二十七章共 897 镜，299 页手稿，试排 165 分 29 秒。点章名直接读，点右侧箭头选择场次。翻镜用方向键或左右轻扫。点画面放大，点「手稿」按页翻阅。查找、镜头对照和下载在右上角的「···」里。书签保存在当前浏览器。
