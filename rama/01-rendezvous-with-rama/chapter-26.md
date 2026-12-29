@@ -453,3 +453,5 @@
 ---
 
 [第二十五章　处女航](chapter-25.md)　·　[画风与参考图](chapter-26-art.md)　·　[回到目录](README.md)
+
+[接着读第二十七章《电流风》](chapter-27.md)　·　[在线翻页](https://dolomitiaugust.github.io/library/rama/01-rendezvous-with-rama/#27-01)

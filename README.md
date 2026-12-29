@@ -20,9 +20,9 @@
 
 **第一部　[与罗摩相会](rama/01-rendezvous-with-rama/README.md)**　阿瑟·克拉克
 
-《太空卫士》《入侵者》《罗摩和悉多》《会合》《首次出舱》《委员会》《两个妻子》《穿过中轴区》《勘察》《深入黑暗》《男人、女人和猴子》《众神的阶梯》《罗摩平原》《风暴警告》《海边》《凯阿拉凯夸湾》《春天》《黎明》《水星警告》《启示录》《风暴过后》《柱面海之旅》《罗摩的纽约》《“蜻蜓”号》《处女航》《罗摩的声音》共 1182 镜，配中文旁白和导演手记。
+《太空卫士》《入侵者》《罗摩和悉多》《会合》《首次出舱》《委员会》《两个妻子》《穿过中轴区》《勘察》《深入黑暗》《男人、女人和猴子》《众神的阶梯》《罗摩平原》《风暴警告》《海边》《凯阿拉凯夸湾》《春天》《黎明》《水星警告》《启示录》《风暴过后》《柱面海之旅》《罗摩的纽约》《“蜻蜓”号》《处女航》《罗摩的声音》《电流风》共 1230 镜，配中文旁白和导演手记。
 
-- [在线翻页](https://dolomitiaugust.github.io/library/rama/01-rendezvous-with-rama/) · [从第二十六章开始](https://dolomitiaugust.github.io/library/rama/01-rendezvous-with-rama/#26-01)
+- [在线翻页](https://dolomitiaugust.github.io/library/rama/01-rendezvous-with-rama/) · [从第二十七章开始](https://dolomitiaugust.github.io/library/rama/01-rendezvous-with-rama/#27-01)
 - [第一章《太空卫士》](rama/01-rendezvous-with-rama/gallery.md) · [六页导演手稿](rama/01-rendezvous-with-rama/output/pdf/spaceguard-storyboard.pdf)
 - [第二章《入侵者》](rama/01-rendezvous-with-rama/chapter-02.md) · [九页导演手稿](rama/01-rendezvous-with-rama/output/pdf/intruder-storyboard.pdf) · [旁白与场记](rama/01-rendezvous-with-rama/chapter-02-script.md)
 - [第三章《罗摩和悉多》](rama/01-rendezvous-with-rama/chapter-03.md) · [八页导演手稿](rama/01-rendezvous-with-rama/output/pdf/rama-sita-storyboard.pdf) · [旁白与场记](rama/01-rendezvous-with-rama/chapter-03-script.md)
@@ -49,6 +49,7 @@
 - [第二十四章《“蜻蜓”号》](rama/01-rendezvous-with-rama/chapter-24.md) · [十六页导演手稿](rama/01-rendezvous-with-rama/output/pdf/dragonfly-storyboard.pdf) · [旁白与场记](rama/01-rendezvous-with-rama/chapter-24-script.md)
 - [第二十五章《处女航》](rama/01-rendezvous-with-rama/chapter-25.md) · [十八页导演手稿](rama/01-rendezvous-with-rama/output/pdf/maiden-flight-storyboard.pdf) · [旁白与场记](rama/01-rendezvous-with-rama/chapter-25-script.md)
 - [第二十六章《罗摩的声音》](rama/01-rendezvous-with-rama/chapter-26.md) · [二十页导演手稿](rama/01-rendezvous-with-rama/output/pdf/sound-of-rama-storyboard.pdf) · [旁白与场记](rama/01-rendezvous-with-rama/chapter-26-script.md)
+- [第二十七章《电流风》](rama/01-rendezvous-with-rama/chapter-27.md) · [十六页导演手稿](rama/01-rendezvous-with-rama/output/pdf/electric-wind-storyboard.pdf) · [旁白与场记](rama/01-rendezvous-with-rama/chapter-27-script.md)
 - [全书分镜与制作进度](rama/01-rendezvous-with-rama/storyboard.md)（含后续情节）
 
 ## 沙丘系列

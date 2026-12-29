@@ -1,0 +1,610 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f8f3e6">
+  <title>电流风 · 分镜手稿 · 与罗摩相会</title>
+  <style>
+    :root {
+      --paper: #f8f3e6;
+      --ink: #21333e;
+      --accent: #993e2e;
+      --muted: #5f6056;
+      --rule: #bcb39e;
+      --kai: KaiTi, STKaiti, "Kaiti SC", Kai, "楷体", "Noto Serif CJK SC", SimSun, serif;
+      --pen: STXingkai, "华文行楷", Xingkai, var(--kai);
+      --edge: clamp(12px, 2.2vmin, 28px);
+    }
+    * { box-sizing: border-box; }
+    [hidden] { display: none !important; }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: "Songti SC", STSong, SimSun, serif;
+    }
+    h1, h2, h3, p { margin: 0; font-weight: 400; }
+    a { color: inherit; text-decoration: none; }
+    a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+    .figures { font: 16px/1.25 Georgia, "Times New Roman", serif; font-variant-numeric: tabular-nums; }
+    .fine { color: var(--muted); font: 15px/1.65 var(--kai); }
+    .action {
+      display: inline-flex;
+      gap: .6em;
+      align-items: center;
+      min-height: 42px;
+      color: var(--accent);
+      font: 18px/1.2 var(--kai);
+    }
+    .action::after { content: "→"; font-family: Georgia, serif; }
+    .action:hover, .jump a:hover { text-decoration: underline; text-underline-offset: .25em; }
+    #board {
+      max-width: 1480px;
+      margin: auto;
+      padding: clamp(18px, 3.6vw, 52px) max(4vw, env(safe-area-inset-right), 16px)
+               max(22px, env(safe-area-inset-bottom)) max(4vw, env(safe-area-inset-left), 16px);
+    }
+    .mast, .row, .scene-head, .shot-heading, footer, .reader-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .book { letter-spacing: .1em; }
+    .mast h1 {
+      display: flex;
+      align-items: center;
+      gap: .42em;
+      margin: .08em 0 .18em;
+      font: clamp(40px, 5vw, 64px)/1.15 var(--pen);
+      letter-spacing: .04em;
+      white-space: nowrap;
+    }
+    .stamp {
+      display: inline-block;
+      padding: .22em .18em .18em .27em;
+      color: var(--accent);
+      border: 1.5px solid;
+      border-radius: 3px 2px 4px 2px;
+      transform: rotate(-4deg);
+      font: clamp(15px, 1.55vw, 20px)/1.12 var(--kai);
+      letter-spacing: .1em;
+    }
+    .summary { text-align: right; }
+    .summary .action { font-size: 20px; }
+    .row { border-bottom: 1.5px solid var(--ink); padding-bottom: 8px; }
+    .jump { display: flex; align-items: center; gap: 2px; }
+    .jump a {
+      display: grid;
+      place-items: center;
+      width: clamp(39px, 3.1vw, 47px);
+      height: 40px;
+      color: var(--accent);
+    }
+    .scene { padding: clamp(24px, 2.5vw, 36px) 0 clamp(32px, 3vw, 48px); }
+    .scene + .scene { border-top: 1px solid var(--rule); }
+    .scene-head { margin-bottom: 18px; }
+    .scene-head h2 { font: clamp(25px, 2.4vw, 32px)/1.25 var(--kai); }
+    .scene-no { font-size: 18px; color: var(--accent); margin-right: .9em; white-space: nowrap; }
+    .where { text-align: right; font-size: 16px; }
+    .scene-length { white-space: nowrap; margin-left: 1em; }
+    .shots {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      column-gap: clamp(18px, 2vw, 34px);
+    }
+    .shot { min-width: 0; scroll-margin: 16px; }
+    .open { display: block; }
+    .shot-heading { margin-bottom: 9px; gap: 8px; align-items: baseline; }
+    .shot-heading h3 { flex: 1; font: clamp(17px, 1.5vw, 21px)/1.4 var(--kai); }
+    .cut { color: var(--accent); font-size: 18px; font-style: italic; }
+    .seconds { color: var(--muted); font-size: 15px; white-space: nowrap; }
+    .frame {
+      display: block;
+      width: 100%;
+      aspect-ratio: var(--ratio, 16 / 9);
+      object-fit: contain;
+      background: #eae4d5;
+      outline: 1px solid #7c70574d;
+      outline-offset: -1px;
+    }
+    .open:hover .frame, .shot:target .frame { outline: 2px solid var(--accent); outline-offset: 2px; }
+    .voice {
+      padding: .65em 0;
+      font: clamp(18px, 1.45vw, 21px)/1.55 var(--kai);
+      text-wrap: pretty;
+    }
+    .margins { border-top: 1px dashed var(--rule); padding-top: .55em; }
+    .direction { color: var(--accent); font: clamp(19px, 1.6vw, 23px)/1.38 var(--pen); }
+    .lens { margin-right: .72em; font: 16px/1.5 var(--kai); }
+    .sound { margin-top: .24em; font-size: 16px; }
+    .sound::before { content: "声"; margin-right: .6em; color: var(--accent); }
+    footer .action { white-space: nowrap; }
+    footer { border-top: 1px solid var(--ink); padding-top: 8px; }
+    @supports (grid-template-rows: subgrid) {
+      .shot { display: grid; grid-row: span 3; grid-template-rows: subgrid; }
+      .open { align-self: end; }
+    }
+    @media (min-width: 1120px) {
+      .shots { grid-template-columns: var(--columns); }
+      .frame { aspect-ratio: var(--ratio); }
+    }
+    @media (max-width: 840px) {
+      .row { flex-wrap: wrap; gap: 4px; }
+      .jump { width: 100%; justify-content: space-between; }
+      .jump a { min-width: 0; flex: 1; height: 44px; }
+      .where { max-width: 48%; }
+    }
+    @media screen and (max-width: 740px) {
+      .shots { display: block; }
+      .shot { display: block; }
+      .shot + .shot { margin-top: 30px; }
+      .shot-heading h3 { font-size: 20px; }
+      .frame { aspect-ratio: var(--ratio); max-height: 72svh; }
+      .voice:empty { padding: .36em 0; }
+      .scene-head { display: block; }
+      .where { max-width: none; text-align: left; margin-top: 4px; }
+      .direction { font-size: 21px; }
+      footer { display: block; }
+    }
+    @media screen and (max-width: 540px) {
+      .mast { align-items: flex-start; gap: 4px; }
+      .mast h1 { gap: .24em; font-size: clamp(28px, 8.6vw, 46px); letter-spacing: 0; margin-bottom: .34em; }
+      .stamp { font-size: 14px; }
+      .summary .action { white-space: nowrap; font-size: 17px; gap: .2em; }
+      .summary .fine { font-size: 14px; text-wrap: balance; }
+      .book { font-size: 14px; }
+    }
+    @media screen and (max-width: 359px) {
+      .mast h1 { font-size: min(27px,8.4vw); }
+      .stamp { font-size: 12px; }
+      .row .fine { font-size: 14px; }
+      .row .fine span { display: block; }
+    }
+    #reader {
+      height: 100vh;
+      height: 100dvh;
+      padding: max(var(--edge), env(safe-area-inset-top)) max(var(--edge), env(safe-area-inset-right))
+               max(var(--edge), env(safe-area-inset-bottom)) max(var(--edge), env(safe-area-inset-left));
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      gap: clamp(8px, 1.4vh, 18px);
+    }
+    .reader-head { width: min(100%, 1280px); flex: none; }
+    .reader-head .action { font-size: 16px; }
+    #return::after { display: none; }
+    #return::before { content: "←"; font-family: Georgia, serif; }
+    #original::after { content: "↗"; }
+    #art {
+      width: 100%;
+      min-height: 0;
+      object-fit: contain;
+      touch-action: pan-y pinch-zoom;
+      user-select: none;
+      -webkit-user-select: none;
+    }
+    #pager {
+      display: grid;
+      grid-template-columns: 48px minmax(0, 1fr) 48px;
+      align-items: center;
+      width: min(100%, 45rem);
+      flex: none;
+      text-align: center;
+    }
+    #caption { font: clamp(19px, 2.6vmin, 24px)/1.35 var(--kai); letter-spacing: .06em; }
+    #story {
+      grid-column: 1 / -1;
+      margin: .44em 0 0;
+      font: clamp(17px, 2.3vmin, 21px)/1.55 var(--kai);
+      text-wrap: balance;
+    }
+    #story:empty { display: none; }
+    #folio {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      margin-top: 4px;
+      font-size: 14px;
+      color: var(--accent);
+    }
+    #folio::before { content: ""; order: 1; width: 32px; height: 1px; background: var(--rule); }
+    #total { order: 2; }
+    button {
+      display: grid;
+      place-items: center;
+      height: 48px;
+      padding: 0;
+      border: none;
+      border-radius: 50%;
+      background: transparent;
+      color: inherit;
+      cursor: pointer;
+      touch-action: manipulation;
+    }
+    button:disabled { opacity: .22; cursor: default; }
+    button:not(:disabled):hover { background: #ede6d7; }
+    button::before {
+      content: "";
+      width: 12px;
+      height: 12px;
+      border-top: 1.5px solid;
+      border-right: 1.5px solid;
+      transform: rotate(45deg);
+    }
+    #prev::before { transform: rotate(-135deg); }
+    @media (max-width: 600px), (max-height: 480px) {
+      #scene-label { display: none; }
+    }
+    @media (max-height: 480px) {
+      :root { --edge: 6px; }
+      #reader { gap: 2px; }
+      .reader-head .action { min-height: 30px; }
+      #caption, #folio { display: inline-flex; vertical-align: middle; }
+      #folio { margin: 0 0 0 12px; }
+      #story { margin: 0; font-size: 15px; line-height: 1.4; }
+    }
+    #timing { white-space: nowrap; }
+    #timing span { margin-left: 1em; }
+    @media screen and (max-width: 540px) {
+      #timing span { display: block; margin-left: 0; }
+    }
+    /* scene grid */
+    @media screen and (max-width: 1290px) {
+      .row { flex-wrap: wrap; gap: 4px; }
+      .jump { width: 100%; justify-content: space-between; }
+      .jump a { flex: 1; min-width: 0; height: 44px; }
+    }
+    @media screen and (max-width: 1050px) {
+      .jump { display: grid; grid-template-columns: repeat(8,minmax(0,1fr)); gap: 0; }
+      .jump a { width: 100%; }
+    }
+    @media screen and (min-width: 320px) and (max-width: 379px) {
+      .jump { margin-inline: 0; width: 100%; }
+    }
+    @media screen and (max-width: 569px) {
+      .jump { grid-template-columns: repeat(4,minmax(0,1fr)); }
+    }
+    .voice, #story { line-break: strict; }
+    .extras{display:flex;gap:8px 24px;align-items:center;flex-wrap:wrap;padding:.9rem 0 0}
+    .extras a,.fieldnotes a{color:#984431;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.23em}
+    .extras a{padding:4px 0;white-space:nowrap}
+    .direction,.fieldnotes p{text-wrap:balance}
+    @media(max-width:560px){.lens{display:block;margin:0 0 4px}.direction{text-wrap:pretty;font-size:19px}}
+    .fieldnotes{margin-top:1.15rem;font:17px/1.85 var(--kai);max-width:48em}
+    .fieldnotes summary{cursor:pointer;width:max-content;max-width:100%;color:#984431;padding:6px 0;letter-spacing:.05em}
+    .fieldnotes summary span{padding-left:.75em;color:var(--muted);letter-spacing:.025em;font:14px Georgia,serif}
+    .fieldnotes p{margin:.2rem 0 .55rem;text-wrap:pretty}
+    .fieldnotes a{display:inline-block;padding:.35em 0;font-size:.94em}
+    .fieldnotes .cue{color:#984431}
+    @media(max-width:560px){.extras{gap:.3rem 1.2rem}.fieldnotes{font-size:16px}}
+    @media print{.fieldnotes,.extras{display:none}}
+    @media screen and (max-width:359px) { .row .fine span { display:block!important; } }
+    .scene-head h2,.shot-heading h3,#caption,.fieldnotes p { line-break: strict; text-wrap: pretty; }
+    .reader-head .action { white-space: nowrap; }
+    .scene-title { text-wrap: balance; }
+    @media screen and (max-width: 640px) {
+      .mast { display: block; }
+      .mast h1 { font-size: min(9.2vw, 46px); letter-spacing: 0; gap: .26em; margin: .19em 0 .08em; }
+      .summary { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+      .summary .action { font-size: 17px; gap: .3em; }
+      #timing span { display: inline; margin-left: .65em; }
+      .row .fine span { display: inline; white-space: nowrap; }
+      .row .fine { text-wrap: balance; }
+      .extras { justify-content: space-between; gap: .3rem .5rem; }
+    }
+    @media screen and (max-width: 319px) {
+      #timing span { display: block; }
+      .extras { display: grid; grid-template-columns: repeat(2,1fr); }
+    }
+    @media screen and (max-width: 380px) {
+      .scene-head h2 { font-size: 23px; }
+      .scene-no { margin-right: .56em; }
+    }
+    #scene-label { text-align: center; line-break: strict; text-wrap: balance; }
+    .mast h1 { padding-right: 4px; }
+  </style>
+</head>
+<body>
+  <main id="board">
+    <header id="top">
+      <div class="mast">
+        <div>
+          <p class="book fine">与罗摩相会　第二十七章</p>
+          <h1>电流风<span class="stamp">分镜<br>手稿</span></h1>
+        </div>
+        <div class="summary">
+          <a class="action" href="#01">单幅阅读</a>
+          <p class="fine" id="timing"></p>
+        </div>
+      </div>
+      <div class="row">
+        <p class="fine">中文旁白据原著改写，<span>机位与声音为导演构想。</span></p>
+        <nav aria-label="按场次跳转" class="jump figures"></nav>
+      </div>
+    </header>
+    <nav aria-label="章节资料" class="extras fine">
+      <a href="../../#27-01">翻页阅读</a>
+      <a href="../../#27-24">听雷</a>
+      <a href="../../#27-36">听风</a>
+      <a href="../../output/pdf/electric-wind-storyboard.pdf" target="_blank" rel="noopener">手稿 PDF</a>
+      <a href="https://github.com/DolomitiAugust/library/blob/main/rama/01-rendezvous-with-rama/chapter-27-art.md" target="_blank" rel="noopener">绘图手记</a>
+      <a href="../../../../#rama/395">书架</a>
+    </nav>
+    <div id="scenes"></div>
+    <footer>
+      <p class="fine">原著　阿瑟·克拉克《与罗摩相会》　中文旁白据原著改写，机位与声音为导演构想。</p>
+      <a href="#top" class="action">回到开头</a>　<a class="action" href="../../index.html#27-01">二十七章翻页版</a>
+    </footer>
+  </main>
+  <template id="scene-template">
+    <section class="scene">
+      <div class="scene-head">
+        <h2><span class="scene-no"></span><span class="scene-title"></span></h2>
+        <p class="fine where"><span class="location"></span><span class="scene-length"></span></p>
+      </div>
+      <div class="shots"></div>
+    </section>
+  </template>
+  <template id="shot-template">
+    <article class="shot">
+      <a class="open">
+        <div class="shot-heading">
+          <span class="cut figures"></span>
+          <h3></h3>
+          <span class="seconds figures"></span>
+        </div>
+        <img class="frame" loading="lazy" decoding="async">
+      </a>
+      <p class="voice" aria-label="旁白"></p>
+      <div class="margins">
+        <p class="direction"><span class="lens"></span><span class="note"></span></p>
+        <p class="sound fine" aria-label="声音"></p>
+      </div>
+    </article>
+  </template>
+  <main id="reader" aria-label="与罗摩相会，第二十七章 电流风" hidden>
+    <div class="reader-head">
+      <a class="action" id="return" href="#top">分镜总览</a>
+      <span id="scene-label" class="fine"></span>
+      <a class="action" id="original" target="_blank" rel="noopener">原图</a>
+    </div>
+    <img id="art" alt="" draggable="false">
+    <nav id="pager" aria-label="插画翻页" aria-live="polite">
+      <button id="prev" aria-label="上一幅" disabled></button>
+      <div aria-atomic="true">
+        <h1 id="caption"></h1>
+        <div id="folio" class="figures"><span id="current"></span><span id="total"></span></div>
+      </div>
+      <button id="next" aria-label="下一幅"></button>
+      <p id="story"></p>
+    </nav>
+  </main>
+  <script>
+    const plates = [
+      {"file":"27-01.png","title":"丫字","caption":"吉米掉头一望，北极真远啊。那三道大得不得了的扶梯，如今只剩细细一个丫字。","alt":"一架小小的金色飞车对着圆筒深处，三道扶梯细得像一个丫字。","scene":"远得只剩一笔","location":"返航 · 朝北望","shot":"大远景 · 向北","note":"从右下角找起","sound":"远远的链条声","duration":7,"id":"01","par":"1","no":"01","sn":"01","start":"00:00","end":"00:07"},
+      {"file":"27-02.png","title":"又得过海","caption":"回家的路中间，横着一道好宽好宽的绿带子。柱面海。","alt":"透明翼尖旁，绿色的柱面海绕过弯曲的大地。","scene":"远得只剩一笔","location":"返航 · 朝北望","shot":"主观 · 斜望","note":"把绿带斜着铺开","sound":"风掠过薄翼","duration":5,"id":"02","par":"1","no":"02","sn":"01","start":"00:07","end":"00:12"},
+      {"file":"27-03.png","title":"一片羽毛","caption":"万一翅膀坏了呢？故事里那个伊卡洛斯，不就是这样掉进海里的吗？","alt":"蓝皮本里，穿着短衣的伊卡洛斯张开羽翼，一根羽毛飘向绿海。","scene":"远得只剩一笔","location":"返航 · 朝北望","shot":"插页 · 联想","note":"只掉一根羽毛","sound":"轻轻翻过一页","duration":7,"id":"03","par":"1","no":"03","sn":"01","start":"00:12","end":"00:19"},
+      {"file":"27-04.png","title":"偷着乐","caption":"可吉米心里还挺快活。回去这趟，能少骑二十公里呢！","alt":"吉米靠着红褐色椅背，耳机下露出一点笑意。","scene":"回去少骑二十公里","location":"“蜻蜓”号 · 座旁","shot":"近景 · 正侧","note":"让嘴角先松开","sound":"轻轻呼气","duration":5,"id":"04","par":"2","no":"04","sn":"02","start":"00:19","end":"00:24"},
+      {"file":"27-05.png","title":"水壶还满着","caption":"来时光顾着高兴，饭没吃，水没喝，一路上连歇也没歇。","alt":"棕色座袋里，水壶盖得好好的，纸包还系着绳子。","scene":"回去少骑二十公里","location":"“蜻蜓”号 · 座旁","shot":"特写 · 俯看","note":"绳结原封不动","sound":"水在壶里晃了晃","duration":6,"id":"05","par":"2","no":"05","sn":"02","start":"00:24","end":"00:30"},
+      {"file":"27-06.png","title":"过了海就好","caption":"只要过了海，北岸哪儿都能落。大不了走上好几个钟头。唉，就是得把“蜻蜓”号留在那儿了。","alt":"“蜻蜓”号迎着微光向左飞，薄翼舒展开来。","scene":"回去少骑二十公里","location":"“蜻蜓”号 · 座旁","shot":"远景 · 侧跟","note":"在空处多滑一会儿","sound":"螺旋桨匀匀地转","duration":10,"id":"06","par":"2","no":"06","sn":"02","start":"00:30","end":"00:40"},
+      {"file":"27-07.png","title":"还差一公里","caption":"他一边往回骑，一边爬高。大角的尖儿还在他头顶上，隔着一公里。","alt":"长长的大角横在高处，飞车从下方慢慢靠近针尖。","scene":"头顶那根针","location":"南极 · 向转轴爬升","shot":"远景 · 仰望","note":"用小车量这段距离","sound":"蹬踏渐渐加快","duration":6,"id":"07","par":"3","no":"07","sn":"03","start":"00:40","end":"00:46"},
+      {"file":"27-08.png","title":"轴心","caption":"有时候，吉米真觉得，整个罗摩就是穿在这根针上，绕着它转。","alt":"大角伸向罗摩的轴心，远处一圈圈大地围着它。","scene":"头顶那根针","location":"南极 · 向转轴爬升","shot":"全景 · 定点","note":"针尖不动，让远景转","sound":"只留转动的轻响","duration":6,"id":"08","par":"3","no":"08","sn":"03","start":"00:46","end":"00:52"},
+      {"file":"27-09.png","title":"怎么了","caption":"就快到针尖了。咦？怎么忽然浑身都不对劲？","alt":"吉米偏过头，身后是光滑的尖刺，眉头轻轻皱了起来。","scene":"头顶那根针","location":"南极 · 向转轴爬升","shot":"近景 · 侧看","note":"笑意一点点收住","sound":"风声很轻","duration":5,"id":"09","par":"4","no":"09","sn":"03","start":"00:52","end":"00:57"},
+      {"file":"27-10.png","title":"还是再等等","caption":"这种没影儿的事，也值得跟指挥台说吗？他照旧往前蹬。","alt":"棕皮鞋踏着脚蹬，细链条绕过金色齿轮。","scene":"蹬着蹬着，停了","location":"大角附近 · 半空","shot":"特写 · 跟脚","note":"让脚再转一圈","sound":"链条嗒嗒作响","duration":6,"id":"10","par":"5","no":"10","sn":"04","start":"00:57","end":"01:03"},
+      {"file":"27-11.png","title":"起了一层小疙瘩","caption":"可这感觉越来越糟。瞧，鸡皮疙瘩都起来了。这可得告诉他们。","alt":"挽起的灰袖口旁，前臂上浮起细细的小疙瘩。","scene":"蹬着蹬着，停了","location":"大角附近 · 半空","shot":"特写 · 侧光","note":"让光擦过皮肤","sound":"一声短促的吸气","duration":5,"id":"11","par":"5","no":"11","sn":"04","start":"01:03","end":"01:08"},
+      {"file":"27-12.png","title":"好累呀","caption":"吉米停在半空。心里闷闷的，身上也乏。记得以前有过这么一回。在哪儿呢？","alt":"飞车悬在半空，吉米垂下头，双肩沉了下来。","scene":"蹬着蹬着，停了","location":"大角附近 · 半空","shot":"中景 · 停住","note":"在低头处停一拍","sound":"链条声停了","duration":7,"id":"12","par":"6","no":"12","sn":"04","start":"01:08","end":"01:15"},
+      {"file":"27-13.png","title":"找了一大圈","caption":"头顶是大角，脚下五公里，是南岸那片奇奇怪怪的地方。可哪儿也没变呀。","alt":"吉米向下望去，南岸的道路和田格铺到很远的地方。","scene":"哪儿痒","location":"南岸上空 · 座位上","shot":"主观 · 俯瞰","note":"从远处往近处找","sound":"空气静悄悄","duration":7,"id":"13","par":"7","no":"13","sn":"05","start":"01:15","end":"01:22"},
+      {"file":"27-14.png","title":"一只小虫","caption":"手背上忽然一痒。哪儿来的小虫子？他顺手一拂。","alt":"一只手轻轻扫过另一只手的手背，手上空空的。","scene":"哪儿痒","location":"南岸上空 · 座位上","shot":"近景 · 手部","note":"眼睛还没跟过来","sound":"指尖擦过手背","duration":4,"id":"14","par":"8","no":"14","sn":"05","start":"01:22","end":"01:26"},
+      {"file":"27-15.png","title":"虫子呢","caption":"咦，罗摩上，谁见过一只虫子？他把手举到眼前。还痒。","alt":"吉米举起手，盯着手背细看。","scene":"哪儿痒","location":"南岸上空 · 座位上","shot":"近景 · 举手","note":"手先停，眼睛才跟上","sound":"一口气悬着","duration":6,"id":"15","par":"8–9","no":"15","sn":"05","start":"01:26","end":"01:32"},
+      {"file":"27-16.png","title":"小树林","caption":"手背上那一根根细毛，怎么全都站起来了？","alt":"手背的细毛在斜光里根根竖起。","scene":"一根根站起来","location":"“蜻蜓”号 · 吉米身上","shot":"微距 · 手背","note":"留一圈浅金色的边","sound":"极轻的呼吸","duration":4,"id":"16","par":"9","no":"16","sn":"06","start":"01:32","end":"01:36"},
+      {"file":"27-17.png","title":"一直到袖口","caption":"再往上看，整条小臂也一样。","alt":"从手腕一直到挽起的袖口，汗毛全都立了起来。","scene":"一根根站起来","location":"“蜻蜓”号 · 吉米身上","shot":"特写 · 顺移","note":"顺着手臂找上去","sound":"袖口窸窣","duration":4,"id":"17","par":"9","no":"17","sn":"06","start":"01:36","end":"01:40"},
+      {"file":"27-18.png","title":"头顶呢","caption":"他伸手往头上一摸。哎呀，连头发也竖起来了！","alt":"吉米用手一摸，黑发一绺绺向上翘着。","scene":"一根根站起来","location":"“蜻蜓”号 · 吉米身上","shot":"近景 · 仰角","note":"手指碰到发梢就停","sound":"指尖拨过头发","duration":4,"id":"18","par":"9","no":"18","sn":"06","start":"01:40","end":"01:44"},
+      {"file":"27-19.png","title":"原来在地球","caption":"想起来了。地球上要打雷时，他也这么没精打采，胸口像压了块石头。","alt":"地球上，风把一棵树吹弯了，远处的闪电从乌云里落下来。","scene":"想起一场雷雨","location":"地球的记忆 · 罗摩的晴空","shot":"远景 · 回忆","note":"乌云只留在回忆里","sound":"草梢被风压低","duration":6,"id":"19","par":"10","no":"19","sn":"07","start":"01:44","end":"01:50"},
+      {"file":"27-20.png","title":"就在里面","caption":"是电场。一个大得吓人的电场。而他，正好在里头。","alt":"吉米头发蓬起，张着嘴抬眼望向空中。","scene":"想起一场雷雨","location":"地球的记忆 · 罗摩的晴空","shot":"近景 · 仰角","note":"让他猛吸一口气","sound":"呼吸变快","duration":6,"id":"20","par":"10–11","no":"20","sn":"07","start":"01:50","end":"01:56"},
+      {"file":"27-21.png","title":"薄得像纱","caption":"从前遇到险情，过几分钟，他就能笑出来。这回呢？只消一道闪电，这双薄翅膀可就……","alt":"明亮的天空占满画面，飞车只剩细细的几笔。","scene":"想起一场雷雨","location":"地球的记忆 · 罗摩的晴空","shot":"大远景 · 拉开","note":"退到快看不清翅膀","sound":"留一片空白","duration":8,"id":"21","par":"11–12","no":"21","sn":"07","start":"01:56","end":"02:04"},
+      {"file":"27-22.png","title":"报告","caption":"“中轴区，静电越来越强了。我看这儿马上就要……”","alt":"吉米对着耳麦急切地开了口。","scene":"数到十","location":"“蜻蜓”号 · 朝北","shot":"特写 · 侧面","note":"话别说完","sound":"话筒里挤出半句话","duration":5,"id":"22","par":"13","no":"22","sn":"08","start":"02:04","end":"02:09"},
+      {"file":"27-23.png","title":"亮了","caption":"话没说完，身后猛地一亮。","alt":"金白色的光从背后涌来，吉米一缩肩，闭上了眼。","scene":"数到十","location":"“蜻蜓”号 · 朝北","shot":"近景 · 逆光","note":"光先到","sound":"还没有雷声","duration":2,"id":"23","par":"14","no":"23","sn":"08","start":"02:09","end":"02:11"},
+      {"file":"27-24.png","title":"等一等","caption":"一，二，三……跟吉米一起，慢慢数到十。","alt":"吉米睁开眼，嘴唇合拢，静静地听。","scene":"数到十","location":"“蜻蜓”号 · 朝北","shot":"特写 · 定镜","note":"给这双眼睛整整十秒","sound":"很轻的风，数到十","duration":10,"id":"24","par":"14","no":"24","sn":"08","start":"02:11","end":"02:21"},
+      {"file":"27-25.png","title":"轰隆","caption":"十。轰隆！三公里。那不正是小角那边吗？","alt":"吉米抓住椅背，越过肩头往回看。","scene":"三公里外","location":"回望南极 · 六根小角","shot":"近景 · 回头","note":"雷响了才回头","sound":"第一声雷滚过来","duration":5,"id":"25","par":"14","no":"25","sn":"09","start":"02:21","end":"02:26"},
+      {"file":"27-26.png","title":"六把刷子","caption":"一根，两根……六根小角，尖尖上都亮了！像点着了六把大刷子。","alt":"左右各三根小角亮着金色光丝，最高的大角仍是暗的。","scene":"三公里外","location":"回望南极 · 六根小角","shot":"大全景 · 正对","note":"中间那根留暗","sound":"回声绕着圆筒跑","duration":6,"id":"26","par":"14","no":"26","sn":"09","start":"02:26","end":"02:32"},
+      {"file":"27-27.png","title":"一根刷毛有多长","caption":"那些飘来飘去的“刷毛”，是放电的弧光。足有好几百米长。","alt":"淡金色的光丝从一根小角的顶端分开，细处还分出小杈。","scene":"三公里外","location":"回望南极 · 六根小角","shot":"大特写 · 推近","note":"挑一根小角看清楚","sound":"远雷又响了一声","duration":5,"id":"27","par":"14","no":"27","sn":"09","start":"02:32","end":"02:37"},
+      {"file":"27-28.png","title":"快蹬","caption":"要是大角也来这么一下呢？快走！","alt":"皮鞋用力压下脚蹬，链条拉得笔直。","scene":"往下走","location":"大角外侧 · 下降","shot":"特写 · 低角度","note":"把脚蹬踩到底","sound":"链条一下子转快","duration":4,"id":"28","par":"15","no":"28","sn":"10","start":"02:37","end":"02:41"},
+      {"file":"27-29.png","title":"宁可沉一点","caption":"离地八公里，太高了！吉米一边加速，一边往下降。再往下，重力可就大了。","alt":"金色飞车压下机头，向远离大角的方向俯冲。","scene":"往下走","location":"大角外侧 · 下降","shot":"远景 · 斜跟","note":"顺着斜线往下走","sound":"迎面的风越来越紧","duration":7,"id":"29","par":"15","no":"29","sn":"10","start":"02:41","end":"02:48"},
+      {"file":"27-30.png","title":"还黑着","caption":"那根黑黝黝的大角，一点儿电光也看不见。可吉米知道，它在攒劲儿。","alt":"吉米回望，长长的大角尖端还暗着。","scene":"往下走","location":"大角外侧 · 下降","shot":"过肩 · 回望","note":"把针尖留在肩膀外","sound":"雷声在身后打转","duration":5,"id":"30","par":"16","no":"30","sn":"10","start":"02:48","end":"02:53"},
+      {"file":"27-31.png","title":"一朵云也没有","caption":"晴得连朵云也没有，哪儿来的雷暴？吉米这才明白，南极那边有股大得惊人的能量漏了出来。","alt":"明亮清澈的圆筒内部，飞车离南极越来越远。","scene":"晴空里的雷","location":"离开大角 · 上升气流","shot":"大远景 · 横移","note":"看一眼没有云的天空","sound":"晴空里还有闷雷","duration":9,"id":"31","par":"16","no":"31","sn":"11","start":"02:53","end":"03:02"},
+      {"file":"27-32.png","title":"飘带指着哪儿","caption":"可怎么偏偏是现在？咦，风怎么从底下吹上来了？","alt":"金色支架上的红飘带被风掀了起来。","scene":"晴空里的雷","location":"离开大角 · 上升气流","shot":"特写 · 定点","note":"盯住红飘带的尾巴","sound":"风从下方扑来","duration":5,"id":"32","par":"16–17","no":"32","sn":"11","start":"03:02","end":"03:07"},
+      {"file":"27-33.png","title":"掀了一把","caption":"才飞离大角，一股乱风就把车子掀歪了。","alt":"一阵上升气流托歪了细细的机翼，整辆飞车跟着倾斜。","scene":"晴空里的雷","location":"离开大角 · 上升气流","shot":"全景 · 倾斜","note":"让两边翼尖错开","sound":"一阵扑面的乱风","duration":4,"id":"33","par":"17","no":"33","sn":"11","start":"03:07","end":"03:11"},
+      {"file":"27-34.png","title":"侧过身来","caption":"用力蹬，松一点，再用力。风往哪儿推，他就挪一挪身子，把车稳回来。","alt":"吉米握着金色支架，身体向一侧探出去。","scene":"听，还有一声","location":"机翼下 · 驾驶座","shot":"近景 · 跟身","note":"身体先动，车才跟上","sound":"脚蹬一快一慢","duration":6,"id":"34","par":"17","no":"34","sn":"12","start":"03:11","end":"03:17"},
+      {"file":"27-35.png","title":"吱呀","caption":"吱呀。是主翼梁。每来一阵风，翅膀就扭一下。","alt":"翼梁上方，半透明的机翼受风轻轻弯起。","scene":"听，还有一声","location":"机翼下 · 驾驶座","shot":"特写 · 仰拍","note":"翼梁还连在一起","sound":"细细的一声吱呀","duration":5,"id":"35","par":"17","no":"35","sn":"12","start":"03:17","end":"03:22"},
+      {"file":"27-36.png","title":"还有一声","caption":"听。还有一声，嘶——好像有股气从安全阀里往外直冒。是从大角那边传来的吗？","alt":"吉米侧着耳朵听，黑色耳机贴在耳边。","scene":"听，还有一声","location":"机翼下 · 驾驶座","shot":"特写 · 耳边","note":"把背景慢慢放虚","sound":"嘶声一刻也不停","duration":8,"id":"36","par":"18","no":"36","sn":"12","start":"03:22","end":"03:30"},
+      {"file":"27-37.png","title":"只够说半句","caption":"吉米隔一会儿就报告一声。每说几个字，就得停下来喘口气。","alt":"吉米迎着气流，凑近话筒急急地说话。","scene":"有人在那头","location":"“蜻蜓”号 · 中轴区","shot":"近景 · 侧跟","note":"把话切成短短几截","sound":"话音里夹着喘气声","duration":5,"id":"37","par":"19","no":"37","sn":"13","start":"03:30","end":"03:35"},
+      {"file":"27-38.png","title":"那头的人","caption":"指挥台的人也弄不清，下一刻会出什么事。谁也想不出好办法。","alt":"中轴区的同伴守在话筒跟前，凑近了回话。","scene":"有人在那头","location":"“蜻蜓”号 · 中轴区","shot":"中景 · 切回","note":"把风声挡在门外","sound":"耳机里有朋友的声音","duration":6,"id":"38","par":"19","no":"38","sn":"13","start":"03:35","end":"03:41"},
+      {"file":"27-39.png","title":"再说几句吧","caption":"可只要听见朋友们的声音，吉米就又有了点勇气。还能再见到他们吗？","alt":"吉米听着耳机里的声音，紧绷的神情稍稍缓和。","scene":"有人在那头","location":"“蜻蜓”号 · 中轴区","shot":"近景 · 侧面","note":"停在他听话的神情上","sound":"人声远去，风声回来","duration":7,"id":"39","par":"19","no":"39","sn":"13","start":"03:41","end":"03:48"},
+      {"file":"27-40.png","title":"那回在高空","caption":"有一回，为了收集数据，他开着滑翔机，飞进了地球高空的一股急流。","alt":"地球上空，一架白色长翼滑翔机飞过高处的云层。","scene":"在哪儿飞过","location":"地球高空 · 罗摩内部","shot":"远景 · 回忆","note":"换一双白翅膀","sound":"高空的风掠过座舱","duration":7,"id":"40","par":"20","no":"40","sn":"14","start":"03:48","end":"03:55"},
+      {"file":"27-41.png","title":"这儿也有","caption":"就是这个劲儿！可在罗摩肚子里，谁能吹起这么快的一股风？","alt":"飞车在圆筒里迎风倾斜，薄翼和远处的光带交错。","scene":"在哪儿飞过","location":"地球高空 · 罗摩内部","shot":"远景 · 回切","note":"再换回薄薄的机翼","sound":"气流拍打翼面","duration":6,"id":"41","par":"20","no":"41","sn":"14","start":"03:55","end":"04:01"},
+      {"file":"27-42.png","title":"嘶声的名字","caption":"那阵嘶嘶声……吉米一下想通了。电流风！","alt":"吉米迎风抬起眼睛，眉间的疑惑松开了。","scene":"在哪儿飞过","location":"地球高空 · 罗摩内部","shot":"近景 · 抬眼","note":"等他想到那个词","sound":"嘶声又清楚起来","duration":5,"id":"42","par":"21–22","no":"42","sn":"14","start":"04:01","end":"04:06"},
+      {"file":"27-43.png","title":"针尖上的风","caption":"他猜，大角附近的空气里，生出了好多带电的小粒子，叫作离子。","alt":"蓝皮本上，大角尖端聚起一粒粒细小的红点。","scene":"风从哪里来","location":"蓝皮本 · 大角针尖","shot":"图解 · 蓝皮本","note":"先看针尖跟前的小点","sound":"铅笔点在纸上","duration":7,"id":"43","par":"22","no":"43","sn":"15","start":"04:06","end":"04:13"},
+      {"file":"27-44.png","title":"从旁边补进来","caption":"带电的空气顺着转轴喷出去。后头的气压一低，旁边的空气就赶过来，填上它留下的空当。","alt":"空气沿着针尖向右喷去，两旁的箭头弯向它身后。","scene":"风从哪里来","location":"蓝皮本 · 大角针尖","shot":"图解 · 蓝皮本","note":"先看直的，再看弯的","sound":"笔尖沿箭头划过","duration":8,"id":"44","par":"22","no":"44","sn":"15","start":"04:13","end":"04:21"},
+      {"file":"27-45.png","title":"往哪儿飞","caption":"吉米回头看。光用眼睛，哪看得出风有多宽？要不，听着飞？哪边嘶声小，就往哪边去。","alt":"吉米回头望向远处的针尖，面前的空气依然清澈。","scene":"风从哪里来","location":"蓝皮本 · 大角针尖","shot":"过肩 · 回看","note":"把铅笔画的线全拿走","sound":"风里那阵嘶声更急","duration":7,"id":"45","par":"22","no":"45","sn":"15","start":"04:21","end":"04:28"},
+      {"file":"27-46.png","title":"不必选了","caption":"他还没来得及选。身后，整片天空都亮了。","alt":"金白的光照亮吉米的侧脸，他睁大了眼睛。","scene":"来不及选了","location":"南极上空 · 返航途中","shot":"特写 · 逆光","note":"这回让眼睛睁着","sound":"嘶声戛然而止","duration":3,"id":"46","par":"23","no":"46","sn":"16","start":"04:28","end":"04:31"},
+      {"file":"27-47.png","title":"一分为六","caption":"从大角尖上射出的火光，一下分成六道，一道连着一根小角。","alt":"六道金白的火带从最高的针尖散开，落在六根小角上。","scene":"来不及选了","location":"南极上空 · 返航途中","shot":"大全景 · 正对","note":"回到第二十六镜的位置","sound":"一瞬的寂静","duration":4,"id":"47","par":"23","no":"47","sn":"16","start":"04:31","end":"04:35"},
+      {"file":"27-48.png","title":"追上了","caption":"紧接着，冲击波追上了吉米。","alt":"飞车朝左飞去，一道弯弯的波面从背后撞上了它的尾部。","scene":"来不及选了","location":"南极上空 · 返航途中","shot":"远景 · 侧跟","note":"碰到机尾就停","sound":"砰。到此切断","duration":3,"id":"48","par":"23","no":"48","sn":"16","start":"04:35","end":"04:38"}
+    ];
+    const byId = id => document.getElementById(id);
+    const number = n => String(n).padStart(2, '0');
+    const code = p => p.file.slice(3, -4);
+    const ratios = {"27-01.png":1.776833,"27-02.png":1.776833,"27-03.png":1.776833,"27-04.png":1.776833,"27-05.png":1.778723,"27-06.png":1.776833,"27-07.png":1.776833,"27-08.png":1.776833,"27-09.png":1.776833,"27-10.png":1.776833,"27-11.png":1.776833,"27-12.png":1.776833,"27-13.png":1.776833,"27-14.png":1.776833,"27-15.png":1.776833,"27-16.png":1.776833,"27-17.png":1.776833,"27-18.png":1.776833,"27-19.png":1.776833,"27-20.png":1.776833,"27-21.png":1.776833,"27-22.png":1.776833,"27-23.png":1.776833,"27-24.png":1.776833,"27-25.png":1.776833,"27-26.png":1.776833,"27-27.png":1.776833,"27-28.png":1.776833,"27-29.png":1.776833,"27-30.png":1.776833,"27-31.png":1.776833,"27-32.png":1.776833,"27-33.png":1.776833,"27-34.png":1.776833,"27-35.png":1.776833,"27-36.png":1.776833,"27-37.png":1.776833,"27-38.png":1.776833,"27-39.png":1.776833,"27-40.png":1.776833,"27-41.png":1.776833,"27-42.png":1.776833,"27-43.png":1.776833,"27-44.png":1.776833,"27-45.png":1.776833,"27-46.png":1.776833,"27-47.png":1.776833,"27-48.png":1.776833};
+    const sceneNotes = [["先找那个细小的丫字。它的三笔，每一笔都是一架大扶梯。","从卷起来的地平线往里看。直到最后一镜，才让翅膀长到人身上。"],["把水壶搁在手边，让吉米连碰都没碰它。","来时盼着看见南岸，回去只求飞过北岸。让车子慢慢横穿这一页。"],["针尖越近，吉米的笑意越淡。先别给天空添一点异样。","把尖端稳稳留在画里，环形大地绕着它转。让人先从眉头看出变化。"],["脚上还有力气，身上却一阵阵发冷。","把一次完整的蹬踏拆开。先听链条，再听呼吸，停下时多留一拍。"],["先让手自己动，等吉米想明白了，眼睛才跟过去。","镜头从五公里外的地面一下跳到手背，那里连个小黑点也没有。"],["手背、胳膊、头顶。三次往上找，同一个发现。","用侧光照出短短的汗毛。别把手背上的痒画成电火花。"],["这一页只有第一幅有乌云。那是吉米记得的地球。","把地球的树梢和吉米翘起的头发接起来，再退到连人也看不清。"],["让闪光打断那句话。慢慢数到十，再往下翻。","第一声雷留给下一页。点开第二十四镜的试听，和吉米一起等。"],["先听见，再回头。数一数，哪一根角还黑着？","看过六根小角再挑一根看清。光像刷毛，尖尖的末梢各自散开。"],["鞋子踩到底。再回头，那根最大的尖刺仍旧没亮。","把脚尖、机头和视线分成三个方向。下降让空气里的车子变得沉重。"],["把远处的怪事先交给一截红飘带。","让读者先看见没有云的天空。带子一扬，紧跟着整辆飞车抬起来。"],["机翼的吱嘎跟着风一阵阵来。还有一个声音一直没断。","顺着翼梁一路看到翼尖。切到耳边，把绵长的嘶声从短声里分出来。"],["指挥台想不出办法。吉米却盼着他们再多说一句。","短短一趟来回，让两个相隔很远的人面对面。风声留在近处。"],["两副长翅膀之间，隔着一段地球上的往事。","让两架滑翔机占住相近的位置。白色机翼一换成薄纱，吉米想到了答案。"],["先跟着小点走，再找找，有什么补进了空出来的地方。","笔记本上的箭头替我们画出吉米的推想。回到飞车上，风看不见了。"],["脸亮了，六道火光一齐接上。最后一幅停在冲击抵达的瞬间。","两次闪光别弄混。第一次只有小角放电，这一回电光从大角射向六个尖端。"]];
+    const ratio = plate => ratios[plate.file];
+    const preview = plate => '../../../../shelf/rama/'+plate.file.replace('.png','.webp');
+    const lengthOf = shots => shots.reduce((sum, p) => sum + p.duration, 0);
+    const size = 3;
+    const board = byId('board');
+    const reader = byId('reader');
+    const art = byId('art');
+    const prev = byId('prev');
+    const next = byId('next');
+    const back = byId('return');
+    const overviewTitle = document.title;
+    let page = 0;
+
+    function setVoice(node, text) {
+      const parts = text.split(/(二十公里|一公里|三公里|八公里|五公里|几百米|六根|六道|电流风|伊卡洛斯|“蜻蜓”号|柱面海|中轴区|吉米|罗摩|静电|电场|回头|刷毛|飘带|滑翔机|安全阀|主翼梁|气压|离子|冲击波|地球|耳机|大角|小角|转轴|针尖|手背|胳膊|头顶|指挥台|翅膀|空气|鸡皮疙瘩|波瑞斯·罗德里格|罗德里格上尉|罗摩委员会|波瑞斯|诺顿船长|诺顿|罗德里格|第五教派|通信官|优先频道|优先权|全人类|最高优先级|近日点|远日点|中继站|一千字节|三个星期|五六个钟头|太阳系|太空|罗摩|宇宙方舟|诺亚方舟|停泊轨道|轨道|信号|地球|水星|月球|火星|耶稣|诺亚|机器人|鬼魂|小行星|橄榄枝|方舟|教会|审判日|通话器|舷窗|舱门|消息|舰桥|总堂|太阳|船长|(?:[一二两三四五六七八九十百千万几〇零\d]+[多来]?[到至–—～])?[一二两三四五六七八九十百千万几〇零\d]+[多来]?(?:个小时|公里|千米|小时|分钟|秒钟|钟头|毫升|光分|星期|米|吨|年|月|日|天|里|盏|处|艘|次|遍|队|封|步|把|辆|级|个))/);
+      node.replaceChildren(...parts.map((part, j) => {
+        if (j % 2 === 0) return part;
+        const span = document.createElement('span');
+        span.style.whiteSpace = 'nowrap';
+        span.textContent = part;
+        return span;
+      }));
+    }
+
+    function makeShot(plate, i) {
+      const card = byId('shot-template').content.firstElementChild.cloneNode(true);
+      card.id = 'shot-' + code(plate);
+      card.querySelector('.open').href = '#' + code(plate);
+      card.querySelector('.cut').textContent = number(i + 1);
+      card.querySelector('h3').textContent = plate.title;
+      card.querySelector('.seconds').textContent = plate.duration + '″';
+      const frame = card.querySelector('.frame');
+      frame.style.setProperty('--ratio', ratio(plate));
+      if (plate.sn === '01' || location.hash === '#scene-' + plate.sn) {
+        frame.loading = 'eager';
+        frame.decoding = 'sync';
+      }
+      frame.src = preview(plate);
+      frame.alt = plate.alt || plate.title;
+      for (const field of ['note', 'sound']) card.querySelector('.' + field).textContent = plate[field];
+      setVoice(card.querySelector('.voice'), plate.caption || '');
+      card.querySelector('.lens').textContent = plate.shot;
+      return card;
+    }
+
+    function makeBoard() {
+      const time = lengthOf(plates);
+      const count = Math.ceil(plates.length / size);
+      const clock = document.createElement('span');
+      clock.textContent = Math.floor(time / 60) + '′' + number(time % 60) + '″';
+      byId('timing').replaceChildren(count + ' 场 · ' + plates.length + ' 镜', clock);
+      for (let start = 0; start < plates.length; start += size) {
+        const group = plates.slice(start, start + size);
+        const no = number(start / size + 1);
+        const scene = byId('scene-template').content.firstElementChild.cloneNode(true);
+        scene.id = 'scene-' + no;
+        scene.querySelector('.scene-no').textContent = '第 ' + no + ' 场';
+        scene.querySelector('.scene-title').textContent = group[0].scene;
+        scene.querySelector('.location').textContent = group[0].location;
+        scene.querySelector('.scene-length').textContent = lengthOf(group) + ' 秒';
+        const shots = scene.querySelector('.shots');
+        shots.style.setProperty('--columns', group.map(p => ratio(p) + 'fr').join(' '));
+        group.forEach((plate, i) => shots.append(makeShot(plate, start + i)));
+        const details = document.createElement('details');
+        details.className = 'fieldnotes';
+        const summary = document.createElement('summary');
+        summary.textContent = '场记';
+        const timecode = document.createElement('span');
+        timecode.textContent = group[0].start+' – '+group[group.length-1].end;
+        summary.append(timecode);
+        details.append(summary);
+        sceneNotes[start/size].forEach((line, n) => {
+          const text = document.createElement('p');
+          if (!n) text.className = 'cue';
+          setVoice(text, line);
+          details.append(text);
+        });
+        const go = document.createElement('a');
+        go.href = '../../#27-'+group[0].no;
+        go.textContent = '从这一场开始读';
+        details.append(go);
+        scene.append(details);
+        byId('scenes').append(scene);
+        const link = document.createElement('a');
+        link.href = '#' + scene.id;
+        link.textContent = no;
+        link.title = group[0].scene;
+        link.setAttribute('aria-label', '第 ' + no + ' 场，' + group[0].scene);
+        board.querySelector('.jump').append(link);
+      }
+    }
+
+    function show(i, updateHash = true) {
+      if (i < 0 || i >= plates.length) return;
+      page = i;
+      const plate = plates[i];
+      board.hidden = true;
+      reader.hidden = false;
+      art.src = preview(plate);
+      art.alt = plate.alt || plate.title;
+      byId('caption').textContent = plate.title;
+      setVoice(byId('story'), plate.caption || '〔' + plate.sound.replace(/。$/, '') + '〕');
+      byId('scene-label').textContent = '第 ' + number(Math.floor(i / size) + 1) + ' 场　' + plate.scene;
+      byId('original').href = 'https://github.com/DolomitiAugust/library/blob/rama-originals/rama/01-rendezvous-with-rama/images/ch27/'+plate.file;
+      back.href = '#shot-' + code(plate);
+      document.title = plate.title + ' · 电流风 · 与罗摩相会';
+      byId('current').textContent = number(i + 1);
+      prev.disabled = i === 0;
+      next.disabled = i === plates.length - 1;
+      if (updateHash) history.replaceState(null, '', '#' + code(plate));
+    }
+
+    function openBookmark() {
+      const hash = location.hash.slice(1);
+      const index = plates.findIndex(plate => code(plate) === hash);
+      if (index >= 0) {
+        show(index, false);
+        window.scrollTo(0, 0);
+        return;
+      }
+      reader.hidden = true;
+      board.hidden = false;
+      document.title = overviewTitle;
+      if (hash.startsWith('shot-') || hash.startsWith('scene-')) {
+        const target = byId(hash);
+        if (target) target.scrollIntoView({ block: hash.startsWith('shot-') ? 'center' : 'start' });
+      }
+    }
+    window.addEventListener('hashchange', openBookmark);
+    byId('total').textContent = number(plates.length);
+    prev.onclick = () => show(page - 1);
+    next.onclick = () => show(page + 1);
+    document.addEventListener('keydown', e => {
+      if (reader.hidden || e.altKey || e.ctrlKey || e.metaKey || e.shiftKey) return;
+      switch (e.key) {
+        case 'ArrowLeft': case 'PageUp': show(page - 1); break;
+        case 'ArrowRight': case 'PageDown': show(page + 1); break;
+        case 'Home': show(0); break;
+        case 'End': show(plates.length - 1); break;
+        case 'Escape': back.click(); break;
+        default: return;
+      }
+      e.preventDefault();
+    });
+
+    let start = null;
+    art.addEventListener('pointerdown', e => {
+      if (!e.isPrimary || e.button !== 0) { start = null; return; }
+      art.setPointerCapture(e.pointerId);
+      start = { id: e.pointerId, x: e.clientX, y: e.clientY };
+    });
+    art.addEventListener('pointercancel', () => { start = null; });
+    art.addEventListener('pointerup', e => {
+      if (!start || start.id !== e.pointerId) return;
+      const dx = e.clientX - start.x;
+      const dy = e.clientY - start.y;
+      start = null;
+      if (Math.abs(dx) > 36 && Math.abs(dx) > 1.5 * Math.abs(dy)) {
+        show(page + (dx < 0 ? 1 : -1));
+      } else if (Math.hypot(dx, dy) < 8) {
+        const box = art.getBoundingClientRect();
+        show(page + (e.clientX < box.left + box.width / 2 ? -1 : 1));
+      }
+    });
+    makeBoard();
+    openBookmark();
+  </script>
+</body>
+</html>

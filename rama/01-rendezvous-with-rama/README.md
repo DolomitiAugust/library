@@ -2,9 +2,9 @@
 
 阿瑟·克拉克　·　罗摩系列第一部　·　46 章
 
-**[在线阅读《罗摩的声音》](https://dolomitiaugust.github.io/library/rama/01-rendezvous-with-rama/#26-01)**　·　[从第一章开始](https://dolomitiaugust.github.io/library/rama/01-rendezvous-with-rama/#01-01)　·　[全部章节分镜](storyboard.md)（含剧透）
+**[在线阅读《电流风》](https://dolomitiaugust.github.io/library/rama/01-rendezvous-with-rama/#27-01)**　·　[从第一章开始](https://dolomitiaugust.github.io/library/rama/01-rendezvous-with-rama/#01-01)　·　[全部章节分镜](storyboard.md)（含剧透）
 
-[![吉米朝着柱面海上方的纽约飞去](../../shelf/rama/26-07.webp)](https://dolomitiaugust.github.io/library/rama/01-rendezvous-with-rama/#26-01)
+[![大角还暗着，六根小角的尖端已经发亮](../../shelf/rama/27-26.webp)](https://dolomitiaugust.github.io/library/rama/01-rendezvous-with-rama/#27-01)
 
 | 章节 | 分镜 | 手稿 PDF | 制作记录 |
 |---|---|---|---|
@@ -34,10 +34,11 @@
 | [第二十四章　“蜻蜓”号](chapter-24.md) | 16 场 48 镜 | [16 页](output/pdf/dragonfly-storyboard.pdf) | [旁白与场记](chapter-24-script.md) · [画风与道具](chapter-24-art.md) |
 | [第二十五章　处女航](chapter-25.md) | 18 场 54 镜 | [18 页](output/pdf/maiden-flight-storyboard.pdf) | [旁白与场记](chapter-25-script.md) · [画风与道具](chapter-25-art.md) |
 | [第二十六章　罗摩的声音](chapter-26.md) | 20 场 60 镜 | [20 页](output/pdf/sound-of-rama-storyboard.pdf) | [旁白与场记](chapter-26-script.md) · [画风与道具](chapter-26-art.md) |
+| [第二十七章　电流风](chapter-27.md) | 16 场 48 镜 | [16 页](output/pdf/electric-wind-storyboard.pdf) | [旁白与场记](chapter-27-script.md) · [画风与道具](chapter-27-art.md) |
 
-阅读时点画面两侧或用左右键翻页，手机可滑动。点页码选镜头，点“导演手记”查看取景、音效和整章手稿。旁白据小说改写，声效以文字标注。第 26 章另有三段可选试听，分别是[拾音筒](https://dolomitiaugust.github.io/library/rama/01-rendezvous-with-rama/#26-38)、[信标](https://dolomitiaugust.github.io/library/rama/01-rendezvous-with-rama/#26-53)和[飞离小角](https://dolomitiaugust.github.io/library/rama/01-rendezvous-with-rama/#26-59)。
+阅读时点画面两侧或用左右键翻页，手机可滑动。点页码选镜头，点“导演手记”查看取景、音效和整章手稿。旁白据小说改写，声效以文字标注。第 26 章另有三段可选试听，分别是[拾音筒](https://dolomitiaugust.github.io/library/rama/01-rendezvous-with-rama/#26-38)、[信标](https://dolomitiaugust.github.io/library/rama/01-rendezvous-with-rama/#26-53)和[飞离小角](https://dolomitiaugust.github.io/library/rama/01-rendezvous-with-rama/#26-59)。第 27 章可以[数到十，听雷](https://dolomitiaugust.github.io/library/rama/01-rendezvous-with-rama/#27-24)，再听[电流风](https://dolomitiaugust.github.io/library/rama/01-rendezvous-with-rama/#27-36)。试听均为模拟。
 
-**已完成 1182 镜**，共 1179 幅独立原画。全书暂按 35 批、1266 镜和 1 幅封面规划。下一章是第 27 章《电流风》。
+**已完成 1230 镜**，共 1227 幅独立原画。全书暂按 35 批、1310 镜和 1 幅封面规划。下一章是第 28 章《伊卡洛斯》。
 
 ## 画面怎么讲故事
 
@@ -55,11 +56,11 @@
 | 11–15 | 阶梯、平原和海岸 | 231 |
 | 16–20 | 罗摩的清晨 | 276 |
 | 21–25 | 渡海与试飞 | 291 |
-| 26–30 | 南端的冒险 | 79 |
+| 26–30 | 南端的冒险 | 123 |
 | 31–36 | 营救与新发现 | 26 |
 | 37–41 | 迫近的危机 | 17 |
 | 42–46 | 最后一次探访 | 22 |
-| **合计** | **46 章** | **1266** |
+| **合计** | **46 章** | **1310** |
 
 选图时给需要“等待”的段落留空间。比如第 5 章，手轮陷在墙里、被拉出来、转不动、换方向、门缝亮起，这组动作必须能按顺序认出来。遇到会议场景，只画能帮助理解新发现的物件或人物反应。
 
